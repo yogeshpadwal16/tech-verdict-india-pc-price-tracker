@@ -162,12 +162,15 @@ function builderTotal(){
 }
 function renderBudgets(){
   const el=document.getElementById('budgets');
-  const base=['CPU','RAM','SSD','Motherboard','PSU'].map(cheapest).filter(Boolean);
-  const gpu=cheapest('GPU');
-  const mk=(name,parts)=>{const t=parts.reduce((s,p)=>s+p.latest.price_inr,0);
-    return '<div class="card" onclick="openSheet(\''+p.part.replace(/'/g,"\\'")+'\')"><div class="brandtag">'+name+'</div><div class="price">'+fmt(t)+'</div>'+
-      parts.map(p=>'<div class="meta">'+p.category+': '+p.part+' — '+fmt(p.latest.price_inr)+'</div>').join('')+'</div>';};
-  el.innerHTML=mk('Starter (no GPU)',base)+mk('Gaming (with GPU)',[...base,gpu].filter(Boolean));
+  const pick=c=>PARTS.filter(p=>p.category===c).sort((a,b)=>a.latest.price_inr-b.latest.price_inr)[0];
+  const starter=['CPU','RAM','SSD','Motherboard','PSU','Cabinet'].map(pick).filter(Boolean);
+  const gaming=[...starter,pick('GPU')].filter(Boolean);
+  const card=(name,parts)=>{
+    const total=parts.reduce((s,x)=>s+x.latest.price_inr,0);
+    return '<div class="card"><div class="brandtag">'+name+'</div><div class="price">'+fmt(total)+'</div>'+
+      parts.map(x=>'<div class="meta">'+x.category+': '+x.part+' — '+fmt(x.latest.price_inr)+'</div>').join('')+'</div>';
+  };
+  el.innerHTML=card('Starter (no GPU)',starter)+card('Gaming (with GPU)',gaming);
 }
 function renderCompare(){
   const opts=PARTS.map(p=>'<option value="'+p.part+'">'+p.part+'</option>').join('');
