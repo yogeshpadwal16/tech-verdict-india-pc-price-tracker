@@ -255,7 +255,7 @@ function specsOf(p){
   if(p.category==='PSU')rows.push(['Check','GPU wattage + connectors before buying']);
   if(p.category==='Cabinet')rows.push(['Check','GPU length + cooler height clearance']);
   if(p.category==='Cooler')rows.push(['Check','Socket support + RAM clearance']);
-  return rows;
+  const seen=new Set();return rows.filter(r=>{const k=r[0]+'|'+r[1];if(seen.has(k))return false;seen.add(k);return true;});
 }
 function openSheet(part){
   const p=PARTS.find(x=>x.part===part); if(!p)return;
