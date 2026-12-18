@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tech Verdict India — PC Price Tracker</title>
+<style>
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;background:#0f1115;color:#e8eaf0}
+  header{padding:28px 20px 8px;max-width:900px;margin:auto}
+  h1{margin:0;font-size:28px} h1 span{color:#e8b34b}
+  .sub{color:#9aa3b2;margin-top:6px}
+  main{max-width:900px;margin:auto;padding:16px 20px 40px}
+  .card{background:#171b23;border:1px solid #262c38;border-radius:14px;padding:18px;margin:14px 0}
+  .part{font-size:18px;font-weight:650}
+  .price{font-size:26px;font-weight:750;margin:6px 0}
+  .meta{color:#9aa3b2;font-size:14px}
+  .verdict{display:inline-block;padding:4px 12px;border-radius:999px;font-weight:700;font-size:13px;margin-top:10px}
+  .buy{background:#123d24;color:#4ade80}.wait{background:#3d3412;color:#facc15}.skip{background:#3d1616;color:#f87171}
+  footer{max-width:900px;margin:auto;padding:0 20px 32px;color:#9aa3b2;font-size:14px}
+  a{color:#e8b34b}
+</style>
+</head>
+<body>
+<header>
+  <h1>Tech Verdict <span>India</span></h1>
+  <div class="sub">PC Price Tracker — real recorded prices, clear BUY / WAIT / SKIP verdict.</div>
+</header>
+<main id="cards"><p class="meta">Loading prices…</p></main>
+<footer>
+  Every price shows its source and date. No invented prices — see
+  <a href="METHODOLOGY.md">how we record prices</a>.
+</footer>
+<script>
+function median(a){const s=[...a].sort((x,y)=>x-y);const m=Math.floor(s.length/2);
+  return s.length%2?s[m]:(s[m-1]+s[m])/2;}
+fetch('data/prices.json').then(r=>r.json()).then(rows=>{
+  const byPart={};
+  rows.forEach(r=>{(byPart[r.part]=byPart[r.part]||[]).push(r);});
+  const main=document.getElementById('cards'); main.innerHTML='';
+  Object.keys(byPart).sort().forEach(part=>{
+    const list=byPart[part].sort((a,b)=>a.day<b.day?-1:1);
+    const latest=list[list.length-1];
+    const prices=list.map(r=>r.price_inr);
+    const low=Math.min(...prices), med=median(prices);
+    let cls='wait', label='WAIT';
+    if(list.length>1 && latest.price_inr<=med){cls='buy';label='BUY';}
+    else if(list.length>1 && latest.price_inr>med*1.10){cls='skip';label='SKIP for now';}
+    const note=list.length===1?'Only one price recorded so far — tracking daily.'
+      :'Recorded low ₹'+low.toLocaleString('en-IN')+' · usual ₹'+Math.round(med).toLocaleString('en-IN')+' · '+list.length+' prices';
+    main.insertAdjacentHTML('beforeend',
+      '<div class="card"><div class="part">'+part+'</div>'+
+      '<div class="price">₹'+latest.price_inr.toLocaleString('en-IN')+'</div>'+
+      '<div class="meta">'+latest.source+' · '+latest.day+'</div>'+
+      '<div class="meta">'+note+'</div>'+
+      '<span class="verdict '+cls+'">'+label+'</span></div>');
+  });
+}).catch(()=>{document.getElementById('cards').innerHTML='<p class="meta">Prices could not be loaded.</p>';});
+</script>
+</body>
+</html>
