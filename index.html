@@ -232,7 +232,7 @@ fetch('data/prices.json').then(r=>r.json()).then(rows=>{
   document.getElementById('updated').textContent='Last updated '+last+' · '+PARTS.length+' parts tracked.';
   const cats=['All',...new Set(PARTS.map(p=>p.category))].sort((a,b)=>a==='All'?-1:b==='All'?1:a.localeCompare(b));
   document.getElementById('chips').innerHTML=cats.map(c=>'<button class="chip'+(c==='All'?' on':'')+'" onclick="setCat(\''+c+'\',this)">'+c+'</button>').join('');
-  render();renderBuilder();renderBudgets();renderCompare();renderWish();
+  [render,renderBuilder,renderBudgets,renderCompare,renderWish].forEach(f=>{try{f()}catch(e){console.error(e)}});
 }).catch(()=>{document.getElementById('cards').innerHTML='<p class="meta">Prices could not be loaded.</p>';});
 function toggleDark(){document.body.classList.toggle('dark');localStorage.setItem('tvi-dark',document.body.classList.contains('dark')?'1':'');}
 function shareSite(){const u=location.href;if(navigator.share)navigator.share({title:'Tech Verdict India PC Price Tracker',url:u});else window.open('https://wa.me/?text='+encodeURIComponent('Tech Verdict India PC Price Tracker '+u),'_blank');}
