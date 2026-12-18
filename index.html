@@ -40,6 +40,12 @@
   footer{max-width:1080px;margin:auto;padding:0 22px 40px;color:#7a7263;font-size:14px}
   a{color:#a97b1e;font-weight:650}
   svg{display:block;margin-top:10px}
+  .card{cursor:pointer}
+  .overlay{display:none;position:fixed;inset:0;background:rgba(28,26,21,.45);z-index:50;padding:18px;overflow:auto}
+  .overlay.open{display:block}
+  .sheet{max-width:640px;margin:40px auto;background:#fff;border-radius:24px;padding:28px;box-shadow:0 30px 80px rgba(0,0,0,.25)}
+  .sheet h3{margin:4px 0 2px;font-size:24px}
+  .close{float:right;border:none;background:#f4f1ea;width:38px;height:38px;border-radius:50%;font-size:18px;cursor:pointer}
 </style>
 </head>
 <body>
@@ -76,6 +82,7 @@
   <h2>Wishlist <small>saved on this device</small></h2>
   <div class="panel" id="wish"><p class="meta">Tap “♡ Wishlist” on any part. Price-drop alerts arrive with the mobile app; until then your wishlist stays saved here.</p></div>
 </main>
+<div class="overlay" id="overlay" onclick="if(event.target===this)closeSheet()"><div class="sheet" id="sheet"></div></div>
 <footer>Every price shows its source and date. No invented prices — see <a href="METHODOLOGY.md">how we record prices</a>.</footer>
 <script>
 const fmt=n=>'₹'+n.toLocaleString('en-IN');
@@ -111,11 +118,11 @@ function render(){
       const [cls,label]=verdictOf(p);
       const note=p.list.length===1?'First recorded price — tracking daily.':'Recorded low '+fmt(p.low)+' · usual '+fmt(Math.round(p.med));
       grid.insertAdjacentHTML('beforeend',
-        '<div class="card"><div class="brandtag">'+p.brand+'</div><div class="part">'+p.part+'</div>'+
+        '<div class="card" onclick="openSheet(\''+p.part.replace(/'/g,"\\'")+'\')"><div class="brandtag">'+p.brand+'</div><div class="part">'+p.part+'</div>'+
         '<div class="price">'+fmt(p.latest.price_inr)+'</div>'+
         '<div class="meta">'+p.latest.source+' · '+p.latest.day+'<br>'+note+'</div>'+spark(p.list)+
         '<span class="verdict '+cls+'">'+label+'</span>'+
-        '<div class="row"><button class="btn'+(wish.includes(p.part)?' on':'')+'" onclick="toggleWish(\''+p.part.replace(/'/g,"\\'")+'\')">'+(wish.includes(p.part)?'♥ Wishlisted':'♡ Wishlist')+'</button></div></div>');
+        '<div class="row"><button class="btn'+(wish.includes(p.part)?' on':'')+'" onclick="event.stopPropagation();toggleWish(\''+p.part.replace(/'/g,"\\'")+'\')">'+(wish.includes(p.part)?'♥ Wishlisted':'♡ Wishlist')+'</button></div></div>');
     });
   });
 }
@@ -152,7 +159,7 @@ function renderBudgets(){
   const base=['CPU','RAM','SSD','Motherboard','PSU'].map(cheapest).filter(Boolean);
   const gpu=cheapest('GPU');
   const mk=(name,parts)=>{const t=parts.reduce((s,p)=>s+p.latest.price_inr,0);
-    return '<div class="card"><div class="brandtag">'+name+'</div><div class="price">'+fmt(t)+'</div>'+
+    return '<div class="card" onclick="openSheet(\''+p.part.replace(/'/g,"\\'")+'\')"><div class="brandtag">'+name+'</div><div class="price">'+fmt(t)+'</div>'+
       parts.map(p=>'<div class="meta">'+p.category+': '+p.part+' — '+fmt(p.latest.price_inr)+'</div>').join('')+'</div>';};
   el.innerHTML=mk('Starter (no GPU)',base)+mk('Gaming (with GPU)',[...base,gpu].filter(Boolean));
 }
@@ -172,6 +179,41 @@ function renderCompare(){
   };
   a.onchange=draw;b.onchange=draw;draw();
 }
+
+function specsOf(p){
+  const n=p.part, rows=[['Category',p.category],['Brand',p.brand]];
+  const cap=n.match(/(\d+)\s?GB/i); if(cap)rows.push(['Capacity / VRAM',cap[1]+'GB']);
+  const ddr=n.match(/DDR[45](?:-\d+)?/i); if(ddr)rows.push(['Memory type',ddr[0].toUpperCase()]);
+  const mhz=n.match(/(\d{3,4})\s?MHz/i); if(mhz)rows.push(['Speed',mhz[1]+'MHz']);
+  const watt=n.match(/(\d{3,4})\s?W\b/); if(watt)rows.push(['Wattage',watt[1]+'W']);
+  const inch=n.match(/(\d{2}(?:\.\d)?)"/); if(inch)rows.push(['Size',inch[1]+' inch']);
+  const hz=n.match(/(\d{2,3})\s?Hz/i); if(hz)rows.push(['Refresh rate',hz[1]+'Hz']);
+  const chip=n.match(/(B\d{3}|X\d{3}|Z\d{3}|H\d{3}|A\d{3})/i); if(chip&&p.category==='Motherboard')rows.push(['Chipset',chip[1].toUpperCase()]);
+  const sock=n.match(/(AM4|AM5|LGA\s?\d{4})/i); if(sock)rows.push(['Socket',sock[1].toUpperCase()]);
+  const gen=n.match(/Gen\s?(\d)/i); if(gen&&p.category==='SSD')rows.push(['Interface','NVMe PCIe Gen '+gen[1]]);
+  const form=n.match(/(ATX|mATX|ITX|E-ATX)/i); if(form)rows.push(['Form factor',form[1].toUpperCase()]);
+  const tier=n.match(/(80\+\s?(?:Bronze|Gold|Silver|Platinum|White))/i); if(tier)rows.push(['Efficiency',tier[1]]);
+  return rows;
+}
+function openSheet(part){
+  const p=PARTS.find(x=>x.part===part); if(!p)return;
+  const [cls,label]=verdictOf(p);
+  const hist=p.list.map(r=>'<tr><td>'+r.day+'</td><td>'+fmt(r.price_inr)+'</td><td>'+r.source+'</td></tr>').join('');
+  document.getElementById('sheet').innerHTML=
+    '<button class="close" onclick="closeSheet()">✕</button>'+
+    '<div class="brandtag">'+p.brand+' · '+p.category+'</div><h3>'+p.part+'</h3>'+
+    '<div class="price">'+fmt(p.latest.price_inr)+'</div>'+
+    '<div class="meta">'+p.latest.source+' · '+p.latest.day+'</div>'+
+    '<span class="verdict '+cls+'">'+label+'</span>'+spark(p.list)+
+    '<h2 style="font-size:18px;margin:22px 0 6px">Specs</h2><table>'+
+    specsOf(p).map(r=>'<tr><td><b>'+r[0]+'</b></td><td>'+r[1]+'</td></tr>').join('')+'</table>'+
+    '<h2 style="font-size:18px;margin:22px 0 6px">Price history</h2><table><tr><th>Date</th><th>Price</th><th>Source</th></tr>'+hist+'</table>'+
+    '<div class="row"><button class="btn'+(wish.includes(p.part)?' on':'')+'" onclick="toggleWish(\''+p.part.replace(/'/g,"\\'")+'\');openSheet(\''+p.part.replace(/'/g,"\\'")+'\')">'+(wish.includes(p.part)?'♥ Wishlisted':'♡ Wishlist')+'</button></div>'+
+    '<p class="meta" style="margin-top:14px">Specs shown are from the product name and category. Full manufacturer specs will be added part by part — never guessed.</p>';
+  document.getElementById('overlay').classList.add('open');
+}
+function closeSheet(){document.getElementById('overlay').classList.remove('open');}
+
 fetch('data/prices.json').then(r=>r.json()).then(rows=>{
   const byPart={}; rows.forEach(r=>{(byPart[r.part]=byPart[r.part]||[]).push(r);});
   PARTS=Object.keys(byPart).map(part=>{
