@@ -158,5 +158,253 @@
     "price_inr": 15990,
     "source": "PickPCParts",
     "day": "2026-12-18"
+  },
+  {
+    "category": "Motherboard",
+    "brand": "MSI",
+    "part": "MSI B550 Gaming WiFi6E",
+    "price_inr": 15800,
+    "source": "MDComputers",
+    "day": "2026-12-17"
+  },
+  {
+    "category": "Motherboard",
+    "brand": "Gigabyte",
+    "part": "Gigabyte B650 UD AC WiFi",
+    "price_inr": 13000,
+    "source": "MDComputers",
+    "day": "2026-12-17"
+  },
+  {
+    "category": "Motherboard",
+    "brand": "Gigabyte",
+    "part": "Gigabyte B650M Aorus Elite AX WiFi",
+    "price_inr": 16450,
+    "source": "MDComputers",
+    "day": "2026-12-17"
+  },
+  {
+    "category": "Motherboard",
+    "brand": "MSI",
+    "part": "MSI PRO B550M-P WiFi6E",
+    "price_inr": 10390,
+    "source": "ModxComputers",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "Motherboard",
+    "brand": "MSI",
+    "part": "MSI B650M Gaming WiFi",
+    "price_inr": 11290,
+    "source": "ModxComputers",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "Motherboard",
+    "brand": "Gigabyte",
+    "part": "Gigabyte B650M Gaming WiFi",
+    "price_inr": 11490,
+    "source": "ModxComputers",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "Motherboard",
+    "brand": "MSI",
+    "part": "MSI B850M Gaming WiFi",
+    "price_inr": 13690,
+    "source": "ModxComputers",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "Motherboard",
+    "brand": "Gigabyte",
+    "part": "Gigabyte B650 Eagle AX",
+    "price_inr": 14490,
+    "source": "ModxComputers",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "Motherboard",
+    "brand": "Gigabyte",
+    "part": "Gigabyte B760M H DDR5",
+    "price_inr": 8990,
+    "source": "ModxComputers",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "Motherboard",
+    "brand": "Colorful",
+    "part": "Colorful Battle-AX B450M-T",
+    "price_inr": 5190,
+    "source": "ModxComputers",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "PSU",
+    "brand": "ADATA",
+    "part": "ADATA XPG Pylon 750W Bronze",
+    "price_inr": 5518,
+    "source": "PrimeABGB",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "PSU",
+    "brand": "Asus",
+    "part": "Asus Prime 750W Bronze",
+    "price_inr": 6138,
+    "source": "PrimeABGB",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "PSU",
+    "brand": "Cooler Master",
+    "part": "Cooler Master MWE Bronze 650 V3",
+    "price_inr": 5456,
+    "source": "PrimeABGB",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "PSU",
+    "brand": "Corsair",
+    "part": "Corsair CX650 650W Bronze",
+    "price_inr": 5456,
+    "source": "PrimeABGB",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "PSU",
+    "brand": "Corsair",
+    "part": "Corsair CX750 750W Bronze",
+    "price_inr": 6014,
+    "source": "PrimeABGB",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "PSU",
+    "brand": "Deepcool",
+    "part": "Deepcool PL650D 650W Bronze",
+    "price_inr": 4650,
+    "source": "PrimeABGB",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "PSU",
+    "brand": "Deepcool",
+    "part": "Deepcool PL750D 750W Bronze",
+    "price_inr": 5394,
+    "source": "PrimeABGB",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "PSU",
+    "brand": "Corsair",
+    "part": "Corsair RM650e 650W Gold",
+    "price_inr": 8799,
+    "source": "PrimeABGB",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "PSU",
+    "brand": "Corsair",
+    "part": "Corsair RM750 750W Gold",
+    "price_inr": 9100,
+    "source": "PrimeABGB",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "PSU",
+    "brand": "Gigabyte",
+    "part": "Gigabyte UD750GM 750W Gold",
+    "price_inr": 8200,
+    "source": "PrimeABGB",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "Monitor",
+    "brand": "MSI",
+    "part": "MSI MAG 275QF 27in QHD 180Hz",
+    "price_inr": 15290,
+    "source": "Clarion Computers",
+    "day": "2026-12-16"
+  },
+  {
+    "category": "Monitor",
+    "brand": "Gigabyte",
+    "part": "Gigabyte GS25F2A 24.5in FHD 240Hz",
+    "price_inr": 10699,
+    "source": "Bitkart",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "Monitor",
+    "brand": "LG",
+    "part": "LG 27U411A-B 27in FHD 120Hz",
+    "price_inr": 9599,
+    "source": "Bitkart",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "Monitor",
+    "brand": "MSI",
+    "part": "MSI MAG 275QPF X30 27in QHD 300Hz",
+    "price_inr": 25900,
+    "source": "Bitkart",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "Monitor",
+    "brand": "Samsung",
+    "part": "Samsung Odyssey G5 27in QHD 165Hz",
+    "price_inr": 17499,
+    "source": "Bitkart",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "Monitor",
+    "brand": "LG",
+    "part": "LG UltraGear 27GS60QC 27in QHD 180Hz",
+    "price_inr": 16990,
+    "source": "Bitkart",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "CPU",
+    "brand": "Intel",
+    "part": "Intel Core i3-14100F",
+    "price_inr": 10790,
+    "source": "ModxComputers",
+    "day": "2026-12-17"
+  },
+  {
+    "category": "CPU",
+    "brand": "Intel",
+    "part": "Intel Core i3-12100F",
+    "price_inr": 11190,
+    "source": "ModxComputers",
+    "day": "2026-12-17"
+  },
+  {
+    "category": "CPU",
+    "brand": "Intel",
+    "part": "Intel Core i5-12400F",
+    "price_inr": 14490,
+    "source": "ModxComputers",
+    "day": "2026-12-17"
+  },
+  {
+    "category": "CPU",
+    "brand": "AMD",
+    "part": "AMD Ryzen 5 5500",
+    "price_inr": 11490,
+    "source": "ModxComputers",
+    "day": "2026-12-17"
+  },
+  {
+    "category": "CPU",
+    "brand": "AMD",
+    "part": "AMD Ryzen 5 5600",
+    "price_inr": 13690,
+    "source": "ModxComputers",
+    "day": "2026-12-17"
   }
 ]
