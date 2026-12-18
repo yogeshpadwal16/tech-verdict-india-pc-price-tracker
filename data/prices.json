@@ -406,5 +406,69 @@
     "price_inr": 13690,
     "source": "ModxComputers",
     "day": "2026-12-17"
+  },
+  {
+    "part": "Ant Esports Elite 1100 Mid Tower Cabinet",
+    "category": "Cabinet",
+    "brand": "Ant Esports",
+    "price_inr": 2578,
+    "source": "Amazon India (GamingNation checked)",
+    "day": "2026-12-19"
+  },
+  {
+    "part": "Ant Esports ICE-300 Mesh V2 Cabinet",
+    "category": "Cabinet",
+    "brand": "Ant Esports",
+    "price_inr": 3405,
+    "source": "Amazon India (GamingNation checked)",
+    "day": "2026-12-19"
+  },
+  {
+    "part": "Zebronics Cube Cabinet",
+    "category": "Cabinet",
+    "brand": "Zebronics",
+    "price_inr": 3699,
+    "source": "Amazon India (GamingNation checked)",
+    "day": "2026-12-19"
+  },
+  {
+    "part": "Ant Esports Crystal X6 Mini Cabinet",
+    "category": "Cabinet",
+    "brand": "Ant Esports",
+    "price_inr": 4192,
+    "source": "Amazon India (GamingNation checked)",
+    "day": "2026-12-19"
+  },
+  {
+    "part": "DeepCool AG400 WH ARGB CPU Cooler",
+    "category": "Cooler",
+    "brand": "DeepCool",
+    "price_inr": 2000,
+    "source": "TheITDepot",
+    "day": "2026-12-19"
+  },
+  {
+    "part": "DeepCool AK400 CPU Cooler",
+    "category": "Cooler",
+    "brand": "DeepCool",
+    "price_inr": 2399,
+    "source": "TheITDepot",
+    "day": "2026-12-19"
+  },
+  {
+    "part": "DeepCool AG400 PLUS CPU Cooler",
+    "category": "Cooler",
+    "brand": "DeepCool",
+    "price_inr": 2450,
+    "source": "TheITDepot",
+    "day": "2026-12-19"
+  },
+  {
+    "part": "DeepCool AG400 Digital BK ARGB CPU Cooler",
+    "category": "Cooler",
+    "brand": "DeepCool",
+    "price_inr": 3250,
+    "source": "TheITDepot",
+    "day": "2026-12-19"
   }
 ]
