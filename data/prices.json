@@ -1,6 +1,162 @@
 [
-  {"part": "Corsair Vengeance 16GB DDR5-6000", "price_inr": 25498, "source": "PickPCParts", "day": "2026-12-13"},
-  {"part": "Corsair Vengeance 32GB DDR5-6000", "price_inr": 56981, "source": "PickPCParts", "day": "2026-12-13"},
-  {"part": "RX 9060 XT 8GB", "price_inr": 46598, "source": "PickPCParts", "day": "2026-12-13"},
-  {"part": "RTX 5060 8GB", "price_inr": 50999, "source": "PickPCParts", "day": "2026-12-13"}
+  {
+    "category": "RAM",
+    "brand": "Corsair",
+    "part": "Corsair Vengeance 16GB DDR5-5200",
+    "price_inr": 26990,
+    "source": "ModxComputers",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "RAM",
+    "brand": "G.Skill",
+    "part": "G.Skill Ripjaws S5 16GB DDR5-5200",
+    "price_inr": 26990,
+    "source": "ModxComputers",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "RAM",
+    "brand": "G.Skill",
+    "part": "G.Skill Ripjaws S5 16GB DDR5-6000 CL36",
+    "price_inr": 27790,
+    "source": "ModxComputers",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "RAM",
+    "brand": "Kingston",
+    "part": "Kingston Fury Beast 16GB DDR5-5200",
+    "price_inr": 25990,
+    "source": "ModxComputers",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "RAM",
+    "brand": "Crucial",
+    "part": "Crucial Pro 16GB DDR5-5600",
+    "price_inr": 25490,
+    "source": "ModxComputers",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "RAM",
+    "brand": "Colorful",
+    "part": "Colorful Battle AX 16GB DDR5-6000",
+    "price_inr": 26890,
+    "source": "ModxComputers",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "RAM",
+    "brand": "Apacer",
+    "part": "Apacer NOX RGB 16GB DDR5-6000",
+    "price_inr": 26990,
+    "source": "ModxComputers",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "RAM",
+    "brand": "Corsair",
+    "part": "Corsair Vengeance 16GB DDR5-6000",
+    "price_inr": 25498,
+    "source": "PickPCParts",
+    "day": "2026-12-13"
+  },
+  {
+    "category": "RAM",
+    "brand": "Corsair",
+    "part": "Corsair Vengeance 32GB DDR5-6000",
+    "price_inr": 56981,
+    "source": "PickPCParts",
+    "day": "2026-12-13"
+  },
+  {
+    "category": "GPU",
+    "brand": "Gigabyte",
+    "part": "Gigabyte RTX 5060 Eagle OC 8GB",
+    "price_inr": 58343,
+    "source": "PrimeABGB",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "GPU",
+    "brand": "PowerColor",
+    "part": "PowerColor RX 9060 XT 8GB",
+    "price_inr": 46598,
+    "source": "PickPCParts",
+    "day": "2026-12-13"
+  },
+  {
+    "category": "GPU",
+    "brand": "NVIDIA",
+    "part": "RTX 5060 8GB (lowest tracked)",
+    "price_inr": 50999,
+    "source": "PickPCParts",
+    "day": "2026-12-13"
+  },
+  {
+    "category": "GPU",
+    "brand": "Intel",
+    "part": "Intel Arc B580 12GB (lowest tracked)",
+    "price_inr": 42587,
+    "source": "PickPCParts",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "GPU",
+    "brand": "AMD",
+    "part": "RX 7600 8GB (lowest tracked)",
+    "price_inr": 40499,
+    "source": "PickPCParts",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "CPU",
+    "brand": "AMD",
+    "part": "AMD Ryzen 5 5600",
+    "price_inr": 13069,
+    "source": "Vedant Computers",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "CPU",
+    "brand": "AMD",
+    "part": "AMD Ryzen 7 7800X3D",
+    "price_inr": 39190,
+    "source": "Vedant Computers",
+    "day": "2026-12-09"
+  },
+  {
+    "category": "SSD",
+    "brand": "Samsung",
+    "part": "Samsung 990 PRO 1TB NVMe",
+    "price_inr": 24499,
+    "source": "MDComputers",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "SSD",
+    "brand": "WD",
+    "part": "WD Black SN7100 1TB NVMe",
+    "price_inr": 17750,
+    "source": "Vedant Computers",
+    "day": "2026-12-17"
+  },
+  {
+    "category": "SSD",
+    "brand": "Kingston",
+    "part": "Kingston NV3 1TB NVMe",
+    "price_inr": 13999,
+    "source": "PickPCParts",
+    "day": "2026-12-18"
+  },
+  {
+    "category": "SSD",
+    "brand": "Crucial",
+    "part": "Crucial P310 1TB NVMe",
+    "price_inr": 15990,
+    "source": "PickPCParts",
+    "day": "2026-12-18"
+  }
 ]
