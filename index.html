@@ -25,6 +25,7 @@
   <h1>Tech Verdict <span>India</span></h1>
   <div class="sub">PC Price Tracker — real recorded prices, clear BUY / WAIT / SKIP verdict.</div>
 </header>
+<div style="max-width:900px;margin:auto;padding:8px 20px"><input id="q" placeholder="Search part or brand…" style="width:100%;box-sizing:border-box;padding:12px;border-radius:10px;border:1px solid #262c38;background:#171b23;color:#e8eaf0;font-size:16px"></div>
 <main id="cards"><p class="meta">Loading prices…</p></main>
 <footer>
   Every price shows its source and date. No invented prices — see
@@ -37,7 +38,11 @@ fetch('data/prices.json').then(r=>r.json()).then(rows=>{
   const byPart={};
   rows.forEach(r=>{(byPart[r.part]=byPart[r.part]||[]).push(r);});
   const main=document.getElementById('cards'); main.innerHTML='';
-  Object.keys(byPart).sort().forEach(part=>{
+  const cats={};
+  Object.keys(byPart).forEach(p=>{const c=byPart[p][0].category||'Other';(cats[c]=cats[c]||[]).push(p);});
+  Object.keys(cats).sort().forEach(cat=>{
+    main.insertAdjacentHTML('beforeend','<h2 style="margin:26px 0 4px">'+cat+'</h2>');
+    cats[cat].sort().forEach(part=>{
     const list=byPart[part].sort((a,b)=>a.day<b.day?-1:1);
     const latest=list[list.length-1];
     const prices=list.map(r=>r.price_inr);
@@ -53,7 +58,9 @@ fetch('data/prices.json').then(r=>r.json()).then(rows=>{
       '<div class="meta">'+latest.source+' · '+latest.day+'</div>'+
       '<div class="meta">'+note+'</div>'+
       '<span class="verdict '+cls+'">'+label+'</span></div>');
+    });
   });
+  document.getElementById('q').addEventListener('input',e=>{const q=e.target.value.toLowerCase();document.querySelectorAll('.card').forEach(c=>{c.style.display=c.textContent.toLowerCase().includes(q)?'':'none';});});
 }).catch(()=>{document.getElementById('cards').innerHTML='<p class="meta">Prices could not be loaded.</p>';});
 </script>
 </body>
