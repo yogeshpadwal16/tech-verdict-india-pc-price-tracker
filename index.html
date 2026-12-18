@@ -244,6 +244,17 @@ function specsOf(p){
   if(p.category==='Cabinet')rows.push(['Check','GPU length + cooler height clearance']);
   if(p.category==='Cooler')rows.push(['Check','Socket support + RAM clearance']);
   if(p.category==='Motherboard')rows.push(['Check','CPU socket + RAM type match is compulsory']);
+  if(p.category==='RAM')rows.push(['Form factor','Desktop UDIMM'],['Profile',/DDR4/i.test(n)?'Intel XMP 2.0':'Intel XMP 3.0 / AMD EXPO (check kit)'],['Warranty','Limited lifetime (brand)']);
+  if(/Ryzen 5 5600/.test(n))rows.push(['Socket','AM4'],['Cores / Threads','6 / 12'],['Base / Boost','3.5 / 4.4 GHz'],['Cache','32MB L3'],['TDP','65W'],['iGPU','No'],['Memory','DDR4-3200']);
+  if(/Ryzen 5 5500/.test(n))rows.push(['Socket','AM4'],['Cores / Threads','6 / 12'],['Boost','4.2 GHz'],['TDP','65W'],['iGPU','No'],['Memory','DDR4-3200']);
+  if(/Ryzen 7 7800X3D/.test(n))rows.push(['Socket','AM5'],['Cores / Threads','8 / 16'],['Boost','5.0 GHz'],['Cache','96MB L3 (3D V-Cache)'],['TDP','120W'],['Memory','DDR5']);
+  if(/i3-14100F/.test(n))rows.push(['Socket','LGA1700'],['Cores / Threads','4 / 8'],['Boost','4.7 GHz'],['TDP','58W'],['iGPU','No (F model)']);
+  if(p.category==='GPU')rows.push(['Best for','1080p / 1440p gaming'],['Outputs','HDMI + DisplayPort (check exact model)']);
+  if(p.category==='SSD')rows.push(['Form factor','M.2 2280'],['Use','OS + games']);
+  if(p.category==='Motherboard')rows.push(['Check','CPU socket + RAM type match is compulsory']);
+  if(p.category==='PSU')rows.push(['Check','GPU wattage + connectors before buying']);
+  if(p.category==='Cabinet')rows.push(['Check','GPU length + cooler height clearance']);
+  if(p.category==='Cooler')rows.push(['Check','Socket support + RAM clearance']);
   return rows;
 }
 function openSheet(part){
