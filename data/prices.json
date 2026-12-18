@@ -470,5 +470,45 @@
     "price_inr": 3250,
     "source": "TheITDepot",
     "day": "2026-12-19"
+  },
+  {
+    "part": "G.Skill Ripjaws V 16GB DDR4-3200 CL16",
+    "category": "RAM",
+    "brand": "G.Skill",
+    "price_inr": 12199,
+    "source": "MDComputers",
+    "day": "2026-12-19"
+  },
+  {
+    "part": "Corsair Vengeance LPX 16GB DDR4-3200",
+    "category": "RAM",
+    "brand": "Corsair",
+    "price_inr": 12517,
+    "source": "PrimeABGB",
+    "day": "2026-12-19"
+  },
+  {
+    "part": "G.Skill Aegis 16GB DDR4-3200",
+    "category": "RAM",
+    "brand": "G.Skill",
+    "price_inr": 11393,
+    "source": "PickPCParts lowest tracked",
+    "day": "2026-12-19"
+  },
+  {
+    "part": "Kingston Fury Beast 8GB DDR4-3200",
+    "category": "RAM",
+    "brand": "Kingston",
+    "price_inr": 6449,
+    "source": "PickPCParts lowest tracked",
+    "day": "2026-12-19"
+  },
+  {
+    "part": "EVM 16GB DDR4-3200 CL19",
+    "category": "RAM",
+    "brand": "EVM",
+    "price_inr": 9295,
+    "source": "MDComputers",
+    "day": "2026-12-19"
   }
 ]
