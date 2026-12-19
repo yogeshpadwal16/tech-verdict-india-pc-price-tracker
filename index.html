@@ -733,6 +733,29 @@ body.dark .sico{background:linear-gradient(135deg,#e8b34b,#c98f1a);color:#211a0e
 /* Hero RAM tile: inset so bottom logos clear the rounded edge */
 .hthumb[data-cat="RAM"]{padding:12px 14px}
 .hthumb[data-cat="RAM"] img{max-width:100%;max-height:100%}
+
+/* ===== CLS + ICONS 2026-12-19 =====
+   1) Light stat SVG: explicit white bold stroke (currentColor was
+      rendering faint/dark against the bronze disc). */
+body:not(.dark) .sico svg{stroke:#fff;stroke-width:2.6;fill:none}
+body:not(.dark) .sico svg :not(circle){stroke:#fff;stroke-width:2.6;fill:none}
+body:not(.dark) .sico svg circle{fill:#fff;stroke:none}
+/* 2) Hero RAM tile: deeper inset + height cap so bottom logos
+      clear the rounded tile edge. */
+.hthumb[data-cat="RAM"]{padding:18px}
+.hthumb[data-cat="RAM"] img{max-width:100%;max-height:calc(100% - 8px)}
+/* 3) CLS: reserve final heights before data populates, so deals
+      below never get pushed on reload. Hero strip was collapsing
+      via :empty{display:none}; stats/search now hold their space. */
+.herostrip{min-height:80px}
+.herostrip:empty{display:flex}
+.searchrow{min-height:48px}
+.stats{min-height:84px}
+@media(max-width:1020px){.stats{min-height:184px}}
+@media(max-width:760px){
+  .herostrip{min-height:138px}
+  .stats{min-height:166px}
+}
 </style>
 </head>
 <body>
