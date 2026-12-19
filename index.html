@@ -4,211 +4,357 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tech Verdict India — PC Price Tracker</title>
+<meta name="description" content="Real recorded PC part prices from Indian stores, source and date on every part, with a clear BUY / WAIT / SKIP verdict.">
 <link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  *{box-sizing:border-box}
-  body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;background:linear-gradient(180deg,#fbf7ef,#f4f1ea);color:#1c1a15}
-  header{max-width:1080px;margin:auto;padding:44px 22px 8px}
-  .brand{letter-spacing:.18em;font-size:12px;font-weight:800;color:#a97b1e;text-transform:uppercase}
-  h1{margin:8px 0 6px;font-size:clamp(30px,5vw,48px);line-height:1.05;letter-spacing:-.02em}
-  h1 span{background:linear-gradient(90deg,#b8860b,#e8b34b);-webkit-background-clip:text;background-clip:text;color:transparent}
-  .sub{color:#6b6455;font-size:17px;max-width:680px}
-  .bar{max-width:1080px;margin:auto;padding:18px 22px 4px;display:flex;gap:10px;flex-wrap:wrap}
-  .bar input{flex:1;min-width:220px;padding:15px 18px;border-radius:16px;border:1px solid #e3d9c6;background:#fff;font-size:16px;box-shadow:0 8px 30px rgba(120,90,20,.08);outline:none}
-  .bar select{padding:15px;border-radius:16px;border:1px solid #e3d9c6;background:#fff;font-size:15px}
-  .chips{max-width:1080px;margin:auto;padding:14px 22px 2px;display:flex;gap:8px;flex-wrap:wrap}
-  .chip{padding:8px 16px;border-radius:999px;border:1px solid #e3d9c6;background:#fff;cursor:pointer;font-weight:650;font-size:14px}
-  .chip.on{background:#1c1a15;color:#f5d98b;border-color:#1c1a15}
-  main{max-width:1080px;margin:auto;padding:10px 22px 48px}
-  h2{margin:34px 0 12px;font-size:22px}
-  h2 small{color:#a97b1e;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-left:8px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px;align-items:stretch}.card{display:flex;flex-direction:column}.card .row{margin-top:auto;padding-top:14px}
-  .card{background:#fff;border:1px solid #ece3d2;border-radius:20px;padding:20px;box-shadow:0 10px 34px rgba(90,70,20,.07)}
-  .partimg{width:100%;height:150px;object-fit:contain;background:#fff;border:1px solid #f0e7d3;border-radius:14px;margin-bottom:12px}
-  .sheetimg{width:100%;max-height:260px;object-fit:contain;background:#fff;border:1px solid #f0e7d3;border-radius:14px;margin:10px 0}
-  .brandtag{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#a97b1e}
-  .part{font-size:17px;font-weight:700;margin-top:4px;line-height:1.3}
-  .price{font-size:28px;font-weight:800;margin:10px 0 4px}
-  .meta{color:#7a7263;font-size:13.5px;line-height:1.55}
-  .verdict{display:inline-block;padding:5px 14px;border-radius:999px;font-weight:800;font-size:12.5px;letter-spacing:.06em;margin-top:12px}
-  .buy{background:#e5f6ec;color:#14713c}.wait{background:#fdf3d7;color:#8a6d00}.skip{background:#fde8e8;color:#b42318}
-  .row{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
-  .btn{padding:8px 14px;border-radius:999px;border:1px solid #e3d9c6;background:#fffdf7;cursor:pointer;font-weight:650;font-size:13.5px}
-  .btn.on{background:#fdf3d7;border-color:#e8b34b}
-  .panel{background:#fff;border:1px solid #ece3d2;border-radius:22px;padding:22px;box-shadow:0 10px 34px rgba(90,70,20,.07);margin-top:14px}
-  .panel select{width:100%;padding:12px;border-radius:12px;border:1px solid #e3d9c6;margin:6px 0 12px;font-size:15px;background:#fff}
-  .total{font-size:26px;font-weight:800}
-  table{width:100%;border-collapse:collapse;font-size:14.5px}
-  td,th{padding:9px 8px;border-bottom:1px solid #f0e8d8;text-align:left;vertical-align:top}td:first-child{width:42%}
-  footer{max-width:1080px;margin:auto;padding:0 22px 40px;color:#7a7263;font-size:14px}
-  a{color:#a97b1e;font-weight:650}
-  svg{display:block;margin-top:10px}
-  .card{cursor:pointer}
-  .overlay{display:none;position:fixed;inset:0;background:rgba(28,26,21,.45);z-index:50;padding:18px;overflow:auto}
-  .overlay.open{display:block}
-  .sheet{max-width:640px;margin:40px auto;background:#fff;border-radius:24px;padding:28px;box-shadow:0 30px 80px rgba(0,0,0,.25)}
-  .sheet h3{margin:4px 0 2px;font-size:24px}
-  body.dark{background:linear-gradient(180deg,#171512,#100f0d);color:#f3ead8}
-  body.dark .card,body.dark .panel,body.dark .sheet{background:#221f1a;border-color:#3a352b;color:#f3ead8}
-  body.dark .meta,body.dark .sub{color:#b8ae99}
-  body.dark .chip,body.dark .btn,body.dark .bar input,body.dark .bar select,body.dark .panel select{background:#221f1a;color:#f3ead8;border-color:#3a352b}
-  .close{float:right;border:none;background:#f4f1ea;width:38px;height:38px;border-radius:50%;font-size:18px;cursor:pointer}
-  .badge{display:inline-block;padding:3px 10px;border-radius:999px;font-size:11.5px;font-weight:750;margin-top:8px;margin-right:6px}
-  .fresh{background:#e5f6ec;color:#14713c}.aging{background:#fdf3d7;color:#8a6d00}.stale{background:#fde8e8;color:#b42318}
-  .xcheck{background:#efe9ff;color:#5b3ea8}
-  .stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
-  .stat{background:#fff;border:1px solid #ece3d2;border-radius:16px;padding:12px 16px;min-width:128px;flex:1}
-  .stat b{display:block;font-size:21px}.stat span{color:#7a7263;font-size:12.5px;font-weight:650}
-  body.dark .stat{background:#221f1a;border-color:#3a352b}
-  .part,.meta,td{overflow-wrap:anywhere}
-  @media (max-width:560px){
-    header{padding:28px 16px 4px}.bar,.chips,main,footer{padding-left:16px;padding-right:16px}
-    .grid{grid-template-columns:minmax(0,1fr)}
-    .bar input{min-width:0;width:100%}.bar select{width:100%}
-    .card{padding:18px}.price{font-size:26px}
-    .row .btn{flex:1 1 auto;text-align:center}
-    .overlay{padding:10px}.sheet{margin:14px auto;padding:20px 16px;border-radius:20px}
-    .sheet h3{font-size:21px}table{font-size:13.5px}td,th{padding:8px 5px}
-    .stat{min-width:calc(50% - 5px)}
-    h2 small{display:block;margin:4px 0 0}
-  }
+:root{
+  --bg:#faf7f0; --surface:#ffffff; --surface2:#f5f2ea; --ink:#211a0e; --muted:#6e6e73; --faint:#86868b;
+  --bronze:#b8860b; --bronze2:#e8b34b; --gold-soft:#f5d98b; --line:rgba(60,45,10,.09);
+  --shadow:0 12px 40px rgba(90,70,20,.07); --shadow-lg:0 24px 60px rgba(90,70,20,.13);
+  --glass:rgba(251,251,253,.82); --chip:#ffffff; --dark-btn:#1d1d1f;
+}
+body.dark{
+  --bg:#14110c; --surface:#211d16; --surface2:#2a251c; --ink:#f3ead8; --muted:#b8ae99; --faint:#9a8f78;
+  --line:rgba(245,217,139,.14); --shadow:0 12px 40px rgba(0,0,0,.35); --shadow-lg:0 24px 60px rgba(0,0,0,.5);
+  --glass:rgba(24,20,14,.82); --chip:#2a251c; --dark-btn:#f5d98b;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
+a{color:var(--bronze);font-weight:650}
+button{font-family:inherit}
+.wrap{max-width:1120px;margin:auto;padding-left:20px;padding-right:20px}
+.top{position:sticky;top:0;z-index:40;background:var(--glass);backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);border-bottom:1px solid var(--line)}
+.topin{display:flex;align-items:center;gap:12px;padding-top:11px;padding-bottom:11px}
+.top img.logo{width:38px;height:38px;border-radius:11px;box-shadow:0 4px 14px rgba(120,90,20,.28);flex:none}
+.wordmark{font-size:17px;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
+.wordmark span{color:var(--bronze)}
+.top nav{display:flex;gap:4px;margin-left:18px}
+.top nav a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:600;padding:8px 12px;border-radius:999px}
+.top nav a:hover{background:var(--surface2);color:var(--ink)}
+.sp{flex:1}
+.iconbtn{border:0;background:var(--surface);color:var(--ink);width:40px;height:40px;border-radius:50%;box-shadow:0 2px 10px rgba(0,0,0,.07);cursor:pointer;font-size:16px;flex:none;display:grid;place-items:center}
+.iconbtn:active{transform:scale(.94)}
+.hero{padding:64px 20px 6px;text-align:center}
+.eyebrow{color:var(--bronze);font-weight:800;letter-spacing:.16em;font-size:12px;text-transform:uppercase}
+h1{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:clamp(46px,8.5vw,86px);line-height:.98;letter-spacing:-.045em;margin:16px 0 18px}
+h1 em{font-style:normal;background:linear-gradient(90deg,#9a6b0f,var(--bronze2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-size:clamp(17px,2.6vw,22px);color:var(--muted);max-width:720px;margin:auto;line-height:1.5}
+.sub b{color:var(--ink)}
+.stats{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:36px 0 10px}
+.stat{background:var(--surface);border-radius:22px;padding:18px 24px;min-width:150px;flex:1;max-width:240px;box-shadow:var(--shadow);text-align:center}
+.stat b{display:block;font-size:31px;font-weight:800;letter-spacing:-.03em}
+.stat span{color:var(--faint);font-size:13px;font-weight:600}
+.updated{color:var(--faint);font-size:13.5px;margin-top:14px;font-weight:550}
+.toolbar{position:sticky;top:61px;z-index:30;background:var(--glass);backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);padding-top:14px;padding-bottom:4px;margin-top:22px}
+.searchrow{display:flex;gap:10px}
+.search{flex:1;min-width:0;padding:17px 24px;border:0;border-radius:999px;font-size:16.5px;font-family:inherit;background:var(--surface);color:var(--ink);box-shadow:0 10px 36px rgba(90,70,20,.10);outline:none}
+.search:focus{box-shadow:0 10px 36px rgba(90,70,20,.10),0 0 0 3px rgba(232,179,75,.45)}
+.sortsel{border:0;border-radius:999px;padding:0 18px;font-size:14.5px;font-weight:650;font-family:inherit;background:var(--surface);color:var(--ink);box-shadow:0 10px 36px rgba(90,70,20,.10);cursor:pointer;outline:none}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:14px 2px 12px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:0;background:var(--chip);color:var(--ink);padding:11px 19px;border-radius:999px;font-weight:650;font-size:14.5px;cursor:pointer;box-shadow:0 3px 12px rgba(90,70,20,.06);min-height:44px}
+.chip.on{background:var(--dark-btn);color:var(--gold-soft)}
+body.dark .chip.on{color:#211a0e}
+main{padding-top:6px;padding-bottom:20px}
+.sec{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin:38px 0 18px;scroll-margin-top:170px}
+.sec h2{font-family:Fraunces,Georgia,serif;font-size:clamp(27px,4vw,36px);font-weight:700;letter-spacing:-.03em;margin:0;line-height:1.1}
+.sec p{color:var(--faint);margin:0;font-size:14px;font-weight:550;text-align:right;flex:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.card{background:var(--surface);border-radius:30px;overflow:hidden;box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease;display:flex;flex-direction:column;cursor:pointer}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.card:active{transform:scale(.99)}
+.img{height:218px;background:linear-gradient(180deg,#ffffff,#f5f2ea);display:grid;place-items:center;position:relative;padding:24px;flex:none}
+.img img{max-width:100%;max-height:100%;object-fit:contain}
+.img .noimg{color:#c9bfa5;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.verdict{position:absolute;top:16px;left:16px;padding:7px 14px;border-radius:999px;font-size:12px;font-weight:850;letter-spacing:.06em;z-index:2}
+.buy{background:#e5f6ec;color:#14713c}.wait{background:#fdf3d7;color:#8a6d00}.skip{background:#fde8e8;color:#b42318}
+.cbody{padding:22px;display:flex;flex-direction:column;flex:1}
+.brandtag{color:var(--bronze);font-size:11px;font-weight:850;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.part{font-size:19.5px;font-weight:700;line-height:1.28;letter-spacing:-.02em;margin:7px 0 0;min-height:50px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.price{font-size:32px;font-weight:850;letter-spacing:-.04em;margin:13px 0 4px}
+.meta{color:var(--muted);font-size:13.5px;line-height:1.55;overflow-wrap:anywhere}
+.badges{min-height:30px;margin-top:9px;display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start}
+.badge{display:inline-block;padding:4px 11px;border-radius:999px;font-size:11.5px;font-weight:750}
+.fresh{background:#e5f6ec;color:#14713c}.aging{background:#fdf3d7;color:#8a6d00}.stale{background:#fde8e8;color:#b42318}
+.xcheck{background:#efe9ff;color:#5b3ea8}
+.actions{display:flex;gap:8px;margin-top:auto;padding-top:18px}
+.actions .btn{flex:1}
+.btn{padding:13px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;font-weight:700;font-size:14px;text-align:center;text-decoration:none;min-height:48px;display:inline-flex;align-items:center;justify-content:center}
+.btn.primary{background:var(--dark-btn);color:var(--gold-soft);border-color:var(--dark-btn)}
+body.dark .btn.primary{color:#211a0e}
+.btn.on{background:#fdf3d7;border-color:var(--bronze2);color:#8a6d00}
+.morewrap{text-align:center;padding:34px 0 6px}
+.morebtn{padding:16px 38px;border-radius:999px;border:0;background:var(--dark-btn);color:var(--gold-soft);font-size:16px;font-weight:750;cursor:pointer;box-shadow:var(--shadow);min-height:54px}
+body.dark .morebtn{color:#211a0e}
+.showing{color:var(--faint);font-size:13.5px;margin-top:12px;font-weight:550}
+.empty{text-align:center;color:var(--muted);padding:56px 20px;font-size:17px}
+.skel{height:420px;border-radius:30px;background:linear-gradient(100deg,var(--surface2) 40%,var(--surface) 50%,var(--surface2) 60%);background-size:200% 100%;animation:shim 1.4s infinite}
+@keyframes shim{to{background-position:-200% 0}}
+.panel{background:var(--surface);border-radius:30px;padding:28px;box-shadow:var(--shadow)}
+.panel label{display:block;font-size:12px;font-weight:850;letter-spacing:.12em;text-transform:uppercase;color:var(--bronze);margin:16px 0 7px}
+.panel label:first-child{margin-top:0}
+.panel select{width:100%;padding:15px 18px;border-radius:16px;border:1px solid var(--line);font-size:15px;font-family:inherit;background:var(--surface2);color:var(--ink);outline:none;min-height:52px}
+.total{font-size:32px;font-weight:850;letter-spacing:-.03em;margin:24px 0 6px}
+.total span{color:var(--bronze)}
+.budgetcard{cursor:default}
+.budgetcard:hover{transform:none}
+.budgetcard .cbody{padding:26px}
+.bline{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.bline:last-child{border-bottom:0}
+.bline .cat{color:var(--faint);font-weight:700;flex:none}
+.bline .nm{text-align:right;overflow-wrap:anywhere}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+td,th{padding:11px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;overflow-wrap:anywhere}
+td:first-child{width:38%;color:var(--muted);font-weight:600}
+tr:last-child td{border-bottom:0}
+.wishrow{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid var(--line)}
+.wishrow:last-child{border-bottom:0}
+.wishrow .wp{font-weight:700;overflow-wrap:anywhere}
+.wishrow .wm{color:var(--muted);font-size:13.5px}
+.wishrow .wprice{font-weight:850;font-size:18px;white-space:nowrap}
+.overlay{display:none;position:fixed;inset:0;background:rgba(28,24,14,.5);backdrop-filter:blur(6px);z-index:60;padding:18px;overflow:auto}
+.overlay.open{display:block}
+.sheet{max-width:660px;margin:36px auto;background:var(--surface);border-radius:32px;padding:30px;box-shadow:0 30px 90px rgba(0,0,0,.3);animation:rise .28s ease}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.sheet h3{font-size:26px;letter-spacing:-.025em;line-height:1.22;margin:6px 44px 4px 0}
+.sheetimgwrap{background:linear-gradient(180deg,#ffffff,#f5f2ea);border-radius:24px;display:grid;place-items:center;padding:26px;margin:16px 0;position:relative;min-height:210px}
+.sheetimgwrap img{max-width:100%;max-height:270px;object-fit:contain}
+.sheet .price{font-size:38px}
+.sheet h4{font-family:Fraunces,Georgia,serif;font-size:20px;margin:28px 0 8px}
+.close{float:right;border:0;background:var(--surface2);color:var(--ink);width:42px;height:42px;border-radius:50%;font-size:17px;cursor:pointer}
+svg{display:block;margin-top:12px;max-width:100%}
+.note{color:var(--muted);font-size:13.5px;line-height:1.6;margin-top:18px}
+footer{padding:44px 20px 52px;text-align:center;color:var(--muted);font-size:14.5px;line-height:1.7}
+footer .flogo{width:46px;height:46px;border-radius:13px;margin-bottom:12px}
+footer b{color:var(--ink)}
+@media(max-width:760px){.top nav{display:none}}
+@media(max-width:560px){
+  .wrap{padding-left:16px;padding-right:16px}
+  .hero{padding:42px 16px 2px}
+  .stat{min-width:calc(50% - 6px);padding:15px 12px}.stat b{font-size:26px}
+  .toolbar{top:60px}
+  .searchrow{flex-direction:column}
+  .sortsel{padding:14px 18px;min-height:50px}
+  .grid{grid-template-columns:minmax(0,1fr);gap:16px}
+  .img{height:202px}
+  .panel{padding:22px 18px;border-radius:26px}
+  .sec p{display:none}
+  .overlay{padding:10px}.sheet{margin:12px auto;padding:22px 18px;border-radius:26px}
+  .sheet h3{font-size:22px}
+  table{font-size:13.5px}td,th{padding:9px 5px}
+  .actions .btn{padding:13px 8px;font-size:13.5px}
+}
 </style>
 </head>
 <body>
-<header>
-  <div style="display:flex;align-items:center;gap:14px"><img src="logo.png" alt="Tech Verdict India" style="width:58px;height:58px;border-radius:16px;box-shadow:0 10px 28px rgba(120,90,20,.25)"><div class="brand">Tech Verdict India</div></div>
-  <h1>PC prices, <span>decoded.</span></h1>
-  <div class="stats" id="stats"></div>
-  <div class="sub" style="margin-top:14px">Real recorded prices from Indian stores, source and date on every part — one clear BUY / WAIT / SKIP verdict. <span id="updated"></span></div>
-</header>
-<div class="bar">
-  <input id="q" placeholder="Search a part or brand… e.g. Corsair, RTX 5060, B650">
-  <select id="sort">
-    <option value="name">Sort: Name</option>
-    <option value="low">Price: Low to High</option>
-    <option value="high">Price: High to Low</option>
-    <option value="new">Recently Updated</option>
-  </select>
+
+<div class="top">
+  <div class="wrap topin">
+    <img class="logo" src="logo.png" alt="Tech Verdict India">
+    <div class="wordmark">Tech Verdict <span>India</span></div>
+    <nav>
+      <a href="#prices">Prices</a><a href="#builder-sec">Builder</a><a href="#budgets-sec">Budget Builds</a><a href="#compare-sec">Compare</a><a href="#wish-sec">Wishlist</a>
+    </nav>
+    <div class="sp"></div>
+    <button class="iconbtn" onclick="toggleDark()" aria-label="Dark / light mode" title="Dark / light">🌙</button>
+    <button class="iconbtn" onclick="shareSite()" aria-label="Share site" title="Share">↗</button>
+  </div>
 </div>
-<div class="chips" id="chips"></div>
-<div class="chips"><button class="chip" onclick="toggleDark()">🌙 Dark / Light</button><button class="chip" onclick="shareSite()">Share site</button></div>
-<main>
-  <div id="cards"><p class="meta">Loading prices…</p></div>
 
-  <h2>PC Builder <small>real prices, live total</small></h2>
-  <div class="panel" id="builder"></div>
+<header class="hero wrap">
+  <div class="eyebrow">PC Price Tracker · India</div>
+  <h1>PC prices,<br><em>decoded.</em></h1>
+  <p class="sub" id="herosub">Real prices from Indian stores. Source and date on every part — one clear <b>BUY / WAIT / SKIP</b> verdict.</p>
+  <div class="stats" id="stats"></div>
+  <div class="updated" id="updated"></div>
+</header>
 
-  <h2>Budget Builds <small>from tracked parts</small></h2>
-  <div class="grid" id="budgets"></div>
+<div class="toolbar">
+  <div class="wrap">
+    <div class="searchrow">
+      <input class="search" id="q" type="search" placeholder="Search a part or brand…  RTX 5060, Corsair, B650" aria-label="Search parts">
+      <select class="sortsel" id="sort" aria-label="Sort parts">
+        <option value="name">Sort: Name</option>
+        <option value="low">Price: Low to High</option>
+        <option value="high">Price: High to Low</option>
+        <option value="new">Recently Updated</option>
+      </select>
+    </div>
+    <div class="chips" id="chips"></div>
+  </div>
+</div>
 
-  <h2>Compare <small>side by side</small></h2>
-  <div class="panel">
-    <select id="cmpA"></select><select id="cmpB"></select>
-    <div id="cmpOut"></div>
+<main class="wrap">
+  <div class="sec" id="prices"><h2 id="cardsTitle">Tracked today</h2><p>Tap a card for specs →</p></div>
+  <div id="cards"><div class="grid"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div></div>
+  <div class="morewrap" id="morewrap" style="display:none">
+    <button class="morebtn" onclick="showMore()">Show more parts</button>
+    <div class="showing" id="showing"></div>
   </div>
 
-  <h2>Wishlist <small>saved on this device</small></h2>
-  <div class="panel" id="wish"><p class="meta">Tap “♡ Wishlist” on any part. Price-drop alerts arrive with the mobile app; until then your wishlist stays saved here.</p></div>
+  <div class="sec" id="builder-sec"><h2>PC Builder</h2><p>Real prices, live total</p></div>
+  <div class="panel" id="builder"></div>
+
+  <div class="sec" id="budgets-sec"><h2>Budget Builds</h2><p>Compatible parts only</p></div>
+  <div class="grid" id="budgets"></div>
+
+  <div class="sec" id="compare-sec"><h2>Compare</h2><p>Side by side</p></div>
+  <div class="panel">
+    <label for="cmpA">Part A</label><select id="cmpA"></select>
+    <label for="cmpB">Part B</label><select id="cmpB"></select>
+    <div id="cmpOut" style="margin-top:16px"></div>
+  </div>
+
+  <div class="sec" id="wish-sec"><h2>Wishlist</h2><p>Saved on this device</p></div>
+  <div class="panel" id="wish"></div>
 </main>
+
 <div class="overlay" id="overlay" onclick="if(event.target===this)closeSheet()"><div class="sheet" id="sheet"></div></div>
-<footer>Every price shows its source and date. No invented prices — see <a href="METHODOLOGY.md">how we record prices</a>.</footer>
+
+<footer class="wrap">
+  <img class="flogo" src="logo.png" alt="Tech Verdict India"><br>
+  <b>No fake prices. Ever.</b><br>
+  Every price shows its source and date. See <a href="METHODOLOGY.md">how we record prices</a>.<br>
+  Tech Verdict India — launches, leaks and India prices, decoded daily.
+</footer>
+
 <script>
 const fmt=n=>'₹'+n.toLocaleString('en-IN');
+const esc=s=>String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 function median(a){const s=[...a].sort((x,y)=>x-y);const m=Math.floor(s.length/2);return s.length%2?s[m]:(s[m-1]+s[m])/2;}
 let PARTS=[], activeCat='All';
+const PAGE=24; let shown=PAGE, filtered=[];
 function ageDays(day){const t=new Date();t.setHours(0,0,0,0);const d=new Date(day+'T00:00:00');return Math.round((t-d)/86400000);}
 function freshBadge(day){const a=ageDays(day);
   if(a<=0)return '<span class="badge fresh">Checked today</span>';
   if(a===1)return '<span class="badge fresh">Checked yesterday</span>';
   if(a<=3)return '<span class="badge aging">'+a+' days old — confirm before buying</span>';
-  return '<span class="badge stale">'+a+' days old — may have changed, confirm first</span>';}
+  return '<span class="badge stale">'+a+' days old — confirm first</span>';}
 function isCrossCheck(src){return /pickpcparts/i.test(src||'');}
-function xcheckBadge(src){return isCrossCheck(src)?'<span class="badge xcheck">Cross-check only — not a direct store price</span>':'';}
-function imgTag(p,cls){const u=p.latest.image||p.image;return u?'<img class="'+cls+'" src="'+u+'" alt="'+p.part.replace(/"/g,'')+'" loading="lazy" onerror="this.remove()">':'';}
+function xcheckBadge(src){return isCrossCheck(src)?'<span class="badge xcheck">Cross-check only</span>':'';}
+function imgOf(p){return p.latest.image||p.image||'';}
 function storeLink(p,cls){const u=p.latest.url;
-  return u?'<a class="'+cls+'" style="text-decoration:none;color:inherit" target="_blank" rel="noopener" href="'+u+'">Check at store \u2197</a>'
-          :'<a class="'+cls+'" style="text-decoration:none;color:inherit" target="_blank" rel="noopener" href="https://www.google.com/search?q='+encodeURIComponent(p.part+' price India '+p.latest.source)+'">Search this part</a>';}
-
-let wish=JSON.parse(localStorage.getItem('tvi-wish')||'[]');
+  return u?'<a class="'+cls+'" target="_blank" rel="noopener" href="'+esc(u)+'">Check at store ↗</a>'
+          :'<a class="'+cls+'" target="_blank" rel="noopener" href="https://www.google.com/search?q='+encodeURIComponent(p.part+' price India '+p.latest.source)+'">Search this part</a>';}
+let wish=[]; try{wish=JSON.parse(localStorage.getItem('tvi-wish')||'[]');}catch(e){wish=[];}
 function spark(list){
   if(list.length<2) return '';
-  const ps=list.map(r=>r.price_inr), min=Math.min(...ps), max=Math.max(...ps), W=240,H=44;
-  const pts=ps.map((p,i)=>((i/(ps.length-1))*W).toFixed(1)+','+(H-4-((p-min)/((max-min)||1))*(H-10)).toFixed(1)).join(' ');
-  return '<svg width="'+W+'" height="'+H+'"><polyline points="'+pts+'" fill="none" stroke="#b8860b" stroke-width="2.5" stroke-linejoin="round"/></svg><div class="meta">Price history · '+list.length+' records · low '+fmt(min)+'</div>';
+  const ps=list.map(r=>r.price_inr), min=Math.min(...ps), max=Math.max(...ps), W=260,H=48;
+  const pts=ps.map((p,i)=>((i/(ps.length-1))*W).toFixed(1)+','+(H-5-((p-min)/((max-min)||1))*(H-12)).toFixed(1)).join(' ');
+  return '<svg width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'"><polyline points="'+pts+'" fill="none" stroke="#b8860b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></svg><div class="meta">Price history · '+list.length+' records · low '+fmt(min)+'</div>';
 }
 function verdictOf(p){
   if(p.list.length>1&&p.latest.price_inr<=p.med) return ['buy','BUY'];
   if(p.list.length>1&&p.latest.price_inr>p.med*1.10) return ['skip','SKIP FOR NOW'];
   return ['wait','WAIT'];
 }
-function render(){
-  const q=document.getElementById('q').value.toLowerCase();
-  const sort=document.getElementById('sort').value;
-  let items=PARTS.filter(p=>(activeCat==='All'||p.category===activeCat)&&(p.part+' '+p.brand+' '+p.category).toLowerCase().includes(q));
-  if(sort==='low')items.sort((a,b)=>a.latest.price_inr-b.latest.price_inr);
-  else if(sort==='high')items.sort((a,b)=>b.latest.price_inr-a.latest.price_inr);
-  else if(sort==='new')items.sort((a,b)=>a.latest.day<b.latest.day?1:-1);
-  else items.sort((a,b)=>a.part.localeCompare(b.part));
-  const cats={}; items.forEach(p=>{(cats[p.category]=cats[p.category]||[]).push(p);});
-  const main=document.getElementById('cards'); main.innerHTML='';
-  if(!items.length){main.innerHTML='<p class="meta">No parts match. Try another search.</p>';return;}
-  Object.keys(cats).sort().forEach(cat=>{
-    main.insertAdjacentHTML('beforeend','<h2>'+cat+'<small>'+cats[cat].length+' parts</small></h2>');
-    const grid=document.createElement('div'); grid.className='grid'; main.appendChild(grid);
-    cats[cat].forEach(p=>{
-      const [cls,label]=verdictOf(p);
-      const note=p.list.length===1?'First recorded price — tracking daily.':'Recorded low '+fmt(p.low)+' · usual '+fmt(Math.round(p.med));
-      grid.insertAdjacentHTML('beforeend',
-        '<div class="card" onclick="openSheet(\''+p.part.replace(/'/g,"\\'")+'\')">'+imgTag(p,'partimg')+'<div class="brandtag">'+p.brand+'</div><div class="part">'+p.part+'</div>'+
-        '<div class="price">'+fmt(p.latest.price_inr)+'</div>'+
-        '<div class="meta">'+p.latest.source+' · '+p.latest.day+'<br>'+note+'</div>'+freshBadge(p.latest.day)+xcheckBadge(p.latest.source)+spark(p.list)+
-        '<span class="verdict '+cls+'">'+label+'</span>'+
-        '<div class="row"><button class="btn'+(wish.includes(p.part)?' on':'')+'" onclick="event.stopPropagation();toggleWish(\''+p.part.replace(/'/g,"\\'")+'\')">'+(wish.includes(p.part)?'♥ Wishlisted':'♡ Wishlist')+'</button><span onclick="event.stopPropagation()">'+storeLink(p,'btn')+'</span></div></div>');
-    });
-  });
+function cardHTML(p){
+  const [cls,label]=verdictOf(p);
+  const note=p.list.length===1?'First recorded price — tracking daily.':'Recorded low '+fmt(p.low)+' · usual '+fmt(Math.round(p.med));
+  const img=imgOf(p);
+  const inWish=wish.includes(p.part);
+  return '<article class="card" onclick="openSheet('+p.idx+')">'+
+    '<div class="img"><span class="verdict '+cls+'">'+label+'</span>'+
+    (img?'<img src="'+esc(img)+'" alt="'+esc(p.part)+'" loading="lazy" decoding="async" onerror="this.outerHTML=\'<span class=noimg>Tech Verdict India</span>\'">':'<span class="noimg">Tech Verdict India</span>')+
+    '</div><div class="cbody">'+
+    '<div class="brandtag">'+esc(p.brand)+' · '+esc(p.category)+'</div>'+
+    '<h3 class="part">'+esc(p.part)+'</h3>'+
+    '<div class="price">'+fmt(p.latest.price_inr)+'</div>'+
+    '<div class="meta">'+esc(p.latest.source)+' · '+esc(p.latest.day)+'<br>'+note+'</div>'+
+    '<div class="badges">'+freshBadge(p.latest.day)+xcheckBadge(p.latest.source)+'</div>'+
+    '<div class="actions">'+
+      '<button class="btn'+(inWish?' on':'')+'" data-wish="'+p.idx+'" onclick="event.stopPropagation();toggleWish('+p.idx+')">'+(inWish?'♥ Wishlisted':'♡ Wishlist')+'</button>'+
+      '<span style="flex:1;display:flex" onclick="event.stopPropagation()">'+storeLink(p,'btn primary')+'</span>'+
+    '</div></div></article>';
 }
-function toggleWish(part){
+function render(reset){
+  if(reset)shown=PAGE;
+  const q=document.getElementById('q').value.trim().toLowerCase();
+  const sort=document.getElementById('sort').value;
+  filtered=PARTS.filter(p=>(activeCat==='All'||p.category===activeCat)&&(!q||(p.part+' '+p.brand+' '+p.category).toLowerCase().includes(q)));
+  if(sort==='low')filtered.sort((a,b)=>a.latest.price_inr-b.latest.price_inr);
+  else if(sort==='high')filtered.sort((a,b)=>b.latest.price_inr-a.latest.price_inr);
+  else if(sort==='new')filtered.sort((a,b)=>a.latest.day<b.latest.day?1:a.latest.day>b.latest.day?-1:a.part.localeCompare(b.part));
+  else filtered.sort((a,b)=>a.part.localeCompare(b.part));
+  document.getElementById('cardsTitle').textContent=
+    q?'Results for “'+document.getElementById('q').value.trim()+'”':
+    activeCat==='All'?'Tracked today':activeCat;
+  const main=document.getElementById('cards');
+  const more=document.getElementById('morewrap');
+  if(!filtered.length){
+    main.innerHTML='<div class="empty">No parts match. Try another search or category.</div>';
+    more.style.display='none';return;
+  }
+  const visible=filtered.slice(0,shown);
+  if(activeCat==='All'&&!q&&sort==='name'){
+    const cats={}; visible.forEach(p=>{(cats[p.category]=cats[p.category]||[]).push(p);});
+    main.innerHTML=Object.keys(cats).sort().map(cat=>
+      '<div class="sec" style="margin-top:30px"><h2 style="font-size:26px">'+esc(cat)+'</h2><p>'+filtered.filter(p=>p.category===cat).length+' parts</p></div>'+
+      '<div class="grid">'+cats[cat].map(cardHTML).join('')+'</div>'
+    ).join('');
+  }else{
+    main.innerHTML='<div class="grid">'+visible.map(cardHTML).join('')+'</div>';
+  }
+  if(filtered.length>shown){
+    more.style.display='block';
+    more.querySelector('.morebtn').style.display='';
+    document.getElementById('showing').textContent='Showing '+visible.length+' of '+filtered.length+' parts';
+  }else{
+    more.style.display=filtered.length>PAGE?'block':'none';
+    more.querySelector('.morebtn').style.display='none';
+    document.getElementById('showing').textContent='Showing all '+filtered.length+' parts';
+  }
+}
+function showMore(){shown+=PAGE;render(false);}
+function toggleWish(idx){
+  const part=PARTS[idx].part;
   wish=wish.includes(part)?wish.filter(x=>x!==part):[...wish,part];
-  localStorage.setItem('tvi-wish',JSON.stringify(wish)); render(); renderWish();
+  try{localStorage.setItem('tvi-wish',JSON.stringify(wish));}catch(e){}
+  document.querySelectorAll('[data-wish="'+idx+'"]').forEach(b=>{
+    const on=wish.includes(part);
+    b.className='btn'+(on?' on':''); b.textContent=on?'♥ Wishlisted':'♡ Wishlist';
+  });
+  renderWish();
 }
 function renderWish(){
   const el=document.getElementById('wish');
   const items=PARTS.filter(p=>wish.includes(p.part));
-  el.innerHTML=items.length?items.map(p=>'<div class="meta" style="font-size:15px"><b>'+p.part+'</b> — '+fmt(p.latest.price_inr)+' ('+p.latest.source+', '+p.latest.day+')</div>').join('')
-    :'<p class="meta">Tap “♡ Wishlist” on any part. Price-drop alerts arrive with the mobile app; until then your wishlist stays saved here.</p>';
+  el.innerHTML=items.length?items.map(p=>
+    '<div class="wishrow"><div><div class="wp">'+esc(p.part)+'</div><div class="wm">'+esc(p.latest.source)+' · '+esc(p.latest.day)+'</div></div>'+
+    '<div style="display:flex;align-items:center;gap:12px"><span class="wprice">'+fmt(p.latest.price_inr)+'</span>'+
+    '<button class="btn" style="min-height:42px;padding:9px 16px" onclick="toggleWish('+p.idx+')">Remove</button></div></div>').join('')
+    :'<p class="meta" style="font-size:15px;margin:0">Tap “♡ Wishlist” on any part and it stays saved here on this device. Price-drop alerts arrive with the mobile app.</p>';
 }
-function cheapest(cat){const l=PARTS.filter(p=>p.category===cat).sort((a,b)=>a.latest.price_inr-b.latest.price_inr);return l[0];}
 function renderBuilder(){
   const cats=['CPU','GPU','RAM','SSD','Motherboard','PSU','Cabinet','Cooler','Monitor'];
   const el=document.getElementById('builder');
   el.innerHTML=cats.map(c=>{
     const opts=PARTS.filter(p=>p.category===c).sort((a,b)=>a.latest.price_inr-b.latest.price_inr)
-      .map(p=>'<option value="'+p.part+'">'+p.part+' — '+fmt(p.latest.price_inr)+'</option>').join('');
-    return '<label class="meta"><b>'+c+'</b></label><select data-cat="'+c+'" onchange="builderTotal()">'+opts+'</select>';
-  }).join('')+'<div class="total" id="btotal"></div><div class="meta">Compatibility note: match CPU socket with motherboard (AM4/AM5/LGA1700) and RAM type (DDR4/DDR5) before buying. PSU wattage should cover your GPU.</div>';
+      .map(p=>'<option value="'+p.idx+'">'+esc(p.part)+' — '+fmt(p.latest.price_inr)+'</option>').join('');
+    return '<label for="b-'+c+'">'+c+'</label><select id="b-'+c+'" data-cat="'+c+'" onchange="builderTotal()">'+opts+'</select>';
+  }).join('')+'<div class="total" id="btotal"></div><p class="meta">Compatibility note: match CPU socket with motherboard (AM4 / AM5 / LGA1700) and RAM type (DDR4 / DDR5) before buying. PSU wattage should cover your GPU.</p>';
   builderTotal();
 }
 function builderTotal(){
   let total=0;
-  document.querySelectorAll('#builder select').forEach(s=>{
-    const p=PARTS.find(x=>x.part===s.value); if(p)total+=p.latest.price_inr;
-  });
-  document.getElementById('btotal').textContent='Total: '+fmt(total);
+  document.querySelectorAll('#builder select').forEach(s=>{const p=PARTS[+s.value]; if(p)total+=p.latest.price_inr;});
+  document.getElementById('btotal').innerHTML='Total: <span>'+fmt(total)+'</span>';
 }
 function renderBudgets(){
   const el=document.getElementById('budgets');
   const byPrice=(a,b)=>a.latest.price_inr-b.latest.price_inr;
   const pick=c=>PARTS.filter(p=>p.category===c).sort(byPrice)[0];
-  // Only combine parts that actually fit together: CPU socket, board chipset
-  // and RAM generation must match. Cheapest-per-category alone paired an
-  // Intel CPU with an AMD B450 board and DDR5 RAM — never show that as a build.
   const platforms=[
     {name:'Intel LGA1700 + DDR5',cpu:p=>/Intel Core i[3579]-1[234]\d{3}/i.test(p.part),board:p=>/(B760|H610|Z790|B660|H670)/i.test(p.part)&&/DDR5/i.test(p.part),ram:p=>/DDR5/i.test(p.part)},
     {name:'AMD AM5 + DDR5',cpu:p=>/Ryzen [579] (7|8|9)\d{3}/i.test(p.part),board:p=>/(B650|B850|X670|X870|A620)/i.test(p.part),ram:p=>/DDR5/i.test(p.part)},
     {name:'AMD AM4 + DDR4',cpu:p=>/Ryzen [357] [12345]\d{3}/i.test(p.part),board:p=>/(B450|B550|A520|X570)/i.test(p.part),ram:p=>/DDR4/i.test(p.part)},
     {name:'Intel LGA1700 + DDR4',cpu:p=>/Intel Core i[3579]-1[234]\d{3}/i.test(p.part),board:p=>/(B760|H610|Z790|B660|H670)/i.test(p.part)&&/DDR4/i.test(p.part),ram:p=>/DDR4/i.test(p.part)}
   ];
-  const hasIgpu=p=>!/\dF\b/i.test(p.part)&&!/Ryzen [357] [12345]\d{3}/i.test(p.part);
+  const hasIgpu=p=>!/(\dF\b|Ryzen [357] [12345]\d{3})/i.test(p.part)||/Ryzen [357] \d{4}G/i.test(p.part);
   const combosFor=requireIgpu=>platforms.map(pl=>{
     const cpu=PARTS.filter(p=>p.category==='CPU'&&pl.cpu(p)&&(!requireIgpu||hasIgpu(p))).sort(byPrice)[0];
     const board=PARTS.filter(p=>p.category==='Motherboard'&&pl.board(p)).sort(byPrice)[0];
@@ -217,7 +363,7 @@ function renderBudgets(){
     return {name:pl.name,parts:[cpu,ram,board],total:cpu.latest.price_inr+ram.latest.price_inr+board.latest.price_inr};
   }).filter(Boolean).sort((a,b)=>a.total-b.total);
   const starterCombos=combosFor(true), gamingCombos=combosFor(false);
-  if(!starterCombos.length&&!gamingCombos.length){el.innerHTML='<p class="meta">No fully compatible build can be made from the parts tracked yet — we will not show a mismatched build.</p>';return;}
+  if(!starterCombos.length&&!gamingCombos.length){el.innerHTML='<div class="panel"><p class="meta" style="margin:0">No fully compatible build can be made from the parts tracked yet — we will not show a mismatched build.</p></div>';return;}
   const rest=[pick('SSD'),pick('PSU'),pick('Cabinet')].filter(Boolean);
   const order=['CPU','Motherboard','RAM','GPU','SSD','PSU','Cabinet'];
   const sortParts=parts=>[...parts].sort((a,b)=>order.indexOf(a.category)-order.indexOf(b.category));
@@ -225,40 +371,34 @@ function renderBudgets(){
     if(!combo)return '';
     const parts=sortParts([...combo.parts,...extra,...rest]);
     const total=parts.reduce((s,x)=>s+x.latest.price_inr,0);
-    return '<div class="card"><div class="brandtag">'+name+'</div><div class="price">'+fmt(total)+'</div>'+
-      '<div class="meta"><b>'+combo.name+'</b> · socket, chipset and RAM type checked to match'+note+'</div>'+
-      parts.map(x=>'<div class="meta">'+x.category+': '+x.part+' — '+fmt(x.latest.price_inr)+'</div>').join('')+'</div>';
+    return '<article class="card budgetcard"><div class="cbody"><div class="brandtag">'+name+'</div>'+
+      '<div class="price">'+fmt(total)+'</div>'+
+      '<div class="meta" style="margin-bottom:10px"><b>'+combo.name+'</b> · socket, chipset and RAM type checked to match'+note+'</div>'+
+      parts.map(x=>'<div class="bline"><span class="cat">'+esc(x.category)+'</span><span class="nm">'+esc(x.part)+' — <b>'+fmt(x.latest.price_inr)+'</b></span></div>').join('')+
+      '</div></article>';
   };
   const gamingCard=card('Gaming (with GPU)',gamingCombos[0],[pick('GPU')].filter(Boolean),'');
-  // A no-GPU starter only makes sense with a sensibly priced CPU that has
-  // built-in graphics. If the only such CPU tracked is a high-end chip, say
-  // so instead of showing a 'starter' that costs more than the gaming build.
   const starterOk=starterCombos[0]&&starterCombos[0].parts[0].latest.price_inr<=20000;
   const starterCard=starterOk?card('Starter (no GPU)',starterCombos[0],[],' · CPU has built-in graphics, so it displays without a GPU')
-    :'<div class="card"><div class="brandtag">Starter (no GPU)</div><div class="meta" style="margin-top:8px">No sensible no-GPU starter yet: the cheapest tracked CPUs have no built-in graphics (Intel F models / Ryzen 5500-5600), so they cannot display anything without a GPU. As soon as a budget CPU with built-in graphics is tracked, this build appears here. Until then, the Gaming build is the cheapest complete, compatible PC from tracked parts.</div></div>';
+    :'<article class="card budgetcard"><div class="cbody"><div class="brandtag">Starter (no GPU)</div><p class="meta" style="margin-top:10px">No sensible no-GPU starter yet: the cheapest tracked CPUs have no built-in graphics, so they cannot display anything without a GPU. As soon as a budget CPU with built-in graphics is tracked, this build appears here. Until then, the Gaming build is the cheapest complete, compatible PC from tracked parts.</p></div></article>';
   el.innerHTML=starterCard+gamingCard;
 }
 function renderCompare(){
-  const opts=PARTS.map(p=>'<option value="'+p.part+'">'+p.part+'</option>').join('');
+  const opts=PARTS.map(p=>'<option value="'+p.idx+'">'+esc(p.part)+'</option>').join('');
   const a=document.getElementById('cmpA'),b=document.getElementById('cmpB');
   a.innerHTML=opts;b.innerHTML=opts; if(PARTS[1])b.selectedIndex=1;
   const draw=()=>{
-    const pa=PARTS.find(p=>p.part===a.value),pb=PARTS.find(p=>p.part===b.value);
+    const pa=PARTS[+a.value],pb=PARTS[+b.value];
     if(!pa||!pb)return;
-    document.getElementById('cmpOut').innerHTML='<table><tr><th></th><th>'+pa.part+'</th><th>'+pb.part+'</th></tr>'+
-      '<tr><td>Category</td><td>'+pa.category+'</td><td>'+pb.category+'</td></tr>'+
-      '<tr><td>Brand</td><td>'+pa.brand+'</td><td>'+pb.brand+'</td></tr>'+
-      '<tr><td>Price</td><td>'+fmt(pa.latest.price_inr)+'</td><td>'+fmt(pb.latest.price_inr)+'</td></tr>'+
-      '<tr><td>Source</td><td>'+pa.latest.source+' · '+pa.latest.day+'</td><td>'+pb.latest.source+' · '+pb.latest.day+'</td></tr>'+
+    document.getElementById('cmpOut').innerHTML='<table><tr><th></th><th>'+esc(pa.part)+'</th><th>'+esc(pb.part)+'</th></tr>'+
+      '<tr><td>Category</td><td>'+esc(pa.category)+'</td><td>'+esc(pb.category)+'</td></tr>'+
+      '<tr><td>Brand</td><td>'+esc(pa.brand)+'</td><td>'+esc(pb.brand)+'</td></tr>'+
+      '<tr><td>Price</td><td><b>'+fmt(pa.latest.price_inr)+'</b></td><td><b>'+fmt(pb.latest.price_inr)+'</b></td></tr>'+
+      '<tr><td>Source</td><td>'+esc(pa.latest.source)+' · '+esc(pa.latest.day)+'</td><td>'+esc(pb.latest.source)+' · '+esc(pb.latest.day)+'</td></tr>'+
       '<tr><td>Verdict</td><td>'+verdictOf(pa)[1]+'</td><td>'+verdictOf(pb)[1]+'</td></tr></table>';
   };
   a.onchange=draw;b.onchange=draw;draw();
 }
-
-// Manufacturer specs verified against AMD / Intel / NVIDIA / Samsung /
-// Kingston product data. Only parts listed here get detailed rows; anything
-// else shows only what its exact model name itself states. No generic
-// "typical" rows (profile, warranty, outputs, panel) are ever guessed.
 const VERIFIED_SPECS={
  'AMD Ryzen 5 5600':[['Socket','AM4'],['Cores / Threads','6 / 12'],['Base / Boost','3.5 / 4.4 GHz'],['L3 cache','32MB'],['TDP','65W'],['Integrated graphics','No'],['Memory support','DDR4-3200']],
  'AMD Ryzen 5 5500':[['Socket','AM4'],['Cores / Threads','6 / 12'],['Base / Boost','3.6 / 4.2 GHz'],['L3 cache','16MB'],['TDP','65W'],['Integrated graphics','No'],['Memory support','DDR4-3200']],
@@ -275,11 +415,10 @@ const VERIFIED_SPECS={
 };
 function specsOf(p){
   const rows=[['Category',p.category],['Brand',p.brand]];
-  // Specs stored with the price record (from the store/manufacturer page).
   const stored=(p.latest&&p.latest.specs)||p.specs;
-  if(stored){Object.keys(stored).forEach(k=>rows.push([k,stored[k]]));}
+  if(stored&&typeof stored==='object'){Object.keys(stored).forEach(k=>rows.push([k,stored[k]]));}
+  else if(stored&&typeof stored==='string'){rows.push(['Key specs',stored]);}
   (VERIFIED_SPECS[p.part]||[]).forEach(r=>rows.push(r));
-  // Facts stated by the exact model name itself.
   const n=p.part;
   const cap=n.match(/(\d+)\s?GB/i); if(cap&&p.category!=='CPU')rows.push(['Capacity / VRAM (in model name)',cap[1]+'GB']);
   const ddr=n.match(/DDR[45](?:-\d+)?/i); if(ddr)rows.push(['Memory type (in model name)',ddr[0].toUpperCase()]);
@@ -293,53 +432,69 @@ function specsOf(p){
   const chip=n.match(/\b(B\d{3}|X\d{3}|Z\d{3}|H\d{3}|A\d{3})\b/i); if(chip&&p.category==='Motherboard')rows.push(['Chipset (in model name)',chip[1].toUpperCase()]);
   const seen=new Set();return rows.filter(r=>{const k=r[0].toLowerCase();if(seen.has(k))return false;seen.add(k);return true;});
 }
-function openSheet(part){
-  const p=PARTS.find(x=>x.part===part); if(!p)return;
+function openSheet(idx){
+  const p=PARTS[idx]; if(!p)return;
   const [cls,label]=verdictOf(p);
-  const hist=p.list.map(r=>'<tr><td>'+r.day+'</td><td>'+fmt(r.price_inr)+'</td><td>'+(r.url?'<a target="_blank" rel="noopener" href="'+r.url+'">'+r.source+' \u2197</a>':r.source)+(isCrossCheck(r.source)?' (cross-check only)':'')+'</td></tr>').join('');
+  const img=imgOf(p);
+  const hist=[...p.list].reverse().map(r=>'<tr><td>'+esc(r.day)+'</td><td><b>'+fmt(r.price_inr)+'</b></td><td>'+(r.url?'<a target="_blank" rel="noopener" href="'+esc(r.url)+'">'+esc(r.source)+' ↗</a>':esc(r.source))+(isCrossCheck(r.source)?' (cross-check only)':'')+'</td></tr>').join('');
+  const inWish=wish.includes(p.part);
   document.getElementById('sheet').innerHTML=
-    '<button class="close" onclick="closeSheet()">✕</button>'+
-    '<div class="brandtag">'+p.brand+' · '+p.category+'</div><h3>'+p.part+'</h3>'+imgTag(p,'sheetimg')+
+    '<button class="close" onclick="closeSheet()" aria-label="Close">✕</button>'+
+    '<div class="brandtag">'+esc(p.brand)+' · '+esc(p.category)+'</div><h3>'+esc(p.part)+'</h3>'+
+    '<div class="sheetimgwrap"><span class="verdict '+cls+'">'+label+'</span>'+
+    (img?'<img src="'+esc(img)+'" alt="'+esc(p.part)+'" onerror="this.remove()">':'<span style="color:#c9bfa5;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:13px">Tech Verdict India</span>')+'</div>'+
     '<div class="price">'+fmt(p.latest.price_inr)+'</div>'+
-    '<div class="meta">'+p.latest.source+' · '+p.latest.day+'</div>'+freshBadge(p.latest.day)+xcheckBadge(p.latest.source)+'<br>'+
-    '<span class="verdict '+cls+'">'+label+'</span>'+spark(p.list)+
-    '<h2 style="font-size:18px;margin:22px 0 6px">Specs</h2><table>'+
-    specsOf(p).map(r=>'<tr><td><b>'+r[0]+'</b></td><td>'+r[1]+'</td></tr>').join('')+'</table>'+
-    '<h2 style="font-size:18px;margin:22px 0 6px">Price history</h2><table><tr><th>Date</th><th>Price</th><th>Source</th></tr>'+hist+'</table>'+
-    '<div class="row"><button class="btn'+(wish.includes(p.part)?' on':'')+'" onclick="toggleWish(\''+p.part.replace(/'/g,"\\'")+'\');openSheet(\''+p.part.replace(/'/g,"\\'")+'\')">'+(wish.includes(p.part)?'♥ Wishlisted':'♡ Wishlist')+'</button></div>'+
-    '<div class="row"><button class="btn" onclick="sharePart(\''+p.part.replace(/'/g,"\\'")+'\','+p.latest.price_inr+')">Share on WhatsApp</button>'+storeLink(p,'btn')+'</div>'+
-    '<p class="meta" style="margin-top:14px">Specs above are manufacturer-verified for listed parts, or taken from the exact model name where labelled — never guessed. If a detail is not shown, it is not verified yet. Always confirm the exact model, socket/RAM match and connectors before buying.</p>';
+    '<div class="meta">'+esc(p.latest.source)+' · '+esc(p.latest.day)+(p.list.length>1?' · Recorded low '+fmt(p.low)+' · usual '+fmt(Math.round(p.med)):' · First recorded price — tracking daily.')+'</div>'+
+    '<div class="badges">'+freshBadge(p.latest.day)+xcheckBadge(p.latest.source)+'</div>'+
+    spark(p.list)+
+    '<h4>Specs</h4><table>'+specsOf(p).map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+esc(r[1])+'</td></tr>').join('')+'</table>'+
+    '<h4>Price history</h4><table><tr><th>Date</th><th>Price</th><th>Source</th></tr>'+hist+'</table>'+
+    '<div class="actions">'+
+      '<button class="btn'+(inWish?' on':'')+'" data-wish="'+p.idx+'" onclick="toggleWish('+p.idx+')">'+(inWish?'♥ Wishlisted':'♡ Wishlist')+'</button>'+
+      '<button class="btn" onclick="sharePart('+p.idx+')">Share on WhatsApp</button>'+
+    '</div>'+
+    '<div class="actions" style="padding-top:10px">'+storeLink(p,'btn primary')+'</div>'+
+    '<p class="note">Specs above come from the price record, manufacturer-verified data for listed parts, or the exact model name where labelled — never guessed. If a detail is not shown, it is not verified yet. Always confirm the exact model, socket/RAM match and connectors before buying.</p>';
   document.getElementById('overlay').classList.add('open');
+  document.body.style.overflow='hidden';
 }
-function closeSheet(){document.getElementById('overlay').classList.remove('open');}
+function closeSheet(){document.getElementById('overlay').classList.remove('open');document.body.style.overflow='';}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet();});
 
-fetch('data/prices.json').then(r=>r.json()).then(rows=>{
+fetch('data/prices.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(rows=>{
   const byPart={}; rows.forEach(r=>{(byPart[r.part]=byPart[r.part]||[]).push(r);});
-  PARTS=Object.keys(byPart).map(part=>{
+  PARTS=Object.keys(byPart).map((part,i)=>{
     const list=byPart[part].sort((a,b)=>a.day<b.day?-1:1);
     const prices=list.map(r=>r.price_inr);
-    const latest=list[list.length-1];return {part,category:latest.category||list[0].category||'Other',brand:latest.brand||list[0].brand||'',specs:latest.specs||null,list,latest,low:Math.min(...prices),med:median(prices)};
+    const latest=list[list.length-1];
+    const withImg=[...list].reverse().find(r=>r.image);
+    const withSpecs=[...list].reverse().find(r=>r.specs);
+    return {idx:i,part,category:latest.category||list[0].category||'Other',brand:latest.brand||list[0].brand||'',
+      image:withImg?withImg.image:'',specs:withSpecs?withSpecs.specs:null,
+      list,latest,low:Math.min(...prices),med:median(prices)};
   });
   const last=rows.map(r=>r.day).sort().pop();
-  document.getElementById('updated').textContent='Last updated '+last+' · '+PARTS.length+' parts tracked.';
   const stores=new Set(rows.filter(r=>!isCrossCheck(r.source)).map(r=>r.source));
   const xchecks=PARTS.filter(p=>isCrossCheck(p.latest.source)).length;
+  document.getElementById('herosub').innerHTML=PARTS.length+' parts. Real prices from '+stores.size+' Indian stores. Source and date on every part — one clear <b>BUY / WAIT / SKIP</b> verdict.';
+  document.getElementById('updated').textContent='Last updated '+last+' · '+PARTS.length+' parts tracked · prices checked daily';
   document.getElementById('stats').innerHTML=
     '<div class="stat"><b>'+PARTS.length+'</b><span>parts tracked</span></div>'+
     '<div class="stat"><b>'+stores.size+'</b><span>direct Indian stores</span></div>'+
     '<div class="stat"><b>'+rows.length+'</b><span>dated price records</span></div>'+
     '<div class="stat"><b>'+xchecks+'</b><span>cross-check only (labelled)</span></div>';
   const cats=['All',...new Set(PARTS.map(p=>p.category))].sort((a,b)=>a==='All'?-1:b==='All'?1:a.localeCompare(b));
-  document.getElementById('chips').innerHTML=cats.map(c=>'<button class="chip'+(c==='All'?' on':'')+'" onclick="setCat(\''+c+'\',this)">'+c+'</button>').join('');
-  [render,renderBuilder,renderBudgets,renderCompare,renderWish].forEach(f=>{try{f()}catch(e){console.error(e)}});
-}).catch(()=>{document.getElementById('cards').innerHTML='<p class="meta">Prices could not be loaded.</p>';});
-function toggleDark(){document.body.classList.toggle('dark');localStorage.setItem('tvi-dark',document.body.classList.contains('dark')?'1':'');}
+  document.getElementById('chips').innerHTML=cats.map(c=>'<button class="chip'+(c==='All'?' on':'')+'" onclick="setCat(\''+c+'\',this)">'+esc(c)+'</button>').join('');
+  [()=>render(true),renderBuilder,renderBudgets,renderCompare,renderWish].forEach(f=>{try{f()}catch(e){console.error(e)}});
+}).catch(()=>{document.getElementById('cards').innerHTML='<div class="empty">Prices could not be loaded. Please refresh in a moment.</div>';});
+function toggleDark(){document.body.classList.toggle('dark');try{localStorage.setItem('tvi-dark',document.body.classList.contains('dark')?'1':'');}catch(e){}}
 function shareSite(){const u=location.href;if(navigator.share)navigator.share({title:'Tech Verdict India PC Price Tracker',url:u});else window.open('https://wa.me/?text='+encodeURIComponent('Tech Verdict India PC Price Tracker '+u),'_blank');}
-function sharePart(part,price){const t=part+' — '+fmt(price)+' | Tech Verdict India PC Price Tracker '+location.href;window.open('https://wa.me/?text='+encodeURIComponent(t),'_blank');}
-if(localStorage.getItem('tvi-dark'))document.body.classList.add('dark');
-function setCat(c,el){activeCat=c;document.querySelectorAll('#chips .chip').forEach(x=>x.classList.remove('on'));el.classList.add('on');render();}
-document.getElementById('q').addEventListener('input',render);
-document.getElementById('sort').addEventListener('change',render);
+function sharePart(idx){const p=PARTS[idx];const t=p.part+' — '+fmt(p.latest.price_inr)+' | Tech Verdict India PC Price Tracker '+location.href;window.open('https://wa.me/?text='+encodeURIComponent(t),'_blank');}
+try{if(localStorage.getItem('tvi-dark'))document.body.classList.add('dark');}catch(e){}
+function setCat(c,el){activeCat=c;document.querySelectorAll('#chips .chip').forEach(x=>x.classList.remove('on'));el.classList.add('on');render(true);}
+let qTimer;
+document.getElementById('q').addEventListener('input',()=>{clearTimeout(qTimer);qTimer=setTimeout(()=>render(true),120);});
+document.getElementById('sort').addEventListener('change',()=>render(true));
 </script>
 </body>
 </html>
