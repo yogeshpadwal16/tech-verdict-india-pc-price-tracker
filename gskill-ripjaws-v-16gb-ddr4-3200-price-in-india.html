@@ -19,8 +19,9 @@ body{margin:0;font-family:Inter,system-ui,sans-serif;background:#faf7f0;color:#2
 .top a{color:#211a0e;text-decoration:none;font-weight:800} .top span{color:#96690a}
 h1{font-family:Fraunces,Georgia,serif;font-size:clamp(30px,5.5vw,46px);line-height:1.1;letter-spacing:-.02em;margin:28px 0 8px}
 .card{background:#fff;border-radius:30px;padding:30px;box-shadow:0 12px 40px rgba(90,70,20,.08);margin-top:22px}
-.imgwrap{background:#fff;border:1px solid rgba(60,45,10,.09);border-radius:24px;display:grid;place-items:center;padding:24px;height:300px;overflow:hidden}
-.imgwrap img{width:100%;height:100%;object-fit:contain}
+*{box-sizing:border-box}
+.imgwrap{background:#fff;border:1px solid rgba(60,45,10,.09);border-radius:24px;display:grid;place-items:center;padding:24px;height:348px;overflow:hidden}
+.imgwrap img{display:block;width:auto;height:auto;max-width:100%;max-height:100%;min-width:0;min-height:0;object-fit:contain;object-position:center}
 .price{font-size:44px;font-weight:850;letter-spacing:-.03em;margin:20px 0 4px}
 .meta{color:#5f5a4e;line-height:1.65} .verdict{display:inline-block;background:#fdf3d7;color:#8a6d00;font-weight:850;border-radius:999px;padding:7px 16px;font-size:13px;letter-spacing:.06em}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:13px 26px;border-radius:999px;border:1px solid rgba(60,45,10,.12);background:#fff;color:#211a0e;font-weight:750;text-decoration:none;margin:14px 8px 0 0}
