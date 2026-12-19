@@ -756,6 +756,40 @@ body:not(.dark) .sico svg circle{fill:#fff;stroke:none}
   .herostrip{min-height:138px}
   .stats{min-height:166px}
 }
+
+/* ===== SCREENSHOT FIX 2 2026-12-19 (Yogesh 22:16, KB applied) ===== */
+/* Hero: less empty side air, search is the primary action */
+.hero{padding-top:40px}
+h1{letter-spacing:-.012em;font-size:clamp(42px,5.6vw,66px)}
+.herosearch{max-width:640px;margin:26px auto 0;display:flex;gap:10px}
+.herosearch input{flex:1;min-width:0;height:56px;padding:0 24px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font:inherit;font-size:16px;box-shadow:0 12px 36px rgba(90,70,20,.12)}
+.herosearch button{height:56px;padding:0 26px;border:0;border-radius:999px;background:var(--dark-btn);color:var(--gold-soft);font:inherit;font-weight:750;cursor:pointer;white-space:nowrap}
+body.dark .herosearch button{color:#211a0e;background:#e8b34b}
+.herosearch input:focus-visible,.herosearch button:focus-visible{outline:3px solid #96690a;outline-offset:2px}
+/* Hero strip: one tile size, one padding, normalized visual weight.
+   Wide/sparse products (GPU/RAM) get a taller image box via scale
+   cap removal; tall products capped so all read same weight. */
+.herostrip{gap:12px;margin-top:24px;min-height:92px}
+.hthumb{width:118px;height:92px;padding:12px;border-radius:18px}
+.hthumb img{width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center}
+.hthumb[data-cat="RAM"],.hthumb[data-cat="Monitor"]{padding:12px}
+.hthumb[data-cat="RAM"] img{max-height:100%}
+/* Stats: balanced — content spread, right detail, shorter */
+.stats{min-height:76px}
+.stat{min-height:76px;padding:14px 20px;justify-content:flex-start}
+.stat .stxt{flex:1}
+.sdetail{margin-left:auto;text-align:right;color:var(--faint);font-size:11.5px;font-weight:700;line-height:1.35;max-width:92px}
+@media(max-width:1020px){.stats{min-height:168px}}
+@media(max-width:760px){.sdetail{display:none}.stats{min-height:152px}.herostrip{min-height:150px}.hthumb{width:calc(33.333% - 8px);height:72px;padding:10px}}
+@media(max-width:560px){.herosearch{flex-direction:column}.herosearch button{width:100%}}
+/* Deal/drop thumbs: uniform box + padding, normalized max height.
+   Monitor no longer full-bleed, RAM/CPU/motherboard same weight. */
+.dthumb,.dthumb-monitor{height:152px;padding:20px 24px}
+.dthumb img{width:100%;height:100%;max-width:100%;max-height:112px;object-fit:contain;object-position:center}
+@media(max-width:760px){.dthumb,.dthumb-monitor{height:132px;padding:16px 20px}.dthumb img{max-height:100px}}
+/* Nav: clean chevron, compact language pill */
+.moremenu summary::after{content:"";width:7px;height:7px;border-right:1.8px solid currentColor;border-bottom:1.8px solid currentColor;transform:rotate(45deg);margin-left:7px;display:inline-block;vertical-align:2px}
+.langsel{width:auto;min-width:0;padding:0 26px 0 14px}
 </style>
 </head>
 <body>
@@ -779,6 +813,7 @@ body:not(.dark) .sico svg circle{fill:#fff;stroke:none}
   <div class="eyebrow" data-i18n="eyebrow">PC Price Tracker · India</div>
   <h1><span data-i18n="hero1">PC prices,</span><br><em data-i18n="hero2">decoded.</em></h1>
   <p class="sub" id="herosub">Real prices from Indian stores. Source and date on every part — one clear&nbsp;<b>BUY / WAIT / SKIP</b> verdict.</p>
+  <form class="herosearch" role="search" onsubmit="return heroSearch(event)"><input id="heroQ" type="search" placeholder="Search a part or brand…  RTX 5060, Corsair, B650" data-i18n-ph="searchPh" aria-label="Search parts" autocomplete="off"><button type="submit">Search</button></form>
   <div class="herostrip" id="heroStrip" aria-hidden="true"></div>
   <div class="stats" id="stats"><div class="stat"><span class="sico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg></span><span class="stxt"><b>—</b><span data-i18n="statParts">parts tracked</span></span></div><div class="stat"><span class="sico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 10v10h16V10"/><path d="M3 6l1.7-3h14.6L21 6c0 1.7-1.3 3-3 3-1.2 0-2.2-.7-2.7-1.7C14.8 8.3 13.5 9 12 9s-2.8-.7-3.3-1.7C8.2 8.3 7.2 9 6 9 4.3 9 3 7.7 3 6Z"/><path d="M9.5 20v-5h5v5"/></svg></span><span class="stxt"><b>—</b><span data-i18n="statStores">direct Indian stores</span></span></div><div class="stat"><span class="sico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1" fill="currentColor" stroke="none"/><circle cx="4.5" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="4.5" cy="18" r="1" fill="currentColor" stroke="none"/></svg></span><span class="stxt"><b>—</b><span data-i18n="statRecords">dated price records</span></span></div><div class="stat"><span class="sico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="3 6 9 12 13 8 21 16"/><polyline points="15 16 21 16 21 10"/></svg></span><span class="stxt"><b>—</b><span data-i18n="statDrops">price drops recorded</span></span></div></div>
   <div class="updated" id="updated"></div>
@@ -2097,7 +2132,8 @@ function wishWhatsAppURL(p){
   return 'https://wa.me/?text='+encodeURIComponent(text);
 }
 
-function renderHeroStrip(){const el=document.getElementById('heroStrip');if(!el)return;const cats=['GPU','CPU','Monitor','Motherboard','RAM','Cabinet'];const pick=c=>c==='RAM'?(PARTS.find(p=>p.category==='RAM'&&p.image&&/Trident Z5 RGB|T-Force Delta RGB.*2x16|Vengeance RGB.*2x16/i.test(p.part))||PARTS.find(p=>p.category==='RAM'&&p.image)):PARTS.find(p=>p.category===c&&p.image);const picks=cats.map(pick).filter(Boolean);el.innerHTML=picks.map(p=>'<span class="hthumb" data-cat="'+esc(p.category)+'" title="'+esc(p.part)+'"><img src="'+esc(p.image)+'" alt="" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></span>').join('');}
+function renderHeroStrip(){const el=document.getElementById('heroStrip');if(!el)return;const pref={GPU:/RTX 5060|RX 9060 XT/i,CPU:/Ryzen 5 5600|Ryzen 5 7600/i,Monitor:/MAG 275QF|Odyssey/i,Motherboard:/B650M Gaming WiFi|B550 Gaming/i,RAM:/Trident Z5 RGB|T-Force Delta RGB.*2x16|Vengeance RGB.*2x16/i,Cabinet:/O11|HYTE|Elite 1100/i};const cats=['GPU','CPU','Monitor','Motherboard','RAM','Cabinet'];const pick=c=>PARTS.find(p=>p.category===c&&p.image&&pref[c].test(p.part))||PARTS.find(p=>p.category===c&&p.image);const picks=cats.map(pick).filter(Boolean);el.innerHTML=picks.map(p=>'<span class="hthumb" data-cat="'+esc(p.category)+'" title="'+esc(p.part)+'"><img src="'+esc(p.image)+'" alt="" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></span>').join('');}
+function heroSearch(e){e.preventDefault();const v=document.getElementById('heroQ').value;const q=document.getElementById('q');q.value=v;render(true);document.getElementById('prices').scrollIntoView({behavior:'smooth'});return false;}
 fetch('data/prices.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(rows=>{
   window._rows=rows;
   const byPart={}; rows.forEach(r=>{(byPart[r.part]=byPart[r.part]||[]).push(r);});
@@ -2119,15 +2155,15 @@ fetch('data/prices.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r
   const xchecks=PARTS.filter(p=>isCrossCheck(p.latest.source)).length;
   HERO_COUNTS={parts:PARTS.length,stores:stores.size}; updateHero();
   document.getElementById('aboutStats').innerHTML='Right now the tracker follows <b>'+PARTS.length+' parts</b> across <b>'+stores.size+' direct Indian stores</b>, with <b>'+rows.length+' dated price records</b> — and it grows every day.';
-  document.getElementById('updated').textContent='Last updated '+last+' · '+PARTS.length+' parts tracked · prices checked daily';
+  document.getElementById('updated').textContent='Last updated '+last+' · prices checked daily';
   const dropCount=priceDrops().length;
   const SICO={cpu:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg>',store:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 10v10h16V10"/><path d="M3 6l1.7-3h14.6L21 6c0 1.7-1.3 3-3 3-1.2 0-2.2-.7-2.7-1.7C14.8 8.3 13.5 9 12 9s-2.8-.7-3.3-1.7C8.2 8.3 7.2 9 6 9 4.3 9 3 7.7 3 6Z"/><path d="M9.5 20v-5h5v5"/></svg>',list:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1" fill="currentColor" stroke="none"/><circle cx="4.5" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="4.5" cy="18" r="1" fill="currentColor" stroke="none"/></svg>',trend:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="3 6 9 12 13 8 21 16"/><polyline points="15 16 21 16 21 10"/></svg>'};
-  const stat=(ico,val,key,label)=>'<div class="stat"><span class="sico" aria-hidden="true">'+SICO[ico]+'</span><span class="stxt"><b>'+val+'</b><span data-i18n="'+key+'">'+label+'</span></span></div>';
+  const stat=(ico,val,key,label,detail)=>'<div class="stat"><span class="sico" aria-hidden="true">'+SICO[ico]+'</span><span class="stxt"><b>'+val+'</b><span data-i18n="'+key+'">'+label+'</span></span><span class="sdetail">'+detail+'</span></div>';
   document.getElementById('stats').innerHTML=
-    stat('cpu',PARTS.length,'statParts','parts tracked')+
-    stat('store',stores.size,'statStores','direct Indian stores')+
-    stat('list',rows.length,'statRecords','dated price records')+
-    stat('trend',dropCount,'statDrops','price drops recorded');
+    stat('cpu',PARTS.length,'statParts','parts tracked','9 categories')+
+    stat('store',stores.size,'statStores','direct Indian stores','direct store links')+
+    stat('list',rows.length,'statRecords','dated price records','source + date')+
+    stat('trend',dropCount,'statDrops','price drops recorded','below previous price');
   renderHeroStrip();
   const cats=['All',...new Set(PARTS.map(p=>p.category))].sort((a,b)=>a==='All'?-1:b==='All'?1:a.localeCompare(b));
   document.getElementById('chips').innerHTML=cats.map(c=>'<button class="chip'+(c==='All'?' on':'')+'" onclick="setCat(\''+c+'\',this)">'+esc(c)+'</button>').join('');
