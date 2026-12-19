@@ -283,6 +283,40 @@ body.dark .dropnote{color:#7ddba3}
 .sec{scroll-margin-top:356px}
 #deals-sec,#cats-sec{scroll-margin-top:92px}
 @media(max-width:560px){.sec{scroll-margin-top:520px}}
+/* Compact sticky toolbar 2026-12-19 (was ~40% of viewport) */
+.topin{padding-top:8px;padding-bottom:8px}
+.top img.logo{width:44px;height:44px}
+.toolbar{top:60px;padding-top:10px;padding-bottom:0;margin-top:18px}
+.searchrow{gap:8px}
+.search,.sortsel{min-height:48px}
+.search{padding:12px 22px;font-size:15.5px}
+.sortsel{padding:0 14px;font-size:14px}
+.filterbar{display:flex;align-items:center;gap:10px;padding-top:8px;flex-wrap:nowrap}
+.ddrrow{padding-top:0;gap:8px;flex:none;flex-wrap:nowrap}
+.ddrseg{padding:3px}
+.ddrbtn{min-height:38px;min-width:64px;padding:7px 16px;font-size:14px}
+.filterrow{padding-top:0;flex:1;flex-wrap:nowrap;gap:8px;min-width:0}
+.filterrow select{min-height:44px;min-width:0;padding:0 14px;font-size:14px}
+.chips{padding:8px 0;gap:7px}
+.chip{min-height:40px;padding:9px 16px;font-size:14px}
+.sec{scroll-margin-top:244px}
+#deals-sec,#cats-sec{scroll-margin-top:74px}
+@media(max-width:760px){
+  .filterbar{flex-wrap:wrap}
+  .ddrrow{flex:1 1 100%}
+  .ddrseg{flex:1}
+  .ddrbtn{flex:1;min-width:0}
+  .filterrow{flex:1 1 100%}
+  .sec{scroll-margin-top:296px}
+}
+@media(max-width:560px){
+  .toolbar{top:60px}
+  .searchrow{flex-direction:row}
+  .search{padding:12px 18px}
+  .sortsel{flex:0 0 128px;padding:0 8px;font-size:13px}
+  .sec{scroll-margin-top:296px}
+  #deals-sec,#cats-sec{scroll-margin-top:74px}
+}
 </style>
 </head>
 <body>
@@ -327,25 +361,26 @@ body.dark .dropnote{color:#7ddba3}
         <option value="new">Recently Updated</option>
       </select>
     </div>
-    <div class="ddrrow">
-      <span class="ddrlabel" id="ddrLabel">Build type</span>
-      <div class="ddrseg" role="group" aria-labelledby="ddrLabel">
-        <button class="ddrbtn on" data-ddr="All" aria-pressed="true" onclick="setDDR('All',this)">All</button>
-        <button class="ddrbtn" data-ddr="DDR4" aria-pressed="false" onclick="setDDR('DDR4',this)">DDR4</button>
-        <button class="ddrbtn" data-ddr="DDR5" aria-pressed="false" onclick="setDDR('DDR5',this)">DDR5</button>
+    <div class="filterbar">
+      <div class="ddrrow">
+        <span class="ddrlabel" id="ddrLabel">Build</span>
+        <div class="ddrseg" role="group" aria-labelledby="ddrLabel">
+          <button class="ddrbtn on" data-ddr="All" aria-pressed="true" onclick="setDDR('All',this)">All</button>
+          <button class="ddrbtn" data-ddr="DDR4" aria-pressed="false" onclick="setDDR('DDR4',this)">DDR4</button>
+          <button class="ddrbtn" data-ddr="DDR5" aria-pressed="false" onclick="setDDR('DDR5',this)">DDR5</button>
+        </div>
       </div>
-      <span class="ddrnote" id="ddrNote">See DDR4 and DDR5 build parts separately.</span>
-    </div>
-    <div class="filterrow">
-      <select id="brandSel" aria-label="Filter by brand"><option value="All">All brands</option></select>
-      <select id="priceSel" aria-label="Filter by price range">
-        <option value="all">Any price</option>
-        <option value="0-5000">Under ₹5,000</option>
-        <option value="5000-10000">₹5,000 – ₹10,000</option>
-        <option value="10000-25000">₹10,000 – ₹25,000</option>
-        <option value="25000-50000">₹25,000 – ₹50,000</option>
-        <option value="50000-">₹50,000+</option>
-      </select>
+      <div class="filterrow">
+        <select id="brandSel" aria-label="Filter by brand"><option value="All">All brands</option></select>
+        <select id="priceSel" aria-label="Filter by price range">
+          <option value="all">Any price</option>
+          <option value="0-5000">Under ₹5,000</option>
+          <option value="5000-10000">₹5,000 – ₹10,000</option>
+          <option value="10000-25000">₹10,000 – ₹25,000</option>
+          <option value="25000-50000">₹25,000 – ₹50,000</option>
+          <option value="50000-">₹50,000+</option>
+        </select>
+      </div>
     </div>
     <div class="chips" id="chips"></div>
   </div>
@@ -445,6 +480,14 @@ function freshBadge(day){const a=ageDays(day),lab=checkedLabel(day);
   if(a===1)return '<span class="badge fresh">'+lab+' · yesterday</span>';
   if(a<=3)return '<span class="badge aging">'+lab+' · '+a+' days old</span>';
   return '<span class="badge stale">'+lab+' · '+a+' days old — confirm first</span>';}
+function canonBrand(b){
+  const key=String(b||'').trim().toLowerCase().replace(/[^a-z0-9]+/g,' ');
+  const map={'asus':'ASUS','deepcool':'DeepCool','adata':'ADATA XPG','adata xpg':'ADATA XPG','xpg':'ADATA XPG',
+    'wd':'WD','western digital':'WD','acer predator':'Acer','fractal':'Fractal Design','fractal design':'Fractal Design',
+    'asrock':'ASRock','galax':'GALAX','inno3d':'Inno3D','msi':'MSI','amd':'AMD','intel':'Intel','nvidia':'NVIDIA',
+    'lg':'LG','aoc':'AOC','fsp':'FSP','hyte':'HYTE','nzxt':'NZXT','evm':'EVM','klevv':'KLEVV','g skill':'G.Skill'};
+  return map[key]||String(b||'').trim();
+}
 function isCrossCheck(src){return /pickpcparts/i.test(src||'');}
 function xcheckBadge(src){return isCrossCheck(src)?'<span class="badge xcheck">Cross-check only</span>':'';}
 const NEUTRAL_CATS=['GPU','SSD','PSU','Cabinet','Monitor','Cooler'];
@@ -509,7 +552,6 @@ function cardHTML(p){
     '<div class="price">'+fmt(p.latest.price_inr)+'</div>'+
     '<div class="meta">'+esc(p.latest.source)+' · '+esc(p.latest.day)+'<br>'+note+'</div>'+
     '<div class="badges">'+ddrBadge(p)+freshBadge(p.latest.day)+xcheckBadge(p.latest.source)+'</div>'+
-    compatHTML(p)+
     '<div class="actions">'+
       '<button class="btn'+(wished?' on':'')+'" data-wish="'+p.idx+'" onclick="event.stopPropagation();toggleWish('+p.idx+')">'+(wished?'♥ Wishlisted':'♡ Wishlist')+'</button>'+
       '<span style="flex:1;display:flex" onclick="event.stopPropagation()">'+storeLink(p,'btn primary')+'</span>'+
@@ -785,24 +827,142 @@ const VERIFIED_SPECS={
  'Samsung 990 PRO 1TB NVMe':[['Interface','PCIe 4.0 x4 NVMe 2.0'],['Form factor','M.2 2280'],['Sequential read / write','Up to 7,450 / 6,900 MB/s']],
  'Kingston NV3 1TB NVMe':[['Interface','PCIe 4.0 x4 NVMe'],['Form factor','M.2 2280'],['Sequential read / write','Up to 6,000 / 4,000 MB/s']]
 };
+const SPEC_KEY_ALIASES={
+ 'cores':'Cores','threads':'Threads','socket':'Socket','socket support':'Socket support',
+ 'igpu':'Integrated graphics','integrated graphics':'Integrated graphics','gpu':'GPU chip',
+ 'vram':'VRAM','memory interface':'Memory interface','memory':'Memory','capacity':'Capacity',
+ 'form factor':'Form factor','memory type':'Memory type','memory speed':'Memory speed',
+ 'speed':'Speed','latency':'CAS latency','cas latency':'CAS latency','chipset':'Chipset',
+ 'interface':'Interface','model':'Model','efficiency':'Efficiency','wattage':'Wattage',
+ 'modular':'Modular','panel':'Panel','resolution':'Resolution','refresh rate':'Refresh rate',
+ 'response time':'Response time','size':'Size','cache':'Cache','radiator':'Radiator',
+ 'radiator support':'Radiator support','motherboard support':'Motherboard support',
+ 'pre-installed fans':'Pre-installed fans','fans':'Fans','fan':'Fan','fan size':'Fan size',
+ 'heat pipes':'Heat pipes','max turbo':'Boost clock','max boost':'Boost clock','boost clock':'Boost clock',
+ 'gpu clock':'Boost clock','engine clock':'Boost clock','cuda cores':'CUDA cores',
+ 'stream processors':'Stream processors','xe cores':'Xe cores','read speed':'Sequential read',
+ 'sequential read':'Sequential read','write speed':'Sequential write','sequential write':'Sequential write',
+ 'memory data rate':'Memory speed','memory support':'Memory support','wi-fi':'Wi-Fi','tbw':'TBW',
+ 'warranty':'Warranty','kit':'Kit','type':'Type','colour':'Colour','color':'Colour',
+ 'lighting':'Lighting','rgb':'RGB','hdr':'HDR','design':'Design','display':'Display',
+ 'gpu length':'GPU length','atx':'Form factor','cores / threads':'Cores / Threads',
+ 'base / boost':'Base / Boost clock','l3 cache':'L3 cache','tdp':'TDP',
+ 'capacity / vram':'Capacity','key specs':'Key specs'
+};
+function canonSpecKey(k){
+  const clean=String(k).replace(/\s*\(in model name\)\s*/i,'').trim();
+  return SPEC_KEY_ALIASES[clean.toLowerCase()]||clean;
+}
+function parseSpecString(p,str){
+  const rows=[], rest=[];
+  const add=(k,v)=>{if(v)rows.push([canonSpecKey(k),String(v).trim()]);};
+  String(str).split(',').map(x=>x.trim()).filter(Boolean).forEach(f=>{
+    let m;
+    if(m=f.match(/^(\d{1,2})\s*cores?\s*\/\s*(\d{1,2})\s*threads?$/i))add('Cores / Threads',m[1]+' / '+m[2]);
+    else if(m=f.match(/^(\d{1,2})\s*cores?$/i))add('Cores',m[1]);
+    else if(m=f.match(/^(AM4|AM5|LGA1700|LGA1851)$/i))add('Socket',m[1].toUpperCase());
+    else if(m=f.match(/^(DDR[45])(?:-(\d{4}))?$/i))add('Memory type',m[1].toUpperCase()+(m[2]?'-'+m[2]:''));
+    else if(m=f.match(/^(CL\d{2})$/i))add('CAS latency',m[1].toUpperCase());
+    else if(m=f.match(/^(\d+(?:\.\d+)?)\s?(GB|TB)(?:\s*\(([^)]+)\))?$/i))add(p.category==='GPU'?'VRAM':'Capacity',m[1]+m[2].toUpperCase()+(m[3]?' ('+m[3]+')':''));
+    else if(m=f.match(/^(\d+)\s?GB\s+(GDDR\dX?)$/i)){add('VRAM',m[1]+'GB');add('Memory type',m[2].toUpperCase());}
+    else if(m=f.match(/^(GDDR\dX?)$/i))add('Memory type',m[1].toUpperCase());
+    else if(m=f.match(/^(\d{3})\s?-?bit$/i))add('Memory interface',m[1]+'-bit');
+    else if(m=f.match(/^up to ([\d.]+)\s?GHz boost$/i))add('Boost clock',m[1]+' GHz');
+    else if(m=f.match(/^([\d.]+)\s?GHz$/i))add('Clock',m[1]+' GHz');
+    else if(m=f.match(/^(\d+)\s?MB L3$/i))add('L3 cache',m[1]+'MB');
+    else if(m=f.match(/^(\d{2,3})\s?W$/i))add(p.category==='PSU'?'Wattage':'TDP',m[1]+'W');
+    else if(/^no integrated graphics$/i.test(f))add('Integrated graphics','No');
+    else if(/^integrated graphics$/i.test(f))add('Integrated graphics','Yes');
+    else if(p.category==='Motherboard'&&(m=f.match(/^(?:AMD|Intel)?\s?([ABXHZ]\d{3}[A-Z]?)$/i)))add('Chipset',m[1].toUpperCase());
+    else if(m=f.match(/^(ATX|Micro-?ATX|mATX|Mini-?ITX|E-?ATX)$/i))add('Form factor',m[1]);
+    else if(m=f.match(/^(Wi-?Fi\s?\d[BE]?)$/i))add('Wi-Fi',m[1]);
+    else if(m=f.match(/^(\d)x\s?DDR[45]\s?DIMM$/i))add('Memory slots',m[1]+'x DIMM');
+    else if(m=f.match(/^(IPS|VA|TN|OLED|QD-OLED|Mini-?LED)$/i))add('Panel',m[1].toUpperCase());
+    else if(m=f.match(/^(\d{3,4})\s?x\s?(\d{3,4})(?:\s*\(([^)]+)\))?$/i))add('Resolution',m[1]+' x '+m[2]+(m[3]?' ('+m[3]+')':''));
+    else if(m=f.match(/^(QHD|FHD|UHD|4K|WQHD)$/i))add('Resolution',m[1].toUpperCase());
+    else if(m=f.match(/^(\d{2,3})\s?Hz$/i))add('Refresh rate',m[1]+'Hz');
+    else if(m=f.match(/^([\d.]+)\s?ms$/i))add('Response time',m[1]+'ms');
+    else if(m=f.match(/^(\d{2}(?:\.\d)?)\s?(?:in|inch)$/i))add('Size',m[1]+' inch');
+    else if(m=f.match(/^(M\.2 2280|M\.2|SATA|2\.5")$/i))add('Form factor',m[1]);
+    else if(m=f.match(/^(PCIe.*|NVMe.*|SATA.*)$/i))add('Interface',f);
+    else if(m=f.match(/^up to ([\d,]+)\/([\d,]+)\s?MB\/s$/i)){add('Sequential read',m[1]+' MB/s');add('Sequential write',m[2]+' MB/s');}
+    else if(m=f.match(/^(\d+)\s?TBW$/i))add('TBW',m[1]+' TBW');
+    else if(m=f.match(/^(80\+?\s?)?(Bronze|Gold|Silver|Platinum|Titanium)$/i))add('Efficiency','80 PLUS '+m[2]);
+    else if(m=f.match(/^(Fully modular|Semi-?modular|Non-?modular|Modular)$/i))add('Modular',m[1]);
+    else if(m=f.match(/^(\d{3})\s?mm radiator$/i))add('Radiator',m[1]+'mm');
+    else if(m=f.match(/^(\d+)\s?(?:pre-?installed\s+)?fans?$/i))add('Fans',m[1]);
+    else if(p.category==='GPU'&&(m=f.match(/(\d{3,4})\s?MHz/i)))add('Boost clock',m[1]+' MHz');
+    else if(m=f.match(/^(\d{3,4})x(\d{3,4})$/i))add('Resolution',m[1]+' x '+m[2]);
+    else if(m=f.match(/^(HDR10\+?|HDR400|HDR600)$/i))add('HDR',m[1].toUpperCase());
+    else if(m=f.match(/^(\d{2,3}%\s?(?:sRGB|DCI-P3|Adobe RGB))$/i))add('Colour gamut',m[1]);
+    else if(m=f.match(/^(.+warranty|\d+yr)$/i))add('Warranty',f);
+    else if(m=f.match(/^(?:RGB\s+|low-profile\s+)?(UDIMM|SO-DIMM)$/i))add('Form factor',m[1].toUpperCase());
+    else if(m=f.match(/^ATX\s?(3\.1|3\.0)$/i))add('PSU standard','ATX '+m[1]);
+    else if(m=f.match(/^(\d+(?:\.\d+)?GbE(?:\s?LAN)?)$/i))add('LAN',m[1]);
+    else if(m=f.match(/^(USB-C|Bluetooth\s?[\d.]+)$/i))add('Connectivity',f);
+    else if(m=f.match(/^(\d{3})mm\s?(?:top\s+)?(?:AIO|radiator)$/i))add('Radiator',m[1]+'mm');
+    else if(m=f.match(/^(\d+)\s?heat pipes$/i))add('Heat pipes',m[1]);
+    else if(m=f.match(/^(\d+)MB\s?(?:L3\s?)?cache$/i))add('Cache',m[1]+'MB');
+    else if(m=f.match(/^(\d+)\s?threads$/i))add('Threads',m[1]);
+    else if(m=f.match(/^(\d+(?:\.\d+)?V)$/i))add('Voltage',m[1]);
+    else if(m=f.match(/^(\d+)\s?nits$/i))add('Brightness',m[1]+' nits');
+    else if(m=f.match(/^(FreeSync(?:\s?Premium(?:\s?Pro)?)?|G-Sync(?:\s?Compatible)?)$/i))add('Adaptive sync',f);
+    else if(m=f.match(/^(Zen\s?\d|RDNA\s?\d|Ada Lovelace|Blackwell)$/i))add('Architecture',f);
+    else if(m=f.match(/^(dual|triple|single)[- ]fan$/i))add('Fans',f);
+    else if(m=f.match(/^(\d(?:\.\d)?-slot)$/i))add('Slot width',m[1]);
+    else if(m=f.match(/^((?:\d+x)?\d+-pin)$/i))add('Power connectors',m[1]);
+    else if(m=f.match(/^(?:AMD\s+|Intel\s+)?((?:AM4|AM5|LGA1700|LGA1851)(?:\/(?:AM4|AM5|LGA1700|LGA1851|1200|115x))+)$/i))add('Socket support',m[1].toUpperCase());
+    else if(/^DDR4\/DDR5$/i.test(f))add('Memory type','DDR4 / DDR5');
+    else if(m=f.match(/^(\d{2}(?:\.\d)?)[- ]?(?:in|inch)\s+(?:SuperSpeed\s+)?(IPS|VA|TN|OLED)$/i)){add('Size',m[1]+' inch');add('Panel',m[2].toUpperCase());}
+    else if(m=f.match(/^(\d{2}(?:\.\d)?)in\s+(FHD|QHD|UHD)\s+(IPS|VA|TN|OLED)$/i)){add('Size',m[1]+' inch');add('Resolution',m[2].toUpperCase());add('Panel',m[3].toUpperCase());}
+    else if(m=f.match(/^([\d.]+)\s?ms\s+(GTG|MPRT)$/i))add('Response time',m[1]+'ms '+m[2].toUpperCase());
+    else if(m=f.match(/^(IPS|VA|TN|OLED)$/i))add('Panel',m[1].toUpperCase());
+    else rest.push(f);
+  });
+  if(rest.length)add('Key specs',rest.join(', '));
+  return rows;
+}
 function specsOf(p){
-  const rows=[['Category',p.category],['Brand',p.brand]];
-  const stored=(p.latest&&p.latest.specs)||p.specs;
-  if(stored&&typeof stored==='object'){Object.keys(stored).forEach(k=>rows.push([k,stored[k]]));}
-  else if(stored&&typeof stored==='string'){rows.push(['Key specs',stored]);}
-  (VERIFIED_SPECS[p.part]||[]).forEach(r=>rows.push(r));
-  const n=p.part;
-  const cap=n.match(/(\d+)\s?GB/i); if(cap&&p.category!=='CPU')rows.push(['Capacity / VRAM (in model name)',cap[1]+'GB']);
-  const ddr=n.match(/DDR[45](?:-\d+)?/i); if(ddr)rows.push(['Memory type (in model name)',ddr[0].toUpperCase()]);
-  const cl=n.match(/\bCL(\d{2})\b/i); if(cl)rows.push(['CAS latency (in model name)','CL'+cl[1]]);
-  const watt=n.match(/(\d{3,4})\s?W\b/); if(watt&&p.category==='PSU')rows.push(['Wattage (in model name)',watt[1]+'W']);
-  const tier=n.match(/(Bronze|Gold|Silver|Platinum)/i); if(tier&&p.category==='PSU')rows.push(['80 PLUS tier (in model name)',tier[1]]);
-  const hz=n.match(/(\d{2,3})\s?Hz/i); if(hz)rows.push(['Refresh rate (in model name)',hz[1]+'Hz']);
-  const res=n.match(/\b(QHD|FHD|UHD|4K|WQHD)\b/i); if(res&&p.category==='Monitor')rows.push(['Resolution class (in model name)',res[1].toUpperCase()]);
-  const inch=n.match(/(\d{2}(?:\.\d)?)\s?(?:in\b|inch)/i); if(inch&&p.category==='Monitor')rows.push(['Size (in model name)',inch[1]+' inch']);
-  const gddr=n.match(/GDDR\dX?/i); if(gddr&&p.category==='GPU')rows.push(['Memory type (in model name)',gddr[0].toUpperCase()]);
-  const chip=n.match(/\b(B\d{3}|X\d{3}|Z\d{3}|H\d{3}|A\d{3})\b/i); if(chip&&p.category==='Motherboard')rows.push(['Chipset (in model name)',chip[1].toUpperCase()]);
-  const seen=new Set();return rows.filter(r=>{const k=r[0].toLowerCase();if(seen.has(k))return false;seen.add(k);return true;});
+  const rows=[['Category',p.category],['Brand',canonBrand(p.brand)]];
+  // union across every price record (formats differ between records); latest record wins per key
+  const byKey=new Map();
+  const put=(k,v)=>{if(v==null||v==='')return;byKey.set(canonSpecKey(k).toLowerCase(),[canonSpecKey(k),String(v)]);};
+  const records=(p.list&&p.list.length)?p.list:[p.latest||{}];
+  records.forEach(r=>{
+    const sp=r&&r.specs; if(!sp)return;
+    if(typeof sp==='object')Object.keys(sp).forEach(k=>put(k,sp[k]));
+    else parseSpecString(p,sp).forEach(([k,v])=>put(k,v));
+  });
+  if(!byKey.size&&p.specs){
+    if(typeof p.specs==='object')Object.keys(p.specs).forEach(k=>put(k,p.specs[k]));
+    else parseSpecString(p,p.specs).forEach(([k,v])=>put(k,v));
+  }
+  // GPU "Memory" is VRAM; RAM "Memory" is capacity — canonicalise by category
+  if(p.category==='GPU'&&byKey.has('memory')){const v=byKey.get('memory')[1];byKey.delete('memory');
+    const mm=v.match(/(\d+)\s?GB\s*(GDDR\dX?)?/i);
+    if(mm){put('VRAM',mm[1]+'GB');if(mm[2])put('Memory type',mm[2].toUpperCase());}else put('VRAM',v);}
+  if(p.category==='RAM'&&byKey.has('memory')){const v=byKey.get('memory')[1];byKey.delete('memory');put('Capacity',v);}
+  (VERIFIED_SPECS[p.part]||[]).forEach(([k,v])=>{if(!byKey.has(canonSpecKey(k).toLowerCase()))put(k,v);});
+  const n=p.part, derived=[];
+  const cap=n.match(/(\d+)\s?GB/i); if(cap&&p.category!=='CPU')derived.push([p.category==='GPU'?'VRAM':'Capacity',cap[1]+'GB']);
+  const tb=n.match(/(\d+(?:\.\d+)?)\s?TB/i); if(tb&&p.category==='SSD')derived.push(['Capacity',tb[1]+'TB']);
+  const ddr=n.match(/DDR[45](?:-\d+)?/i); if(ddr)derived.push(['Memory type',ddr[0].toUpperCase()]);
+  const cl=n.match(/\bCL(\d{2})\b/i); if(cl)derived.push(['CAS latency','CL'+cl[1]]);
+  const watt=n.match(/(\d{3,4})\s?W\b/); if(watt&&p.category==='PSU')derived.push(['Wattage',watt[1]+'W']);
+  const tier=n.match(/(Bronze|Gold|Silver|Platinum)/i); if(tier&&p.category==='PSU')derived.push(['Efficiency','80 PLUS '+tier[1]]);
+  const hz=n.match(/(\d{2,3})\s?Hz/i); if(hz)derived.push(['Refresh rate',hz[1]+'Hz']);
+  const res=n.match(/\b(QHD|FHD|UHD|4K|WQHD)\b/i); if(res&&p.category==='Monitor')derived.push(['Resolution',res[1].toUpperCase()]);
+  const inch=n.match(/(\d{2}(?:\.\d)?)\s?(?:in\b|inch)/i); if(inch&&p.category==='Monitor')derived.push(['Size',inch[1]+' inch']);
+  const gddr=n.match(/GDDR\dX?/i); if(gddr&&p.category==='GPU')derived.push(['Memory type',gddr[0].toUpperCase()]);
+  const chip=n.match(/\b(B\d{3}|X\d{3}|Z\d{3}|H\d{3}|A\d{3})\b/i); if(chip&&p.category==='Motherboard')derived.push(['Chipset',chip[1].toUpperCase()]);
+  derived.forEach(([k,v])=>{if(!byKey.has(canonSpecKey(k).toLowerCase()))put(k,v);});
+  if(byKey.has('base / boost clock'))byKey.delete('boost clock');
+  if(byKey.has('memory support')&&byKey.has('memory type'))byKey.delete('memory type');
+  // preferred display order, then alphabetical; Key specs last
+  const ORDER=['Socket','Chipset','Cores / Threads','Cores','Threads','Base / Boost clock','Boost clock','Clock','Cache','L3 cache','TDP','Integrated graphics','Memory support','Capacity','VRAM','Memory type','Memory speed','CAS latency','Memory interface','GPU chip','CUDA cores','Stream processors','Xe cores','Interface','Form factor','Sequential read','Sequential write','TBW','Panel','Resolution','Refresh rate','Response time','Size','Wattage','Efficiency','Modular','Radiator','Radiator support','Fans','Heat pipes','Wi-Fi','Memory slots','Motherboard support','Model','Kit','Type','Warranty'];
+  const rank=k=>{const i=ORDER.indexOf(k);return i>=0?i:(k==='Key specs'?999:500);};
+  const specRows=[...byKey.values()].sort((a,b)=>rank(a[0])-rank(b[0])||a[0].localeCompare(b[0]));
+  return [...rows,...specRows];
 }
 
 function platformDDR(p){
@@ -857,11 +1017,11 @@ function compatHTML(p){
   ['CPU','Motherboard','RAM'].forEach(cat=>{
     const g=c.groups[cat]; if(!g.length)return;
     h+='<div class="compatgroup">'+label[cat]+' · '+g.length+' tracked</div>'+
-      g.slice(0,3).map(x=>'<button class="compatrow" onclick="openSheet('+x.idx+')"><span>'+esc(x.part)+'</span><b>'+fmt(x.latest.price_inr)+'</b></button>').join('')+
+      g.slice(0,3).map(x=>'<button class="compatrow" onclick="event.stopPropagation();openSheet('+x.idx+')"><span>'+esc(x.part)+'</span><b>'+fmt(x.latest.price_inr)+'</b></button>').join('')+
       (g.length>3?'<div class="meta">Cheapest 3 shown · '+(g.length-3)+' more in the full list below</div>':'');
   });
   h+='<p class="meta" style="margin-top:14px">GPU, SSD, PSU, cabinet and monitor ('+c.groups.neutral.filter(x=>x.category!=='Cooler').length+' tracked) generally work with this '+(p.category==='RAM'?'RAM':p.category.toLowerCase())+' — still check PSU wattage, cabinet size and connectors. Coolers: check the socket bracket in the box'+(c.sock?' supports '+c.sock:'')+' before buying.</p>';
-  h+='<div class="actions" style="padding-top:10px"><button class="btn primary" onclick="showCompatible('+p.idx+')">Show all '+c.all.length+' compatible parts</button></div>';
+  h+='<div class="actions" style="padding-top:10px"><button class="btn primary" onclick="event.stopPropagation();showCompatible('+p.idx+')">Show all '+c.all.length+' compatible parts</button></div>';
   return h;
 }
 function showCompatible(idx){
@@ -895,12 +1055,13 @@ function openSheet(idx){
     spark(p.list)+
     '<h4>Specs</h4><table>'+specsOf(p).map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+esc(r[1])+'</td></tr>').join('')+'</table>'+
     '<h4>Price history</h4><table><tr><th>Date</th><th class="num">Price</th><th>Source</th></tr>'+hist+'</table>'+
+    compatHTML(p)+
     '<div class="actions">'+
       '<button class="btn'+(wished?' on':'')+'" data-wish="'+p.idx+'" onclick="toggleWish('+p.idx+')">'+(wished?'♥ Wishlisted':'♡ Wishlist')+'</button>'+
       '<button class="btn" onclick="sharePart('+p.idx+')">Share on WhatsApp</button>'+
     '</div>'+
     '<div class="actions" style="padding-top:10px">'+storeLink(p,'btn primary')+'</div>'+
-    '<p class="note">Specs above come from the price record, manufacturer-verified data for listed parts, or the exact model name where labelled — never guessed. If a detail is not shown, it is not verified yet. Always confirm the exact model, socket/RAM match and connectors before buying.</p>';
+    '<p class="note">Specs above come from the price record, manufacturer-verified data for listed parts, or the exact model name — never guessed. If a detail is not shown, it is not verified yet. Always confirm the exact model, socket/RAM match and connectors before buying.</p>';
   const ov=document.getElementById('overlay');ov.classList.add('open');ov.scrollTop=0;
   const cb=document.querySelector('#sheet .close'); if(cb)cb.focus();
   document.body.style.overflow='hidden';
@@ -1107,7 +1268,7 @@ fetch('data/prices.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.j
     const latest=list[list.length-1];
     const withImg=[...list].reverse().find(r=>r.image);
     const withSpecs=[...list].reverse().find(r=>r.specs);
-    return {idx:i,part,category:latest.category||list[0].category||'Other',brand:latest.brand||list[0].brand||'',
+    return {idx:i,part,category:latest.category||list[0].category||'Other',brand:canonBrand(latest.brand||list[0].brand||''),
       image:withImg?withImg.image:'',specs:withSpecs?withSpecs.specs:null,
       list,latest,low:Math.min(...prices),med:median(prices)};
   });
