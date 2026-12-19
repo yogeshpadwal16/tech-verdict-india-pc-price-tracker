@@ -750,9 +750,8 @@ body.dark .herosearch button{color:#211a0e;background:#e8b34b}
 .stats{min-height:76px}
 .stat{min-height:76px;padding:14px 20px;justify-content:flex-start}
 .stat .stxt{flex:1}
-.sdetail{margin-left:auto;text-align:right;color:var(--faint);font-size:11.5px;font-weight:700;line-height:1.35;max-width:92px}
 @media(max-width:1020px){.stats{min-height:168px}}
-@media(max-width:760px){.sdetail{display:none}.stats{min-height:152px}}
+@media(max-width:760px){.stats{min-height:152px}}
 @media(max-width:560px){.herosearch{flex-direction:column}.herosearch button{width:100%}}
 /* Hero spacing after strip removal: search -> stats */
 .stats{margin-top:32px}
@@ -771,7 +770,6 @@ body.dark .herosearch button{color:#211a0e;background:#e8b34b}
 .stat{align-items:center}
 .stat .stxt{flex:1 1 auto;min-width:112px}
 .stat .stxt>span{display:block;min-height:2.6em;line-height:1.3;text-wrap:balance}
-.sdetail{flex:0 0 auto;max-width:none;white-space:nowrap;font-size:11px}
 @media(max-width:760px){
   .stat .stxt{min-width:0}
   .stat .stxt>span{min-height:2.6em}
@@ -806,6 +804,13 @@ body.dark .cmpthumb,body.dark .wishthumb{background:#f7f4ec}
   .wishrow>div:last-child{grid-column:2}
   .cmpthumb{height:110px;padding:12px}
 }
+
+/* ===== STAT CLEAN 2026-12-19 =====
+   Right-side descriptors removed (overflow). Icon + number + label
+   centred as one balanced group; uniform 2-line label box. */
+.stat{justify-content:center;text-align:left}
+.stat .stxt{flex:0 1 auto;min-width:0}
+.stat .stxt>span{display:block;min-height:2.6em;line-height:1.3;text-wrap:balance}
 </style>
 </head>
 <body>
@@ -1906,7 +1911,7 @@ function priceChart(list){
    '<polyline points="'+pts+'" fill="none" stroke="#b8860b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>'+dots+
    '<text x="'+(L-8)+'" y="'+(y(max)+4)+'" text-anchor="end" font-size="12.5" font-weight="700" fill="#b42318">'+fmt(max)+'</text>'+
    '<text x="'+(L-8)+'" y="'+(y(min)+4)+'" text-anchor="end" font-size="12.5" font-weight="700" fill="#14713c">'+fmt(min)+'</text>'+
-   '<text x="'+Math.max(L+16,Math.min(W-R-16,x(iMin)))+'" y="'+Math.min(H-B+30,y(min)+24)+'" text-anchor="middle" font-size="12" font-weight="800" fill="#14713c">low</text>'+
+   '<text x="'+Math.max(L+16,Math.min(W-R-16,x(iMin)))+'" y="'+(y(min)-14)+'" text-anchor="middle" font-size="12" font-weight="800" fill="#14713c" style="paint-order:stroke;stroke:var(--surface2);stroke-width:4px;stroke-linejoin:round">low</text>'+
    '<text x="'+Math.max(L+16,Math.min(W-R-16,x(iMax)))+'" y="'+Math.max(14,y(max)-12)+'" text-anchor="middle" font-size="12" font-weight="800" fill="#b42318">high</text>'+
    '<text x="'+L+'" y="'+(H-8)+'" font-size="12.5" fill="currentColor" opacity=".65">'+esc(rows[0].day)+'</text>'+
    '<text x="'+(W-R)+'" y="'+(H-8)+'" text-anchor="end" font-size="12.5" fill="currentColor" opacity=".65">'+esc(rows[rows.length-1].day)+'</text></svg>'+
@@ -2174,12 +2179,12 @@ fetch('data/prices.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r
   document.getElementById('updated').textContent='Last updated '+last+' · prices checked daily';
   const dropCount=priceDrops().length;
   const SICO={cpu:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg>',store:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 10v10h16V10"/><path d="M3 6l1.7-3h14.6L21 6c0 1.7-1.3 3-3 3-1.2 0-2.2-.7-2.7-1.7C14.8 8.3 13.5 9 12 9s-2.8-.7-3.3-1.7C8.2 8.3 7.2 9 6 9 4.3 9 3 7.7 3 6Z"/><path d="M9.5 20v-5h5v5"/></svg>',list:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1" fill="currentColor" stroke="none"/><circle cx="4.5" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="4.5" cy="18" r="1" fill="currentColor" stroke="none"/></svg>',trend:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="3 6 9 12 13 8 21 16"/><polyline points="15 16 21 16 21 10"/></svg>'};
-  const stat=(ico,val,key,label,detail)=>'<div class="stat"><span class="sico" aria-hidden="true">'+SICO[ico]+'</span><span class="stxt"><b>'+val+'</b><span data-i18n="'+key+'">'+label+'</span></span><span class="sdetail">'+detail+'</span></div>';
+  const stat=(ico,val,key,label)=>'<div class="stat"><span class="sico" aria-hidden="true">'+SICO[ico]+'</span><span class="stxt"><b>'+val+'</b><span data-i18n="'+key+'">'+label+'</span></span></div>';
   document.getElementById('stats').innerHTML=
-    stat('cpu',PARTS.length,'statParts','parts tracked','9 categories')+
-    stat('store',stores.size,'statStores','direct Indian stores','store links')+
-    stat('list',rows.length,'statRecords','dated price records','source dated')+
-    stat('trend',dropCount,'statDrops','price drops recorded','below previous');
+    stat('cpu',PARTS.length,'statParts','parts tracked')+
+    stat('store',stores.size,'statStores','direct Indian stores')+
+    stat('list',rows.length,'statRecords','dated price records')+
+    stat('trend',dropCount,'statDrops','price drops recorded');
   const cats=['All',...new Set(PARTS.map(p=>p.category))].sort((a,b)=>a==='All'?-1:b==='All'?1:a.localeCompare(b));
   document.getElementById('chips').innerHTML=cats.map(c=>'<button class="chip'+(c==='All'?' on':'')+'" onclick="setCat(\''+c+'\',this)">'+esc(c)+'</button>').join('');
   const brandCounts={}; PARTS.forEach(p=>brandCounts[p.brand]=(brandCounts[p.brand]||0)+1);
