@@ -867,6 +867,16 @@ body.dark select,body.dark .panel select,body.dark .filterrow select,body.dark .
   .sortsel,.filterrow select{padding-left:12px;padding-right:36px!important;background-position:right 12px center}
   .panel select{padding-left:16px;padding-right:40px!important;background-position:right 16px center}
 }
+/* More nav arrow: inline SVG chevron (same 12x8 glyph as the select
+   chevrons), flex-centred on the text line. The old rotated-border
+   ::after chevron is disabled — its visual centre never matched the
+   text baseline. data-i18n lives on the inner span so language
+   switching (textContent) cannot wipe the SVG. */
+.moremenu summary{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:6px!important;line-height:1!important}
+.moremenu summary::after{content:none!important;display:none!important}
+.moremenu summary .morechev{flex:none;display:block;width:12px;height:8px;align-self:center;transition:transform .18s ease}
+.moremenu[open] summary .morechev{transform:rotate(180deg)}
+@media(prefers-reduced-motion:reduce){.moremenu summary .morechev{transition:none}}
 </style>
 </head>
 <body>
@@ -877,7 +887,7 @@ body.dark select,body.dark .panel select,body.dark .filterrow select,body.dark .
     <a class="logolink" href="./" aria-label="Tech Verdict India home"><img class="logo" src="logo-round.png" alt=""><span class="wordmark">Tech Verdict <span>India</span></span></a>
     <nav aria-label="Main">
       <a href="#prices" data-i18n="prices">Prices</a><a href="#drops-sec" data-i18n="dropsNav">Drops</a><a href="#builder-sec" data-i18n="builder">Builder</a><a href="#compare-sec" data-i18n="compare">Compare</a><a href="#about-sec" data-i18n="about">About</a>
-      <details class="moremenu"><summary data-i18n="more">More</summary><div class="morepanel"><a href="#finder-sec" data-i18n="budget">Budget</a><a href="#upgrade-sec" data-i18n="upgrade">Upgrade</a><a href="#budgets-sec" data-i18n="buildsNav">Builds</a><a href="#wish-sec" data-i18n="wishlist">Wishlist</a></div></details>
+      <details class="moremenu"><summary><span data-i18n="more">More</span><svg class="morechev" width="12" height="8" viewBox="0 0 12 8" fill="none" aria-hidden="true" focusable="false"><path d="M1.5 1.75 6 6.25 10.5 1.75" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="morepanel"><a href="#finder-sec" data-i18n="budget">Budget</a><a href="#upgrade-sec" data-i18n="upgrade">Upgrade</a><a href="#budgets-sec" data-i18n="buildsNav">Builds</a><a href="#wish-sec" data-i18n="wishlist">Wishlist</a></div></details>
     </nav>
     <div class="sp"></div>
     <select class="langsel" id="langSel" aria-label="Language / भाषा" onchange="setLang(this.value)"><option value="en">EN</option><option value="hi">हिंदी</option><option value="mr">मराठी</option></select>
