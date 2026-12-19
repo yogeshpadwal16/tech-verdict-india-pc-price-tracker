@@ -13,7 +13,11 @@
 <meta property="og:description" content="Real recorded PC part prices from Indian stores, source and date on every part, BUY / WAIT / SKIP verdict.">
 <meta property="og:url" content="https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/">
 <meta property="og:image" content="https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/logo-round.png">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:site_name" content="Tech Verdict India">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image:alt" content="Tech Verdict India logo">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#14110c">
 <meta name="twitter:title" content="Tech Verdict India — PC Price Tracker">
 <meta name="twitter:description" content="Real recorded PC part prices from Indian stores, source and date on every part.">
 <meta name="twitter:image" content="https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/logo-round.png">
@@ -317,6 +321,115 @@ body.dark .dropnote{color:#7ddba3}
   .sec{scroll-margin-top:296px}
   #deals-sec,#cats-sec{scroll-margin-top:74px}
 }
+
+/* Strict alignment system 2026-12-19: one container, identical edges */
+:root{--edge:20px}
+.wrap{max-width:1180px;margin-left:auto;margin-right:auto;padding-left:var(--edge);padding-right:var(--edge);box-sizing:border-box}
+.hero{padding-left:var(--edge);padding-right:var(--edge)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;width:100%;margin:36px 0 10px}
+.stat{max-width:none;min-width:0;width:auto}
+.grid,.deals{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;width:100%}
+.tiles{grid-template-columns:repeat(9,1fr);gap:12px;width:100%}
+.sec{align-items:baseline;width:100%}
+.sec p{padding-bottom:0;align-self:baseline}
+.deal{gap:6px}
+.deal .dn{min-height:2.7em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.dmeta{display:flex;flex-direction:column;gap:2px;color:var(--muted);font-size:13.5px;line-height:1.5}
+.dmeta span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:1.5em}
+.img{margin:14px 14px 0;border-radius:20px;background:#ffffff;border:1px solid var(--line)}
+body.dark .img{background:#f7f4ec}
+@media(max-width:1020px){.grid,.deals{grid-template-columns:repeat(3,1fr)}.tiles{grid-template-columns:repeat(5,1fr)}}
+@media(max-width:760px){.grid,.deals{grid-template-columns:repeat(2,1fr);gap:16px}.stats{grid-template-columns:repeat(2,1fr);gap:14px}.tiles{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:560px){:root{--edge:16px}.hero{padding-left:var(--edge);padding-right:var(--edge)}}
+@media(max-width:480px){.grid,.deals{grid-template-columns:1fr}}
+
+/* Overall visual system 2026-12-19 */
+*{box-sizing:border-box}
+body{font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+h1{line-height:1.02}h2{line-height:1.12}
+.sec{margin:60px 0 22px}
+.panel,.about{padding:32px;border-radius:30px;width:100%}
+#budgets{grid-template-columns:repeat(2,1fr)}
+.budgetcard .cbody{padding:28px}
+.btn,.morebtn,.chip,.ddrbtn,.socials a,footer .flinks a{min-height:48px;display:inline-flex;align-items:center;justify-content:center}
+.chip{min-height:42px}
+.panel select,.budgetrow input,.search,.sortsel,.filterrow select{height:54px;min-height:54px}
+.search,.sortsel,.filterrow select{height:48px;min-height:48px}
+.panel label{margin:18px 0 8px}
+.bgrid{gap:4px 24px;align-items:start}
+table{font-variant-numeric:tabular-nums}
+td,th{padding:12px 10px;vertical-align:middle}
+.bline{min-height:54px;padding:12px 0}
+.wishrow{min-height:68px;padding:14px 0}
+details{padding:4px 28px;margin-bottom:14px;border-radius:24px}
+summary{min-height:56px;display:flex;align-items:center}
+.socials a{padding:12px 24px}
+footer{padding:56px var(--edge) 64px}
+footer .flogo{display:block;margin:0 auto 14px}
+.card .cbody{padding:20px 22px 22px}
+.badges{min-height:26px}
+.actions{padding-top:16px}
+.tile{min-height:96px;padding:20px 10px}
+.stat{padding:22px 16px}
+.updated{margin-top:14px;text-align:center}
+.sheetimgwrap{background:#ffffff;border:1px solid var(--line)}
+.compatrow{min-height:56px;align-items:center}
+.budgetpresets .chip{min-height:44px}
+@media(max-width:760px){#budgets{grid-template-columns:1fr}.panel,.about{padding:26px 22px}.sec{margin:48px 0 18px}}
+@media(max-width:560px){.panel,.about{padding:24px 20px;border-radius:26px}details{padding:2px 20px}.card .cbody{padding:18px}.sec p{display:none}}
+
+/* ===== Features10 2026-12-19 ===== */
+.badge.stock{background:#fde8e8;color:#b42318}
+body.dark .badge.stock{background:#3d1a16;color:#f3a49c}
+.fpsbox{margin-top:16px;background:linear-gradient(135deg,var(--surface2),var(--surface));border:1px solid var(--line);border-radius:20px;padding:18px 20px}
+.fpsbox .fpstitle{font-weight:850;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--bronze)}
+.fpsgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+.fpscell{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px;text-align:center}
+.fpscell b{display:block;font-size:24px;letter-spacing:-.03em}
+.fpscell span{font-size:12px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+@media(max-width:560px){.fpsgrid{grid-template-columns:1fr 1fr}.fpscell:last-child{grid-column:1/-1}}
+.searchwrap{position:relative;flex:1;min-width:0;display:flex}
+.searchwrap .search{width:100%}
+.acbox{position:absolute;top:calc(100% + 8px);left:0;right:0;z-index:60;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow-lg);overflow:hidden;display:none}
+.acbox.open{display:block}
+.acrow{display:flex;align-items:center;gap:10px;width:100%;text-align:left;border:0;background:transparent;color:var(--ink);padding:13px 18px;cursor:pointer;font-size:14.5px;min-height:52px}
+.acrow:hover,.acrow.sel{background:var(--surface2)}
+.acrow .acnm{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:650}
+.acrow .accat{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--bronze);flex:none}
+.acrow .acpr{font-weight:800;flex:none}
+.langsel{border:0;background:var(--surface);color:var(--ink);height:40px;border-radius:999px;box-shadow:0 2px 10px rgba(0,0,0,.07);cursor:pointer;font-size:13.5px;font-weight:750;padding:0 10px;flex:none;font-family:inherit}
+.chartwrap{margin-top:8px;background:var(--surface2);border:1px solid var(--line);border-radius:20px;padding:16px}
+.chartwrap svg{width:100%;height:auto;display:block}
+.emiout{margin-top:16px}
+.upggroup{font-weight:850;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--bronze);margin:20px 0 4px}
+.valuepick{background:#e5f6ec;color:#14713c;border-radius:999px;padding:2px 10px;font-size:11px;font-weight:850;white-space:nowrap}
+body.dark .valuepick{background:#17301f;color:#7ddba3}
+.panel input[type=number]{width:100%;padding:15px 18px;border-radius:16px;border:1px solid var(--line);font-size:15px;font-family:inherit;background:var(--surface2);color:var(--ink);outline:none;min-height:54px}
+.bottomnav{display:none}
+@media(max-width:760px){
+  body{padding-bottom:calc(74px + env(safe-area-inset-bottom))}
+  .bottomnav{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--glass);backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);border-top:1px solid var(--line);padding:8px 6px calc(8px + env(safe-area-inset-bottom))}
+  .bottomnav a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--muted);text-decoration:none;font-size:11px;font-weight:750;padding:6px 2px;border-radius:14px;min-height:52px;justify-content:center}
+  .bottomnav a .bico{font-size:19px;line-height:1}
+  .bottomnav a.on{color:var(--bronze);background:var(--surface2)}
+  .top nav{display:none}
+}
+/* Dark premium polish */
+body.dark{color-scheme:dark}
+body.dark .card,body.dark .panel,body.dark .about,body.dark .stat,body.dark .tile,body.dark .deal,body.dark details{border:1px solid var(--line);box-shadow:0 14px 40px rgba(0,0,0,.35)}
+body.dark .toolbar{box-shadow:0 14px 34px rgba(0,0,0,.45)}
+body.dark .search,body.dark .sortsel,body.dark .filterrow select,body.dark .chip,body.dark .iconbtn,body.dark .langsel{background:var(--surface2);color:var(--ink);border:1px solid var(--line)}
+body.dark .sheet{background:var(--surface);border:1px solid var(--line)}
+body.dark td,body.dark th{border-color:var(--line)}
+body.dark .btn{background:var(--surface2);color:var(--ink)}
+body.dark .btn.primary{background:var(--dark-btn);color:#211a0e}
+body.dark .fresh{background:#17301f;color:#7ddba3}
+body.dark .wait{background:#3a2f18;color:var(--gold-soft)}
+body.dark .skip{background:#3d1a16;color:#f3a49c}
+body.dark .xcheck{background:#2a2140;color:#c4b0f5}
+body.dark .acbox{background:var(--surface)}
+body.dark .fpscell{background:var(--surface2)}
+@media(max-width:560px){.wordmark{font-size:15px}.langsel{height:36px;font-size:12.5px;padding:0 6px;max-width:84px}.topin{gap:8px}}
 </style>
 </head>
 <body>
@@ -326,9 +439,10 @@ body.dark .dropnote{color:#7ddba3}
     <img class="logo" src="logo-round.png" alt="Tech Verdict India">
     <div class="wordmark">Tech Verdict <span>India</span></div>
     <nav>
-      <a href="#prices">Prices</a><a href="#finder-sec">Budget</a><a href="#builder-sec">Builder</a><a href="#budgets-sec">Budget Builds</a><a href="#compare-sec">Compare</a><a href="#wish-sec">Wishlist</a><a href="#about-sec">About</a>
+      <a href="#prices" data-i18n="prices">Prices</a><a href="#finder-sec" data-i18n="budget">Budget</a><a href="#builder-sec" data-i18n="builder">Builder</a><a href="#upgrade-sec" data-i18n="upgrade">Upgrade</a><a href="#budgets-sec" data-i18n="budgetBuilds">Budget Builds</a><a href="#compare-sec" data-i18n="compare">Compare</a><a href="#wish-sec" data-i18n="wishlist">Wishlist</a><a href="#about-sec" data-i18n="about">About</a>
     </nav>
     <div class="sp"></div>
+    <select class="langsel" id="langSel" aria-label="Language / भाषा" onchange="setLang(this.value)"><option value="en">EN</option><option value="hi">हिंदी</option><option value="mr">मराठी</option></select>
     <button class="iconbtn" onclick="toggleDark()" aria-label="Dark / light mode" title="Dark / light">🌙</button>
     <button class="iconbtn" onclick="shareSite()" aria-label="Share site" title="Share">↗</button>
   </div>
@@ -344,16 +458,16 @@ body.dark .dropnote{color:#7ddba3}
 
 <div class="wrap">
   <div class="alertbanner" id="alertBanner" role="status"></div>
-  <div class="sec" id="deals-sec"><h2>Today's best deals</h2><p>BUY verdict · below usual price</p></div>
+  <div class="sec" id="deals-sec"><h2 data-i18n="deals">Today's best deals</h2><p>BUY verdict · below usual price</p></div>
   <div class="deals" id="deals"></div>
-  <div class="sec" id="cats-sec"><h2>Browse by category</h2><p>Every part, brand-wise</p></div>
+  <div class="sec" id="cats-sec"><h2 data-i18n="browse">Browse by category</h2><p>Every part, brand-wise</p></div>
   <div class="tiles" id="tiles"></div>
 </div>
 
 <div class="toolbar">
   <div class="wrap">
     <div class="searchrow">
-      <input class="search" id="q" type="search" placeholder="Search a part or brand…  RTX 5060, Corsair, B650" aria-label="Search parts">
+      <div class="searchwrap"><input class="search" id="q" type="search" placeholder="Search a part or brand…  RTX 5060, Corsair, B650" data-i18n-ph="searchPh" aria-label="Search parts" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="acBox"><div class="acbox" id="acBox" role="listbox" aria-label="Search suggestions"></div></div>
       <select class="sortsel" id="sort" aria-label="Sort parts">
         <option value="name">Sort: Name</option>
         <option value="low">Price: Low to High</option>
@@ -391,25 +505,46 @@ body.dark .dropnote{color:#7ddba3}
   <div class="compatbanner" id="compatBanner"></div>
   <div id="cards"><div class="grid"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div></div>
   <div class="morewrap" id="morewrap" style="display:none">
-    <button class="morebtn" onclick="showMore()">Show more parts</button>
+    <button class="morebtn" onclick="showMore()" data-i18n="showMore">Show more parts</button>
     <div class="showing" id="showing"></div>
   </div>
 
-  <div class="sec" id="finder-sec"><h2>Build for my budget</h2><p>Best compatible PC in your budget</p></div>
+  <div class="sec" id="finder-sec"><h2 data-i18n="finder">Build for my budget</h2><p>Best compatible PC in your budget</p></div>
   <div class="panel" id="finder">
     <div class="budgetpresets" id="budgetPresets"></div>
     <div class="budgetrow">
       <input id="budgetInput" type="number" inputmode="numeric" min="15000" step="1000" value="60000" aria-label="Your budget in rupees">
-      <button class="morebtn" onclick="findBudget()">Find my build</button>
+      <button class="morebtn" onclick="findBudget()" data-i18n="findBuild">Find my build</button>
     </div>
     <p class="meta" style="margin-top:12px">Complete tower from real tracked prices — CPU, motherboard, RAM (16GB+), SSD, PSU and cabinet, plus a GPU when the budget allows. Socket and DDR type matched. Monitor, cooler and peripherals not included.</p>
     <div class="budgetout" id="budgetOut"></div>
   </div>
 
-  <div class="sec" id="builder-sec"><h2>PC Builder</h2><p id="builderSub">Real prices, live total</p></div>
+  <div class="sec" id="builder-sec"><h2 data-i18n="builderH">PC Builder</h2><p id="builderSub">Real prices, live total</p></div>
   <div class="panel" id="builder"></div>
 
-  <div class="sec" id="psu-sec"><h2>PSU wattage calculator</h2><p>How much power do you need?</p></div>
+  <div class="sec" id="upgrade-sec"><h2 data-i18n="upgradeH">Upgrade checker</h2><p data-i18n="upgradeSub">What should you upgrade next?</p></div>
+  <div class="panel" id="upgrade">
+    <div class="bgrid">
+      <div><label for="upgCpu">Current CPU</label><select id="upgCpu"></select></div>
+      <div><label for="upgGpu">Current GPU</label><select id="upgGpu"></select></div>
+      <div><label for="upgRam">Current RAM</label><select id="upgRam"><option value="8">8GB</option><option value="16" selected>16GB</option><option value="32">32GB</option><option value="64">64GB</option></select></div>
+    </div>
+    <div id="upgOut"></div>
+  </div>
+
+  <div class="sec" id="emi-sec"><h2 data-i18n="emiH">EMI calculator</h2><p data-i18n="emiSub">Monthly cost, honestly shown</p></div>
+  <div class="panel" id="emi">
+    <div class="bgrid">
+      <div><label for="emiAmt" data-i18n="emiAmt">Amount (₹)</label><input id="emiAmt" type="number" inputmode="numeric" min="0" step="500" value="60000"></div>
+      <div><label for="emiMonths" data-i18n="emiMonths">Months</label><select id="emiMonths"><option>3</option><option>6</option><option>9</option><option selected>12</option><option>18</option><option>24</option><option>36</option><option>48</option><option>60</option></select></div>
+      <div><label for="emiRate" data-i18n="emiRate">Interest rate (% per year)</label><input id="emiRate" type="number" inputmode="decimal" min="0" max="40" step="0.1" value="14"></div>
+    </div>
+    <div class="emiout" id="emiOut"></div>
+    <p class="meta" style="margin-top:12px">Standard reducing-balance EMI formula. Bank/card offers, processing fees and no-cost-EMI terms vary — confirm with your bank before buying. 0% = no-cost EMI.</p>
+  </div>
+
+  <div class="sec" id="psu-sec"><h2 data-i18n="psu">PSU wattage calculator</h2><p>How much power do you need?</p></div>
   <div class="panel" id="psuCalc">
     <div class="bgrid">
       <div><label for="psuCpu">CPU</label><select id="psuCpu"></select></div>
@@ -419,20 +554,20 @@ body.dark .dropnote{color:#7ddba3}
     <div class="psuresult" id="psuOut"></div>
   </div>
 
-  <div class="sec" id="budgets-sec"><h2>Budget Builds</h2><p id="budgetsSub">Compatible parts only</p></div>
+  <div class="sec" id="budgets-sec"><h2 data-i18n="budgetBuilds">Budget Builds</h2><p id="budgetsSub">Compatible parts only</p></div>
   <div class="grid" id="budgets"></div>
 
-  <div class="sec" id="compare-sec"><h2>Compare</h2><p>Side by side</p></div>
+  <div class="sec" id="compare-sec"><h2 data-i18n="compare">Compare</h2><p>Side by side</p></div>
   <div class="panel">
-    <label for="cmpA">Part A</label><select id="cmpA"></select>
-    <label for="cmpB">Part B</label><select id="cmpB"></select>
+    <div class="bgrid"><div><label for="cmpA">Part A</label><select id="cmpA"></select></div>
+    <div><label for="cmpB">Part B</label><select id="cmpB"></select></div></div>
     <div id="cmpOut" style="margin-top:16px"></div>
   </div>
 
-  <div class="sec" id="wish-sec"><h2>Wishlist</h2><p>Saved on this device</p></div>
+  <div class="sec" id="wish-sec"><h2 data-i18n="wishlist">Wishlist</h2><p>Saved on this device</p></div>
   <div class="panel" id="wish"></div>
 
-  <div class="sec" id="about-sec"><h2>About</h2><p>Who built this, and why</p></div>
+  <div class="sec" id="about-sec"><h2 data-i18n="about">About</h2><p>Who built this, and why</p></div>
   <div class="about">
     <div class="eyebrow">Tech Verdict India</div>
     <h3>India doesn't need more tech noise.<br>It needs a verdict.</h3>
@@ -448,13 +583,21 @@ body.dark .dropnote{color:#7ddba3}
     </div>
   </div>
 
-  <div class="sec" id="faq-sec"><h2>FAQ</h2><p>Honest answers</p></div>
+  <div class="sec" id="faq-sec"><h2 data-i18n="faq">FAQ</h2><p>Honest answers</p></div>
   <details><summary>How does the BUY / WAIT / SKIP verdict work?</summary><p>It compares the latest recorded price with that part's usual (median) recorded price. At or below usual is BUY. Well above usual — more than 10% — is SKIP FOR NOW. Anything in between, or a part recorded for the first time, is WAIT until more history builds up. The recorded low and usual price are shown on every card.</p></details>
   <details><summary>Are these live prices?</summary><p>No — and we say so plainly. Each price is a real recorded price from the named store on the date shown. Prices are checked and updated daily, and every card shows how fresh its price is. Always tap “Check at store” to confirm the current price before paying.</p></details>
   <details><summary>Where do the prices come from?</summary><p>Directly from Indian PC stores — MDComputers, PrimeABGB, Vedant Computers, ModxComputers, Amazon India and dozens more — never from an aggregator presented as a store. The rare cross-check-only figure is labelled as such on the card. Full rules are in the <a href="https://github.com/yogeshpadwal16/tech-verdict-india-pc-price-tracker/blob/main/METHODOLOGY.md" target="_blank" rel="noopener">methodology</a>, and the raw data is open on GitHub for anyone to audit.</p></details>
   <details><summary>How often is it updated?</summary><p>Daily. New parts are added across every category — CPU, GPU, RAM (DDR4 and DDR5), SSD, motherboard, PSU, cabinet, monitor and cooler — brand-wise, as verified prices are found.</p></details>
   <details><summary>Does any store pay to appear here?</summary><p>No. There is no paid placement. If that ever changes, it will be labelled clearly — the verdict stays independent.</p></details>
 </main>
+
+<nav class="bottomnav" id="bottomNav" aria-label="Quick navigation">
+  <a href="#prices" data-sec="prices"><span class="bico">₹</span><span data-i18n="prices">Prices</span></a>
+  <a href="#builder-sec" data-sec="builder-sec"><span class="bico">🛠</span><span data-i18n="builder">Builder</span></a>
+  <a href="#finder-sec" data-sec="finder-sec"><span class="bico">🎯</span><span data-i18n="budget">Budget</span></a>
+  <a href="#wish-sec" data-sec="wish-sec"><span class="bico">♥</span><span data-i18n="wishlist">Wishlist</span></a>
+  <a href="#about-sec" data-sec="about-sec"><span class="bico">ⓘ</span><span data-i18n="about">About</span></a>
+</nav>
 
 <div class="overlay" id="overlay" onclick="if(event.target===this)closeSheet()"><div class="sheet" id="sheet"></div></div>
 
@@ -520,7 +663,7 @@ function ddrBadge(p){
 }
 function imgOf(p){return p.latest.image||p.image||'';}
 function storeLink(p,cls){const u=p.latest.url;
-  return u?'<a class="'+cls+'" target="_blank" rel="noopener" href="'+esc(u)+'">Check at store ↗</a>'
+  return u?'<a class="'+cls+'" target="_blank" rel="noopener" href="'+esc(u)+'">'+t('checkStore')+' ↗</a>'
           :'<a class="'+cls+'" target="_blank" rel="noopener" href="https://www.google.com/search?q='+encodeURIComponent(p.part+' price India '+p.latest.source)+'">Search this part</a>';}
 let wish=[]; try{wish=JSON.parse(localStorage.getItem('tvi-wish')||'[]');if(!Array.isArray(wish))wish=[];}catch(e){wish=[];}
 wish=wish.map(w=>typeof w==='string'?{part:w,addedPrice:null,target:null,alert:true}:w).filter(w=>w&&w.part);
@@ -551,9 +694,9 @@ function cardHTML(p){
     '<h3 class="part">'+esc(p.part)+'</h3>'+
     '<div class="price">'+fmt(p.latest.price_inr)+'</div>'+
     '<div class="meta">'+esc(p.latest.source)+' · '+esc(p.latest.day)+'<br>'+note+'</div>'+
-    '<div class="badges">'+ddrBadge(p)+freshBadge(p.latest.day)+xcheckBadge(p.latest.source)+'</div>'+
+    '<div class="badges">'+stockBadge(p)+ddrBadge(p)+freshBadge(p.latest.day)+xcheckBadge(p.latest.source)+'</div>'+
     '<div class="actions">'+
-      '<button class="btn'+(wished?' on':'')+'" data-wish="'+p.idx+'" onclick="event.stopPropagation();toggleWish('+p.idx+')">'+(wished?'♥ Wishlisted':'♡ Wishlist')+'</button>'+
+      '<button class="btn'+(wished?' on':'')+'" data-wish="'+p.idx+'" onclick="event.stopPropagation();toggleWish('+p.idx+')">'+(wished?'♥ '+t('wishlisted'):'♡ '+t('wishlist'))+'</button>'+
       '<span style="flex:1;display:flex" onclick="event.stopPropagation()">'+storeLink(p,'btn primary')+'</span>'+
     '</div></div></article>';
 }
@@ -579,7 +722,7 @@ function render(reset){
     compatFilter?'Compatible with '+compatFilter.name:
     q?'Results for “'+document.getElementById('q').value.trim()+'”':
     activeDDR!=='All'?(activeCat==='All'?activeDDR+' build parts':activeCat+' · '+activeDDR):
-    activeCat==='All'?'Tracked today':activeCat;
+    activeCat==='All'?t('tracked'):activeCat;
   const neutralN=activeDDR==='All'?0:filtered.filter(p=>NEUTRAL_CATS.includes(p.category)).length;
   document.getElementById('cardsSub').textContent=activeDDR==='All'?'Tap a card for specs →':
     filtered.length+' parts · incl. '+neutralN+' platform-neutral (GPU, SSD, PSU, cabinet, monitor, cooler work in either build)';
@@ -624,7 +767,7 @@ function renderDeals(){
       '<span class="brandtag">'+esc(p.brand)+' · '+esc(p.category)+'</span>'+
       '<span class="dn">'+esc(p.part)+'</span>'+
       '<span class="dp">'+fmt(p.latest.price_inr)+'</span>'+
-      '<span class="meta">Usual '+fmt(Math.round(p.med))+' · low '+fmt(p.low)+drop+'<br>'+esc(p.latest.source)+' · '+checkedLabel(p.latest.day)+'</span></button>';
+      '<span class="dmeta"><span>Usual '+fmt(Math.round(p.med))+' · low '+fmt(p.low)+'</span><span>'+(drop?'Dropped from '+fmt(prev):'At recorded low')+'</span><span>'+esc(p.latest.source)+' · '+checkedLabel(p.latest.day)+'</span></span></button>';
   }).join('');
 }
 function renderTiles(){
@@ -700,7 +843,7 @@ function renderBuilder(){
       .map(p=>'<option value="'+p.idx+'">'+esc(p.part)+' — '+fmt(p.latest.price_inr)+'</option>').join('');
     const none=['GPU','Cooler','Monitor'].includes(c)?'<option value="-1">None</option>':'';
     return '<div><label for="b-'+c+'">'+c+'</label><select id="b-'+c+'" data-cat="'+c+'" onchange="builderChange(\''+c+'\')">'+none+opts+'</select></div>';
-  }).join('')+'</div><div class="total" id="btotal"></div><div id="bcompat"></div><div id="bwarn"></div><div class="sharerow"><button class="btn primary" onclick="copyBuildLink()">🔗 Copy build link</button><button class="btn" onclick="shareBuildWhatsApp()">Share build on WhatsApp</button></div><p class="meta" id="shareMsg"></p><p class="meta">'+(activeDDR==='All'?'':'Showing '+activeDDR+'-build CPU, motherboard and RAM options only (other parts work in either build). ')+'Compatibility note: match CPU socket with motherboard (AM4 / AM5 / LGA1700) and RAM type (DDR4 / DDR5) before buying. PSU wattage should cover your GPU.</p>';
+  }).join('')+'</div><div class="total" id="btotal"></div><div id="bfps"></div><div id="bcompat"></div><div id="bwarn"></div><div class="sharerow"><button class="btn primary" onclick="copyBuildLink()">🔗 Copy build link</button><button class="btn" onclick="shareBuildWhatsApp()">Share build on WhatsApp</button><button class="btn" onclick="emiFromBuilder()">EMI for this build</button></div><p class="meta" id="shareMsg"></p><p class="meta">'+(activeDDR==='All'?'':'Showing '+activeDDR+'-build CPU, motherboard and RAM options only (other parts work in either build). ')+'Compatibility note: match CPU socket with motherboard (AM4 / AM5 / LGA1700) and RAM type (DDR4 / DDR5) before buying. PSU wattage should cover your GPU.</p>';
   cats.forEach(c=>{const s=document.getElementById('b-'+c);
     if(s&&prev[c]!=null&&[...s.options].some(o=>o.value===prev[c]))s.value=prev[c];});
   const mb=document.getElementById('b-Motherboard');
@@ -746,6 +889,8 @@ function builderTotal(){
   const el=document.getElementById('bwarn');
   if(el)el.innerHTML=w.length?'<p class="meta" style="background:#fdf3d7;color:#8a6d00;padding:14px 18px;border-radius:16px;font-weight:650">⚠ '+w.map(esc).join('<br>⚠ ')+'</p>'
     :'<p class="meta" style="background:#e5f6ec;color:#14713c;padding:14px 18px;border-radius:16px;font-weight:650">✓ No socket / RAM mismatch detected from part names. Still confirm exact specs before buying.</p>';
+  window._builderTotal=total;
+  const bf=document.getElementById('bfps'); if(bf)bf.innerHTML=fpsHTML(sel.CPU,sel.GPU||null);
 }
 function renderBudgets(){
   const el=document.getElementById('budgets');
@@ -1051,16 +1196,18 @@ function openSheet(idx){
     (img?'<img src="'+esc(img)+'" alt="'+esc(p.part)+'" onerror="this.remove()">':'<span style="color:#c9bfa5;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:13px">Tech Verdict India</span>')+'</div>'+
     '<div class="price">'+fmt(p.latest.price_inr)+'</div>'+
     '<div class="meta">'+esc(p.latest.source)+' · '+esc(p.latest.day)+(p.list.length>1?' · Recorded low '+fmt(p.low)+' · usual '+fmt(Math.round(p.med)):' · First recorded price — tracking daily.')+'</div>'+
-    '<div class="badges">'+ddrBadge(p)+freshBadge(p.latest.day)+xcheckBadge(p.latest.source)+'</div>'+
-    spark(p.list)+
+    '<div class="badges">'+stockBadge(p)+ddrBadge(p)+freshBadge(p.latest.day)+xcheckBadge(p.latest.source)+'</div>'+
+    '<h4>Price chart</h4>'+priceChart(p.list)+
     '<h4>Specs</h4><table>'+specsOf(p).map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+esc(r[1])+'</td></tr>').join('')+'</table>'+
     '<h4>Price history</h4><table><tr><th>Date</th><th class="num">Price</th><th>Source</th></tr>'+hist+'</table>'+
     compatHTML(p)+
     '<div class="actions">'+
-      '<button class="btn'+(wished?' on':'')+'" data-wish="'+p.idx+'" onclick="toggleWish('+p.idx+')">'+(wished?'♥ Wishlisted':'♡ Wishlist')+'</button>'+
+      '<button class="btn'+(wished?' on':'')+'" data-wish="'+p.idx+'" onclick="toggleWish('+p.idx+')">'+(wished?'♥ '+t('wishlisted'):'♡ '+t('wishlist'))+'</button>'+
       '<button class="btn" onclick="sharePart('+p.idx+')">Share on WhatsApp</button>'+
+      '<button class="btn" onclick="emiFromPart('+p.idx+')">EMI for this part</button>'+
     '</div>'+
     '<div class="actions" style="padding-top:10px">'+storeLink(p,'btn primary')+'</div>'+
+    '<div class="actions" style="padding-top:10px;flex-wrap:wrap"><a class="btn" target="_blank" rel="noopener" href="'+reportIssueURL(p)+'">⚠ Report wrong price</a><a class="btn" target="_blank" rel="noopener" href="'+reportWhatsAppURL(p)+'">Report on WhatsApp</a></div>'+
     '<p class="note">Specs above come from the price record, manufacturer-verified data for listed parts, or the exact model name — never guessed. If a detail is not shown, it is not verified yet. Always confirm the exact model, socket/RAM match and connectors before buying.</p>';
   const ov=document.getElementById('overlay');ov.classList.add('open');ov.scrollTop=0;
   const cb=document.querySelector('#sheet .close'); if(cb)cb.focus();
@@ -1216,7 +1363,8 @@ function findBudget(){
   out.innerHTML='<div class="total" style="margin-top:4px">'+fmt(best.total)+' <span style="font-size:16px;color:var(--muted)">of '+fmt(budget)+' · '+fmt(budget-best.total)+' left</span></div>'+
     '<p class="meta"><b>'+best.sock+' + '+best.ddr+'</b> · socket and RAM type matched · '+ramGB(parts.find(p=>p.category==='RAM'))+'GB RAM · PSU sized by the wattage calculator ('+best.rec+'W recommended)'+(parts.some(p=>p.category==='GPU')?'':' · integrated graphics, no GPU')+'. Tap a part for specs and store link.</p>'+
     parts.map(x=>'<div class="bline"><span class="cat">'+esc(x.category)+'</span><span class="nm" style="cursor:pointer" onclick="openSheet('+x.idx+')">'+esc(x.part)+'</span><span class="bp">'+fmt(x.latest.price_inr)+'</span></div>').join('')+
-    '<div class="sharerow"><button class="btn primary" onclick="loadInBuilder(['+parts.map(p=>p.idx).join(',')+'])">Load this build in Builder</button></div>';
+    fpsHTML(parts.find(x=>x.category==='CPU'),parts.find(x=>x.category==='GPU')||null)+
+    '<div class="sharerow"><button class="btn primary" onclick="loadInBuilder(['+parts.map(p=>p.idx).join(',')+'])">Load this build in Builder</button><button class="btn" onclick="emiPrefill('+best.total+')">EMI for this build</button></div>';
 }
 function loadInBuilder(idxs){
   const byCat={}; idxs.forEach(i=>{const p=PARTS[i]; if(p)byCat[p.category]=p;});
@@ -1260,6 +1408,226 @@ function restoreBuildFromHash(){
   if(msg)msg.textContent='Shared build loaded from link.';
 }
 
+/*FEATURES10*/
+/* ===== Features10: FPS, upgrade, chart, stock, EMI, i18n, autocomplete, report ===== */
+const I18N={
+ en:{prices:'Prices',budget:'Budget',builder:'Builder',upgrade:'Upgrade',budgetBuilds:'Budget Builds',compare:'Compare',wishlist:'Wishlist',wishlisted:'Wishlisted',about:'About',deals:"Today's best deals",browse:'Browse by category',finder:'Build for my budget',builderH:'PC Builder',psu:'PSU wattage calculator',faq:'FAQ',upgradeH:'Upgrade checker',upgradeSub:'What should you upgrade next?',emiH:'EMI calculator',emiSub:'Monthly cost, honestly shown',emiAmt:'Amount (₹)',emiMonths:'Months',emiRate:'Interest rate (% per year)',searchPh:'Search a part or brand…  RTX 5060, Corsair, B650',showMore:'Show more parts',findBuild:'Find my build',checkStore:'Check at store',tracked:'Tracked today'},
+ hi:{prices:'कीमतें',budget:'बजट',builder:'बिल्डर',upgrade:'अपग्रेड',budgetBuilds:'बजट बिल्ड',compare:'तुलना',wishlist:'विशलिस्ट',wishlisted:'विशलिस्ट में है',about:'हमारे बारे में',deals:'आज के सबसे अच्छे सौदे',browse:'श्रेणी के अनुसार देखें',finder:'मेरे बजट में PC बनाएँ',builderH:'PC बिल्डर',psu:'PSU वॉटेज कैलकुलेटर',faq:'आम सवाल',upgradeH:'अपग्रेड चेकर',upgradeSub:'अगला अपग्रेड क्या होना चाहिए?',emiH:'EMI कैलकुलेटर',emiSub:'मासिक खर्च, साफ़-साफ़',emiAmt:'राशि (₹)',emiMonths:'महीने',emiRate:'ब्याज दर (% प्रति वर्ष)',searchPh:'पार्ट या ब्रांड खोजें…  RTX 5060, Corsair, B650',showMore:'और पार्ट दिखाएँ',findBuild:'मेरा बिल्ड खोजें',checkStore:'स्टोर पर देखें',tracked:'आज ट्रैक किए गए'},
+ mr:{prices:'किमती',budget:'बजेट',builder:'बिल्डर',upgrade:'अपग्रेड',budgetBuilds:'बजेट बिल्ड',compare:'तुलना',wishlist:'विशलिस्ट',wishlisted:'विशलिस्टमध्ये आहे',about:'आमच्याबद्दल',deals:'आजच्या सर्वोत्तम डील्स',browse:'प्रकारानुसार पहा',finder:'माझ्या बजेटमध्ये PC बनवा',builderH:'PC बिल्डर',psu:'PSU वॅटेज कॅल्क्युलेटर',faq:'वारंवार विचारले जाणारे प्रश्न',upgradeH:'अपग्रेड चेकर',upgradeSub:'पुढील अपग्रेड काय असावा?',emiH:'EMI कॅल्क्युलेटर',emiSub:'मासिक खर्च, स्पष्टपणे',emiAmt:'रक्कम (₹)',emiMonths:'महिने',emiRate:'व्याजदर (% दरवर्षी)',searchPh:'पार्ट किंवा ब्रँड शोधा…  RTX 5060, Corsair, B650',showMore:'आणखी पार्ट दाखवा',findBuild:'माझा बिल्ड शोधा',checkStore:'स्टोअरवर पहा',tracked:'आज ट्रॅक केलेले'}
+};
+let LANG='en'; try{LANG=localStorage.getItem('tvi-lang')||'en'; if(!I18N[LANG])LANG='en';}catch(e){}
+function t(k){return (I18N[LANG]&&I18N[LANG][k])||I18N.en[k]||k;}
+function applyLang(l,rerender){
+  LANG=I18N[l]?l:'en';
+  try{localStorage.setItem('tvi-lang',LANG);}catch(e){}
+  document.documentElement.lang=LANG==='en'?'en':LANG;
+  document.querySelectorAll('[data-i18n]').forEach(el=>{el.textContent=t(el.dataset.i18n);});
+  document.querySelectorAll('[data-i18n-ph]').forEach(el=>{el.placeholder=t(el.dataset.i18nPh);});
+  const sel=document.getElementById('langSel'); if(sel)sel.value=LANG;
+  if(rerender&&typeof PARTS!=='undefined'&&PARTS.length){try{render(false);}catch(e){} try{renderWish();}catch(e){}}
+}
+function setLang(l){applyLang(l,true);}
+
+/* --- Stock: only from explicit data text, never invented --- */
+function stockFlagged(p){
+  const texts=[p.part,p.brand,p.category,p.specs||''];
+  (p.list||[]).forEach(r=>{texts.push(r.specs||'',r.source||'',r.part||'',r.stock||'',r.availability||'');});
+  if(p.latest)texts.push(p.latest.specs||'',p.latest.source||'',p.latest.stock||'',p.latest.availability||'');
+  return /out[-\s]?of[-\s]?stock|sold\s?out|unavailable/i.test(texts.join(' '));
+}
+function stockBadge(p){return stockFlagged(p)?'<span class="badge stock">Out of stock (as recorded)</span>':'';}
+
+/* --- FPS estimate --- */
+function igpuScore(cpu){
+  if(!cpu)return 0; const n=cpu.part;
+  if(/Ryzen [3579] \d{4}G/i.test(n))return 24;
+  if(/Ryzen [3579] [79]\d{3}/i.test(n)&&!/X3D/i.test(n))return 16;
+  if(/Ryzen [3579] [79]\d{3}X3D/i.test(n))return 14;
+  if(/Core (i[3579]|Ultra)/i.test(n)&&!/\dF\b/i.test(n))return 12;
+  return 0;
+}
+function fpsEstimate(cpu,gpu){
+  let center,src;
+  if(gpu){center=Math.round(12+gpuTier(gpu)*1.45);src=gpu.part;}
+  else{const s=igpuScore(cpu); if(!s)return null; center=Math.round(10+s*1.25);src='integrated graphics ('+(cpu?cpu.part:'CPU')+')';}
+  const cpuCap=cpu?Math.round(55+cpuTier(cpu)*1.6):999;
+  const bottleneck=!!gpu&&cpuCap<center*0.92;
+  const c1080=Math.min(center,cpuCap);
+  const c1440=Math.round(c1080*(gpu?0.68:0.55));
+  const range=c=>[Math.max(10,Math.round(c*0.85)),Math.round(c*1.15)];
+  const tier=c1080>=140?'Ultra / high-refresh':c1080>=110?'High-end 1080p':c1080>=85?'Smooth 1080p':c1080>=60?'Playable 1080p':c1080>=40?'Entry gaming':'Basic / esports-low';
+  return {fps1080:range(c1080),fps1440:range(c1440),tier,bottleneck,cpuCap,src,igpu:!gpu};
+}
+function fpsHTML(cpu,gpu){
+  const f=fpsEstimate(cpu,gpu);
+  if(!f)return '<div class="fpsbox"><div class="fpstitle">Gaming performance — ESTIMATE</div><p class="meta" style="margin:8px 0 0">No GPU selected and this CPU has no usable integrated graphics — add a GPU to see an FPS estimate.</p></div>';
+  return '<div class="fpsbox"><div class="fpstitle">Gaming performance — ESTIMATE · '+esc(f.tier)+'</div>'+
+   '<div class="fpsgrid"><div class="fpscell"><span>1080p est. FPS</span><b>'+f.fps1080[0]+'–'+f.fps1080[1]+'</b></div>'+
+   '<div class="fpscell"><span>1440p est. FPS</span><b>'+f.fps1440[0]+'–'+f.fps1440[1]+'</b></div>'+
+   '<div class="fpscell"><span>Gaming tier</span><b style="font-size:17px;padding-top:5px">'+esc(f.tier)+'</b></div></div>'+
+   '<p class="meta" style="margin:12px 0 0">Estimated range for typical AAA games at high settings, based on '+esc(f.src)+' class performance'+(f.igpu?'':' with a CPU bottleneck cap of ~'+f.cpuCap+' FPS at 1080p')+'. '+(f.bottleneck?'<b>CPU may bottleneck this GPU</b> — a faster CPU would unlock more FPS. ':'')+'Real FPS varies by game, settings and drivers — this is an estimate, not a benchmark.</p></div>';
+}
+
+/* --- Price chart --- */
+function priceChart(list){
+  if(!list||!list.length)return '';
+  const rows=[...list].sort((a,b)=>a.day<b.day?-1:1);
+  if(rows.length===1){
+    const r=rows[0];
+    return '<div class="chartwrap"><svg viewBox="0 0 560 150" role="img" aria-label="Price chart, one record"><circle cx="280" cy="62" r="7" fill="#b8860b"/><text x="280" y="40" text-anchor="middle" font-size="17" font-weight="800" fill="currentColor">'+fmt(r.price_inr)+'</text><text x="280" y="94" text-anchor="middle" font-size="13" fill="currentColor" opacity=".65">'+esc(r.day)+' · '+esc(r.source)+'</text></svg><p class="meta" style="margin:4px 0 0;text-align:center">Only one recorded price so far — the chart will grow as daily prices are recorded.</p></div>';
+  }
+  const W=560,H=200,L=74,R=18,T=30,B=38,ps=rows.map(r=>r.price_inr);
+  const min=Math.min(...ps),max=Math.max(...ps),span=(max-min)||1;
+  const x=i=>L+(i/(rows.length-1))*(W-L-R), y=v=>T+(1-(v-min)/span)*(H-T-B);
+  const pts=rows.map((r,i)=>x(i).toFixed(1)+','+y(r.price_inr).toFixed(1)).join(' ');
+  const iMin=ps.indexOf(min),iMax=ps.indexOf(max);
+  const dots=rows.map((r,i)=>'<circle cx="'+x(i).toFixed(1)+'" cy="'+y(r.price_inr).toFixed(1)+'" r="'+(i===iMin||i===iMax?6:4)+'" fill="'+(i===iMin?'#14713c':i===iMax?'#b42318':'#b8860b')+'"><title>'+esc(r.day)+' · '+fmt(r.price_inr)+' · '+esc(r.source)+'</title></circle>').join('');
+  return '<div class="chartwrap"><svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Price history chart, '+rows.length+' records, low '+fmt(min)+', high '+fmt(max)+'">'+
+   '<line x1="'+L+'" y1="'+y(max)+'" x2="'+(W-R)+'" y2="'+y(max)+'" stroke="currentColor" opacity=".12"/><line x1="'+L+'" y1="'+y(min)+'" x2="'+(W-R)+'" y2="'+y(min)+'" stroke="currentColor" opacity=".12"/>'+
+   '<polyline points="'+pts+'" fill="none" stroke="#b8860b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>'+dots+
+   '<text x="'+(L-8)+'" y="'+(y(max)+4)+'" text-anchor="end" font-size="12.5" font-weight="700" fill="#b42318">'+fmt(max)+'</text>'+
+   '<text x="'+(L-8)+'" y="'+(y(min)+4)+'" text-anchor="end" font-size="12.5" font-weight="700" fill="#14713c">'+fmt(min)+'</text>'+
+   '<text x="'+x(iMin)+'" y="'+Math.min(H-B+30,y(min)+24)+'" text-anchor="middle" font-size="12" font-weight="800" fill="#14713c">low</text>'+
+   '<text x="'+x(iMax)+'" y="'+Math.max(14,y(max)-12)+'" text-anchor="middle" font-size="12" font-weight="800" fill="#b42318">high</text>'+
+   '<text x="'+L+'" y="'+(H-8)+'" font-size="12.5" fill="currentColor" opacity=".65">'+esc(rows[0].day)+'</text>'+
+   '<text x="'+(W-R)+'" y="'+(H-8)+'" text-anchor="end" font-size="12.5" fill="currentColor" opacity=".65">'+esc(rows[rows.length-1].day)+'</text></svg>'+
+   '<p class="meta" style="margin:4px 0 0">'+rows.length+' recorded prices · low <b>'+fmt(min)+'</b> · high <b>'+fmt(max)+'</b> · latest <b>'+fmt(rows[rows.length-1].price_inr)+'</b>. Tap/hover a point for date and source.</p></div>';
+}
+
+/* --- EMI --- */
+function emiCalc(principal,months,annualRate){
+  const P=+principal||0,n=Math.max(1,Math.round(+months||12)),r=(+annualRate||0)/1200;
+  if(P<=0)return {emi:0,interest:0,total:0,months:n};
+  const emi=r===0?P/n:P*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1);
+  return {emi,interest:emi*n-P,total:emi*n,months:n};
+}
+function renderEmi(){
+  const out=document.getElementById('emiOut'); if(!out)return;
+  const P=parseFloat(document.getElementById('emiAmt').value)||0;
+  const n=document.getElementById('emiMonths').value, rate=parseFloat(document.getElementById('emiRate').value)||0;
+  const r=emiCalc(P,n,rate);
+  out.innerHTML=P>0?'<div class="total" style="margin-top:4px">Monthly EMI: <span>'+fmt(Math.round(r.emi))+'</span></div><p class="meta">'+fmt(P)+' over '+r.months+' months at '+rate+'% p.a. · total interest <b>'+fmt(Math.round(r.interest))+'</b> · total payable <b>'+fmt(Math.round(r.total))+'</b></p>'
+    :'<p class="meta">Enter an amount to see the monthly EMI.</p>';
+}
+function initEmi(){['emiAmt','emiMonths','emiRate'].forEach(id=>{const el=document.getElementById(id);if(el){el.addEventListener('input',renderEmi);el.addEventListener('change',renderEmi);}});renderEmi();}
+function emiPrefill(amount){const el=document.getElementById('emiAmt');if(el&&amount>0)el.value=Math.round(amount);renderEmi();document.getElementById('emi-sec').scrollIntoView({behavior:'smooth'});}
+function emiFromBuilder(){emiPrefill(window._builderTotal||0);}
+function emiFromPart(idx){const p=PARTS[idx];if(!p)return;closeSheet();emiPrefill(p.latest.price_inr);}
+
+/* --- Upgrade checker --- */
+function chipKey(p){
+  const n=p.part; let m=n.match(/(RTX|GTX|RX|Arc)\s?[A-Z]?\d{3,4}(\s?Ti|\s?XT|\s?SUPER)?/i); if(m)return m[0].toUpperCase().replace(/\s+/g,' ');
+  m=n.match(/Ryzen [3579] \d{4}X?3?D?/i)||n.match(/Core i[3579]-\d{5}F?/i)||n.match(/Core Ultra [3579] \d{3}K?F?/i);
+  return m?m[0].toUpperCase():n.toUpperCase();
+}
+function upgradeSuggestions(curCpu,curGpu){
+  const pick=(cat,tierFn,curTier,minGain)=>{
+    const byChip={};
+    PARTS.filter(p=>p.category===cat&&tierFn(p)>=curTier+minGain).forEach(p=>{
+      const k=chipKey(p); if(!byChip[k]||p.latest.price_inr<byChip[k].latest.price_inr)byChip[k]=p;});
+    const cands=Object.values(byChip).sort((a,b)=>tierFn(a)-tierFn(b)||a.latest.price_inr-b.latest.price_inr);
+    const out=[]; let lastTier=-999;
+    for(const p of cands){if(tierFn(p)>=lastTier+5){out.push(p);lastTier=tierFn(p);if(out.length>=3)break;}}
+    return out;
+  };
+  const cpus=curCpu?pick('CPU',cpuTier,cpuTier(curCpu),8):[];
+  const gpus=pick('GPU',gpuTier,curGpu?gpuTier(curGpu):20,6);
+  return {cpus,gpus};
+}
+function initUpgrade(){
+  const cs=document.getElementById('upgCpu'),gs=document.getElementById('upgGpu'),rs=document.getElementById('upgRam');
+  if(!cs||!gs)return;
+  const opts=cat=>PARTS.filter(p=>p.category===cat).sort((a,b)=>a.part.localeCompare(b.part))
+    .map(p=>'<option value="'+p.idx+'">'+esc(p.part)+' — '+fmt(p.latest.price_inr)+'</option>').join('');
+  cs.innerHTML=opts('CPU'); gs.innerHTML='<option value="-1">No GPU (integrated graphics)</option>'+opts('GPU');
+  const dc=PARTS.findIndex(p=>/Ryzen 5 5600\b/i.test(p.part)&&p.category==='CPU');
+  const dg=PARTS.findIndex(p=>/RTX 3050/i.test(p.part)&&p.category==='GPU');
+  if(dc>=0)cs.value=String(dc); if(dg>=0)gs.value=String(dg);
+  [cs,gs,rs].forEach(el=>el.addEventListener('change',renderUpgrade));
+  renderUpgrade();
+}
+function renderUpgrade(){
+  const out=document.getElementById('upgOut'); if(!out)return;
+  const cpu=PARTS[+document.getElementById('upgCpu').value]||null;
+  const gpu=PARTS[+document.getElementById('upgGpu').value]||null;
+  const ram=+document.getElementById('upgRam').value||16;
+  if(!cpu){out.innerHTML='<p class="meta">Pick your current CPU.</p>';return;}
+  const ct=cpuTier(cpu),gt=gpu?gpuTier(gpu):0;
+  let note;
+  if(!gpu)note='You are on integrated graphics — a dedicated GPU is by far the biggest gaming upgrade.';
+  else if(gt>ct+25)note='<b>CPU bottleneck likely:</b> your GPU class ('+gt+') is well ahead of your CPU class ('+ct+'). A CPU upgrade unlocks more of your GPU.';
+  else if(ct>gt+25)note='<b>GPU bottleneck likely:</b> your CPU class ('+ct+') is well ahead of your GPU class ('+gt+'). A GPU upgrade gives the biggest FPS jump.';
+  else note='<b>Balanced system:</b> CPU class '+ct+' and GPU class '+gt+' are well matched. Upgrade whichever you find at a BUY price first.';
+  if(ram<16)note+=' <b>RAM:</b> '+ram+'GB is tight for modern games — 16GB+ recommended.';
+  const sug=upgradeSuggestions(cpu,gpu);
+  const all=[...sug.cpus.map(p=>({p,gain:cpuTier(p)-ct})),...sug.gpus.map(p=>({p,gain:gpuTier(p)-gt}))];
+  let valueIdx=-1,bestVal=0;
+  all.forEach((x,i)=>{const v=x.gain/Math.max(1,x.p.latest.price_inr/10000);if(v>bestVal){bestVal=v;valueIdx=i;}});
+  const row=(x,i)=>'<button class="compatrow" onclick="openSheet('+x.p.idx+')"><span>'+esc(x.p.part)+(i===valueIdx?' <span class="valuepick">VALUE PICK</span>':'')+'<br><small style="color:var(--muted)">+'+x.gain+' class points'+(x.p.category==='CPU'&&socketOf(x.p)&&socketOf(cpu)&&socketOf(x.p)!==socketOf(cpu)?' · '+socketOf(x.p)+' — needs a new motherboard':'')+'</small></span><b>'+fmt(x.p.latest.price_inr)+'</b></button>';
+  const cpuRows=sug.cpus.map((p,i)=>row({p,gain:cpuTier(p)-ct},i)).join('');
+  const gpuRows=sug.gpus.map((p,i)=>row({p,gain:gpuTier(p)-gt},sug.cpus.length+i)).join('');
+  out.innerHTML='<p class="meta" style="margin-top:16px;background:var(--surface2);border:1px solid var(--line);padding:14px 18px;border-radius:16px">'+note+'</p>'+
+   fpsHTML(cpu,gpu)+
+   (cpuRows?'<div class="upggroup">Suggested CPU upgrades (next tiers up, tracked prices)</div>'+cpuRows:'<p class="meta" style="margin-top:14px">No clearly faster tracked CPU above yours right now.</p>')+
+   (gpuRows?'<div class="upggroup">Suggested GPU upgrades (next tiers up, tracked prices)</div>'+gpuRows:'<p class="meta" style="margin-top:14px">No clearly faster tracked GPU above yours right now.</p>')+
+   '<p class="meta" style="margin-top:12px">Suggestions are the cheapest tracked part at each higher performance class. Confirm socket, RAM type and PSU wattage before buying.</p>';
+}
+
+/* --- Report wrong price --- */
+function reportIssueURL(p){
+  const title='[Price report] '+p.part;
+  const body='Part: '+p.part+'\nRecorded price: '+fmt(p.latest.price_inr)+'\nRecorded source: '+p.latest.source+'\nRecorded date: '+p.latest.day+(p.latest.url?'\nRecorded store link: '+p.latest.url:'')+'\n\nWhat looks wrong / correct price:\n\nStore link for the correct price:\n';
+  return 'https://github.com/yogeshpadwal16/tech-verdict-india-pc-price-tracker/issues/new?title='+encodeURIComponent(title)+'&body='+encodeURIComponent(body);
+}
+function reportWhatsAppURL(p){
+  const text='Price report — Tech Verdict India PC Price Tracker\nPart: '+p.part+'\nRecorded: '+fmt(p.latest.price_inr)+' at '+p.latest.source+' on '+p.latest.day+'\nCorrect price / store link: ';
+  return 'https://wa.me/?text='+encodeURIComponent(text);
+}
+
+/* --- Search autocomplete --- */
+let acItems=[],acSel=-1;
+function acHide(){const b=document.getElementById('acBox');if(b)b.classList.remove('open');acSel=-1;const q=document.getElementById('q');if(q)q.setAttribute('aria-expanded','false');}
+function acShow(){
+  const q=document.getElementById('q'),box=document.getElementById('acBox'); if(!q||!box)return;
+  const v=q.value.trim().toLowerCase();
+  if(v.length<2||!PARTS.length){acHide();return;}
+  acItems=PARTS.filter(p=>(p.part+' '+p.brand).toLowerCase().includes(v))
+    .sort((a,b)=>{const sa=a.part.toLowerCase().startsWith(v)?0:1,sb=b.part.toLowerCase().startsWith(v)?0:1;return sa-sb||a.part.localeCompare(b.part);})
+    .slice(0,8);
+  if(!acItems.length){acHide();return;}
+  acSel=-1;
+  box.innerHTML=acItems.map((p,i)=>'<button type="button" class="acrow" role="option" id="ac-'+i+'" onmousedown="event.preventDefault();acPick('+i+')"><span class="accat">'+esc(p.category)+'</span><span class="acnm">'+esc(p.part)+'</span><span class="acpr">'+fmt(p.latest.price_inr)+'</span></button>').join('');
+  box.classList.add('open'); q.setAttribute('aria-expanded','true');
+}
+function acPick(i){const p=acItems[i]; if(!p)return; document.getElementById('q').value=p.part; acHide(); render(true); openSheet(p.idx);}
+function initAutocomplete(){
+  const q=document.getElementById('q'); if(!q)return;
+  q.addEventListener('input',acShow);
+  q.addEventListener('focus',acShow);
+  q.addEventListener('blur',()=>setTimeout(acHide,150));
+  q.addEventListener('keydown',e=>{
+    const box=document.getElementById('acBox');
+    if(!box||!box.classList.contains('open'))return;
+    if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();acSel=e.key==='ArrowDown'?Math.min(acItems.length-1,acSel+1):Math.max(0,acSel-1);
+      box.querySelectorAll('.acrow').forEach((r,i)=>r.classList.toggle('sel',i===acSel));}
+    else if(e.key==='Enter'&&acSel>=0){e.preventDefault();acPick(acSel);}
+    else if(e.key==='Escape'){acHide();}
+  });
+  document.addEventListener('click',e=>{if(!e.target.closest('.searchwrap'))acHide();});
+}
+/* --- Bottom nav scroll-spy --- */
+function initBottomNav(){
+  const links=[...document.querySelectorAll('#bottomNav a')]; if(!links.length)return;
+  const setOn=id=>links.forEach(a=>a.classList.toggle('on',a.dataset.sec===id));
+  links.forEach(a=>a.addEventListener('click',()=>setOn(a.dataset.sec)));
+  if('IntersectionObserver' in window){
+    const obs=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting)setOn(en.target.id);});},{rootMargin:'-30% 0px -55% 0px'});
+    ['prices','builder-sec','finder-sec','wish-sec','about-sec'].forEach(id=>{const el=document.getElementById(id);if(el)obs.observe(el);});
+  }
+  setOn('prices');
+}
+/*/FEATURES10*/
+
 fetch('data/prices.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(rows=>{
   const byPart={}; rows.forEach(r=>{(byPart[r.part]=byPart[r.part]||[]).push(r);});
   PARTS=Object.keys(byPart).map((part,i)=>{
@@ -1289,9 +1657,9 @@ fetch('data/prices.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.j
   const brandCounts={}; PARTS.forEach(p=>brandCounts[p.brand]=(brandCounts[p.brand]||0)+1);
   document.getElementById('brandSel').innerHTML='<option value="All">All brands ('+PARTS.length+')</option>'+
     Object.keys(brandCounts).sort().map(b=>'<option value="'+esc(b)+'">'+esc(b)+' ('+brandCounts[b]+')</option>').join('');
-  [()=>render(true),renderDeals,renderTiles,renderBuilder,renderBudgets,renderCompare,renderWish,renderAlerts,initFinder,initPsu,restoreBuildFromHash].forEach(f=>{try{f()}catch(e){console.error(e)}});
+  [()=>render(true),renderDeals,renderTiles,renderBuilder,renderBudgets,renderCompare,renderWish,renderAlerts,initFinder,initPsu,initUpgrade,initEmi,restoreBuildFromHash,()=>applyLang(LANG,true)].forEach(f=>{try{f()}catch(e){console.error(e)}});
 }).catch(()=>{document.getElementById('cards').innerHTML='<div class="empty">Prices could not be loaded.<br><br><button class="morebtn" onclick="location.reload()">Retry</button></div>';['deals','tiles','builder','budgets','wish'].forEach(id=>{const e=document.getElementById(id);if(e)e.innerHTML='<div class="panel"><p class="meta" style="margin:0">Could not load — please retry above.</p></div>';});});
-function toggleDark(){document.body.classList.toggle('dark');try{localStorage.setItem('tvi-dark',document.body.classList.contains('dark')?'1':'');}catch(e){}}
+function toggleDark(){document.body.classList.toggle('dark');const d=document.body.classList.contains('dark');try{localStorage.setItem('tvi-dark',d?'1':'');}catch(e){}const m=document.querySelector('meta[name="theme-color"]:not([media])');if(m)m.setAttribute('content',d?'#14110c':'#faf7f0');}
 function shareSite(){const u=location.href;if(navigator.share)navigator.share({title:'Tech Verdict India PC Price Tracker',url:u}).catch(()=>{});else window.open('https://wa.me/?text='+encodeURIComponent('Tech Verdict India PC Price Tracker '+u),'_blank');}
 function sharePart(idx){const p=PARTS[idx];const t=p.part+' — '+fmt(p.latest.price_inr)+' | Tech Verdict India PC Price Tracker '+location.href;window.open('https://wa.me/?text='+encodeURIComponent(t),'_blank');}
 try{if(localStorage.getItem('tvi-dark'))document.body.classList.add('dark');}catch(e){}
@@ -1318,6 +1686,7 @@ document.getElementById('q').addEventListener('input',()=>{clearTimeout(qTimer);
 document.getElementById('sort').addEventListener('change',()=>render(true));
 document.getElementById('brandSel').addEventListener('change',e=>{activeBrand=e.target.value;render(true);});
 document.getElementById('priceSel').addEventListener('change',e=>{activePrice=e.target.value;render(true);});
+initAutocomplete(); initBottomNav(); applyLang(LANG,false);
 </script>
 </body>
 </html>
