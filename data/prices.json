@@ -510,5 +510,378 @@
     "price_inr": 9295,
     "source": "MDComputers",
     "day": "2026-12-19"
+  },
+  {
+    "part": "Corsair Vengeance 16GB DDR5-6000",
+    "category": "RAM",
+    "brand": "Corsair",
+    "price_inr": 27999,
+    "source": "MDComputers",
+    "day": "2026-12-19",
+    "url": "https://mdcomputers.in/product/corsair-ram-vengeance-16gb-cmk16gx5m1e6000z36",
+    "specs": {
+      "Model": "CMK16GX5M1E6000Z36",
+      "CAS latency": "CL36"
+    }
+  },
+  {
+    "part": "Corsair Vengeance 32GB DDR5-6000",
+    "category": "RAM",
+    "brand": "Corsair",
+    "price_inr": 56799,
+    "source": "MDComputers",
+    "day": "2026-12-19",
+    "url": "https://mdcomputers.in/product/corsair-ram-vengeance-cmk32gx5m2f6000c36",
+    "specs": {
+      "Model": "CMK32GX5M2F6000C36",
+      "Kit": "2 x 16GB",
+      "CAS latency": "CL36"
+    }
+  },
+  {
+    "part": "PowerColor RX 9060 XT 8GB",
+    "category": "GPU",
+    "brand": "PowerColor",
+    "price_inr": 52150,
+    "source": "Vedant Computers",
+    "day": "2026-12-19",
+    "url": "https://www.vedantcomputers.com/powercolor-reaper-radeon-rx-9060-xt-8gb-gddr6?search=PowerColor%20RX",
+    "specs": {
+      "Model": "Reaper",
+      "Memory": "8GB GDDR6"
+    }
+  },
+  {
+    "part": "Gigabyte RTX 5060 Windforce OC 8GB",
+    "category": "GPU",
+    "brand": "Gigabyte",
+    "price_inr": 57127,
+    "source": "PrimeABGB",
+    "day": "2026-12-19",
+    "url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-geforce-rtx-5060-windforce-oc-8gb-gddr7-graphic-card-gv-n5060wf2oc-8gd/",
+    "specs": {
+      "Model": "GV-N5060WF2OC-8GD",
+      "Memory": "8GB GDDR7"
+    }
+  },
+  {
+    "part": "PowerColor Fighter RX 7600 V2 8GB",
+    "category": "GPU",
+    "brand": "PowerColor",
+    "price_inr": 44950,
+    "source": "Vedant Computers",
+    "day": "2026-12-19",
+    "url": "https://www.vedantcomputers.com/powercolor-fighter-radeon-rx-7600-v2-8gb-gddr6?search=PowerColor%20RX",
+    "specs": {
+      "Memory": "8GB GDDR6"
+    }
+  },
+  {
+    "part": "Kingston NV3 1TB NVMe",
+    "category": "SSD",
+    "brand": "Kingston",
+    "price_inr": 16120,
+    "source": "PrimeABGB",
+    "day": "2026-12-19",
+    "url": "https://www.primeabgb.com/online-price-reviews-india/kingston-nv3-1tb-gen4x4-m-2-internal-ssd-snv3s-1000g/",
+    "specs": {
+      "Model": "SNV3S/1000G"
+    }
+  },
+  {
+    "part": "Crucial P310 1TB NVMe",
+    "category": "SSD",
+    "brand": "Crucial",
+    "price_inr": 18600,
+    "source": "PrimeABGB",
+    "day": "2026-12-19",
+    "url": "https://www.primeabgb.com/online-price-reviews-india/crucial-p310-1tb-nvme-gen4-ssd-ct1000p310ssd8/",
+    "specs": {
+      "Model": "CT1000P310SSD8",
+      "Interface": "PCIe Gen4 NVMe"
+    }
+  },
+  {
+    "part": "G.Skill Aegis 16GB DDR4-3200",
+    "category": "RAM",
+    "brand": "G.Skill",
+    "price_inr": 12028,
+    "source": "PrimeABGB",
+    "day": "2026-12-19",
+    "url": "https://www.primeabgb.com/online-price-reviews-india/g-skill-aegis-16gb-3200mhz-cl16-ddr4-memory-f4-3200c16s-16gis/",
+    "specs": {
+      "Model": "F4-3200C16S-16GIS",
+      "CAS latency": "CL16"
+    }
+  },
+  {
+    "part": "AMD Ryzen 7 7800X3D",
+    "category": "CPU",
+    "brand": "AMD",
+    "price_inr": 39680,
+    "source": "PrimeABGB",
+    "day": "2026-12-19",
+    "url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-7-7800x3d-gaming-processor-100-100000910wof/",
+    "specs": {
+      "Model": "100-100000910WOF (retail boxed)"
+    }
+  },
+  {
+    "part": "WD Black SN7100 1TB NVMe",
+    "category": "SSD",
+    "brand": "WD",
+    "price_inr": 17608,
+    "source": "PrimeABGB",
+    "day": "2026-12-19",
+    "url": "https://www.primeabgb.com/online-price-reviews-india/wd-black-sn7100-1tb-nvme-gen4-ssd-wds100t4x0e/",
+    "specs": {
+      "Model": "WDS100T4X0E",
+      "Interface": "PCIe Gen4 NVMe"
+    }
+  },
+  {
+    "part": "MSI MAG 275QF 27in QHD 180Hz",
+    "category": "Monitor",
+    "brand": "MSI",
+    "price_inr": 13500,
+    "source": "EliteHubs",
+    "day": "2026-12-19",
+    "url": "https://elitehubs.com/products/msi-275qf-27inch-180hz-gaming-monitor",
+    "specs": {
+      "Panel": "IPS",
+      "Resolution": "2560 x 1440 (QHD)"
+    }
+  },
+  {
+    "part": "Intel Core i3-14100F",
+    "category": "CPU",
+    "brand": "Intel",
+    "price_inr": 10726,
+    "source": "PrimeABGB",
+    "day": "2026-12-19",
+    "url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i3-14100f-12mb-cache-lga1700-processor/"
+  },
+  {
+    "part": "Intel Core i3-12100F",
+    "category": "CPU",
+    "brand": "Intel",
+    "price_inr": 10571,
+    "source": "PrimeABGB",
+    "day": "2026-12-19",
+    "url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i3-12100f-12th-gen-alder-lake-processor/"
+  },
+  {
+    "part": "Intel Core i5-12400F",
+    "category": "CPU",
+    "brand": "Intel",
+    "price_inr": 14260,
+    "source": "PrimeABGB",
+    "day": "2026-12-19",
+    "url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i5-12400f-12th-gen-alder-lake-processor/"
+  },
+  {
+    "part": "AMD Ryzen 5 5500",
+    "category": "CPU",
+    "brand": "AMD",
+    "price_inr": 10540,
+    "source": "PrimeABGB",
+    "day": "2026-12-19",
+    "url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-5-5500-desktop-processor/"
+  },
+  {
+    "part": "AMD Ryzen 5 5600",
+    "category": "CPU",
+    "brand": "AMD",
+    "price_inr": 12772,
+    "source": "PrimeABGB",
+    "day": "2026-12-19",
+    "url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-5-5600-desktop-processor/"
+  },
+  {
+    "part": "Gigabyte B650M Aorus Elite AX WiFi",
+    "category": "Motherboard",
+    "brand": "Gigabyte",
+    "price_inr": 16368,
+    "source": "PrimeABGB",
+    "day": "2026-12-19",
+    "url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-b650m-aorus-elite-ax-amd-motherboard/"
+  },
+  {
+    "part": "MSI B550 Gaming WiFi6E",
+    "category": "Motherboard",
+    "brand": "MSI",
+    "price_inr": 15790,
+    "source": "Vedant Computers",
+    "day": "2026-12-19",
+    "url": "https://www.vedantcomputers.com/msi-b550-gaming-wifi6e?search=MSI%20B550%20Gaming%20WiFi6E"
+  },
+  {
+    "part": "AMD Ryzen 5 7600X",
+    "category": "CPU",
+    "brand": "AMD",
+    "price_inr": 17236,
+    "source": "PrimeABGB",
+    "day": "2026-12-19",
+    "url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-5-7600x-desktop-processor/"
+  },
+  {
+    "part": "AMD Ryzen 7 9700X",
+    "category": "CPU",
+    "brand": "AMD",
+    "price_inr": 26999,
+    "source": "PrimeABGB",
+    "day": "2026-12-19",
+    "url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-7-9700x-desktop-processor/"
+  },
+  {
+    "part": "AMD Ryzen 5 9600X",
+    "category": "CPU",
+    "brand": "AMD",
+    "price_inr": 19840,
+    "source": "PrimeABGB",
+    "day": "2026-12-19",
+    "url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-5-9600x-desktop-processor/"
+  },
+  {
+    "part": "Intel Core i5-14400F",
+    "category": "CPU",
+    "brand": "Intel",
+    "price_inr": 15686,
+    "source": "PrimeABGB",
+    "day": "2026-12-19",
+    "url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i5-14400f-20mb-cache-lga1700-processor/"
+  },
+  {
+    "part": "Gigabyte RTX 5060 Ti Windforce OC 8GB",
+    "category": "GPU",
+    "brand": "Gigabyte",
+    "price_inr": 64480,
+    "source": "PrimeABGB",
+    "day": "2026-12-19",
+    "url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-geforce-rtx-5060-ti-windforce-oc-8gb-gddr7-graphic-card-gv-n506twf2oc-8gd/",
+    "specs": {
+      "Model": "GV-N506TWF2OC-8GD",
+      "Memory": "8GB GDDR7"
+    }
+  },
+  {
+    "part": "PowerColor Reaper RX 9060 XT 16GB",
+    "category": "GPU",
+    "brand": "PowerColor",
+    "price_inr": 76850,
+    "source": "Vedant Computers",
+    "day": "2026-12-19",
+    "url": "https://www.vedantcomputers.com/powercolor-reaper-radeon-rx-9060-xt-16gb-gddr6?search=PowerColor%20RX",
+    "specs": {
+      "Memory": "16GB GDDR6"
+    }
+  },
+  {
+    "part": "Gigabyte RTX 5070 Windforce OC SFF 12GB",
+    "category": "GPU",
+    "brand": "Gigabyte",
+    "price_inr": 114859,
+    "source": "PrimeABGB",
+    "day": "2026-12-19",
+    "url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7-graphic-card-gv-n5070wf3oc-12gd/",
+    "specs": {
+      "Model": "GV-N5070WF3OC-12GD",
+      "Memory": "12GB GDDR7"
+    }
+  },
+  {
+    "part": "Samsung 990 EVO Plus 1TB NVMe",
+    "category": "SSD",
+    "brand": "Samsung",
+    "price_inr": 23560,
+    "source": "PrimeABGB",
+    "day": "2026-12-19",
+    "url": "https://www.primeabgb.com/online-price-reviews-india/samsung-990-evo-plus-1tb-nvme-gen4-ssd-mz-v9s1t0bw/",
+    "specs": {
+      "Model": "MZ-V9S1T0BW"
+    }
+  },
+  {
+    "part": "Corsair RM850e 850W Gold",
+    "category": "PSU",
+    "brand": "Corsair",
+    "price_inr": 11160,
+    "source": "PrimeABGB",
+    "day": "2026-12-19",
+    "url": "https://www.primeabgb.com/online-price-reviews-india/corsair-rm850e-850w-80-plus-gold-fully-modular-power-supply/",
+    "specs": {
+      "Modular": "Fully modular"
+    }
+  },
+  {
+    "part": "ADATA XPG Pylon 550W Bronze",
+    "category": "PSU",
+    "brand": "ADATA",
+    "price_inr": 4030,
+    "source": "PrimeABGB",
+    "day": "2026-12-19",
+    "url": "https://www.primeabgb.com/online-price-reviews-india/adata-xpg-pylon-550w-80-plus-bronze-power-supply/"
+  },
+  {
+    "part": "MSI B850 Gaming Plus WiFi6E",
+    "category": "Motherboard",
+    "brand": "MSI",
+    "price_inr": 17980,
+    "source": "PrimeABGB",
+    "day": "2026-12-19",
+    "url": "https://www.primeabgb.com/online-price-reviews-india/msi-b850-gaming-plus-wifi6e-amd-motherboard/",
+    "specs": {
+      "Socket": "AM5",
+      "Memory support": "DDR5"
+    }
+  },
+  {
+    "part": "Gigabyte H610M K DDR4",
+    "category": "Motherboard",
+    "brand": "Gigabyte",
+    "price_inr": 6133,
+    "source": "PrimeABGB",
+    "day": "2026-12-19",
+    "url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-h610m-k-ddr4-intel-motherboard/",
+    "specs": {
+      "Socket": "LGA1700",
+      "Memory support": "DDR4"
+    }
+  },
+  {
+    "part": "LG UltraGear 25G523B-B 25in FHD 200Hz",
+    "category": "Monitor",
+    "brand": "LG",
+    "price_inr": 9672,
+    "source": "PrimeABGB",
+    "day": "2026-12-19",
+    "url": "https://www.primeabgb.com/online-price-reviews-india/lg-ultragear-g5-25g523b-b-25-inch-fhd-ips-200hz-gaming-monitor/",
+    "specs": {
+      "Panel": "IPS"
+    }
+  },
+  {
+    "part": "DeepCool LE240 V2 240mm Liquid Cooler",
+    "category": "Cooler",
+    "brand": "DeepCool",
+    "price_inr": 5208,
+    "source": "PrimeABGB",
+    "day": "2026-12-19",
+    "url": "https://www.primeabgb.com/online-price-reviews-india/deepcool-le240-v2-240mm-liquid-cpu-cooler/",
+    "specs": {
+      "Radiator": "240mm"
+    }
+  },
+  {
+    "part": "Cooler Master Hyper 212 3DHP",
+    "category": "Cooler",
+    "brand": "Cooler Master",
+    "price_inr": 2725,
+    "source": "PrimeABGB",
+    "day": "2026-12-19",
+    "url": "https://www.primeabgb.com/online-price-reviews-india/cooler-master-hyper-212-3dhp-cpu-air-cooler/",
+    "specs": {
+      "Type": "Tower air cooler"
+    }
   }
 ]
