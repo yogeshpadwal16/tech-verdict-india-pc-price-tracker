@@ -831,6 +831,42 @@ body.dark .cmpthumb,body.dark .wishthumb{background:#f7f4ec}
 @media(max-width:480px){.stat .sico svg{width:20px!important;height:20px!important}}
 .moremenu summary{display:flex!important;align-items:center!important;justify-content:center!important;gap:6px!important;line-height:1!important}
 .moremenu summary::after{flex:none!important;align-self:center!important;margin:0!important;transform:rotate(45deg)!important;position:static!important}
+
+/* ===== SELECT CHEVRON FIX 2026-12-19 =====
+   Yogesh: language toggle arrow not properly aligned.
+   Root cause: no appearance:none anywhere, so every select used the
+   browser-native arrow (position varies by browser/OS) while an
+   earlier layer forced padding-right:34px!important on all selects —
+   arrow sat wherever the browser put it, text gap unbalanced.
+   Fix: one custom chevron for EVERY select (language, sort, brand,
+   price, builder/compare/upgrade/PSU/EMI panel selects — builder
+   selects are JS-generated inside #builder.panel, so .panel select
+   covers them). Chevron is background-positioned right + center, so
+   it is vertically centred at any height (44/48/54px). Right padding
+   = edge inset + chevron width + 12px text gap, balanced per type.
+   Selectors repeat the earlier specificities so the background-image
+   beats the earlier `background:` shorthands that reset it to none. */
+select,.panel select,.filterrow select,.sortsel,.langsel{
+  appearance:none;-webkit-appearance:none;-moz-appearance:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1.5 1.75 6 6.25 10.5 1.75' fill='none' stroke='%2396690a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;
+  background-position:right 18px center;
+  background-size:12px 8px;
+  padding-right:42px!important;
+  cursor:pointer}
+select::-ms-expand{display:none}
+/* Pill selects (sort / brand / price): 16px inset both sides */
+.sortsel,.filterrow select{background-position:right 16px center;padding-left:16px;padding-right:40px!important}
+/* Language pill: compact chevron, balanced 14px left / 12px right inset */
+.langsel{background-position:right 12px center;background-size:10px 7px;padding-left:14px;padding-right:32px!important;line-height:1.25}
+/* Dark: gold chevron (bronze would vanish on dark surface) */
+body.dark select,body.dark .panel select,body.dark .filterrow select,body.dark .sortsel,body.dark .langsel{
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1.5 1.75 6 6.25 10.5 1.75' fill='none' stroke='%23e8b34b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+@media(max-width:560px){
+  .langsel{height:40px;max-width:96px;font-size:12.5px;padding-left:12px;padding-right:30px!important;background-position:right 10px center}
+  .sortsel,.filterrow select{padding-left:12px;padding-right:36px!important;background-position:right 12px center}
+  .panel select{padding-left:16px;padding-right:40px!important;background-position:right 16px center}
+}
 </style>
 </head>
 <body>
