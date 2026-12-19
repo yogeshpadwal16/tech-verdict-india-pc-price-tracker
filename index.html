@@ -17,7 +17,6 @@
 <meta property="og:site_name" content="Tech Verdict India">
 <meta property="og:locale" content="en_IN">
 <meta property="og:image:alt" content="Tech Verdict India logo">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#14110c">
 <meta name="twitter:title" content="Tech Verdict India — PC Price Tracker">
 <meta name="twitter:description" content="Real recorded PC part prices from Indian stores, source and date on every part.">
 <meta name="twitter:image" content="https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/logo-round.png">
@@ -27,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700;800&display=swap" rel="stylesheet">
-<script>try{var d=localStorage.getItem("tvi-dark");if(d==="1"||(d===null&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.classList.add("darkpre");var l=localStorage.getItem("tvi-lang");if(l)document.documentElement.lang=l+"-IN";}catch(e){}</script>
+<script>try{var d=localStorage.getItem("tvi-dark");if(d==="1")document.documentElement.classList.add("darkpre");var l=localStorage.getItem("tvi-lang");if(l)document.documentElement.lang=l+"-IN";}catch(e){}</script>
 <style>
 :root{
   --bg:#faf7f0; --surface:#ffffff; --surface2:#f5f2ea; --ink:#211a0e; --muted:#5f5a4e; --faint:#6e675a;
@@ -718,6 +717,22 @@ body.dark .sico{color:#fff}
 .dthumb-monitor{padding:26px 32px}
 .hthumb[data-cat="Monitor"]{padding:14px 16px}
 @media(max-width:760px){.dthumb-monitor{padding:20px 24px}}
+
+/* ===== LIGHT FIX 2026-12-19: theme variables single source of truth =====
+   Bug: html.darkpre body{background:#14110c} outlived the toggle, so
+   light mode kept a dark page bg with dark headings. darkpre is now
+   synced with body.dark in JS and scoped so it can never paint light. */
+html{background:#faf7f0}
+html.darkpre{background:#14110c}
+html.darkpre body.dark{background:radial-gradient(900px 420px at 50% -80px,rgba(232,179,75,.10),transparent 65%),#14110c}
+html:not(.darkpre) body:not(.dark){background:radial-gradient(900px 420px at 50% -80px,rgba(232,179,75,.16),transparent 65%),#faf7f0;color:#211a0e}
+/* Stat SVG: deep bronze disc + bold white stroke in light mode */
+.sico{background:linear-gradient(135deg,#96690a,#6e4c04);color:#fff}
+.sico svg{stroke-width:2.4}
+body.dark .sico{background:linear-gradient(135deg,#e8b34b,#c98f1a);color:#211a0e}
+/* Hero RAM tile: inset so bottom logos clear the rounded edge */
+.hthumb[data-cat="RAM"]{padding:12px 14px}
+.hthumb[data-cat="RAM"] img{max-width:100%;max-height:100%}
 </style>
 </head>
 <body>
@@ -2098,11 +2113,11 @@ fetch('data/prices.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r
     Object.keys(brandCounts).sort().map(b=>'<option value="'+esc(b)+'">'+esc(b)+' ('+brandCounts[b]+')</option>').join('');
   [()=>render(true),renderDeals,renderDrops,renderTiles,renderBuilder,renderBudgets,renderWeekBuilds,renderCompare,renderWish,renderAlerts,renderUpdateLog,initFinder,initPsu,initUpgrade,initEmi,restoreBuildFromHash,()=>applyLang(LANG,true)].forEach(f=>{try{f()}catch(e){console.error(e)}});
 }).catch(()=>{document.getElementById('cards').innerHTML='<div class="empty">Prices could not be loaded.<br><br><button class="morebtn" onclick="location.reload()">Retry</button></div>';['deals','drops','tiles','builder','budgets','weekBuilds','wish','updateLog','cmpOut','budgetOut','upgOut','psuOut','emiOut','chips','stats','updated','aboutStats'].forEach(id=>{const e=document.getElementById(id);if(e)e.innerHTML='<div class="panel"><p class="meta" style="margin:0">Could not load — please retry above.</p></div>';});});
-function syncDarkBtn(){const d=document.body.classList.contains('dark');const b=document.getElementById('darkBtn');if(b){b.textContent=d?'☀️':'🌙';b.setAttribute('aria-pressed',d);}const m=document.querySelector('meta[name="theme-color"]:not([media])');if(m)m.setAttribute('content',d?'#14110c':'#faf7f0');}
+function syncDarkBtn(){const d=document.body.classList.contains('dark');document.documentElement.classList.toggle('darkpre',d);const b=document.getElementById('darkBtn');if(b){b.textContent=d?'☀️':'🌙';b.setAttribute('aria-pressed',d);}const m=document.querySelector('meta[name="theme-color"]:not([media])');if(m)m.setAttribute('content',d?'#14110c':'#faf7f0');}
 function toggleDark(){document.body.classList.toggle('dark');const d=document.body.classList.contains('dark');try{localStorage.setItem('tvi-dark',d?'1':'0');}catch(e){}syncDarkBtn();}
 function shareSite(){const u=location.href;if(navigator.share)navigator.share({title:'Tech Verdict India PC Price Tracker',url:u}).catch(()=>{});else window.open('https://wa.me/?text='+encodeURIComponent('Tech Verdict India PC Price Tracker '+u),'_blank');}
 function sharePart(idx){const p=PARTS[idx];const t=p.part+' — '+fmt(p.latest.price_inr)+' | Tech Verdict India PC Price Tracker '+location.href;window.open('https://wa.me/?text='+encodeURIComponent(t),'_blank');}
-try{const _d=localStorage.getItem('tvi-dark');if(_d==='1'||(_d===null&&matchMedia('(prefers-color-scheme: dark)').matches))document.body.classList.add('dark');}catch(e){} syncDarkBtn();
+try{const _d=localStorage.getItem('tvi-dark');if(_d==='1')document.body.classList.add('dark');else document.documentElement.classList.remove('darkpre');}catch(e){} syncDarkBtn();
 function setCat(c,el){activeCat=c;document.querySelectorAll('#chips .chip').forEach(x=>x.classList.remove('on'));el.classList.add('on');render(true);}
 function setDDR(d,el){
   activeDDR=d;
