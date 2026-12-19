@@ -2636,5 +2636,1054 @@
     "source": "ModxComputers",
     "day": "2026-12-19",
     "image": "https://storage-asset.msi.com/global/picture/image/feature/mb/B550/Pro/pro-b550m-p-wifi6e/hero/msi-pro-b550m-p-wifi6e-hero-new.png"
+  },
+  {
+    "category": "CPU",
+    "brand": "AMD",
+    "part": "AMD Ryzen 5 5600X",
+    "price_inr": 13699,
+    "source": "Clarion Computers",
+    "day": "2026-12-19",
+    "url": "https://shop.clarioncomputers.in/product/amd-ryzen-5-5600x-processor",
+    "specs": {
+      "cores": 6,
+      "threads": 12,
+      "socket": "AM4",
+      "igpu": "None"
+    },
+    "image": "https://sgltechno.com/wp-content/uploads/2026/12/AMD-Ryzen-5-5600X-Packaging-Box-600x400.png"
+  },
+  {
+    "category": "CPU",
+    "brand": "AMD",
+    "part": "AMD Ryzen 7 5700X (Tray)",
+    "price_inr": 15576,
+    "source": "SGL Techno",
+    "day": "2026-12-19",
+    "url": "https://sgltechno.com/product/amd-ryzen-7-5700x-desktop-processor-tray/",
+    "specs": {
+      "cores": 8,
+      "threads": 16,
+      "socket": "AM4",
+      "igpu": "None"
+    },
+    "image": "https://sgltechno.com/wp-content/uploads/2026/12/AMD-Ryzen-7-5700X-Product-Shot-600x400.png"
+  },
+  {
+    "category": "CPU",
+    "brand": "AMD",
+    "part": "AMD Ryzen 5 7500F",
+    "price_inr": 15990,
+    "source": "Bitkart",
+    "day": "2026-12-19",
+    "url": "https://bitkart.com/products/amd-ryzen-5-7500f-6core-50ghz-processor-bitkart",
+    "specs": {
+      "cores": 6,
+      "threads": 12,
+      "socket": "AM5",
+      "igpu": "None"
+    },
+    "image": "https://www.pcmasters.de/system/photos/19808/full/AMD-Ryzen-5-7500F-Verpackung.jpg"
+  },
+  {
+    "category": "CPU",
+    "brand": "AMD",
+    "part": "AMD Ryzen 7 7700X",
+    "price_inr": 24780,
+    "source": "SGL Techno",
+    "day": "2026-12-19",
+    "url": "https://sgltechno.com/product/amd-ryzen-7-7700x-desktop-processor/",
+    "specs": {
+      "cores": 8,
+      "threads": 16,
+      "socket": "AM5",
+      "igpu": "AMD Radeon Graphics"
+    },
+    "image": "https://cdn.idealo.com/folder/Product/202114/9/202114945/s1_produktbild_max_4/amd-ryzen-7-7700x-boxed.jpg"
+  },
+  {
+    "category": "CPU",
+    "brand": "Intel",
+    "part": "Intel Core i5-12400",
+    "price_inr": 19200,
+    "source": "MDComputers",
+    "day": "2026-12-19",
+    "url": "https://mdcomputers.in/product/intel-core-i5-12400-bx8071512400-desktop-processor/processor",
+    "specs": {
+      "cores": 6,
+      "threads": 12,
+      "socket": "LGA1700",
+      "igpu": "Intel UHD Graphics 730"
+    },
+    "image": "https://forbtech.co.za/wp-content/uploads/2024/06/BX8071512400_ba98-2.png"
+  },
+  {
+    "category": "CPU",
+    "brand": "Intel",
+    "part": "Intel Core i5-13400",
+    "price_inr": 17346,
+    "source": "SGL Techno",
+    "day": "2026-12-19",
+    "url": "http://sgltechno.com/product/intel-core-i5-13400-desktop-processor/",
+    "specs": {
+      "cores": 10,
+      "threads": 16,
+      "socket": "LGA1700",
+      "igpu": "Intel UHD Graphics 730"
+    },
+    "image": "https://img.terabyteshop.com.br/produto/g/processador-intel-core-i5-13400-25ghz-46ghz-turbo-13-geracao-10-cores-16-threads-lga-1700-bx8071513400_159308.jpg"
+  },
+  {
+    "category": "CPU",
+    "brand": "Intel",
+    "part": "Intel Core i7-14700KF",
+    "price_inr": 38350,
+    "source": "SGL Techno",
+    "day": "2026-12-19",
+    "url": "https://sgltechno.com/product/intel-core-i7-14700kf-processor/",
+    "specs": {
+      "cores": 20,
+      "threads": 28,
+      "socket": "LGA1700",
+      "igpu": "None"
+    },
+    "image": "https://assets.mercari-shops-static.com/-/large/plain/2JKQUQczocWFqJUqMJPA3L.jpg@jpg"
+  },
+  {
+    "category": "CPU",
+    "brand": "Intel",
+    "part": "Intel Core Ultra 9 285K",
+    "price_inr": 55799,
+    "source": "SGL Techno",
+    "day": "2026-12-19",
+    "url": "https://sgltechno.com/product/intel-core-ultra-9-285k-processor/",
+    "specs": {
+      "cores": 24,
+      "threads": 24,
+      "socket": "LGA1851",
+      "igpu": "Intel Graphics"
+    },
+    "image": "https://sgltechno.com/wp-content/uploads/2025/08/intel-ulta-9-600x600.jpg"
+  },
+  {
+    "category": "GPU",
+    "brand": "MSI",
+    "part": "MSI GeForce RTX 3050 Ventus 2X XS OC 8GB",
+    "price_inr": 38350,
+    "source": "SGL Techno",
+    "day": "2026-12-19",
+    "url": "http://sgltechno.com/product/msi-geforce-rtx-3050-ventus-2x-xs-oc-8gb-gddr6-graphics-card/",
+    "specs": {
+      "gpu": "GeForce RTX 3050",
+      "vram": "8GB GDDR6"
+    },
+    "image": "https://netcodex.ph/wp-content/uploads/2024/08/MSI-GeForce-RTX-3050-Ventus-2X-XS-8GB-OC-GDDR6-Graphics-Card-500x500.png"
+  },
+  {
+    "category": "GPU",
+    "brand": "Gigabyte",
+    "part": "Gigabyte GeForce RTX 4060 Ti Eagle 8GB",
+    "price_inr": 58990,
+    "source": "Clarion Computers",
+    "day": "2026-12-19",
+    "url": "https://shop.clarioncomputers.in/product/gigabyte-geforce-rtx-4060ti-eagle-8gb-gddr6x-graphics-card",
+    "specs": {
+      "gpu": "GeForce RTX 4060 Ti",
+      "vram": "8GB GDDR6",
+      "model": "GV-N406TEAGLE-8GD"
+    },
+    "image": "https://www.ezpzsolutions.in/wp-content/uploads/2023/05/GB-RTX-4060TI-EAGLE-8GB-2.jpg"
+  },
+  {
+    "category": "GPU",
+    "brand": "ASUS",
+    "part": "ASUS Prime GeForce RTX 5060 OC Edition 8GB",
+    "price_inr": 57949,
+    "source": "ComputechStore",
+    "day": "2026-12-19",
+    "url": "https://computechstore.in/product/asus-prime-rtx-5060-oc-8gb/",
+    "specs": {
+      "gpu": "GeForce RTX 5060",
+      "vram": "8GB GDDR7",
+      "model": "PRIME-RTX5060-O8G"
+    },
+    "image": "https://dlcdnwebimgs.asus.com/files/media/fcfc82cf-01c3-424c-a7e1-30813c7e4b72/v1/img/ksp/slot-design.jpg"
+  },
+  {
+    "category": "GPU",
+    "brand": "MSI",
+    "part": "MSI GeForce RTX 5070 Ventus 2X OC White 12GB",
+    "price_inr": 124999,
+    "source": "ComputechStore",
+    "day": "2026-12-19",
+    "url": "https://computechstore.in/product/msi-rtx-5070-ventus-2x-oc-white/",
+    "specs": {
+      "gpu": "GeForce RTX 5070",
+      "vram": "12GB GDDR7"
+    },
+    "image": "https://storage-asset.msi.com/global/picture/image/feature/vga/NVIDIA/new-gen/ventus-2x-oc-white/ventus-2x-white-kv.png"
+  },
+  {
+    "category": "GPU",
+    "brand": "ASRock",
+    "part": "ASRock Radeon RX 9070 Challenger 16GB",
+    "price_inr": 90699,
+    "source": "Ezpz Solutions",
+    "day": "2026-12-19",
+    "url": "https://www.ezpzsolutions.in/asrock-rx-9070-challenger-16gb/",
+    "specs": {
+      "gpu": "Radeon RX 9070",
+      "vram": "16GB GDDR6",
+      "model": "RX9070-CL-16G"
+    },
+    "image": "https://www.ezpzsolutions.in/wp-content/uploads/2026/09/rx9070-cl-16g-image-main0.jpg"
+  },
+  {
+    "category": "GPU",
+    "brand": "Sapphire",
+    "part": "Sapphire Pulse Radeon RX 9070 XT 16GB",
+    "price_inr": 109950,
+    "source": "SCL Gaming",
+    "day": "2026-12-19",
+    "url": "https://sclgaming.in/product/sapphire-pulse-amd-radeon-rx-9070-xt-16gb-gddr6-graphics-card/",
+    "specs": {
+      "gpu": "Radeon RX 9070 XT",
+      "vram": "16GB GDDR6",
+      "model": "11348-03-20G"
+    },
+    "image": "https://www.ezpzsolutions.in/wp-content/uploads/2026/09/11348-03-20g-image-main0.jpg"
+  },
+  {
+    "category": "GPU",
+    "brand": "ASRock",
+    "part": "ASRock Intel Arc B580 Challenger OC 12GB",
+    "price_inr": 42990,
+    "source": "Clarion Computers",
+    "day": "2026-12-19",
+    "url": "https://shop.clarioncomputers.in/product/asrock-challenger-arc-b580-oc-12gb-gddr6-graphics-card",
+    "specs": {
+      "gpu": "Intel Arc B580",
+      "vram": "12GB GDDR6",
+      "model": "B580 CL 12GO"
+    },
+    "image": "https://img.terabyteshop.com.br/produto/g/placa-de-video-asrock-intel-arc-b580-challenger-oc-12gb-gddr6-xess-ray-tracing-b580-cl-12go_222544.jpg"
+  },
+  {
+    "category": "GPU",
+    "brand": "ASUS",
+    "part": "ASUS Prime GeForce RTX 5080 OC Edition 16GB",
+    "price_inr": 255999,
+    "source": "ComputechStore",
+    "day": "2026-12-19",
+    "url": "https://computechstore.in/product/asus-prime-rtx-5080-oc-16gb/",
+    "specs": {
+      "gpu": "GeForce RTX 5080",
+      "vram": "16GB GDDR7",
+      "model": "PRIME-RTX5080-O16G"
+    },
+    "image": "https://dlcdnwebimgs.asus.com/files/media/bec065e1-696c-4ffc-9a1e-13aefcf0c1ab/v1/img/ksp/slot-design.jpg"
+  },
+  {
+    "category": "RAM",
+    "brand": "Acer Predator",
+    "part": "Vesta II RGB 32GB (2x16GB) DDR5-6000 CL32 Black",
+    "price_inr": 62998,
+    "source": "Computech",
+    "day": "2026-12-19",
+    "url": "https://computechstore.in/product/acer-predator-vesta-ii-32gb-6000mhz-ram/",
+    "specs": "32GB (2x16GB), DDR5-6000, CL32-38-38-76, 1.35V, RGB UDIMM",
+    "image": "https://m.media-amazon.com/images/I/612E6fnR8xL._AC_UF894,1000_QL80_.jpg"
+  },
+  {
+    "category": "RAM",
+    "brand": "TeamGroup",
+    "part": "T-Force Delta RGB 32GB (2x16GB) DDR5-6000 CL30 White",
+    "price_inr": 66970,
+    "source": "ModxComputers",
+    "day": "2026-12-19",
+    "url": "https://modxcomputers.com/product/teamgroup-delta-rgb-ddr5-white-32gb-16gb-x-2-6000mhz-ram/",
+    "specs": "32GB (2x16GB), DDR5-6000, CL30, RGB UDIMM",
+    "image": "https://www.overclockers.co.uk/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwc3c8b7ff/images/data/product/e5/e0674b/3a034f9d523c86f2d6859dde90bb89b6f8492973.jpg"
+  },
+  {
+    "category": "RAM",
+    "brand": "Patriot",
+    "part": "Viper Venom RGB 32GB (2x16GB) DDR5-6000 CL30",
+    "price_inr": 55990,
+    "source": "Bitkart",
+    "day": "2026-12-19",
+    "url": "https://bitkart.com/collections/rams/products/viper-venom-rgb-ddr5-32gb-16x2-6000mhz-cl30-ram-amd-expo",
+    "specs": "32GB (2x16GB), DDR5-6000, CL30, RGB UDIMM, AMD EXPO",
+    "image": "https://c1.neweggimages.com/ProductImage/20-225-310-04.jpg"
+  },
+  {
+    "category": "RAM",
+    "brand": "Corsair",
+    "part": "Vengeance RGB 16GB (1x16GB) DDR5-6000 CL36",
+    "price_inr": 28990,
+    "source": "Bitkart",
+    "day": "2026-12-19",
+    "url": "https://bitkart.com/collections/rams/products/16-gb-vengeance-rgb-6000-mhz-ddr5-cl36",
+    "specs": "16GB (1x16GB), DDR5-6000, CL36, RGB UDIMM",
+    "image": "https://img.terabyteshop.com.br/produto/g/memoria-ddr5-corsair-vengeance-rgb-16gb-6000mhz-preto-cmh16gx5m1e6000z36_260685.jpg"
+  },
+  {
+    "category": "RAM",
+    "brand": "ADATA XPG",
+    "part": "Lancer Blade RGB 32GB (2x16GB) DDR5-6000 CL48 Black",
+    "price_inr": 59990,
+    "source": "Clarion Computers",
+    "day": "2026-12-19",
+    "url": "https://shop.clarioncomputers.in/product/xpg-lancer-blade-32gb-16gb-x-2-6000mhz-cl48-ddr5-desktop-memory-kit-black",
+    "specs": "32GB (2x16GB), DDR5-6000, CL48, RGB 288-pin UDIMM",
+    "image": "https://img.terabyteshop.com.br/produto/g/memoria-ddr5-xpg-lancer-blade-rgb-32gb-6000mhz-black-ax5u6000c3032g-slabrbk_223580.jpg"
+  },
+  {
+    "category": "RAM",
+    "brand": "Acer Predator",
+    "part": "Pallas II 32GB (2x16GB) DDR5-6000 CL30 Silver",
+    "price_inr": 64990,
+    "source": "Bitkart",
+    "day": "2026-12-19",
+    "url": "https://bitkart.com/products/32gb-16x2-ddr5-vesta-ii-rgb-7200-cl34-silver",
+    "specs": "32GB (2x16GB), DDR5-6000, CL30, UDIMM",
+    "image": "https://cdn.mwave.com.au/images/400/predator_pallas_ii_32gb_2x_16gb_ddr5_6000mhz_cl32_desktop_memory_silver_ac78185_80644.jpg"
+  },
+  {
+    "category": "RAM",
+    "brand": "Kingston",
+    "part": "Fury Beast RGB 64GB (2x32GB) DDR5-6000 CL30 Black",
+    "price_inr": 139990,
+    "source": "Bitkart",
+    "day": "2026-12-19",
+    "url": "https://bitkart.com/collections/rams/products/64-gb-32x2-fury-beast-6000-mhz-cl30-ddr5-black",
+    "specs": "64GB (2x32GB), DDR5-6000, CL30, RGB UDIMM",
+    "image": "https://doc.smarty.sk/pic/01ME000K01-600-600.jpg"
+  },
+  {
+    "category": "SSD",
+    "brand": "ADATA",
+    "part": "Legend 960 1TB",
+    "price_inr": 21999,
+    "source": "PrimeABGB",
+    "day": "2026-12-19",
+    "url": "https://www.primeabgb.com/online-price-reviews-india/adata-legend-960-1tb-m-2-nvme-gen4-ssd-aleg-960-1tcs/",
+    "specs": "1TB, PCIe Gen4 x4 NVMe, M.2 2280, up to 7400/6000 MB/s",
+    "image": "https://www.mltrade.ru/images/photo/d/u/c/1883508-077068-3.webp"
+  },
+  {
+    "category": "SSD",
+    "brand": "Samsung",
+    "part": "990 1TB",
+    "price_inr": 20862,
+    "source": "PrimeABGB",
+    "day": "2026-12-19",
+    "url": "https://www.primeabgb.com/online-price-reviews-india/samsung-990-nvme-1tb-m-2-gen4-ssd-mz-v9v1t0bw/",
+    "specs": "1TB, PCIe 4.0 x4 NVMe 2.0, M.2 2280, up to 7150/6450 MB/s",
+    "image": "https://www.cosmodata.gr//filesw/super_2024/8619828_Untitled-1_0005_3_1787150479_big1.webp"
+  },
+  {
+    "category": "SSD",
+    "brand": "Kingston",
+    "part": "Fury Renegade G5 1TB",
+    "price_inr": 29990,
+    "source": "Bitkart",
+    "day": "2026-12-19",
+    "url": "https://bitkart.com/products/kingston-fury-renegade-g5-1tb-pcie-5-0-nvme-m-2-internal-ssd-up-to-14-200mb-s-read-sfyr2s-1t0",
+    "specs": "1TB, PCIe 5.0 x4 NVMe, M.2 2280, up to 14200/11000 MB/s",
+    "image": "https://images.tcdn.com.br/img/img_prod/1159412/nvme_1tb_kingston_fury_renegade_g5_m_2_2280_pcie_gen_5x4_leit_14200mb_s_grav_11000mb_s_sfyr2s_1t0_182586482_1_a3cc8a4d9eb5398218d730ec99c75444.png"
+  },
+  {
+    "category": "SSD",
+    "brand": "Crucial",
+    "part": "T500 1TB with Heatsink",
+    "price_inr": 21325,
+    "source": "EliteHubs",
+    "day": "2026-12-19",
+    "url": "https://elitehubs.com/products/crucial-t500-1tb-m-2-nvme-gen4-solid-state-drive-ssd-1",
+    "specs": "1TB, PCIe Gen4 x4 NVMe, M.2 2280 with heatsink, up to 7300/6800 MB/s",
+    "image": "https://itnes.pl/637783-large_default/dysk-ssd-1-tb-crucial-t500-heatsink-ct1000t500ssd5-2280-pci-express-nvme-7300-6800-mbps.jpg"
+  },
+  {
+    "category": "SSD",
+    "brand": "ADATA",
+    "part": "Legend 970 1TB",
+    "price_inr": 22495,
+    "source": "EliteHubs",
+    "day": "2026-12-19",
+    "url": "https://elitehubs.com/products/adata-legend-970-1tb-m-2-gen5-nvme-internal-solid-state-drive-ssd",
+    "specs": "1TB, PCIe Gen5 x4 NVMe 2.0, M.2 2280, up to 9500/8500 MB/s",
+    "image": "https://img.telemart.ua/564412-712792-product_popup/adata-legend-970-3d-nand-1tb-m2-2280-pci-e-sleg-970-1000gci.jpg"
+  },
+  {
+    "category": "SSD",
+    "brand": "Samsung",
+    "part": "990 EVO 1TB",
+    "price_inr": 19460,
+    "source": "MDComputers",
+    "day": "2026-12-19",
+    "url": "https://mdcomputers.in/product/samsung-990-evo-1tb-nvme-ssd-mz-v9e1t0bw",
+    "specs": "1TB, PCIe 4.0 x4 / 5.0 x2 NVMe 2.0, M.2 2280, up to 5000/4200 MB/s",
+    "image": "https://www.incehesap.com/resim/urun/202511/690a3ad503a16.webp"
+  },
+  {
+    "category": "SSD",
+    "brand": "Samsung",
+    "part": "980 1TB",
+    "price_inr": 18550,
+    "source": "MDComputers",
+    "day": "2026-12-19",
+    "url": "https://mdcomputers.in/product/samsung-980-1tb-nvme-ssd-mz-v8v1t0bw",
+    "specs": "1TB, PCIe Gen3 x4 NVMe 1.4, M.2 2280, up to 3500/3000 MB/s",
+    "image": "https://i.pepita.hu/images/product/2075398/ssd-samsung-1tb-980-basic-m2-2280-pcie-3-x4-nvme_120006337_1200x630.jpg"
+  },
+  {
+    "brand": "ASRock",
+    "category": "Motherboard",
+    "day": "2026-12-19",
+    "image": "https://zdomu.sk/1324683-large_default/asrock-mb-sc-am5-b850-pro-rs-wifi-amd-b850-4xddr5-1xusb-c-hdmi-wifi-atx.jpg",
+    "part": "B850 Pro RS WiFi",
+    "price_inr": 18990,
+    "source": "Bitkart",
+    "specs": "AM5, AMD B850, DDR5, ATX, Wi-Fi 6E, 2.5G LAN",
+    "url": "https://bitkart.com/collections/motherboard/products/b850-pro-rs-wifi"
+  },
+  {
+    "brand": "ASRock",
+    "category": "Motherboard",
+    "day": "2026-12-19",
+    "image": "https://interlink-static0.tsbohemia.cz/asrock-b850-pro-a-wifi-big_ies88795444.jpg",
+    "part": "B850 Pro-A WiFi",
+    "price_inr": 17990,
+    "source": "Bitkart",
+    "specs": "AM5, AMD B850, DDR5, ATX, Wi-Fi 6E, 2.5G LAN",
+    "url": "https://bitkart.com/products/b850-pro-a-wifi-6e-atx"
+  },
+  {
+    "brand": "Gigabyte",
+    "category": "Motherboard",
+    "day": "2026-12-19",
+    "image": "https://img.modxcomputers.com/modx/1753701879776-B850-GAMING-X-WIFI6E-01-1.png",
+    "part": "B850 Gaming X WIFI6E",
+    "price_inr": 18990,
+    "source": "Bitkart",
+    "specs": "AM5, AMD B850, DDR5, ATX, Wi-Fi 6E, 2.5GbE",
+    "url": "https://bitkart.com/products/gigabyte-b850-gaming-x-wifi6e-am5-motherboard-bitkart"
+  },
+  {
+    "brand": "MSI",
+    "category": "Motherboard",
+    "day": "2026-12-19",
+    "image": "https://storage-asset.msi.com/global/picture/product/product_1755830743e534e5d883e9be27671495d83d803f84.webp",
+    "part": "B850 Gaming Pro WIFI6E",
+    "price_inr": 18990,
+    "source": "Bitkart",
+    "specs": "AM5, AMD B850, DDR5, ATX, Wi-Fi 6E, 2.5G LAN",
+    "url": "https://bitkart.com/products/msi-b850-gaming-pro-wifi6e-amd-b850-am5-atx-motherboard-bitkart"
+  },
+  {
+    "brand": "Gigabyte",
+    "category": "Motherboard",
+    "day": "2026-12-19",
+    "image": "https://img.modxcomputers.com/modx/1762941707536-B850M-FORCE-WIFI6E-V2-01.png",
+    "part": "B850M FORCE WIFI6E V2",
+    "price_inr": 12903,
+    "source": "SGL Techno",
+    "specs": "AM5, AMD B850, DDR5, Micro-ATX, 2x DDR5 DIMM, Wi-Fi 6E, 2.5GbE",
+    "url": "http://sgltechno.com/product/gigabyte-b850m-force-wifi6e-v2/"
+  },
+  {
+    "brand": "Gigabyte",
+    "category": "Motherboard",
+    "day": "2026-12-19",
+    "image": "https://img.modxcomputers.com/modx/1753701880988-B850M-GAMING-X-WIFI6E-01.png",
+    "part": "B850M Gaming X WIFI6E",
+    "price_inr": 15694,
+    "source": "SGL Techno",
+    "specs": "AM5, AMD B850, DDR5, Micro-ATX, 4x DDR5 DIMM, Wi-Fi 6E, 2.5GbE",
+    "url": "http://sgltechno.com/product/gigabyte-b850m-gaming-x-wifi6e-motherboard/"
+  },
+  {
+    "brand": "Gigabyte",
+    "category": "Motherboard",
+    "day": "2026-12-19",
+    "image": "https://img.modxcomputers.com/modx/1769575873559-B850M-AORUS-ELITE-WIFI6E_01.jpg",
+    "part": "B850M Aorus Elite WIFI6E",
+    "price_inr": 19356,
+    "source": "SGL Techno",
+    "specs": "AM5, AMD B850, DDR5, Micro-ATX, 4x DDR5 DIMM, Wi-Fi 6E, 2.5GbE",
+    "url": "http://sgltechno.com/product/gigabyte-b850m-aorus-elite-wifi6e-motherboard/"
+  },
+  {
+    "brand": "Gigabyte",
+    "category": "Motherboard",
+    "day": "2026-12-19",
+    "image": "https://static.gigabyte.com/StaticFile/Image/Global/3e0695178e7a9f40787bdff7ac02a4e5/Product/40232/webp/670",
+    "part": "B760M G AX",
+    "price_inr": 9430,
+    "source": "SGL Techno",
+    "specs": "LGA1700, Intel B760, DDR5, Micro-ATX, Wi-Fi 6E, 2.5GbE",
+    "url": "https://sgltechno.com/product/gigabyte-b760m-g-ax-intel-b760-motherboard/"
+  },
+  {
+    "brand": "Corsair",
+    "category": "PSU",
+    "day": "2026-12-19",
+    "image": "https://img.modxcomputers.com/modx/1770192469742-cp-9020295-in-image-main.jpg",
+    "part": "RM750e",
+    "price_inr": 9840,
+    "source": "ModxComputers",
+    "specs": "750W, 80 Plus Gold, fully modular, ATX 3.1",
+    "url": "https://modxcomputers.com/product/corsair-rm750e-atx-31-gold-fully-modular-smps/"
+  },
+  {
+    "brand": "MSI",
+    "category": "PSU",
+    "day": "2026-12-19",
+    "image": "https://storage-asset.msi.com/event/2025/JP/happy-white-day/images/MAG_A850GL_PICE5_WHITE.webp",
+    "part": "MAG A850GL White",
+    "price_inr": 11318,
+    "source": "ModxComputers",
+    "specs": "850W, 80 Plus Gold, fully modular, white",
+    "url": "https://modxcomputers.com/product/msi-mag-a850gl-pcie5-850-watt-80-plus-gold-atx-3-0-850-watts-fully-modular-white/"
+  },
+  {
+    "brand": "Thermaltake",
+    "category": "PSU",
+    "day": "2026-12-19",
+    "image": "https://www.coxo.ru/upload/opt/pictures3/ff4/tyf5y2aqg80gkdf3w0gyf39p764ebizl/1._100kb_500px.webp",
+    "part": "Toughpower GF A3 750W",
+    "price_inr": 8490,
+    "source": "Bitkart",
+    "specs": "750W, 80 Plus Gold, fully modular, ATX 3.0",
+    "url": "https://bitkart.com/products/thermaltake-toughpower-gfa3-750w-80-plus-gold-fully-modular-atx-3-0-psu-bitkart"
+  },
+  {
+    "brand": "Thermaltake",
+    "category": "PSU",
+    "day": "2026-12-19",
+    "image": "https://cdn.shopify.com/s/files/1/0587/1563/5868/files/thermaltake-ps-tpd-0850fnfagu-n-850w-80-plus-gold-toughpower-gf-a3-snow-fully-modular-power-supply-white-837496.jpg?v=1733280689",
+    "part": "Toughpower GF A3 850W White",
+    "price_inr": 10990,
+    "source": "Bitkart",
+    "specs": "850W, 80 Plus Gold, fully modular, ATX 3.1, white",
+    "url": "https://bitkart.com/products/thermaltake-toughpower-gfa3-850w-white-80-plus-gold-fully-modular-atx-3-1-psu-bitkart"
+  },
+  {
+    "brand": "Cooler Master",
+    "category": "PSU",
+    "day": "2026-12-19",
+    "image": "https://statics.qloud.com.ar/hypergaming-01-2020/117_31-03-2023-05-03-46-mpe-8501-afaag2.jpg",
+    "part": "MWE Gold 850 V2",
+    "price_inr": 10445,
+    "source": "TheITDepot",
+    "specs": "850W, 80 Plus Gold, fully modular",
+    "url": "https://www.theitdepot.com/cooler_master_mwe_gold_850_-_v2_850w_full_modular_power_supply_mpe-8501-afaag-in"
+  },
+  {
+    "brand": "Antec",
+    "category": "PSU",
+    "day": "2026-12-19",
+    "image": "https://www.varle.lt/static/uploads/products/1941/ant/antec-neo-eco-modular-ne850g-m-atx30-ec-cfcad7347e.png",
+    "part": "NeoECO NE850G M",
+    "price_inr": 9350,
+    "source": "MD Computers",
+    "specs": "850W, 80 Plus Gold, fully modular",
+    "url": "https://mdcomputers.in/product/antec-ne850g-m-gold-modular-smps"
+  },
+  {
+    "brand": "ASUS",
+    "category": "PSU",
+    "day": "2026-12-19",
+    "image": "https://img.terabyteshop.com.br/produto/g/fonte-asus-tuf-gaming-850g-850w-80-plus-gold-pfc-ativo-full-modular-preto-90ye00s2-b0sa00_268468.jpg",
+    "part": "TUF Gaming 850G",
+    "price_inr": 12690,
+    "source": "Clarion Computers",
+    "specs": "850W, 80 Plus Gold, fully modular, ATX 3.0",
+    "url": "https://shop.clarioncomputers.in/product/asus-tuf-gaming-850g-850-watt-80-plus-gold-certified-atx30-power-supply"
+  },
+  {
+    "brand": "ASUS",
+    "category": "PSU",
+    "day": "2026-12-19",
+    "image": "https://storage.oyungezer.com.tr/ogz-public/images/haberler/2019/07/31/ROG_Strix_750W_Gold_1.png",
+    "part": "ROG Strix 750G",
+    "price_inr": 11630,
+    "source": "MD Computers",
+    "specs": "750W, 80 Plus Gold, fully modular",
+    "url": "https://mdcomputers.in/product/asus-rog-strix-750g-gold-modular-smps"
+  },
+  {
+    "brand": "Ant Esports",
+    "category": "Cabinet",
+    "day": "2026-12-19",
+    "image": "https://www.ezpzsolutions.in/wp-content/uploads/2023/01/Ant-Esports-690-Air-white-01-min-600x600.jpg",
+    "part": "690 Air ARGB White",
+    "price_inr": 7699,
+    "source": "Bitkart",
+    "specs": "E-ATX mid-tower, mesh front, tempered glass, 3x120mm ARGB front fans, GPU up to 390mm",
+    "url": "https://bitkart.com/collections/cabinets/products/ant-esports-690-air-e-atx-mid-tower-argb-gaming-cabinet-white"
+  },
+  {
+    "brand": "DeepCool",
+    "category": "Cabinet",
+    "day": "2026-12-19",
+    "image": "https://computechstore.in/media/uploads/wp/2023/03/DeepCool-CH370-WH-M-ATX-Mini-Tower-Cabinet-With-Tempered-Glass-Side-Panel-White-1.jpg",
+    "part": "CH370 WH White",
+    "price_inr": 4699,
+    "source": "Bitkart",
+    "specs": "Micro-ATX mini-tower, 1x120mm rear fan, tempered glass, 360mm front radiator support, GPU up to 378mm",
+    "url": "https://bitkart.com/products/deepcool-ch370-wh-micro-atx-gaming-cabinet-white"
+  },
+  {
+    "brand": "Ant Esports",
+    "category": "Cabinet",
+    "day": "2026-12-19",
+    "image": "https://m.media-amazon.com/images/I/71YcmGE98YL.jpg",
+    "part": "205 Mini Air ARGB White",
+    "price_inr": 3667,
+    "source": "EliteHubs",
+    "specs": "Micro-ATX mini-tower, 4x120mm ARGB fans pre-installed (6-fan capacity), tempered glass",
+    "url": "https://elitehubs.com/products/ant-esports-205-mini-air-argb-matx-mini-tower-cabinet-white"
+  },
+  {
+    "brand": "DeepCool",
+    "category": "Cabinet",
+    "day": "2026-12-19",
+    "image": "https://datatronic.fi/1191983-large_default/deepcool-cg330-3f-tower-musta-deepcool-r-cg330-bkngm3-g.jpg",
+    "part": "CG330 3F Black",
+    "price_inr": 4799,
+    "source": "Bitkart",
+    "specs": "Micro-ATX dual-chamber panoramic, pillarless tempered glass, 3x ARGB fans (2 reverse-blade side + 1 rear)",
+    "url": "https://bitkart.com/products/deepcool-cg330-3f-micro-atx-dual-chamber-gaming-cabinet-black-with-3-argb-fans"
+  },
+  {
+    "brand": "Ant Esports",
+    "category": "Cabinet",
+    "day": "2026-12-19",
+    "image": "https://www.antesportsglobal.com/wp-content/uploads/2023/04/ICE-4000Black_2.jpg",
+    "part": "ICE-4000 RGB Black",
+    "price_inr": 5999,
+    "source": "Bitkart",
+    "specs": "ATX mid-tower, geometric mesh front, tempered glass, 3x120mm ARGB fans, GPU up to 330mm",
+    "url": "https://bitkart.com/products/ant-esports-ice-4000-rgb-mid-tower-atx-gaming-cabinet-black"
+  },
+  {
+    "brand": "Antec",
+    "category": "Cabinet",
+    "day": "2026-12-19",
+    "image": "https://infinitetech.co.za/wp-content/uploads/2026/05/C3-ARGB-W_hr_09.jpg",
+    "part": "C3 ARGB White",
+    "price_inr": 8490,
+    "source": "Bitkart",
+    "specs": "ATX mid-tower, 270-degree panoramic tempered glass, 4x ARGB PWM fans, 360mm radiator support",
+    "url": "https://bitkart.com/products/c-3-white-with-4-argb-fans"
+  },
+  {
+    "brand": "Corsair",
+    "category": "Cabinet",
+    "day": "2026-12-19",
+    "image": "https://bizweb.dktcdn.net/100/329/122/products/case-may-tinh-corsair-3200d-rs-argb-black-cc-9011344-ww-01.jpg?v=1777883972563",
+    "part": "3200D RS ARGB",
+    "price_inr": 7899,
+    "source": "Computech",
+    "specs": "ATX mid-tower, 3x120mm RS120 ARGB front fans",
+    "url": "https://computechstore.in/product/corsair-3200d-rs-argb-case/"
+  },
+  {
+    "brand": "NZXT",
+    "category": "Cabinet",
+    "day": "2026-12-19",
+    "image": "https://media.ldlc.com/r1600/ld/products/00/06/19/64/LD0006196446.jpg",
+    "part": "H7 Flow RGB (2024) Black",
+    "price_inr": 14740,
+    "source": "Computech",
+    "specs": "ATX mid-tower (E-ATX/Micro-ATX/Mini-ITX), F360 RGB Core front fan, up to 10 fans, tempered glass",
+    "url": "https://computechstore.in/product/nzxt-h7-flow-rgb-2024-black/"
+  },
+  {
+    "brand": "DeepCool",
+    "category": "Cooler",
+    "day": "2026-12-19",
+    "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cooling/CPULiquidCoolers/LT360_VISION_WH_ARGB/Overview/01.png?auto=format,compress",
+    "part": "LT360 VISION WH ARGB White",
+    "price_inr": 14990,
+    "source": "Bitkart",
+    "specs": "360mm AIO liquid cooler, 3x ARGB fans, 4.5-inch IPS LCD display",
+    "url": "https://bitkart.com/products/lt360-vision-argb-with-4-5-lcd-white"
+  },
+  {
+    "brand": "MSI",
+    "category": "Cooler",
+    "day": "2026-12-19",
+    "image": "https://media.materiel.net/r550/products/MN0006222620.jpg",
+    "part": "MAG Coreliquid A15 360 Black",
+    "price_inr": 9990,
+    "source": "Bitkart",
+    "specs": "360mm AIO liquid cooler, 3x120mm ARGB fans",
+    "url": "https://bitkart.com/products/mag-coreliquid-a15-360-argb-cpu-liquid-cooler-black"
+  },
+  {
+    "brand": "MSI",
+    "category": "Cooler",
+    "day": "2026-12-19",
+    "image": "https://c1.neweggimages.com/productimage/nb640/35-846-068-02.png",
+    "part": "MAG Coreliquid A13 240 White",
+    "price_inr": 6490,
+    "source": "Bitkart",
+    "specs": "240mm AIO liquid cooler, 2x120mm ARGB fans",
+    "url": "https://bitkart.com/products/mag-coreliquid-a13-240-argb-cpu-liquid-cooler-white"
+  },
+  {
+    "brand": "Thermaltake",
+    "category": "Cooler",
+    "day": "2026-12-19",
+    "image": "https://www.gdm.or.jp/wp-content/uploads/2026/04/06/lb360_ultra_argb_sync_01.jpg",
+    "part": "LB360 Ultra ARGB Black LCD",
+    "price_inr": 8750,
+    "source": "EliteHubs",
+    "specs": "360mm AIO liquid cooler, 3x120mm ARGB fans, LCD display",
+    "url": "https://elitehubs.com/products/thermaltake-lb360-ultra-360mm-argb-liquid-cooler-black-with-lcd-display"
+  },
+  {
+    "brand": "Arctic",
+    "category": "Cooler",
+    "day": "2026-12-19",
+    "image": "https://files.pccasegear.com/images/ACFRE00179A-add1.jpg",
+    "part": "Liquid Freezer III Pro 280 Black",
+    "price_inr": 9199,
+    "source": "Clarion",
+    "specs": "280mm AIO liquid cooler, 38mm-thick radiator, 2x140mm P14 Pro fans, VRM fan",
+    "url": "https://shop.clarioncomputers.in/product/arctic-liquid-freezer-iii-pro-280-aio-liquid-cpu-cooler-black"
+  },
+  {
+    "brand": "MSI",
+    "category": "Cooler",
+    "day": "2026-12-19",
+    "image": "https://interlink-static2.tsbohemia.cz/msi-mag-corefrozr-aa13-white-big_ies96310766.jpg",
+    "part": "MAG CoreFrozr AA13 White",
+    "price_inr": 2200,
+    "source": "Clarion",
+    "specs": "Air tower cooler, 1x120mm ARGB fan, 4x6mm heat pipes, 152mm tall",
+    "url": "https://shop.clarioncomputers.in/product/msi-mag-corefrozr-aa13-white-120mm-cpu-air-cooler"
+  },
+  {
+    "brand": "Thermalright",
+    "category": "Cooler",
+    "day": "2026-12-19",
+    "image": "https://berliancom.com/wp-content/uploads/2021/11/axp90_x47_full_copper_2-600x600.jpg",
+    "part": "AXP-90 X47 Full Copper",
+    "price_inr": 7990,
+    "source": "Bitkart",
+    "specs": "Low-profile air cooler, 47mm tall, 92mm PWM fan, 4 heat pipes, full copper heatsink",
+    "url": "https://bitkart.com/products/axp-90-x47-full-copper-low-profile-cpu-air-cooler"
+  },
+  {
+    "brand": "Thermaltake",
+    "category": "Cooler",
+    "day": "2026-12-19",
+    "image": "https://www.jib.co.th/img_master/uploads/0_Ter/2025/05/1056000341/100-04.jpg",
+    "part": "LA240-S ARGB Sync LCD Black",
+    "price_inr": 7990,
+    "source": "Bitkart",
+    "specs": "240mm AIO liquid cooler, 2x120mm ARGB fans, 2.4-inch segment LCD",
+    "url": "https://bitkart.com/products/la240-s-argb-sync-aio-liquid-cooler-with-lcd"
+  },
+  {
+    "category": "Monitor",
+    "brand": "LG",
+    "part": "LG UltraGear 24GS60F-B 24-inch FHD 180Hz IPS Gaming Monitor",
+    "price_inr": 10790,
+    "source": "Clarion Computers",
+    "day": "2026-12-19",
+    "url": "https://shop.clarioncomputers.in/product/lg-ultragear-24gs60f-b-24-inch-fhd-180hz-1ms-ips-gaming-monitor",
+    "specs": "23.8-inch IPS, 1920x1080, 180Hz, 1ms GtG (Faster), HDR10, 99% sRGB, AMD FreeSync, NVIDIA G-SYNC Compatible, 1x HDMI, 1x DP 1.4, tilt stand, 100x100 VESA",
+    "image": "https://shop.clarioncomputers.in/storage/media/gS5tVH9w5pXPARyzxHkr5j1KQuBMIetufCpHlVzk.webp"
+  },
+  {
+    "category": "Monitor",
+    "brand": "Acer",
+    "part": "Acer Nitro XV272U F3 27-inch WQHD 300Hz IPS Gaming Monitor",
+    "price_inr": 20390,
+    "source": "Clarion Computers",
+    "day": "2026-12-19",
+    "url": "https://shop.clarioncomputers.in/product/acer-nitro-xv272u-f3-27-inch-wqhd-300hz-05ms-ips-panel-gaming-monitor",
+    "specs": "27-inch IPS, 2560x1440, 300Hz, 1ms GTG (up to 0.5ms fast mode), DisplayHDR 400, 99% sRGB, AMD FreeSync Premium, 2x HDMI 2.1, 1x DP 1.4, 2x2W speakers, height/tilt/swivel/pivot stand",
+    "image": "https://shop.clarioncomputers.in/storage/media/9FH2AtKlEvTeIURTvVfqOcz2S6JDAhOZ3mQvOc8s.jpg.webp"
+  },
+  {
+    "category": "Monitor",
+    "brand": "BenQ",
+    "part": "BenQ MOBIUZ EX271Q 27-inch QHD 180Hz IPS Gaming Monitor",
+    "price_inr": 24090,
+    "source": "Clarion Computers",
+    "day": "2026-12-19",
+    "url": "https://shop.clarioncomputers.in/product/benq-mobiuz-ex271q-27-inch-qhd2560x1440-180hz-1ms-ips-panel-gaming-monitor",
+    "specs": "27-inch IPS, 2560x1440, 180Hz via DP / 144Hz via HDMI, 1ms GtG, 95% P3, HDR10 / DisplayHDR 400, AMD FreeSync Premium, USB-C with 65W PD, KVM, ergonomic stand",
+    "image": "https://shop.clarioncomputers.in/storage/media/0dMoDMw1EczoIAAaGX7jId19uF4zDK6kKVaaMa2i.webp"
+  },
+  {
+    "category": "Monitor",
+    "brand": "BenQ",
+    "part": "BenQ MOBIUZ EX251 24.5-inch FHD 220Hz IPS Gaming Monitor",
+    "price_inr": 12999,
+    "source": "Clarion Computers",
+    "day": "2026-12-19",
+    "url": "https://shop.clarioncomputers.in/product/benq-mobiuz-ex251-25-inch-fhd1920x1080-220hz-1ms-ips-panel-gaming-monitor",
+    "specs": "24.5-inch IPS, 1920x1080, 220Hz, 1ms GtG, 99% sRGB, HDR10 / DisplayHDR 400, AMD FreeSync, 2x HDMI 2.0, 1x DP 1.2, USB hub, 2x2.5W speakers, tilt stand",
+    "image": "https://shop.clarioncomputers.in/storage/media/6s59ni3ZhBnu5ImQfaKlO7yVuHqZCK0B1Mb3Rwgs.webp"
+  },
+  {
+    "category": "Monitor",
+    "brand": "Samsung",
+    "part": "Samsung Odyssey G4 G40H LS25HG400EWXXL 25-inch FHD 300Hz Fast IPS Gaming Monitor",
+    "price_inr": 13990,
+    "source": "Clarion Computers",
+    "day": "2026-12-19",
+    "url": "https://shop.clarioncomputers.in/product/samsung-odyssey-g4-25-inch-300hz-1ms-fast-ips-gaming-monitor",
+    "specs": "25-inch-class Fast IPS, 1920x1080, 300Hz via DP / 240Hz via HDMI, 1ms GTG, HDR10, AMD FreeSync Premium, NVIDIA G-Sync Compatible, 1x DP 1.2, 1x HDMI 2.0, height/tilt/swivel/pivot stand",
+    "image": "https://shop.clarioncomputers.in/storage/media/ABolZMiVWiLiO3JXMvoMxw0P77NQ2eAoHgJuoRfs.jpg"
+  },
+  {
+    "category": "Monitor",
+    "brand": "Gigabyte",
+    "part": "Gigabyte GS27QA 27-inch QHD 180Hz SS IPS Gaming Monitor",
+    "price_inr": 14990,
+    "source": "Clarion Computers",
+    "day": "2026-12-19",
+    "url": "https://shop.clarioncomputers.in/product/gigabyte-gs27qa-27-inch-180hz-1ms-ss-ips-panel-gaming-monitor",
+    "specs": "27-inch SuperSpeed IPS, 2560x1440, 180Hz, 1ms response, HDR Ready, NVIDIA G-Sync Compatible, flicker-free, low blue light, tilt -5 to +20 degrees",
+    "image": "https://shop.clarioncomputers.in/storage/media/WrFJJnlhRtVFobuAvHbK2Lw8NbeaGJ5ONbk8RBmx.jpg"
+  },
+  {
+    "category": "Monitor",
+    "brand": "AOC",
+    "part": "AOC 27G11ZE2 27-inch FHD 240Hz Fast IPS Gaming Monitor",
+    "price_inr": 11399,
+    "source": "Computech Store",
+    "day": "2026-12-19",
+    "url": "https://computechstore.in/product/aoc-27g11ze2-27-inch-gaming-monitor/",
+    "specs": "27-inch Fast IPS, 1920x1080, 240Hz OC, 0.3ms MPRT / 1ms GtG, Adaptive-Sync, HDR10, flicker-free, low input lag, low blue light",
+    "image": "https://files.pccasegear.com/images/27G11ZE2-thumb.jpg"
+  },
+  {
+    "category": "Monitor",
+    "brand": "Dell",
+    "part": "Dell P2725DE 27-inch WQHD 100Hz USB-C Hub Monitor",
+    "price_inr": 28499,
+    "source": "Computech Store",
+    "day": "2026-12-19",
+    "url": "https://computechstore.in/product/dell-p2725de-27inch-2k-wqhd-monitor-black/",
+    "specs": "27-inch IPS, 2560x1440, 100Hz, 99% sRGB, 1500:1 contrast, USB-C hub up to 90W PD, HDMI, DisplayPort, USB, RJ45 Ethernet, daisy chaining, height/tilt/swivel/pivot stand",
+    "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/monitors/p-series/p2725de/pdp/dell-pro-plus-monitor-p2725de-pdp-pivot.psd?fmt=png-alpha&wid=3000&hei=3000"
+  },
+  {
+    "category": "GPU",
+    "brand": "PowerColor",
+    "part": "PowerColor Hellhound Radeon RX 9070 XT 16GB GDDR6 Graphics Card",
+    "price_inr": 111999,
+    "source": "Computech Store",
+    "day": "2026-12-19",
+    "url": "https://computechstore.in/product/powercolor-hellhound-rx-9070-xt/",
+    "specs": "RX 9070 XT, 16GB GDDR6, 256-bit, PCIe 5.0 x16, 4096 stream processors, boost 3010MHz OC / 2970MHz Silent, 1x HDMI 2.1, 3x DisplayPort 2.1, triple-fan cooler, dual BIOS",
+    "image": "https://img.terabyteshop.com.br/produto/g/placa-de-video-powercolor-amd-radeon-rx-9070-xt-hellhound-16gb-gddr6-fsr-ray-tracing-rx9070xt-16g-loc_236715.jpg"
+  },
+  {
+    "category": "GPU",
+    "brand": "Gigabyte",
+    "part": "Gigabyte AORUS GeForce RTX 5080 XTREME WATERFORCE WB 16GB GDDR7 Graphics Card",
+    "price_inr": 289999,
+    "source": "Computech Store",
+    "day": "2026-12-19",
+    "url": "https://computechstore.in/product/gigabyte-aorus-geforce-rtx-5080-x-w-wb/",
+    "specs": "RTX 5080 Blackwell, DLSS 4, 10752 CUDA cores, 16GB GDDR7, 256-bit, 2805MHz core clock, WATERFORCE custom-loop water block, leak detection, RGB, metal backplate",
+    "image": "https://www.awd-it.co.uk/media/catalog/product/a/o/aorus_geforce_rtx_5080_xtreme_waterforce_wb_16g-11_1.png?optimize=high&bg-color=255,255,255&fit=bounds&height=&width=&canvas=:&format=jpeg"
+  },
+  {
+    "category": "RAM",
+    "brand": "TeamGroup",
+    "part": "TeamGroup T-Force Delta RGB 32GB (1x32GB) DDR5-6000 CL38 White RAM",
+    "price_inr": 59090,
+    "source": "ModxComputers",
+    "day": "2026-12-19",
+    "url": "https://modxcomputers.com/product/teamgroup-t-force-delta-rgb-32gb-32gbx1-ddr5-6000mhz-white/",
+    "specs": "DDR5, 32GB single module (FF4D532G6000HC38ABK), 6000MHz, CL38, RGB, white heatsink",
+    "image": "https://img.modxcomputers.com/modx/1753702559438-TeamGroup-T-Force-Delta-RGB-32GB-32GBx1-DDR5-6000MHz-White.png"
+  },
+  {
+    "category": "RAM",
+    "brand": "Patriot",
+    "part": "Patriot Viper Venom 32GB (2x16GB) DDR5-6000 CL30 Black RAM",
+    "price_inr": 52750,
+    "source": "PC Studio",
+    "day": "2026-12-19",
+    "url": "https://www.pcstudio.in/product/patriot-viper-venom-32gb-2x16gb-ddr5-cl30-6000mhz-ram-black/",
+    "specs": "DDR5 UDIMM, 32GB kit (2x16GB, PVV532G600C30K), tested 6000MT/s CL30 at 1.35V, base 4800MT/s CL40 at 1.1V, matte black, non-RGB, limited lifetime warranty",
+    "image": "https://cdn.qloud.ar/148/04-08-2026-04-08-40_0000000000004711378423686.2.webp"
+  },
+  {
+    "category": "RAM",
+    "brand": "Acer",
+    "part": "Acer Predator Pallas II 32GB (2x16GB) DDR5-6000 CL32 Black RAM",
+    "price_inr": 52599,
+    "source": "MD Computers",
+    "day": "2026-12-19",
+    "url": "https://mdcomputers.in/product/acer-predator-ram-pallas-ii-32gb-bl-9bwwr-432",
+    "specs": "DDR5 UDIMM, 32GB kit (2x16GB, BL.9BWWR.432), 6000MHz, CL32-38-38-76, 1.35V, Intel XMP / AMD EXPO, black, limited lifetime warranty",
+    "image": "https://img.modxcomputers.com/modx/1760702359108-bl-9bwwr-432-image.jpg"
+  },
+  {
+    "category": "CPU",
+    "brand": "AMD",
+    "part": "AMD Ryzen 9 9950X",
+    "price_inr": 59990,
+    "source": "Bitkart",
+    "day": "2026-12-19",
+    "url": "https://bitkart.com/products/amd-ryzen-9-9950x-16core-57ghz-processor-bitkart",
+    "specs": "16 cores / 32 threads, Zen 5, AM5, 4.3GHz base up to 5.7GHz boost, 64MB L3 cache, 170W TDP, DDR5-5600, Radeon integrated graphics",
+    "image": "https://img.modxcomputers.com/modx/1753702092273-AMD-Ryzen-9-9950X-Processor-with-Radeon-Graphics.jpg"
+  },
+  {
+    "category": "CPU",
+    "brand": "Intel",
+    "part": "Intel Core i9-14900K",
+    "price_inr": 46128,
+    "source": "PrimeABGB",
+    "day": "2026-12-19",
+    "url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i9-14900k-raptor-lake-refresh-processor-bx8071514900k/",
+    "specs": "24 cores (8P+16E) / 32 threads, LGA 1700, up to 6.0GHz Thermal Velocity Boost, 36MB L3 cache, DDR4-3200/DDR5-5600, Intel UHD Graphics 770, 125W TDP, no cooler included",
+    "image": "https://technomir-dn.ru/images/thumbnails/1467/1200/detailed/35510/8873404_0_1751403619.webp"
+  },
+  {
+    "category": "GPU",
+    "brand": "ASUS",
+    "part": "ASUS Prime Radeon RX 9070 XT OC 16GB",
+    "price_inr": 114990,
+    "source": "Clarion Computers",
+    "day": "2026-12-19",
+    "url": "https://shop.clarioncomputers.in/product/asus-prime-rx-9070xt-oc-16gb-gddr6-graphics-card",
+    "specs": "RDNA 4, 4096 stream processors, 16GB GDDR6, 256-bit, 20Gbps, 2.5-slot triple Axial-tech fan design, dual BIOS, phase-change GPU thermal pad",
+    "image": "https://hanoicomputercdn.com/media/product/89285_card_man_hinh_asus_prime_rx_9070xt_o16g__1_.jpg"
+  },
+  {
+    "category": "GPU",
+    "brand": "Sapphire",
+    "part": "Sapphire Nitro+ Radeon RX 7900 XTX Vapor-X OC 24GB",
+    "price_inr": 104499,
+    "source": "Computech Store",
+    "day": "2026-12-19",
+    "url": "https://computechstore.in/product/sapphire-rx-7900-xtx-vapor-x-oc-24gb/",
+    "specs": "RDNA 3, 6144 stream processors, 96 ray accelerators, 24GB GDDR6 384-bit 20Gbps, boost up to 2680MHz, game clock up to 2510MHz, Vapor-X cooling, DisplayPort 2.1",
+    "image": "https://pctuning.cz/cdn/media/images/2nqsig4hwn1opq164c65a5a6b0a9011031046"
+  },
+  {
+    "category": "SSD",
+    "brand": "Samsung",
+    "part": "Samsung 9100 PRO 1TB NVMe PCIe Gen5 SSD",
+    "price_inr": 27140,
+    "source": "SGL Techno",
+    "day": "2026-12-19",
+    "url": "http://sgltechno.com/product/samsung-9100-pro-1tb-nvme-pcie-gen5-m-2-2280-internal-ssd/",
+    "specs": "1TB M.2 2280, PCIe Gen5 x4 NVMe 2.0, up to 14700MB/s read and 13300MB/s write, V-NAND TLC, 1GB LPDDR4X DRAM, 600 TBW, 5-year warranty",
+    "image": "https://www.img-exellent.be/images/photolib/865x615/1214046/396b6172548953848cff4e935fca2994838253ed.jpg"
+  },
+  {
+    "category": "SSD",
+    "brand": "Western Digital",
+    "part": "WD Black SN850X 2TB NVMe PCIe Gen4 SSD",
+    "price_inr": 36190,
+    "source": "Clarion Computers",
+    "day": "2026-12-19",
+    "url": "https://shop.clarioncomputers.in/product/wd-black-sn850x-2tb-nvme-m2-pcie-gen40-internal-ssd",
+    "specs": "2TB M.2 2280, PCIe Gen4 x4 NVMe, TLC 3D NAND, up to 7300MB/s read and 6600MB/s write, up to 1200K/1100K random read/write IOPS, 1200 TBW, 5-year warranty",
+    "image": "https://shop.clarioncomputers.in/storage/media/xCYeFRUamzlTpJmLf6OPI6LmFTWCqhGd98Bk6tdy.webp"
+  },
+  {
+    "category": "Motherboard",
+    "brand": "MSI",
+    "part": "MSI MAG X870E Tomahawk WiFi",
+    "price_inr": 36990,
+    "source": "Bitkart",
+    "day": "2026-12-19",
+    "url": "https://bitkart.com/products/msi-x870-tomahawk-wifi-amd-x870-am5-atx-motherboard-bitkart",
+    "specs": "AM5 AMD X870E ATX, Ryzen 9000/8000/7000 support, 4x DDR5 up to 256GB DDR5-8400+ OC, PCIe 5.0 x16, 4x M.2 (2x Gen5, 2x Gen4), USB4, Wi-Fi 7, Bluetooth 5.4, 5G LAN, 14+2+1 power design",
+    "image": "https://cdn.multitronic.fi/images/prod/5/D/MAG%20X870E%20TOMAHAWK%20WIFI-4.webp"
+  },
+  {
+    "category": "Motherboard",
+    "brand": "ASRock",
+    "part": "ASRock X870E Taichi Lite WiFi",
+    "price_inr": 44990,
+    "source": "Bitkart",
+    "day": "2026-12-19",
+    "url": "https://bitkart.com/products/x870e-taichi-lite-wifi",
+    "specs": "AM5 AMD X870E E-ATX, Ryzen 9000/8000/7000 support, 24+2+1 power design, DDR5 up to 8200+ MT/s OC, dual PCIe 5.0 x16, 4x M.2 including PCIe 5.0, 6x SATA, 5G LAN, Wi-Fi 7, dual USB4",
+    "image": "https://theitgear.com/uploads/product_items/product_item_1767951397_1.webp"
+  },
+  {
+    "category": "PSU",
+    "brand": "Corsair",
+    "part": "Corsair HX1000i 1000W 80 Plus Platinum Fully Modular PSU",
+    "price_inr": 24950,
+    "source": "Bitkart",
+    "day": "2026-12-19",
+    "url": "https://bitkart.com/products/hx1000i-1000-watt-fully-modular-80-plus-platinum-atx3-1",
+    "specs": "1000W, 80 Plus Platinum, fully modular, ATX 3.1 / PCIe 5.1, native 12V-2x6 cable, 140mm fan with zero-RPM mode, Japanese capacitors, ultra-low noise",
+    "image": "https://www.cybenetics.com/photos/models/common/2513_0.jpg?v=1721808170"
+  },
+  {
+    "category": "PSU",
+    "brand": "MSI",
+    "part": "MSI MEG Ai1300P 1300W 80 Plus Platinum Fully Modular PSU",
+    "price_inr": 30900,
+    "source": "Bitkart",
+    "day": "2026-12-19",
+    "url": "https://bitkart.com/collections/smps/products/msi-meg-ai1300p-1300w-80-plus-platinum-fully-modular-pcie5-psu-bitkart",
+    "specs": "1300W, 80 Plus Platinum, fully modular, PCIe 5.0 with native 12VHPWR/12V-2x6 support, Japanese capacitors, sleeved cables",
+    "image": "https://pricetool.ru/media/product/bloki-pitaniya/msi/2026/00/1772865895806-nolcvj1u4u.webp"
+  },
+  {
+    "category": "Cabinet",
+    "brand": "HYTE",
+    "part": "HYTE Y70 Matcha Milk E-ATX Mid Tower Cabinet",
+    "price_inr": 20999,
+    "source": "Clarion Computers",
+    "day": "2026-12-19",
+    "url": "https://shop.clarioncomputers.in/product/hyte-y70-matcha-mid-tower-atx-gaming-cabinet-matcha-milk",
+    "specs": "70.7L dual-chamber mid-tower, panoramic tempered glass, E-ATX/ATX/mATX/ITX support, 4-slot vertical GPU up to 422mm, included PCIe 4.0 x16 riser, up to 10 fans, 360mm top and side radiator support, USB-C front I/O",
+    "image": "https://cdn11.bigcommerce.com/s-k28u1tc9ki/product_images/attribute_rule_images/273_source_1753202844.jpg"
+  },
+  {
+    "category": "Cooler",
+    "brand": "Noctua",
+    "part": "Noctua NH-D15 G2 140mm Dual Tower CPU Air Cooler",
+    "price_inr": 15950,
+    "source": "MD Computers",
+    "day": "2026-12-19",
+    "url": "https://mdcomputers.in/product/noctua-nh-d15-g2-cpu-air-cooler",
+    "specs": "Dual-tower air cooler, 8 heatpipes, dual NF-A14x25r G2 PWM fans up to 1500 RPM, 24.8 dB(A) max noise, AM5/AM4 and Intel LGA1851/1700/1200/115x support, NT-H2 compound, 6-year warranty",
+    "image": "https://www.notebookcheck.com/fileadmin/Notebooks/Noctua/NH_D12_G2/NH_D15_G2_20.jpg"
+  },
+  {
+    "category": "Monitor",
+    "brand": "Dell",
+    "part": "Dell Alienware AW2725D 27-inch QHD QD-OLED 280Hz Gaming Monitor",
+    "price_inr": 56199,
+    "source": "Computech Store",
+    "day": "2026-12-19",
+    "url": "https://computechstore.in/product/dell-alienware-aw2725d-27-inch-qhd-qd-oled-280hz/",
+    "specs": "27-inch QHD 2560x1440 QD-OLED, 280Hz, 0.03ms GTG, NVIDIA G-SYNC Compatible, AMD FreeSync Premium Pro, VESA AdaptiveSync, graphite film heatsink, 3-year warranty",
+    "image": "https://b2b.softgroup.com.pl/images/zn039/134000-135000/Dell-Monitor-AW2725D-27-cali-NVIDIA-G-SYNC-Ultimate-AMD-FreeSync-Premium-Pro-360Hz-QHD-2560-1440-16-9DPHDMIUSB-3-23Y-AESPPE_%5B134799%5D_480.jpg"
+  },
+  {
+    "category": "RAM",
+    "brand": "G.Skill",
+    "part": "G.Skill Trident Z5 RGB 32GB (2x16GB) DDR5 6000MT/s CL36 RAM",
+    "price_inr": 59990,
+    "source": "Bitkart",
+    "day": "2026-12-19",
+    "url": "https://bitkart.com/collections/rams/products/32-gb16x2-trident-z5-rgb-6000-mhz-cl36-ddr5-amd-expo",
+    "specs": "32GB kit (2x16GB), DDR5-6000, CL36, AMD EXPO profile, RGB light bar, dual-channel desktop DIMM kit",
+    "image": "https://www.pcstudio.in/wp-content/uploads/2025/01/GSkill-Trident-Z5-RGB-32GB-DDR5-6000Mhz-CL36-Ram-1-1.webp"
   }
 ]
