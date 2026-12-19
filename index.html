@@ -771,10 +771,40 @@ body.dark .herosearch button{color:#211a0e;background:#e8b34b}
 .stat{align-items:center}
 .stat .stxt{flex:1 1 auto;min-width:112px}
 .stat .stxt>span{display:block;min-height:2.6em;line-height:1.3;text-wrap:balance}
-.sdetail{flex:0 1 78px;max-width:78px}
+.sdetail{flex:0 0 auto;max-width:none;white-space:nowrap;font-size:11px}
 @media(max-width:760px){
   .stat .stxt{min-width:0}
   .stat .stxt>span{min-height:2.6em}
+}
+
+/* ===== COMPONENT IMAGE NO-CROP 2026-12-19 =====
+   Yogesh: component images crop hot aahet. One final rule for every
+   component surface, overriding all earlier img layers: container is a
+   centred grid with padding; img keeps natural aspect (auto w/h),
+   capped by max-width/max-height, object-fit:contain, centred.
+   No width/height:100% stretch, no cover, no crop anywhere. */
+.img,.dthumb,.dthumb-monitor,.sheetimgwrap,.cmpthumb,.wishthumb{
+  display:grid;place-items:center;align-content:center;justify-content:center;
+  overflow:hidden;box-sizing:border-box}
+.img{padding:22px}
+.dthumb,.dthumb-monitor{padding:18px 22px}
+.sheetimgwrap{padding:28px}
+.img img,.dthumb img,.dthumb-monitor img,.sheetimgwrap img,.cmpthumb img,.wishthumb img{
+  width:auto!important;height:auto!important;max-width:100%;max-height:100%;
+  min-width:0;min-height:0;object-fit:contain!important;object-position:center;
+  align-self:center;justify-self:center;display:block;margin:auto}
+.dthumb img,.dthumb-monitor img{max-height:116px}
+@media(max-width:760px){.dthumb img,.dthumb-monitor img{max-height:96px}.img{padding:18px}.sheetimgwrap{padding:20px}}
+/* Compare + wishlist thumbnails (new, same no-crop rule) */
+.cmpthumb{height:150px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px}
+body.dark .cmpthumb,body.dark .wishthumb{background:#f7f4ec}
+.wishthumb{width:92px;height:76px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px;flex:none;cursor:pointer}
+.wishrow{grid-template-columns:92px minmax(0,1fr) auto;align-items:center}
+@media(max-width:640px){
+  .wishrow{grid-template-columns:72px minmax(0,1fr)}
+  .wishthumb{width:72px;height:64px;padding:8px}
+  .wishrow>div:last-child{grid-column:2}
+  .cmpthumb{height:110px;padding:12px}
 }
 </style>
 </head>
@@ -1187,7 +1217,7 @@ function renderWish(){
   const items=PARTS.filter(p=>inWish(p.part));
   el.innerHTML=(items.length?items.map(p=>{
     const e=wishEntry(p.part), st=wishStatus(p);
-    return '<div class="wishrow"><div><div onclick="openSheet('+p.idx+')"><div class="wp">'+esc(p.part)+'</div><div class="wm">'+esc(p.latest.source)+' · '+checkedLabel(p.latest.day)+'</div></div>'+
+    return '<div class="wishrow"><span class="wishthumb" onclick="openSheet('+p.idx+')">'+(imgOf(p)?'<img src="'+esc(imgOf(p))+'" alt="" loading="lazy" decoding="async" onerror="this.remove()">':'<span class="noimg">'+esc(p.brand||p.category)+'</span>')+'</span><div><div onclick="openSheet('+p.idx+')"><div class="wp">'+esc(p.part)+'</div><div class="wm">'+esc(p.latest.source)+' · '+checkedLabel(p.latest.day)+'</div></div>'+
     '<div class="'+(st&&st.drop?'dropnote':'wm')+'" style="margin-top:6px">'+esc(st?st.text:'')+'</div>'+
     '<div class="wishctl"><input type="number" inputmode="numeric" min="1" placeholder="Target ₹" value="'+(e&&e.target?e.target:'')+'" aria-label="Target price for '+esc(p.part)+'" onchange="setWishTarget('+p.idx+',this.value)">'+
     '<button class="btn" onclick="toggleWishAlert('+p.idx+')">'+(e&&e.alert?'🔔 Alert on':'🔕 Alert off')+'</button>'+
@@ -1316,7 +1346,9 @@ function renderCompare(){
     const sa=Object.fromEntries(specsOf(pa)), sb=Object.fromEntries(specsOf(pb));
     const keys=[...new Set([...Object.keys(sa),...Object.keys(sb)])].filter(k=>k!=='Category'&&k!=='Brand');
     const specRows=keys.map(k=>'<tr><td>'+esc(k)+'</td><td>'+esc(sa[k]||'—')+'</td><td>'+esc(sb[k]||'—')+'</td></tr>').join('');
+    const cmpImg=q=>'<span class="cmpthumb">'+(imgOf(q)?'<img src="'+esc(imgOf(q))+'" alt="" loading="lazy" decoding="async" onerror="this.remove()">':'<span class="noimg">'+esc(q.brand||q.category)+'</span>')+'</span>';
     document.getElementById('cmpOut').innerHTML='<table><tr><th></th><th>'+esc(pa.part)+'</th><th>'+esc(pb.part)+'</th></tr>'+
+      '<tr><td></td><td>'+cmpImg(pa)+'</td><td>'+cmpImg(pb)+'</td></tr>'+
       '<tr><td>Category</td><td>'+esc(pa.category)+'</td><td>'+esc(pb.category)+'</td></tr>'+
       '<tr><td>Brand</td><td>'+esc(pa.brand)+'</td><td>'+esc(pb.brand)+'</td></tr>'+
       '<tr><td>Price</td><td><b>'+fmt(pa.latest.price_inr)+'</b></td><td><b>'+fmt(pb.latest.price_inr)+'</b></td></tr>'+
@@ -2145,9 +2177,9 @@ fetch('data/prices.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r
   const stat=(ico,val,key,label,detail)=>'<div class="stat"><span class="sico" aria-hidden="true">'+SICO[ico]+'</span><span class="stxt"><b>'+val+'</b><span data-i18n="'+key+'">'+label+'</span></span><span class="sdetail">'+detail+'</span></div>';
   document.getElementById('stats').innerHTML=
     stat('cpu',PARTS.length,'statParts','parts tracked','9 categories')+
-    stat('store',stores.size,'statStores','direct Indian stores','direct store links')+
-    stat('list',rows.length,'statRecords','dated price records','source + date')+
-    stat('trend',dropCount,'statDrops','price drops recorded','below previous price');
+    stat('store',stores.size,'statStores','direct Indian stores','store links')+
+    stat('list',rows.length,'statRecords','dated price records','source dated')+
+    stat('trend',dropCount,'statDrops','price drops recorded','below previous');
   const cats=['All',...new Set(PARTS.map(p=>p.category))].sort((a,b)=>a==='All'?-1:b==='All'?1:a.localeCompare(b));
   document.getElementById('chips').innerHTML=cats.map(c=>'<button class="chip'+(c==='All'?' on':'')+'" onclick="setCat(\''+c+'\',this)">'+esc(c)+'</button>').join('');
   const brandCounts={}; PARTS.forEach(p=>brandCounts[p.brand]=(brandCounts[p.brand]||0)+1);
