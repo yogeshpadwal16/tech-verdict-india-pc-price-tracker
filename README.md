@@ -7,7 +7,7 @@ PC prices in India move a lot, especially RAM and GPUs. This tool keeps every pr
 ## Quick start
 
 ```bash
-python3 pc_price_tracker.py add "RTX 5060 8GB" 50999 --source PickPCParts
+python3 pc_price_tracker.py add "RTX 5060 8GB" 50999 --source MDComputers --url <direct-store-product-url>
 python3 pc_price_tracker.py add "RTX 5060 8GB" 48999 --source MDComputers
 python3 pc_price_tracker.py verdict "RTX 5060 8GB"
 python3 pc_price_tracker.py list
@@ -17,8 +17,7 @@ python3 pc_price_tracker.py list
 
 ```csv
 part,price_inr,source,day
-Corsair Vengeance 16GB DDR5-6000,25498,PickPCParts,2026-12-13
-RX 9060 XT 8GB,46598,PickPCParts,2026-12-13
+Corsair Vengeance 16GB DDR5-6000,25498,MDComputers,2026-12-13
 ```
 
 ```bash
@@ -42,6 +41,7 @@ python3 -m pytest tests/
 - Price-drop alerts
 - More Indian stores as manual sources
 - A weekly summary you can share
+- Verified product photos, added part by part
 
 MIT licensed. Built in India, for Indian PC builders.
 
@@ -56,3 +56,9 @@ recorded.
 
 See [METHODOLOGY.md](METHODOLOGY.md) for exactly how prices are recorded and
 why you can trust the verdict.
+
+## SEO pages
+Run `python3 generate_seo.py` after each daily price update to regenerate the
+20 static part price pages (e.g. `rtx-5060-price-in-india.html`), `sitemap.xml`
+and `robots.txt` from `data/prices.json`. Stock (`stock` field) is recorded only
+when a store page explicitly shows it; blank means unknown and no badge is shown.

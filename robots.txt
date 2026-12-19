@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/sitemap.xml
