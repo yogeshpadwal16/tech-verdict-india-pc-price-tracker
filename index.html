@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tech Verdict India — PC Price Tracker</title>
 <meta name="description" content="Real recorded PC part prices from Indian stores, source and date on every part, with a clear BUY / WAIT / SKIP verdict.">
-<link rel="icon" href="logo.png">
+<link rel="icon" href="logo-transparent.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -29,7 +29,7 @@ button{font-family:inherit}
 .wrap{max-width:1180px;margin:auto;padding-left:20px;padding-right:20px}
 .top{position:sticky;top:0;z-index:40;background:var(--glass);backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);border-bottom:1px solid var(--line)}
 .topin{display:flex;align-items:center;gap:12px;padding-top:11px;padding-bottom:11px}
-.top img.logo{width:46px;height:46px;border-radius:13px;flex:none;object-fit:cover;box-shadow:0 4px 14px rgba(120,90,20,.28)}
+.top img.logo{height:46px;width:auto;flex:none;filter:drop-shadow(0 3px 8px rgba(120,80,20,.30))}
 .wordmark{font-size:17px;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
 .wordmark span{color:var(--bronze)}
 .top nav{display:flex;gap:4px;margin-left:18px}
@@ -156,7 +156,7 @@ tr:last-child td{border-bottom:0}
 svg{display:block;margin-top:12px;max-width:100%}
 .note{color:var(--muted);font-size:13.5px;line-height:1.6;margin-top:18px}
 footer{padding:44px 20px 52px;text-align:center;color:var(--muted);font-size:14.5px;line-height:1.7}
-footer .flogo{width:64px;height:64px;border-radius:16px;object-fit:cover;margin-bottom:12px}
+footer .flogo{height:60px;width:auto;margin-bottom:12px}
 footer b{color:var(--ink)}
 @media(max-width:900px){.top nav{display:none}}
 @media(max-width:760px){.bgrid{grid-template-columns:1fr}.about{padding:26px 20px}.bline{grid-template-columns:82px minmax(0,1fr) auto;gap:10px}}
@@ -183,7 +183,7 @@ footer b{color:var(--ink)}
 
 <div class="top">
   <div class="wrap topin">
-    <img class="logo" src="logo.png" alt="Tech Verdict India">
+    <img class="logo" src="logo-transparent.png" alt="Tech Verdict India">
     <div class="wordmark">Tech Verdict <span>India</span></div>
     <nav>
       <a href="#prices">Prices</a><a href="#builder-sec">Builder</a><a href="#budgets-sec">Budget Builds</a><a href="#compare-sec">Compare</a><a href="#wish-sec">Wishlist</a><a href="#about-sec">About</a>
@@ -275,7 +275,7 @@ footer b{color:var(--ink)}
 <div class="overlay" id="overlay" onclick="if(event.target===this)closeSheet()"><div class="sheet" id="sheet"></div></div>
 
 <footer class="wrap">
-  <img class="flogo" src="logo.png" alt="Tech Verdict India"><br>
+  <img class="flogo" src="logo-transparent.png" alt="Tech Verdict India"><br>
   <b>No fake prices. Ever.</b><br>
   Every price shows its source and date. See <a href="METHODOLOGY.md">how we record prices</a>.<br>
   Built &amp; maintained by <b>Yogesh Padwal</b> · Tech Verdict India — launches, leaks and India prices, decoded daily.
