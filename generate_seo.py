@@ -172,10 +172,10 @@ def page(slug, part, rows, total_parts, related=()):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
-<link rel="canonical" href="{BASE}/{slug}.html">
-<link rel="icon" href="logo-round.png">
+<link rel="canonical" href="{BASE}/parts/{slug}.html">
+<link rel="icon" href="../logo-round.png">
 <meta property="og:type" content="product"><meta property="og:title" content="{e(title)}">
-<meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{BASE}/{slug}.html">
+<meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{BASE}/parts/{slug}.html">
 <meta property="og:image" content="{e(latest.get('image') or BASE + '/logo-round.png')}">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{json.dumps(ld)}</script>
@@ -199,20 +199,20 @@ table{{width:100%;border-collapse:collapse;font-size:15px;margin-top:10px}} td,t
 .num{{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}} a{{color:#96690a;font-weight:650}}
 footer{{text-align:center;color:#5f5a4e;font-size:14px;line-height:1.7;margin-top:36px}}
 </style></head><body><div class="wrap">
-<div class="top"><img src="logo-round.png" alt="Tech Verdict India"><a href="./">Tech Verdict <span>India</span> · PC Price Tracker</a></div>
+<div class="top"><img src="../logo-round.png" alt="Tech Verdict India"><a href="../">Tech Verdict <span>India</span> · PC Price Tracker</a></div>
 <h1>{e(part)} price in India</h1>
 <p class="meta">Real recorded price from an Indian store — source and date shown, never invented. One clear verdict: <b>BUY / WAIT / SKIP</b>.</p>
 <div class="card">{img}
 <div class="price">{inr(latest['price_inr'])}</div>
 <p class="meta">{e(latest['source'])} · checked {e(latest['day'])} · recorded low {inr(low)} · usual {inr(med)} · {len(rows)} recorded price(s)</p>
 <span class="verdict">VERDICT: {v}</span><br>
-{store_btn}<a class="btn" href="./">All {total_parts} tracked parts →</a>
+{store_btn}<a class="btn" href="../">All {total_parts} tracked parts →</a>
 <h2>Price history</h2>
 <table><tr><th>Date</th><th class="num">Price</th><th>Store</th></tr>{hist}</table>
 {related_html}
 <p class="meta">Prices are recorded daily directly from Indian stores and are not live — always confirm the current price and stock at the store before paying. Store links may become affiliate links later; verdicts stay independent.</p>
 </div>
-<footer><b>No fake prices. Ever.</b><br>Built &amp; maintained by <b>Yogesh Padwal</b> · <a href="./">Tech Verdict India PC Price Tracker</a></footer>
+<footer><b>No fake prices. Ever.</b><br>Built &amp; maintained by <b>Yogesh Padwal</b> · <a href="../">Tech Verdict India PC Price Tracker</a></footer>
 </div></body></html>
 """
 
@@ -237,9 +237,10 @@ def main():
     for slug, part in todo:
         related = [(s, p) for s, p in todo
                    if s != slug and category(p) == category(part)][:6]
-        (ROOT / f"{slug}.html").write_text(
+        (ROOT / "parts").mkdir(exist_ok=True)
+        (ROOT / "parts" / f"{slug}.html").write_text(
             page(slug, part, by_part[part], len(by_part), related))
-        urls.append(f"{BASE}/{slug}.html")
+        urls.append(f"{BASE}/parts/{slug}.html")
     sitemap = ('<?xml version="1.0" encoding="UTF-8"?>\n'
                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                + "".join(f"  <url><loc>{u}</loc><lastmod>{last}</lastmod></url>\n" for u in urls)

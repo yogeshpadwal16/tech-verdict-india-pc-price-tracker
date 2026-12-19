@@ -30,7 +30,7 @@ the data behind every verdict is plain JSON in
 - **Value Score** — ₹/FPS for GPUs, ₹/TB for SSDs, ₹/GB for RAM
 - **Wishlist price alerts**, compare, build of the week, daily update log
 - **100 part price pages** (e.g.
-  [RTX 5060 price in India](https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/rtx-5060-price-in-india.html))
+  [RTX 5060 price in India](https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/parts/rtx-5060-price-in-india.html))
   generated from the same data
 - Installable **PWA**, dark mode, English / हिन्दी / मराठी
 
