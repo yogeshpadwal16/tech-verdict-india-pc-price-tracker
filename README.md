@@ -6,6 +6,8 @@ stores — every price with its source and date, and one clear
 
 🌐 **Live site:** https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/
 
+![Tech Verdict India PC Price Tracker](docs/screenshot.png)
+
 PC prices in India move a lot, especially RAM and GPUs. Store asking prices
 can be inflated, so this tracker records what parts actually cost, day by
 day, and compares today's price against the recorded low and the usual
