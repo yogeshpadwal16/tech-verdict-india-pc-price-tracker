@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tech Verdict India — PC Price Tracker</title>
 <meta name="description" content="Real recorded PC part prices from Indian stores, source and date on every part, with a clear BUY / WAIT / SKIP verdict.">
-<link rel="icon" href="logo-transparent.png">
+<link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -14,22 +14,22 @@
   --bg:#faf7f0; --surface:#ffffff; --surface2:#f5f2ea; --ink:#211a0e; --muted:#6e6e73; --faint:#86868b;
   --bronze:#b8860b; --bronze2:#e8b34b; --gold-soft:#f5d98b; --line:rgba(60,45,10,.09);
   --shadow:0 12px 40px rgba(90,70,20,.07); --shadow-lg:0 24px 60px rgba(90,70,20,.13);
-  --glass:rgba(251,251,253,.82); --chip:#ffffff; --dark-btn:#1d1d1f;
+  --glass:rgba(251,248,241,.96); --chip:#ffffff; --dark-btn:#1d1d1f;
 }
 body.dark{
   --bg:#14110c; --surface:#211d16; --surface2:#2a251c; --ink:#f3ead8; --muted:#b8ae99; --faint:#9a8f78;
   --line:rgba(245,217,139,.14); --shadow:0 12px 40px rgba(0,0,0,.35); --shadow-lg:0 24px 60px rgba(0,0,0,.5);
-  --glass:rgba(24,20,14,.82); --chip:#2a251c; --dark-btn:#f5d98b;
+  --glass:rgba(24,20,14,.96); --chip:#2a251c; --dark-btn:#f5d98b;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
 a{color:var(--bronze);font-weight:650}
 button{font-family:inherit}
-.wrap{max-width:1120px;margin:auto;padding-left:20px;padding-right:20px}
+.wrap{max-width:1180px;margin:auto;padding-left:20px;padding-right:20px}
 .top{position:sticky;top:0;z-index:40;background:var(--glass);backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);border-bottom:1px solid var(--line)}
 .topin{display:flex;align-items:center;gap:12px;padding-top:11px;padding-bottom:11px}
-.top img.logo{height:44px;width:auto;flex:none;filter:drop-shadow(0 3px 8px rgba(120,80,20,.35))}
+.top img.logo{width:46px;height:46px;border-radius:13px;flex:none;object-fit:cover;box-shadow:0 4px 14px rgba(120,90,20,.28)}
 .wordmark{font-size:17px;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
 .wordmark span{color:var(--bronze)}
 .top nav{display:flex;gap:4px;margin-left:18px}
@@ -49,7 +49,7 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#9a6b0f,var(--bronze2))
 .stat b{display:block;font-size:31px;font-weight:800;letter-spacing:-.03em}
 .stat span{color:var(--faint);font-size:13px;font-weight:600}
 .updated{color:var(--faint);font-size:13.5px;margin-top:14px;font-weight:550}
-.toolbar{position:sticky;top:61px;z-index:30;background:var(--glass);backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);padding-top:14px;padding-bottom:4px;margin-top:22px}
+.toolbar{position:sticky;top:66px;z-index:30;border-bottom:1px solid var(--line);box-shadow:0 14px 34px rgba(90,70,20,.08);background:var(--glass);backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);padding-top:14px;padding-bottom:4px;margin-top:22px}
 .searchrow{display:flex;gap:10px}
 .search{flex:1;min-width:0;padding:17px 24px;border:0;border-radius:999px;font-size:16.5px;font-family:inherit;background:var(--surface);color:var(--ink);box-shadow:0 10px 36px rgba(90,70,20,.10);outline:none}
 .search:focus{box-shadow:0 10px 36px rgba(90,70,20,.10),0 0 0 3px rgba(232,179,75,.45)}
@@ -60,7 +60,7 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#9a6b0f,var(--bronze2))
 .chip.on{background:var(--dark-btn);color:var(--gold-soft)}
 body.dark .chip.on{color:#211a0e}
 main{padding-top:6px;padding-bottom:20px}
-.sec{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin:38px 0 18px;scroll-margin-top:170px}
+.sec{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin:38px 0 18px;scroll-margin-top:228px}
 .sec h2{font-family:Fraunces,Georgia,serif;font-size:clamp(27px,4vw,36px);font-weight:700;letter-spacing:-.03em;margin:0;line-height:1.1}
 .sec p{color:var(--faint);margin:0;font-size:14px;font-weight:550;text-align:right;flex:none}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
@@ -98,20 +98,47 @@ body.dark .morebtn{color:#211a0e}
 .panel label{display:block;font-size:12px;font-weight:850;letter-spacing:.12em;text-transform:uppercase;color:var(--bronze);margin:16px 0 7px}
 .panel label:first-child{margin-top:0}
 .panel select{width:100%;padding:15px 18px;border-radius:16px;border:1px solid var(--line);font-size:15px;font-family:inherit;background:var(--surface2);color:var(--ink);outline:none;min-height:52px}
+.bgrid{display:grid;grid-template-columns:1fr 1fr;gap:6px 22px}
+.bgrid label{margin-top:14px}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:12px}
+.tile{background:var(--surface);border:0;border-radius:22px;padding:20px 14px;box-shadow:var(--shadow);cursor:pointer;text-align:center;font-family:inherit;color:var(--ink);transition:transform .2s}
+.tile:hover{transform:translateY(-3px)}
+.tile b{display:block;font-size:15.5px}
+.tile span{color:var(--bronze);font-weight:800;font-size:13px}
+.deals{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.deal{background:var(--surface);border-radius:26px;padding:22px;box-shadow:var(--shadow);cursor:pointer;text-align:left;border:0;font-family:inherit;color:var(--ink);display:flex;flex-direction:column;gap:6px}
+.deal:hover{transform:translateY(-3px)}
+.deal .dp{font-size:27px;font-weight:850;letter-spacing:-.03em}
+.deal .dn{font-weight:700;line-height:1.35;min-height:42px}
+.dropbadge{align-self:flex-start;background:#e5f6ec;color:#14713c;padding:5px 12px;border-radius:999px;font-size:12px;font-weight:850}
+.about{background:linear-gradient(135deg,var(--surface),var(--surface2));border-radius:32px;padding:38px;box-shadow:var(--shadow)}
+.about h3{font-family:Fraunces,Georgia,serif;font-size:clamp(25px,3.6vw,34px);margin:0 0 14px;letter-spacing:-.02em;line-height:1.2}
+.about p{color:var(--muted);line-height:1.75;font-size:16px;max-width:820px}
+.about .byline{font-size:18px;color:var(--ink);font-weight:750}
+.socials{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.socials a{background:var(--dark-btn);color:var(--gold-soft);text-decoration:none;padding:12px 22px;border-radius:999px;font-size:14.5px}
+body.dark .socials a{color:#211a0e}
+details{background:var(--surface);border-radius:22px;padding:20px 24px;box-shadow:var(--shadow);margin-bottom:12px}
+summary{font-weight:750;cursor:pointer;font-size:16.5px}
+details p{color:var(--muted);line-height:1.7;margin:12px 0 2px}
 .total{font-size:32px;font-weight:850;letter-spacing:-.03em;margin:24px 0 6px}
 .total span{color:var(--bronze)}
 .budgetcard{cursor:default}
 .budgetcard:hover{transform:none}
 .budgetcard .cbody{padding:26px}
-.bline{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.bline{display:grid;grid-template-columns:104px minmax(0,1fr) auto;align-items:center;gap:14px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px;min-height:52px}
 .bline:last-child{border-bottom:0}
-.bline .cat{color:var(--faint);font-weight:700;flex:none}
-.bline .nm{text-align:right;overflow-wrap:anywhere}
+.bline .cat{color:var(--bronze);font-weight:800;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase}
+.bline .nm{text-align:left;overflow-wrap:anywhere;line-height:1.4;font-weight:550}
+.bline .bp{text-align:right;font-weight:850;white-space:nowrap;font-variant-numeric:tabular-nums}
+.budgetcard .meta{min-height:44px}
+#budgets{align-items:stretch}
 table{width:100%;border-collapse:collapse;font-size:14.5px}
 td,th{padding:11px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;overflow-wrap:anywhere}
 td:first-child{width:38%;color:var(--muted);font-weight:600}
 tr:last-child td{border-bottom:0}
-.wishrow{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid var(--line)}
+.wishrow{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid var(--line)}
 .wishrow:last-child{border-bottom:0}
 .wishrow .wp{font-weight:700;overflow-wrap:anywhere}
 .wishrow .wm{color:var(--muted);font-size:13.5px}
@@ -129,14 +156,16 @@ tr:last-child td{border-bottom:0}
 svg{display:block;margin-top:12px;max-width:100%}
 .note{color:var(--muted);font-size:13.5px;line-height:1.6;margin-top:18px}
 footer{padding:44px 20px 52px;text-align:center;color:var(--muted);font-size:14.5px;line-height:1.7}
-footer .flogo{height:58px;width:auto;margin-bottom:12px}
+footer .flogo{width:64px;height:64px;border-radius:16px;object-fit:cover;margin-bottom:12px}
 footer b{color:var(--ink)}
-@media(max-width:760px){.top nav{display:none}}
+@media(max-width:900px){.top nav{display:none}}
+@media(max-width:760px){.bgrid{grid-template-columns:1fr}.about{padding:26px 20px}.bline{grid-template-columns:82px minmax(0,1fr) auto;gap:10px}}
 @media(max-width:560px){
   .wrap{padding-left:16px;padding-right:16px}
   .hero{padding:42px 16px 2px}
   .stat{min-width:calc(50% - 6px);padding:15px 12px}.stat b{font-size:26px}
-  .toolbar{top:60px}
+  .toolbar{top:66px}
+  .sec{scroll-margin-top:300px}
   .searchrow{flex-direction:column}
   .sortsel{padding:14px 18px;min-height:50px}
   .grid{grid-template-columns:minmax(0,1fr);gap:16px}
@@ -154,10 +183,10 @@ footer b{color:var(--ink)}
 
 <div class="top">
   <div class="wrap topin">
-    <img class="logo" src="logo-transparent.png" alt="Tech Verdict India">
+    <img class="logo" src="logo.png" alt="Tech Verdict India">
     <div class="wordmark">Tech Verdict <span>India</span></div>
     <nav>
-      <a href="#prices">Prices</a><a href="#builder-sec">Builder</a><a href="#budgets-sec">Budget Builds</a><a href="#compare-sec">Compare</a><a href="#wish-sec">Wishlist</a>
+      <a href="#prices">Prices</a><a href="#builder-sec">Builder</a><a href="#budgets-sec">Budget Builds</a><a href="#compare-sec">Compare</a><a href="#wish-sec">Wishlist</a><a href="#about-sec">About</a>
     </nav>
     <div class="sp"></div>
     <button class="iconbtn" onclick="toggleDark()" aria-label="Dark / light mode" title="Dark / light">🌙</button>
@@ -172,6 +201,13 @@ footer b{color:var(--ink)}
   <div class="stats" id="stats"></div>
   <div class="updated" id="updated"></div>
 </header>
+
+<div class="wrap">
+  <div class="sec" id="deals-sec"><h2>Today's best deals</h2><p>BUY verdict · below usual price</p></div>
+  <div class="deals" id="deals"></div>
+  <div class="sec" id="cats-sec"><h2>Browse by category</h2><p>Every part, brand-wise</p></div>
+  <div class="tiles" id="tiles"></div>
+</div>
 
 <div class="toolbar">
   <div class="wrap">
@@ -211,15 +247,38 @@ footer b{color:var(--ink)}
 
   <div class="sec" id="wish-sec"><h2>Wishlist</h2><p>Saved on this device</p></div>
   <div class="panel" id="wish"></div>
+
+  <div class="sec" id="about-sec"><h2>About</h2><p>Who built this, and why</p></div>
+  <div class="about">
+    <div class="eyebrow">Tech Verdict India</div>
+    <h3>India doesn't need more tech noise.<br>It needs a verdict.</h3>
+    <p class="byline">Built &amp; maintained by Yogesh Padwal.</p>
+    <p>Tech Verdict India started with a simple frustration: PC prices in India are hard to trust. Store prices are inflated, listings go stale, and nobody tells you plainly whether today is a good day to buy. So Yogesh built this tracker — real prices recorded directly from Indian PC stores, with the source and date shown on every single part.</p>
+    <p>Every price here was actually checked on the date shown. Nothing is invented, estimated, or carried forward and dressed up as today's price. Each part gets one clear verdict — <b>BUY</b> when the price is at or below its usual recorded level, <b>WAIT</b> when it is not, <b>SKIP FOR NOW</b> when it is well above usual — so you can decide in seconds and verify in one tap.</p>
+    <p id="aboutStats"></p>
+    <div class="socials">
+      <a href="https://x.com/TechVerdictIN" target="_blank" rel="noopener">X · @TechVerdictIN</a>
+      <a href="https://www.instagram.com/techverdict.india/" target="_blank" rel="noopener">Instagram · @techverdict.india</a>
+      <a href="https://www.threads.com/@techverdict.india" target="_blank" rel="noopener">Threads · @techverdict.india</a>
+      <a href="https://github.com/yogeshpadwal16/tech-verdict-india-pc-price-tracker" target="_blank" rel="noopener">GitHub · Open data</a>
+    </div>
+  </div>
+
+  <div class="sec" id="faq-sec"><h2>FAQ</h2><p>Honest answers</p></div>
+  <details><summary>How does the BUY / WAIT / SKIP verdict work?</summary><p>It compares the latest recorded price with that part's usual (median) recorded price. At or below usual is BUY. Well above usual — more than 10% — is SKIP FOR NOW. Anything in between, or a part recorded for the first time, is WAIT until more history builds up. The recorded low and usual price are shown on every card.</p></details>
+  <details><summary>Are these live prices?</summary><p>No — and we say so plainly. Each price is a real recorded price from the named store on the date shown. Prices are checked and updated daily, and every card shows how fresh its price is. Always tap “Check at store” to confirm the current price before paying.</p></details>
+  <details><summary>Where do the prices come from?</summary><p>Directly from Indian PC stores — MDComputers, PrimeABGB, Vedant Computers, ModxComputers, Amazon India and dozens more — never from an aggregator presented as a store. The rare cross-check-only figure is labelled as such on the card. Full rules are in the <a href="METHODOLOGY.md">methodology</a>, and the raw data is open on GitHub for anyone to audit.</p></details>
+  <details><summary>How often is it updated?</summary><p>Daily. New parts are added across every category — CPU, GPU, RAM (DDR4 and DDR5), SSD, motherboard, PSU, cabinet, monitor and cooler — brand-wise, as verified prices are found.</p></details>
+  <details><summary>Does any store pay to appear here?</summary><p>No. There is no paid placement. If that ever changes, it will be labelled clearly — the verdict stays independent.</p></details>
 </main>
 
 <div class="overlay" id="overlay" onclick="if(event.target===this)closeSheet()"><div class="sheet" id="sheet"></div></div>
 
 <footer class="wrap">
-  <img class="flogo" src="logo-transparent.png" alt="Tech Verdict India"><br>
+  <img class="flogo" src="logo.png" alt="Tech Verdict India"><br>
   <b>No fake prices. Ever.</b><br>
   Every price shows its source and date. See <a href="METHODOLOGY.md">how we record prices</a>.<br>
-  Tech Verdict India — launches, leaks and India prices, decoded daily.
+  Built &amp; maintained by <b>Yogesh Padwal</b> · Tech Verdict India — launches, leaks and India prices, decoded daily.
 </footer>
 
 <script>
@@ -310,6 +369,34 @@ function render(reset){
   }
 }
 function showMore(){shown+=PAGE;render(false);}
+function renderDeals(){
+  const el=document.getElementById('deals');
+  const buys=PARTS.filter(p=>verdictOf(p)[0]==='buy')
+    .map(p=>({p,off:p.med>0?(p.med-p.latest.price_inr)/p.med*100:0}))
+    .sort((a,b)=>b.off-a.off).slice(0,8);
+  if(!buys.length){el.innerHTML='<div class="panel"><p class="meta" style="margin:0">No part is below its usual recorded price right now. That is the honest answer today — check back after the next daily update.</p></div>';return;}
+  el.innerHTML=buys.map(({p,off})=>{
+    const prev=p.list.length>1?p.list[p.list.length-2].price_inr:null;
+    const drop=prev&&p.latest.price_inr<prev?' · dropped from '+fmt(prev):'';
+    return '<button class="deal" onclick="openSheet('+p.idx+')">'+
+      '<span class="dropbadge">BUY · '+off.toFixed(1)+'% below usual'+drop+'</span>'+
+      '<span class="brandtag">'+esc(p.brand)+' · '+esc(p.category)+'</span>'+
+      '<span class="dn">'+esc(p.part)+'</span>'+
+      '<span class="dp">'+fmt(p.latest.price_inr)+'</span>'+
+      '<span class="meta">Usual '+fmt(Math.round(p.med))+' · low '+fmt(p.low)+'<br>'+esc(p.latest.source)+' · '+esc(p.latest.day)+'</span></button>';
+  }).join('');
+}
+function renderTiles(){
+  const counts={};PARTS.forEach(p=>counts[p.category]=(counts[p.category]||0)+1);
+  document.getElementById('tiles').innerHTML=Object.keys(counts).sort().map(c=>
+    '<button class="tile" onclick="goCat(\''+c+'\')"><b>'+esc(c)+'</b><span>'+counts[c]+' parts</span></button>').join('');
+}
+function goCat(c){
+  activeCat=c;
+  document.querySelectorAll('#chips .chip').forEach(x=>x.classList.toggle('on',x.textContent===c));
+  render(true);
+  document.getElementById('prices').scrollIntoView({behavior:'smooth'});
+}
 function toggleWish(idx){
   const part=PARTS[idx].part;
   wish=wish.includes(part)?wish.filter(x=>x!==part):[...wish,part];
@@ -332,11 +419,11 @@ function renderWish(){
 function renderBuilder(){
   const cats=['CPU','GPU','RAM','SSD','Motherboard','PSU','Cabinet','Cooler','Monitor'];
   const el=document.getElementById('builder');
-  el.innerHTML=cats.map(c=>{
+  el.innerHTML='<div class="bgrid">'+cats.map(c=>{
     const opts=PARTS.filter(p=>p.category===c).sort((a,b)=>a.latest.price_inr-b.latest.price_inr)
       .map(p=>'<option value="'+p.idx+'">'+esc(p.part)+' — '+fmt(p.latest.price_inr)+'</option>').join('');
-    return '<label for="b-'+c+'">'+c+'</label><select id="b-'+c+'" data-cat="'+c+'" onchange="builderTotal()">'+opts+'</select>';
-  }).join('')+'<div class="total" id="btotal"></div><p class="meta">Compatibility note: match CPU socket with motherboard (AM4 / AM5 / LGA1700) and RAM type (DDR4 / DDR5) before buying. PSU wattage should cover your GPU.</p>';
+    return '<div><label for="b-'+c+'">'+c+'</label><select id="b-'+c+'" data-cat="'+c+'" onchange="builderTotal()">'+opts+'</select></div>';
+  }).join('')+'</div><div class="total" id="btotal"></div><p class="meta">Compatibility note: match CPU socket with motherboard (AM4 / AM5 / LGA1700) and RAM type (DDR4 / DDR5) before buying. PSU wattage should cover your GPU.</p>';
   builderTotal();
 }
 function builderTotal(){
@@ -374,7 +461,7 @@ function renderBudgets(){
     return '<article class="card budgetcard"><div class="cbody"><div class="brandtag">'+name+'</div>'+
       '<div class="price">'+fmt(total)+'</div>'+
       '<div class="meta" style="margin-bottom:10px"><b>'+combo.name+'</b> · socket, chipset and RAM type checked to match'+note+'</div>'+
-      parts.map(x=>'<div class="bline"><span class="cat">'+esc(x.category)+'</span><span class="nm">'+esc(x.part)+' — <b>'+fmt(x.latest.price_inr)+'</b></span></div>').join('')+
+      parts.map(x=>'<div class="bline"><span class="cat">'+esc(x.category)+'</span><span class="nm">'+esc(x.part)+'</span><span class="bp">'+fmt(x.latest.price_inr)+'</span></div>').join('')+
       '</div></article>';
   };
   const gamingCard=card('Gaming (with GPU)',gamingCombos[0],[pick('GPU')].filter(Boolean),'');
@@ -436,7 +523,7 @@ function openSheet(idx){
   const p=PARTS[idx]; if(!p)return;
   const [cls,label]=verdictOf(p);
   const img=imgOf(p);
-  const hist=[...p.list].reverse().map(r=>'<tr><td>'+esc(r.day)+'</td><td><b>'+fmt(r.price_inr)+'</b></td><td>'+(r.url?'<a target="_blank" rel="noopener" href="'+esc(r.url)+'">'+esc(r.source)+' ↗</a>':esc(r.source))+(isCrossCheck(r.source)?' (cross-check only)':'')+'</td></tr>').join('');
+  const hist=[...p.list].reverse().map(r=>'<tr><td>'+esc(r.day)+'</td><td class="num"><b>'+fmt(r.price_inr)+'</b></td><td>'+(r.url?'<a target="_blank" rel="noopener" href="'+esc(r.url)+'">'+esc(r.source)+' ↗</a>':esc(r.source))+(isCrossCheck(r.source)?' (cross-check only)':'')+'</td></tr>').join('');
   const inWish=wish.includes(p.part);
   document.getElementById('sheet').innerHTML=
     '<button class="close" onclick="closeSheet()" aria-label="Close">✕</button>'+
@@ -448,7 +535,7 @@ function openSheet(idx){
     '<div class="badges">'+freshBadge(p.latest.day)+xcheckBadge(p.latest.source)+'</div>'+
     spark(p.list)+
     '<h4>Specs</h4><table>'+specsOf(p).map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+esc(r[1])+'</td></tr>').join('')+'</table>'+
-    '<h4>Price history</h4><table><tr><th>Date</th><th>Price</th><th>Source</th></tr>'+hist+'</table>'+
+    '<h4>Price history</h4><table><tr><th>Date</th><th class="num">Price</th><th>Source</th></tr>'+hist+'</table>'+
     '<div class="actions">'+
       '<button class="btn'+(inWish?' on':'')+'" data-wish="'+p.idx+'" onclick="toggleWish('+p.idx+')">'+(inWish?'♥ Wishlisted':'♡ Wishlist')+'</button>'+
       '<button class="btn" onclick="sharePart('+p.idx+')">Share on WhatsApp</button>'+
@@ -477,6 +564,7 @@ fetch('data/prices.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.j
   const stores=new Set(rows.filter(r=>!isCrossCheck(r.source)).map(r=>r.source));
   const xchecks=PARTS.filter(p=>isCrossCheck(p.latest.source)).length;
   document.getElementById('herosub').innerHTML=PARTS.length+' parts. Real prices from '+stores.size+' Indian stores. Source and date on every part — one clear <b>BUY / WAIT / SKIP</b> verdict.';
+  document.getElementById('aboutStats').innerHTML='Right now the tracker follows <b>'+PARTS.length+' parts</b> across <b>'+stores.size+' direct Indian stores</b>, with <b>'+rows.length+' dated price records</b> — and it grows every day.';
   document.getElementById('updated').textContent='Last updated '+last+' · '+PARTS.length+' parts tracked · prices checked daily';
   document.getElementById('stats').innerHTML=
     '<div class="stat"><b>'+PARTS.length+'</b><span>parts tracked</span></div>'+
@@ -485,7 +573,7 @@ fetch('data/prices.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.j
     '<div class="stat"><b>'+xchecks+'</b><span>cross-check only (labelled)</span></div>';
   const cats=['All',...new Set(PARTS.map(p=>p.category))].sort((a,b)=>a==='All'?-1:b==='All'?1:a.localeCompare(b));
   document.getElementById('chips').innerHTML=cats.map(c=>'<button class="chip'+(c==='All'?' on':'')+'" onclick="setCat(\''+c+'\',this)">'+esc(c)+'</button>').join('');
-  [()=>render(true),renderBuilder,renderBudgets,renderCompare,renderWish].forEach(f=>{try{f()}catch(e){console.error(e)}});
+  [()=>render(true),renderDeals,renderTiles,renderBuilder,renderBudgets,renderCompare,renderWish].forEach(f=>{try{f()}catch(e){console.error(e)}});
 }).catch(()=>{document.getElementById('cards').innerHTML='<div class="empty">Prices could not be loaded. Please refresh in a moment.</div>';});
 function toggleDark(){document.body.classList.toggle('dark');try{localStorage.setItem('tvi-dark',document.body.classList.contains('dark')?'1':'');}catch(e){}}
 function shareSite(){const u=location.href;if(navigator.share)navigator.share({title:'Tech Verdict India PC Price Tracker',url:u});else window.open('https://wa.me/?text='+encodeURIComponent('Tech Verdict India PC Price Tracker '+u),'_blank');}
