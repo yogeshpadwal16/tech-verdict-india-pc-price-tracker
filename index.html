@@ -252,6 +252,15 @@ table th{font-weight:750}
   details{padding:4px 20px}
   .wordmark{display:none}
 }
+
+.compatbanner{display:none;align-items:center;gap:14px;flex-wrap:wrap;background:#f7ecd2;border:1px solid #e3cf9a;color:#5c4305;border-radius:18px;padding:14px 18px;margin:6px 0 18px;font-weight:650}
+body.dark .compatbanner{background:#3a2f18;border-color:#6b5726;color:var(--gold-soft)}
+.compatbanner.on{display:flex}
+.compatbanner button{margin-left:auto}
+.compatrow{display:flex;justify-content:space-between;gap:14px;width:100%;text-align:left;background:var(--surface2);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin:8px 0;cursor:pointer;color:var(--ink);font:inherit}
+.compatrow:hover{border-color:var(--bronze)}
+.compatrow b{white-space:nowrap}
+.compatgroup{font-weight:800;margin:16px 0 4px}
 </style>
 </head>
 <body>
@@ -310,6 +319,7 @@ table th{font-weight:750}
 
 <main class="wrap">
   <div class="sec" id="prices"><h2 id="cardsTitle">Tracked today</h2><p id="cardsSub">Tap a card for specs →</p></div>
+  <div class="compatbanner" id="compatBanner"></div>
   <div id="cards"><div class="grid"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div></div>
   <div class="morewrap" id="morewrap" style="display:none">
     <button class="morebtn" onclick="showMore()">Show more parts</button>
@@ -370,7 +380,7 @@ table th{font-weight:750}
 const fmt=n=>'₹'+n.toLocaleString('en-IN');
 const esc=s=>String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 function median(a){const s=[...a].sort((x,y)=>x-y);const m=Math.floor(s.length/2);return s.length%2?s[m]:(s[m-1]+s[m])/2;}
-let PARTS=[], activeCat='All', activeDDR='All';
+let PARTS=[], activeCat='All', activeDDR='All', compatFilter=null;
 const PAGE=24; let shown=PAGE, filtered=[];
 function ageDays(day){const t=new Date();t.setHours(0,0,0,0);const d=new Date(day+'T00:00:00');return Math.round((t-d)/86400000);}
 function freshBadge(day){const a=ageDays(day);
@@ -438,6 +448,7 @@ function cardHTML(p){
     '<div class="price">'+fmt(p.latest.price_inr)+'</div>'+
     '<div class="meta">'+esc(p.latest.source)+' · '+esc(p.latest.day)+'<br>'+note+'</div>'+
     '<div class="badges">'+ddrBadge(p)+freshBadge(p.latest.day)+xcheckBadge(p.latest.source)+'</div>'+
+    compatHTML(p)+
     '<div class="actions">'+
       '<button class="btn'+(inWish?' on':'')+'" data-wish="'+p.idx+'" onclick="event.stopPropagation();toggleWish('+p.idx+')">'+(inWish?'♥ Wishlisted':'♡ Wishlist')+'</button>'+
       '<span style="flex:1;display:flex" onclick="event.stopPropagation()">'+storeLink(p,'btn primary')+'</span>'+
@@ -447,13 +458,17 @@ function render(reset){
   if(reset)shown=PAGE;
   const q=document.getElementById('q').value.trim().toLowerCase();
   const sort=document.getElementById('sort').value;
-  filtered=PARTS.filter(p=>matchesDDR(p)&&(activeCat==='All'||p.category===activeCat)&&(!q||(p.part+' '+p.brand+' '+p.category).toLowerCase().includes(q)));
+  filtered=PARTS.filter(p=>(!compatFilter||compatFilter.set.has(p.idx))&&matchesDDR(p)&&(activeCat==='All'||p.category===activeCat)&&(!q||(p.part+' '+p.brand+' '+p.category).toLowerCase().includes(q)));
   if(sort==='low')filtered.sort((a,b)=>a.latest.price_inr-b.latest.price_inr);
   else if(sort==='high')filtered.sort((a,b)=>b.latest.price_inr-a.latest.price_inr);
   else if(sort==='new')filtered.sort((a,b)=>a.latest.day<b.latest.day?1:a.latest.day>b.latest.day?-1:a.part.localeCompare(b.part));
   else if(activeCat==='All'&&!q)filtered.sort((a,b)=>a.category.localeCompare(b.category)||a.part.localeCompare(b.part));
   else filtered.sort((a,b)=>a.part.localeCompare(b.part));
+  const cb=document.getElementById('compatBanner');
+  if(cb){cb.className='compatbanner'+(compatFilter?' on':'');
+    cb.innerHTML=compatFilter?'Showing parts compatible with <b>'+esc(compatFilter.name)+'</b> ('+filtered.length+' parts)<button class="btn" onclick="clearCompat()">Clear compatibility filter</button>':'';}
   document.getElementById('cardsTitle').textContent=
+    compatFilter?'Compatible with '+compatFilter.name:
     q?'Results for “'+document.getElementById('q').value.trim()+'”':
     activeDDR!=='All'?(activeCat==='All'?activeDDR+' build parts':activeCat+' · '+activeDDR):
     activeCat==='All'?'Tracked today':activeCat;
@@ -467,7 +482,7 @@ function render(reset){
     more.style.display='none';return;
   }
   const visible=filtered.slice(0,shown);
-  if(activeCat==='All'&&!q&&sort==='name'){
+  if(activeCat==='All'&&!q&&!compatFilter&&sort==='name'){
     const cats={}; visible.forEach(p=>{(cats[p.category]=cats[p.category]||[]).push(p);});
     main.innerHTML=Object.keys(cats).sort().map(cat=>
       '<div class="sec" style="margin-top:30px"><h2 style="font-size:26px">'+esc(cat)+'</h2><p>'+filtered.filter(p=>p.category===cat).length+' parts</p></div>'+
@@ -539,18 +554,30 @@ function renderBuilder(){
   const el=document.getElementById('builder');
   const prev={}; document.querySelectorAll('#builder select').forEach(s=>{prev[s.dataset.cat]=s.value;});
   el.innerHTML='<div class="bgrid">'+cats.map(c=>{
-    const opts=PARTS.filter(p=>p.category===c&&matchesDDR(p)).sort((a,b)=>a.latest.price_inr-b.latest.price_inr)
+    const boardSel=(prev.Motherboard!=null&&PARTS[+prev.Motherboard]&&matchesDDR(PARTS[+prev.Motherboard]))?PARTS[+prev.Motherboard]:PARTS.filter(p=>p.category==='Motherboard'&&matchesDDR(p)).sort((a,b)=>a.latest.price_inr-b.latest.price_inr)[0]||null;
+    const boardSock=boardSel?socketOf(boardSel):'', boardDDR=boardSel?platformDDR(boardSel):[];
+    const opts=PARTS.filter(p=>p.category===c&&matchesDDR(p)&&(
+      !boardSel||c==='Motherboard'||
+      (c==='CPU'?(!boardSock||socketOf(p)===boardSock):
+       c==='RAM'?(!boardDDR.length||platformDDR(p).some(d=>boardDDR.includes(d))):true)
+    )).sort((a,b)=>a.latest.price_inr-b.latest.price_inr)
       .map(p=>'<option value="'+p.idx+'">'+esc(p.part)+' — '+fmt(p.latest.price_inr)+'</option>').join('');
     const none=['GPU','Cooler','Monitor'].includes(c)?'<option value="-1">None</option>':'';
-    return '<div><label for="b-'+c+'">'+c+'</label><select id="b-'+c+'" data-cat="'+c+'" onchange="builderTotal()">'+none+opts+'</select></div>';
+    return '<div><label for="b-'+c+'">'+c+'</label><select id="b-'+c+'" data-cat="'+c+'" onchange="builderChange(\''+c+'\')">'+none+opts+'</select></div>';
   }).join('')+'</div><div class="total" id="btotal"></div><div id="bwarn"></div><p class="meta">'+(activeDDR==='All'?'':'Showing '+activeDDR+'-build CPU, motherboard and RAM options only (other parts work in either build). ')+'Compatibility note: match CPU socket with motherboard (AM4 / AM5 / LGA1700) and RAM type (DDR4 / DDR5) before buying. PSU wattage should cover your GPU.</p>';
   cats.forEach(c=>{const s=document.getElementById('b-'+c);
     if(s&&prev[c]!=null&&[...s.options].some(o=>o.value===prev[c]))s.value=prev[c];});
+  const mb=document.getElementById('b-Motherboard');
+  const defBoard=PARTS.filter(p=>p.category==='Motherboard'&&matchesDDR(p)).sort((a,b)=>a.latest.price_inr-b.latest.price_inr)[0];
+  if(mb&&defBoard&&!(prev.Motherboard!=null&&[...mb.options].some(o=>o.value===prev.Motherboard)))mb.value=String(defBoard.idx);
   const bs=document.getElementById('builderSub');
   if(bs)bs.textContent=activeDDR==='All'?'Real prices, live total':activeDDR+' build · real prices, live total';
   builderTotal();
 }
 function socketOf(p){if(!p)return '';
+  const t=specText(p);
+  const sm=t.match(/\b(AM4|AM5|LGA1700|LGA1851)\b/i);
+  if(sm&&(p.category==='CPU'||p.category==='Motherboard'))return sm[1].toUpperCase();
   const n=p.part;
   if(/Ryzen [3579] [12345]\d{3}/i.test(n))return 'AM4';
   if(/Ryzen [3579] (7|8|9)\d{3}/i.test(n))return 'AM5';
@@ -560,6 +587,8 @@ function socketOf(p){if(!p)return '';
   if(/(B760|H610|Z790|B660|H670|Z690)/i.test(n))return 'LGA1700';
   if(/(B860|Z890|H810)/i.test(n))return 'LGA1851';
   return '';}
+
+function builderChange(cat){if(cat==='Motherboard')renderBuilder();else builderTotal();}
 function builderTotal(){
   let total=0; const sel={};
   document.querySelectorAll('#builder select').forEach(s=>{const p=PARTS[+s.value]; sel[s.dataset.cat]=p||null; if(p)total+=p.latest.price_inr;});
@@ -575,6 +604,9 @@ function builderTotal(){
   if(!sel.GPU&&sel.CPU&&/(\dF\b)/i.test(sel.CPU.part))w.push('This CPU has no built-in graphics and no GPU is selected — it will not display anything.');
   const psuW=sel.PSU?+(sel.PSU.part.match(/(\d{3,4})\s?W\b/)||[0,0])[1]:0;
   if(sel.GPU&&psuW&&psuW<450)w.push('PSU is only '+psuW+'W — check it covers your GPU before buying.');
+  const bc=document.getElementById('bcompat');
+  if(bc&&sel.Motherboard){const sk=socketOf(sel.Motherboard),dd=platformDDR(sel.Motherboard);
+    bc.innerHTML='<p class="meta" style="background:#eef3fb;color:#1d4e89;padding:14px 18px;border-radius:16px;font-weight:650">CPU and RAM options above are filtered to parts compatible with '+esc(sel.Motherboard.part)+(sk?' ('+sk+' socket':'')+(dd.length?(sk?', ':' (')+dd.join(' / ')+' RAM':'')+(sk||dd.length?')':'')+'. Pick another motherboard to change the list.</p>';}
   const el=document.getElementById('bwarn');
   if(el)el.innerHTML=w.length?'<p class="meta" style="background:#fdf3d7;color:#8a6d00;padding:14px 18px;border-radius:16px;font-weight:650">⚠ '+w.map(esc).join('<br>⚠ ')+'</p>'
     :'<p class="meta" style="background:#e5f6ec;color:#14713c;padding:14px 18px;border-radius:16px;font-weight:650">✓ No socket / RAM mismatch detected from part names. Still confirm exact specs before buying.</p>';
@@ -678,6 +710,78 @@ function specsOf(p){
   const chip=n.match(/\b(B\d{3}|X\d{3}|Z\d{3}|H\d{3}|A\d{3})\b/i); if(chip&&p.category==='Motherboard')rows.push(['Chipset (in model name)',chip[1].toUpperCase()]);
   const seen=new Set();return rows.filter(r=>{const k=r[0].toLowerCase();if(seen.has(k))return false;seen.add(k);return true;});
 }
+
+function platformDDR(p){
+  if(p.category==='CPU'){const sk=socketOf(p);
+    if(sk==='AM4')return ['DDR4']; if(sk==='AM5'||sk==='LGA1851')return ['DDR5'];
+    if(sk==='LGA1700')return ['DDR4','DDR5']; return [];}
+  if(p.category==='RAM'||p.category==='Motherboard'){
+    const t=specText(p),d4=/DDR4/i.test(t),d5=/DDR5/i.test(t);
+    if(d4&&d5)return ['DDR4','DDR5']; if(d4)return ['DDR4']; if(d5)return ['DDR5'];
+    if(p.category==='Motherboard')return ddrOf(p);
+    return [];}
+  return [];
+}
+function coolerSockets(p){const t=specText(p);const out=[];
+  ['AM4','AM5','LGA1700','LGA1851'].forEach(sk=>{if(new RegExp('\\b'+sk+'\\b','i').test(t))out.push(sk);});
+  return out;}
+function compatibleWith(anchor){
+  const sock=socketOf(anchor), ddrs=platformDDR(anchor);
+  const groups={CPU:[],Motherboard:[],RAM:[],neutral:[]};
+  if(!sock&&!ddrs.length)return {sock,ddrs,groups,all:[],verified:false};
+  PARTS.forEach(p=>{
+    if(p.idx===anchor.idx)return;
+    if(p.category==='CPU'){if(sock&&socketOf(p)===sock)groups.CPU.push(p);}
+    else if(p.category==='Motherboard'){
+      if(anchor.category==='CPU'){if(sock&&socketOf(p)===sock)groups.Motherboard.push(p);}
+      else if(anchor.category==='RAM'){const bd=platformDDR(p);if(bd.length&&ddrs.some(d=>bd.includes(d)))groups.Motherboard.push(p);}
+    }
+    else if(p.category==='RAM'){const rd=platformDDR(p);if(rd.length&&ddrs.some(d=>rd.includes(d)))groups.RAM.push(p);}
+    else if(p.category==='Cooler'){
+      const cs=coolerSockets(p);
+      if(!cs.length||!sock||cs.includes(sock))groups.neutral.push(p);
+    }
+    else if(NEUTRAL_CATS.includes(p.category))groups.neutral.push(p);
+  });
+  // RAM anchor: compatible CPUs are those whose platform supports this RAM type
+  if(anchor.category==='RAM'){
+    groups.CPU=PARTS.filter(p=>p.category==='CPU'&&platformDDR(p).some(d=>ddrs.includes(d)));
+  }
+  const byPrice=(a,b)=>a.latest.price_inr-b.latest.price_inr;
+  Object.values(groups).forEach(g=>g.sort(byPrice));
+  const all=[...groups.CPU,...groups.Motherboard,...groups.RAM,...groups.neutral];
+  return {sock,ddrs,groups,all,verified:true};
+}
+function compatHTML(p){
+  if(!['Motherboard','CPU','RAM'].includes(p.category))return '';
+  const c=compatibleWith(p);
+  if(!c.verified)return '<h4>Compatible components</h4><p class="meta">Compatibility not verified for this part yet — socket/RAM type is not confirmed in our records, so we will not guess. Confirm exact specs before buying.</p>';
+  const label={CPU:'Compatible CPUs'+(c.sock?' ('+c.sock+' socket)':''),
+    Motherboard:'Compatible motherboards'+(c.sock?' ('+c.sock+' socket)':''),
+    RAM:'Compatible RAM'+(c.ddrs.length?' ('+c.ddrs.join(' / ')+')':'')};
+  let h='<h4>Compatible components</h4><p class="meta">Matched by '+(c.sock?'socket '+c.sock:'')+(c.sock&&c.ddrs.length?' + ':'')+(c.ddrs.length?c.ddrs.join(' / ')+' RAM':'')+' from recorded specs. Tap a part to open it.</p>';
+  ['CPU','Motherboard','RAM'].forEach(cat=>{
+    const g=c.groups[cat]; if(!g.length)return;
+    h+='<div class="compatgroup">'+label[cat]+' · '+g.length+' tracked</div>'+
+      g.slice(0,3).map(x=>'<button class="compatrow" onclick="openSheet('+x.idx+')"><span>'+esc(x.part)+'</span><b>'+fmt(x.latest.price_inr)+'</b></button>').join('')+
+      (g.length>3?'<div class="meta">Cheapest 3 shown · '+(g.length-3)+' more in the full list below</div>':'');
+  });
+  h+='<p class="meta" style="margin-top:14px">GPU, SSD, PSU, cabinet and monitor ('+c.groups.neutral.filter(x=>x.category!=='Cooler').length+' tracked) generally work with this '+(p.category==='RAM'?'RAM':p.category.toLowerCase())+' — still check PSU wattage, cabinet size and connectors. Coolers: check the socket bracket in the box'+(c.sock?' supports '+c.sock:'')+' before buying.</p>';
+  h+='<div class="actions" style="padding-top:10px"><button class="btn primary" onclick="showCompatible('+p.idx+')">Show all '+c.all.length+' compatible parts</button></div>';
+  return h;
+}
+function showCompatible(idx){
+  const p=PARTS[idx]; if(!p)return;
+  const c=compatibleWith(p); if(!c.verified)return;
+  compatFilter={idx,name:p.part,set:new Set(c.all.map(x=>x.idx))};
+  activeCat='All'; activeDDR='All';
+  document.getElementById('q').value='';
+  document.querySelectorAll('#chips .chip').forEach(x=>x.classList.toggle('on',x.textContent==='All'));
+  document.querySelectorAll('.ddrbtn').forEach(x=>{const on=x.dataset.ddr==='All';x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false');});
+  closeSheet(); render(true); renderBuilder(); renderBudgets();
+  document.getElementById('prices').scrollIntoView({behavior:'smooth'});
+}
+function clearCompat(){compatFilter=null;render(true);}
 function openSheet(idx){
   const p=PARTS[idx]; if(!p)return;
   const [cls,label]=verdictOf(p);
@@ -701,7 +805,7 @@ function openSheet(idx){
     '</div>'+
     '<div class="actions" style="padding-top:10px">'+storeLink(p,'btn primary')+'</div>'+
     '<p class="note">Specs above come from the price record, manufacturer-verified data for listed parts, or the exact model name where labelled — never guessed. If a detail is not shown, it is not verified yet. Always confirm the exact model, socket/RAM match and connectors before buying.</p>';
-  document.getElementById('overlay').classList.add('open');
+  const ov=document.getElementById('overlay');ov.classList.add('open');ov.scrollTop=0;
   const cb=document.querySelector('#sheet .close'); if(cb)cb.focus();
   document.body.style.overflow='hidden';
 }
@@ -750,6 +854,7 @@ function setDDR(d,el){
   render(true); renderBuilder(); renderBudgets();
 }
 function clearFilters(){
+  compatFilter=null;
   document.getElementById('q').value='';
   activeCat='All';
   document.querySelectorAll('#chips .chip').forEach(x=>x.classList.toggle('on',x.textContent==='All'));
