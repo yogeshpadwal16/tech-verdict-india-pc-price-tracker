@@ -7,6 +7,12 @@
 <meta name="description" content="Real recorded PC part prices from Indian stores, source and date on every part, with a clear BUY / WAIT / SKIP verdict.">
 <link rel="icon" href="logo-round.png">
 <meta name="theme-color" content="#faf7f0">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Tech Verdict">
 <link rel="canonical" href="https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Tech Verdict India — PC Price Tracker">
@@ -874,9 +880,20 @@ body.dark select,body.dark .panel select,body.dark .filterrow select,body.dark .
    switching (textContent) cannot wipe the SVG. */
 .moremenu summary{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:6px!important;line-height:1!important}
 .moremenu summary::after{content:none!important;display:none!important}
-.moremenu summary .morechev{flex:none;display:block;width:12px;height:8px;align-self:center;transition:transform .18s ease}
-.moremenu[open] summary .morechev{transform:rotate(180deg)}
+.moremenu summary .morechev{flex:none;display:block;width:12px;height:8px;align-self:center;transform:translateY(-2px);transition:transform .18s ease}
+.moremenu[open] summary .morechev{transform:translateY(-2px) rotate(180deg)}
 @media(prefers-reduced-motion:reduce){.moremenu summary .morechev{transition:none}}
+
+/* PWA install pill — shown only when the browser offers installation */
+.installbtn{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:60;
+  display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;
+  background:var(--bronze);color:#fff;font:inherit;font-size:14px;font-weight:750;
+  padding:13px 20px;border-radius:999px;box-shadow:0 14px 34px rgba(90,70,20,.32)}
+.installbtn[hidden]{display:none}
+.installbtn:active{transform:scale(.97)}
+.installbtn:focus-visible{outline:3px solid var(--bronze2);outline-offset:2px}
+@media(max-width:760px){.installbtn{bottom:calc(86px + env(safe-area-inset-bottom));right:14px;padding:12px 17px}}
+@media(prefers-reduced-motion:reduce){.installbtn{transition:none}}
 </style>
 </head>
 <body>
@@ -2302,6 +2319,32 @@ addEventListener('hashchange',()=>{try{restoreBuildFromHash();}catch(e){}});
   check();
 })();
 
+</script>
+
+<button class="installbtn" id="installBtn" type="button" hidden aria-label="Install Tech Verdict app">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12"/><path d="m6.5 10.5 5.5 5.5 5.5-5.5"/><path d="M4 20h16"/></svg>
+  Install app
+</button>
+<script>
+(function(){
+  if('serviceWorker' in navigator){
+    addEventListener('load',function(){
+      navigator.serviceWorker.register('sw.js').catch(function(){});
+    });
+  }
+  var deferred=null, btn=document.getElementById('installBtn');
+  var standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+  if(standalone||!btn)return;
+  addEventListener('beforeinstallprompt',function(e){
+    e.preventDefault(); deferred=e; btn.hidden=false;
+  });
+  btn.addEventListener('click',function(){
+    if(!deferred)return;
+    deferred.prompt();
+    deferred.userChoice.then(function(){deferred=null;btn.hidden=true;});
+  });
+  addEventListener('appinstalled',function(){deferred=null;btn.hidden=true;});
+})();
 </script>
 </body>
 </html>
