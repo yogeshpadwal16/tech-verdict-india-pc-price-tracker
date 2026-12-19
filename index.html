@@ -811,6 +811,16 @@ body.dark .cmpthumb,body.dark .wishthumb{background:#f7f4ec}
 .stat{justify-content:center;text-align:left}
 .stat .stxt{flex:0 1 auto;min-width:0}
 .stat .stxt>span{display:block;min-height:2.6em;line-height:1.3;text-wrap:balance}
+
+/* ===== STAT OVERLAP FIX 2026-12-19 ===== */
+.stat{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:center!important;gap:14px!important}
+.stat .sico{flex:0 0 46px!important;width:46px!important;height:46px!important;position:static!important;margin:0!important;transform:none!important}
+.stat .stxt{flex:0 1 auto!important;min-width:0!important;position:static!important;margin:0!important}
+.stat .stxt b,.stat .stxt>span{white-space:nowrap}
+.moremenu summary{display:flex!important;align-items:center!important;gap:6px}
+.moremenu summary::after{margin-left:0!important;align-self:center;transform:rotate(45deg) translateY(-1px)}
+@media(max-width:760px){.stat{gap:10px!important}.stat .sico{flex-basis:40px!important;width:40px!important;height:40px!important}}
+@media(max-width:480px){.stat .sico{flex-basis:36px!important;width:36px!important;height:36px!important}}
 </style>
 </head>
 <body>
