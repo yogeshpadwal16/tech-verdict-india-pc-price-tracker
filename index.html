@@ -430,6 +430,17 @@ body.dark .xcheck{background:#2a2140;color:#c4b0f5}
 body.dark .acbox{background:var(--surface)}
 body.dark .fpscell{background:var(--surface2)}
 @media(max-width:560px){.wordmark{font-size:15px}.langsel{height:36px;font-size:12.5px;padding:0 6px;max-width:84px}.topin{gap:8px}}
+
+/* Button overflow + first-load fixes 2026-12-19 */
+.actions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;width:100%}
+.actions .btn,.actions>span{min-width:0!important;width:100%}
+.actions>span{display:flex}
+.actions .btn{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:12px 6px;font-size:13.5px;line-height:1.2}
+.sheet .actions{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.sheet .actions:has(> .btn:only-child),.sheet .actions:has(> span:only-child){grid-template-columns:minmax(0,1fr)}
+.skel{height:300px}
+.loadnote{grid-column:1/-1;color:var(--muted);font-weight:650;padding:8px 2px}
+@media(max-width:560px){.actions .btn{font-size:13px;padding:12px 4px}}
 </style>
 </head>
 <body>
@@ -449,19 +460,19 @@ body.dark .fpscell{background:var(--surface2)}
 </div>
 
 <header class="hero wrap">
-  <div class="eyebrow">PC Price Tracker · India</div>
-  <h1>PC prices,<br><em>decoded.</em></h1>
+  <div class="eyebrow" data-i18n="eyebrow">PC Price Tracker · India</div>
+  <h1><span data-i18n="hero1">PC prices,</span><br><em data-i18n="hero2">decoded.</em></h1>
   <p class="sub" id="herosub">Real prices from Indian stores. Source and date on every part — one clear <b>BUY / WAIT / SKIP</b> verdict.</p>
-  <div class="stats" id="stats"></div>
+  <div class="stats" id="stats"><div class="stat"><b>—</b><span>parts tracked</span></div><div class="stat"><b>—</b><span>direct Indian stores</span></div><div class="stat"><b>—</b><span>dated price records</span></div><div class="stat"><b>—</b><span>cross-check only (labelled)</span></div></div>
   <div class="updated" id="updated"></div>
 </header>
 
 <div class="wrap">
   <div class="alertbanner" id="alertBanner" role="status"></div>
   <div class="sec" id="deals-sec"><h2 data-i18n="deals">Today's best deals</h2><p>BUY verdict · below usual price</p></div>
-  <div class="deals" id="deals"></div>
+  <div class="deals" id="deals"><p class="loadnote">Loading today’s deals…</p></div>
   <div class="sec" id="cats-sec"><h2 data-i18n="browse">Browse by category</h2><p>Every part, brand-wise</p></div>
-  <div class="tiles" id="tiles"></div>
+  <div class="tiles" id="tiles"><p class="loadnote">Loading categories…</p></div>
 </div>
 
 <div class="toolbar">
@@ -663,7 +674,7 @@ function ddrBadge(p){
 }
 function imgOf(p){return p.latest.image||p.image||'';}
 function storeLink(p,cls){const u=p.latest.url;
-  return u?'<a class="'+cls+'" target="_blank" rel="noopener" href="'+esc(u)+'">'+t('checkStore')+' ↗</a>'
+  return u?'<a class="'+cls+'" target="_blank" rel="noopener" title="'+esc(t('checkStore'))+'" href="'+esc(u)+'">'+t('checkStore')+' ↗</a>'
           :'<a class="'+cls+'" target="_blank" rel="noopener" href="https://www.google.com/search?q='+encodeURIComponent(p.part+' price India '+p.latest.source)+'">Search this part</a>';}
 let wish=[]; try{wish=JSON.parse(localStorage.getItem('tvi-wish')||'[]');if(!Array.isArray(wish))wish=[];}catch(e){wish=[];}
 wish=wish.map(w=>typeof w==='string'?{part:w,addedPrice:null,target:null,alert:true}:w).filter(w=>w&&w.part);
@@ -1411,9 +1422,9 @@ function restoreBuildFromHash(){
 /*FEATURES10*/
 /* ===== Features10: FPS, upgrade, chart, stock, EMI, i18n, autocomplete, report ===== */
 const I18N={
- en:{prices:'Prices',budget:'Budget',builder:'Builder',upgrade:'Upgrade',budgetBuilds:'Budget Builds',compare:'Compare',wishlist:'Wishlist',wishlisted:'Wishlisted',about:'About',deals:"Today's best deals",browse:'Browse by category',finder:'Build for my budget',builderH:'PC Builder',psu:'PSU wattage calculator',faq:'FAQ',upgradeH:'Upgrade checker',upgradeSub:'What should you upgrade next?',emiH:'EMI calculator',emiSub:'Monthly cost, honestly shown',emiAmt:'Amount (₹)',emiMonths:'Months',emiRate:'Interest rate (% per year)',searchPh:'Search a part or brand…  RTX 5060, Corsair, B650',showMore:'Show more parts',findBuild:'Find my build',checkStore:'Check at store',tracked:'Tracked today'},
- hi:{prices:'कीमतें',budget:'बजट',builder:'बिल्डर',upgrade:'अपग्रेड',budgetBuilds:'बजट बिल्ड',compare:'तुलना',wishlist:'विशलिस्ट',wishlisted:'विशलिस्ट में है',about:'हमारे बारे में',deals:'आज के सबसे अच्छे सौदे',browse:'श्रेणी के अनुसार देखें',finder:'मेरे बजट में PC बनाएँ',builderH:'PC बिल्डर',psu:'PSU वॉटेज कैलकुलेटर',faq:'आम सवाल',upgradeH:'अपग्रेड चेकर',upgradeSub:'अगला अपग्रेड क्या होना चाहिए?',emiH:'EMI कैलकुलेटर',emiSub:'मासिक खर्च, साफ़-साफ़',emiAmt:'राशि (₹)',emiMonths:'महीने',emiRate:'ब्याज दर (% प्रति वर्ष)',searchPh:'पार्ट या ब्रांड खोजें…  RTX 5060, Corsair, B650',showMore:'और पार्ट दिखाएँ',findBuild:'मेरा बिल्ड खोजें',checkStore:'स्टोर पर देखें',tracked:'आज ट्रैक किए गए'},
- mr:{prices:'किमती',budget:'बजेट',builder:'बिल्डर',upgrade:'अपग्रेड',budgetBuilds:'बजेट बिल्ड',compare:'तुलना',wishlist:'विशलिस्ट',wishlisted:'विशलिस्टमध्ये आहे',about:'आमच्याबद्दल',deals:'आजच्या सर्वोत्तम डील्स',browse:'प्रकारानुसार पहा',finder:'माझ्या बजेटमध्ये PC बनवा',builderH:'PC बिल्डर',psu:'PSU वॅटेज कॅल्क्युलेटर',faq:'वारंवार विचारले जाणारे प्रश्न',upgradeH:'अपग्रेड चेकर',upgradeSub:'पुढील अपग्रेड काय असावा?',emiH:'EMI कॅल्क्युलेटर',emiSub:'मासिक खर्च, स्पष्टपणे',emiAmt:'रक्कम (₹)',emiMonths:'महिने',emiRate:'व्याजदर (% दरवर्षी)',searchPh:'पार्ट किंवा ब्रँड शोधा…  RTX 5060, Corsair, B650',showMore:'आणखी पार्ट दाखवा',findBuild:'माझा बिल्ड शोधा',checkStore:'स्टोअरवर पहा',tracked:'आज ट्रॅक केलेले'}
+ en:{prices:'Prices',budget:'Budget',builder:'Builder',upgrade:'Upgrade',budgetBuilds:'Budget Builds',compare:'Compare',wishlist:'Wishlist',wishlisted:'Wishlisted',about:'About',deals:"Today's best deals",browse:'Browse by category',finder:'Build for my budget',builderH:'PC Builder',psu:'PSU wattage calculator',faq:'FAQ',upgradeH:'Upgrade checker',upgradeSub:'What should you upgrade next?',emiH:'EMI calculator',emiSub:'Monthly cost, honestly shown',emiAmt:'Amount (₹)',emiMonths:'Months',emiRate:'Interest rate (% per year)',searchPh:'Search a part or brand…  RTX 5060, Corsair, B650',showMore:'Show more parts',findBuild:'Find my build',checkStore:'Check store',tracked:'Tracked today',eyebrow:'PC Price Tracker · India',hero1:'PC prices,',hero2:'decoded.',heroSub0:'Real prices from Indian stores. Source and date on every part — one clear <b>BUY / WAIT / SKIP</b> verdict.',heroSub:'{parts} parts. Real prices from {stores} Indian stores. Source and date on every part — one clear <b>BUY / WAIT / SKIP</b> verdict.'},
+ hi:{prices:'कीमतें',budget:'बजट',builder:'बिल्डर',upgrade:'अपग्रेड',budgetBuilds:'बजट बिल्ड',compare:'तुलना',wishlist:'विशलिस्ट',wishlisted:'विशलिस्ट ✓',about:'हमारे बारे में',deals:'आज के सबसे अच्छे सौदे',browse:'श्रेणी के अनुसार देखें',finder:'मेरे बजट में PC बनाएँ',builderH:'PC बिल्डर',psu:'PSU वॉटेज कैलकुलेटर',faq:'आम सवाल',upgradeH:'अपग्रेड चेकर',upgradeSub:'अगला अपग्रेड क्या होना चाहिए?',emiH:'EMI कैलकुलेटर',emiSub:'मासिक खर्च, साफ़-साफ़',emiAmt:'राशि (₹)',emiMonths:'महीने',emiRate:'ब्याज दर (% प्रति वर्ष)',searchPh:'पार्ट या ब्रांड खोजें…  RTX 5060, Corsair, B650',showMore:'और पार्ट दिखाएँ',findBuild:'मेरा बिल्ड खोजें',checkStore:'स्टोर देखें',tracked:'आज ट्रैक किए गए',eyebrow:'PC कीमत ट्रैकर · भारत',hero1:'PC कीमतें,',hero2:'साफ़ समझें।',heroSub0:'भारतीय स्टोरों की असली कीमतें। हर पार्ट पर स्रोत और तारीख़ — एक साफ़ <b>BUY / WAIT / SKIP</b> फैसला।',heroSub:'{parts} पार्ट। {stores} भारतीय स्टोरों की असली कीमतें। हर पार्ट पर स्रोत और तारीख़ — एक साफ़ <b>BUY / WAIT / SKIP</b> फैसला।'},
+ mr:{prices:'किमती',budget:'बजेट',builder:'बिल्डर',upgrade:'अपग्रेड',budgetBuilds:'बजेट बिल्ड',compare:'तुलना',wishlist:'विशलिस्ट',wishlisted:'विशलिस्ट ✓',about:'आमच्याबद्दल',deals:'आजच्या सर्वोत्तम डील्स',browse:'प्रकारानुसार पहा',finder:'माझ्या बजेटमध्ये PC बनवा',builderH:'PC बिल्डर',psu:'PSU वॅटेज कॅल्क्युलेटर',faq:'वारंवार विचारले जाणारे प्रश्न',upgradeH:'अपग्रेड चेकर',upgradeSub:'पुढील अपग्रेड काय असावा?',emiH:'EMI कॅल्क्युलेटर',emiSub:'मासिक खर्च, स्पष्टपणे',emiAmt:'रक्कम (₹)',emiMonths:'महिने',emiRate:'व्याजदर (% दरवर्षी)',searchPh:'पार्ट किंवा ब्रँड शोधा…  RTX 5060, Corsair, B650',showMore:'आणखी पार्ट दाखवा',findBuild:'माझा बिल्ड शोधा',checkStore:'स्टोअर पहा',tracked:'आज ट्रॅक केलेले',eyebrow:'PC किंमत ट्रॅकर · भारत',hero1:'PC किमती,',hero2:'स्पष्टपणे।',heroSub0:'भारतीय स्टोअर्सच्या खऱ्या किमती. प्रत्येक पार्टवर स्रोत आणि तारीख — एक स्पष्ट <b>BUY / WAIT / SKIP</b> निर्णय.',heroSub:'{parts} पार्ट. {stores} भारतीय स्टोअर्सच्या खऱ्या किमती. प्रत्येक पार्टवर स्रोत आणि तारीख — एक स्पष्ट <b>BUY / WAIT / SKIP</b> निर्णय.'}
 };
 let LANG='en'; try{LANG=localStorage.getItem('tvi-lang')||'en'; if(!I18N[LANG])LANG='en';}catch(e){}
 function t(k){return (I18N[LANG]&&I18N[LANG][k])||I18N.en[k]||k;}
@@ -1424,8 +1435,12 @@ function applyLang(l,rerender){
   document.querySelectorAll('[data-i18n]').forEach(el=>{el.textContent=t(el.dataset.i18n);});
   document.querySelectorAll('[data-i18n-ph]').forEach(el=>{el.placeholder=t(el.dataset.i18nPh);});
   const sel=document.getElementById('langSel'); if(sel)sel.value=LANG;
+  updateHero();
   if(rerender&&typeof PARTS!=='undefined'&&PARTS.length){try{render(false);}catch(e){} try{renderWish();}catch(e){}}
 }
+let HERO_COUNTS=null;
+function updateHero(){const el=document.getElementById('herosub');if(!el)return;
+  el.innerHTML=HERO_COUNTS?t('heroSub').replace('{parts}',HERO_COUNTS.parts).replace('{stores}',HERO_COUNTS.stores):t('heroSub0');}
 function setLang(l){applyLang(l,true);}
 
 /* --- Stock: only from explicit data text, never invented --- */
@@ -1476,7 +1491,7 @@ function priceChart(list){
     const r=rows[0];
     return '<div class="chartwrap"><svg viewBox="0 0 560 150" role="img" aria-label="Price chart, one record"><circle cx="280" cy="62" r="7" fill="#b8860b"/><text x="280" y="40" text-anchor="middle" font-size="17" font-weight="800" fill="currentColor">'+fmt(r.price_inr)+'</text><text x="280" y="94" text-anchor="middle" font-size="13" fill="currentColor" opacity=".65">'+esc(r.day)+' · '+esc(r.source)+'</text></svg><p class="meta" style="margin:4px 0 0;text-align:center">Only one recorded price so far — the chart will grow as daily prices are recorded.</p></div>';
   }
-  const W=560,H=200,L=74,R=18,T=30,B=38,ps=rows.map(r=>r.price_inr);
+  const W=560,H=200,L=84,R=30,T=30,B=38,ps=rows.map(r=>r.price_inr);
   const min=Math.min(...ps),max=Math.max(...ps),span=(max-min)||1;
   const x=i=>L+(i/(rows.length-1))*(W-L-R), y=v=>T+(1-(v-min)/span)*(H-T-B);
   const pts=rows.map((r,i)=>x(i).toFixed(1)+','+y(r.price_inr).toFixed(1)).join(' ');
@@ -1487,8 +1502,8 @@ function priceChart(list){
    '<polyline points="'+pts+'" fill="none" stroke="#b8860b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>'+dots+
    '<text x="'+(L-8)+'" y="'+(y(max)+4)+'" text-anchor="end" font-size="12.5" font-weight="700" fill="#b42318">'+fmt(max)+'</text>'+
    '<text x="'+(L-8)+'" y="'+(y(min)+4)+'" text-anchor="end" font-size="12.5" font-weight="700" fill="#14713c">'+fmt(min)+'</text>'+
-   '<text x="'+x(iMin)+'" y="'+Math.min(H-B+30,y(min)+24)+'" text-anchor="middle" font-size="12" font-weight="800" fill="#14713c">low</text>'+
-   '<text x="'+x(iMax)+'" y="'+Math.max(14,y(max)-12)+'" text-anchor="middle" font-size="12" font-weight="800" fill="#b42318">high</text>'+
+   '<text x="'+Math.max(L+16,Math.min(W-R-16,x(iMin)))+'" y="'+Math.min(H-B+30,y(min)+24)+'" text-anchor="middle" font-size="12" font-weight="800" fill="#14713c">low</text>'+
+   '<text x="'+Math.max(L+16,Math.min(W-R-16,x(iMax)))+'" y="'+Math.max(14,y(max)-12)+'" text-anchor="middle" font-size="12" font-weight="800" fill="#b42318">high</text>'+
    '<text x="'+L+'" y="'+(H-8)+'" font-size="12.5" fill="currentColor" opacity=".65">'+esc(rows[0].day)+'</text>'+
    '<text x="'+(W-R)+'" y="'+(H-8)+'" text-anchor="end" font-size="12.5" fill="currentColor" opacity=".65">'+esc(rows[rows.length-1].day)+'</text></svg>'+
    '<p class="meta" style="margin:4px 0 0">'+rows.length+' recorded prices · low <b>'+fmt(min)+'</b> · high <b>'+fmt(max)+'</b> · latest <b>'+fmt(rows[rows.length-1].price_inr)+'</b>. Tap/hover a point for date and source.</p></div>';
@@ -1644,7 +1659,7 @@ fetch('data/prices.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.j
   const normStore=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'').replace(/^(mdcomputers)$/,'mdcomputers').replace(/^(computechstore|computech)$/,'computech').replace(/^(ezpzsolutions)$/,'ezpz').replace(/^(storagehub)$/,'storagehub').replace(/^(illionpc)$/,'illionpc').replace(/^(theitdepot)$/,'theitdepot').replace(/^(clarioncomputers|clarion)$/,'clarion').replace(/^(easyshoppi)$/,'easyshoppi').replace(/^(krgkart)$/,'krgkart').replace(/^(pcstudio)$/,'pcstudio');
   const stores=new Set(rows.filter(r=>!isCrossCheck(r.source)).map(r=>normStore(r.source)));
   const xchecks=PARTS.filter(p=>isCrossCheck(p.latest.source)).length;
-  document.getElementById('herosub').innerHTML=PARTS.length+' parts. Real prices from '+stores.size+' Indian stores. Source and date on every part — one clear <b>BUY / WAIT / SKIP</b> verdict.';
+  HERO_COUNTS={parts:PARTS.length,stores:stores.size}; updateHero();
   document.getElementById('aboutStats').innerHTML='Right now the tracker follows <b>'+PARTS.length+' parts</b> across <b>'+stores.size+' direct Indian stores</b>, with <b>'+rows.length+' dated price records</b> — and it grows every day.';
   document.getElementById('updated').textContent='Last updated '+last+' · '+PARTS.length+' parts tracked · prices checked daily';
   document.getElementById('stats').innerHTML=
