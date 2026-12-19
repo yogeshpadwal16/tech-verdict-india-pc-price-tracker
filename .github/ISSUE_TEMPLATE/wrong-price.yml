@@ -1,0 +1,40 @@
+name: Wrong price report
+description: A tracked price looks wrong, stale or from the wrong store
+title: "[Price] "
+labels: ["price-correction"]
+body:
+  - type: input
+    id: part
+    attributes:
+      label: Part name (as shown on the site)
+    validations:
+      required: true
+  - type: input
+    id: shown
+    attributes:
+      label: Price shown on the site (₹) and its date
+    validations:
+      required: true
+  - type: input
+    id: actual
+    attributes:
+      label: Price you saw (₹)
+    validations:
+      required: true
+  - type: input
+    id: store
+    attributes:
+      label: Store name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Direct product link on the store
+      description: A direct product page, not a search or category page, if possible
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else? (out of stock, different variant, etc.)

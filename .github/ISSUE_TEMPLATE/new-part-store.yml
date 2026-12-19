@@ -1,0 +1,30 @@
+name: New part or store suggestion
+description: Suggest a part or Indian store we should track
+title: "[Suggest] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What are you suggesting?
+      options:
+        - A part we don't track
+        - A store we don't track
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Part or store name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link (direct product page or store site)
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why should we track it?

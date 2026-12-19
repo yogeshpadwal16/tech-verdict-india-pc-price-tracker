@@ -1,0 +1,24 @@
+name: Bug report
+description: Something on the site is broken or misaligned
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: input
+    id: device
+    attributes:
+      label: Device, browser and screen size
+      placeholder: "e.g. Nothing Phone 2, Chrome, 390px"
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce (and a screenshot if you can)
