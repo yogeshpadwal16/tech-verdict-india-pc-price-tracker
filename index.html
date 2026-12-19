@@ -497,13 +497,6 @@ body.dark{background:radial-gradient(900px 420px at 50% -80px,rgba(232,179,75,.1
 .top nav{margin-left:auto;overflow:visible;align-items:center;gap:4px}
 .top nav a{font-size:14px;padding:9px 13px;line-height:1}
 .sp{flex:none;width:4px}
-.moremenu{position:relative}
-.moremenu summary{list-style:none;cursor:pointer;color:var(--muted);font-size:14px;font-weight:600;padding:9px 13px;border-radius:999px;line-height:1;white-space:nowrap}
-.moremenu summary::-webkit-details-marker{display:none}
-.moremenu summary:hover{background:var(--surface2);color:var(--ink)}
-.moremenu summary::after{content:" ▾";font-size:11px}
-.morepanel{position:absolute;right:0;top:calc(100% + 10px);background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow-lg);padding:8px;min-width:176px;display:flex;flex-direction:column;z-index:60}
-.morepanel a{padding:11px 14px!important;border-radius:12px!important}
 .hero{padding-top:52px;padding-bottom:4px}
 .eyebrow{letter-spacing:.18em;font-size:11.5px}
 h1{font-size:clamp(44px,6.2vw,72px);line-height:1.04;letter-spacing:-.025em;margin:14px 0 16px;text-wrap:balance}
@@ -530,7 +523,6 @@ body.dark .dthumb{background:#f7f4ec}
 .card{border-radius:var(--radius)}
 .panel,.about{border-radius:28px}
 .tile{border-radius:20px;min-height:88px}
-@media(max-width:900px){.top nav a,.moremenu summary{padding:8px 9px;font-size:13.5px}}
 @media(max-width:760px){.top nav{display:none}.hero{padding-top:36px}.stat{min-height:76px;padding:14px 16px;gap:10px}.sico{width:36px;height:36px;font-size:15px}.stat b{font-size:23px}.sec{margin:42px 0 16px}.dthumb{height:128px}}
 @media(max-width:480px){.dealbody{padding:16px}}
 
@@ -584,8 +576,6 @@ html[lang^="hi"] .eyebrow,html[lang^="mr"] .eyebrow,html[lang^="hi"] .brandtag,h
 .skip{position:absolute;left:-9999px;top:8px;z-index:99;background:var(--dark-btn);color:var(--gold-soft);padding:12px 20px;border-radius:999px}
 .skip:focus{left:8px}
 /* header */
-.moremenu{background:none!important;box-shadow:none!important;padding:0!important;margin:0!important;border-radius:999px}
-.moremenu summary{min-height:44px!important;display:flex!important;align-items:center;padding:10px 14px!important}
 .top nav a{min-height:44px;display:inline-flex;align-items:center}
 .iconbtn{width:44px;height:44px}.langsel{height:44px}
 .top img.logo{object-fit:cover}
@@ -767,7 +757,6 @@ body.dark .herosearch button{color:#211a0e;background:#e8b34b}
 .dthumb img{width:100%;height:100%;max-width:100%;max-height:112px;object-fit:contain;object-position:center}
 @media(max-width:760px){.dthumb,.dthumb-monitor{height:132px;padding:16px 20px}.dthumb img{max-height:100px}}
 /* Nav: clean chevron, compact language pill */
-.moremenu summary::after{content:"";width:7px;height:7px;border-right:1.8px solid currentColor;border-bottom:1.8px solid currentColor;transform:rotate(45deg);margin-left:7px;display:inline-block;vertical-align:2px}
 .langsel{width:auto;min-width:0;padding:0 26px 0 14px}
 /* ===== STAT LABEL BALANCE 2026-12-19 =====
    Right detail was squeezing the label column, so longer labels
@@ -823,8 +812,6 @@ body.dark .cmpthumb,body.dark .wishthumb{background:#f7f4ec}
 .stat .sico{flex:0 0 46px!important;width:46px!important;height:46px!important;position:static!important;margin:0!important;transform:none!important}
 .stat .stxt{flex:0 1 auto!important;min-width:0!important;position:static!important;margin:0!important}
 .stat .stxt b,.stat .stxt>span{white-space:nowrap}
-.moremenu summary{display:flex!important;align-items:center!important;gap:6px}
-.moremenu summary::after{margin-left:0!important;align-self:center;transform:rotate(45deg) translateY(-1px)}
 @media(max-width:760px){.stat{gap:10px!important}.stat .sico{flex-basis:40px!important;width:40px!important;height:40px!important}}
 @media(max-width:480px){.stat .sico{flex-basis:36px!important;width:36px!important;height:36px!important}}
 
@@ -835,8 +822,6 @@ body.dark .cmpthumb,body.dark .wishthumb{background:#f7f4ec}
 .stat .sico svg{display:block!important;margin:auto!important;width:24px!important;height:24px!important;flex:none!important;position:static!important;transform:none!important;align-self:center!important;justify-self:center!important}
 @media(max-width:760px){.stat .sico svg{width:22px!important;height:22px!important}}
 @media(max-width:480px){.stat .sico svg{width:20px!important;height:20px!important}}
-.moremenu summary{display:flex!important;align-items:center!important;justify-content:center!important;gap:6px!important;line-height:1!important}
-.moremenu summary::after{flex:none!important;align-self:center!important;margin:0!important;transform:rotate(45deg)!important;position:static!important}
 
 /* ===== SELECT CHEVRON FIX 2026-12-19 =====
    Yogesh: language toggle arrow not properly aligned.
@@ -878,11 +863,6 @@ body.dark select,body.dark .panel select,body.dark .filterrow select,body.dark .
    ::after chevron is disabled — its visual centre never matched the
    text baseline. data-i18n lives on the inner span so language
    switching (textContent) cannot wipe the SVG. */
-.moremenu summary{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:6px!important;line-height:1!important}
-.moremenu summary::after{content:none!important;display:none!important}
-.moremenu summary .morechev{flex:none;display:block;width:12px;height:8px;align-self:center;transform:translateY(-4px);transition:transform .18s ease}
-.moremenu[open] summary .morechev{transform:translateY(-4px) rotate(180deg)}
-@media(prefers-reduced-motion:reduce){.moremenu summary .morechev{transition:none}}
 
 /* PWA install pill — shown only when the browser offers installation */
 .installbtn{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:60;
@@ -894,6 +874,30 @@ body.dark select,body.dark .panel select,body.dark .filterrow select,body.dark .
 .installbtn:focus-visible{outline:3px solid var(--bronze2);outline-offset:2px}
 @media(max-width:760px){.installbtn{bottom:calc(86px + env(safe-area-inset-bottom));right:14px;padding:12px 17px}}
 @media(prefers-reduced-motion:reduce){.installbtn{transition:none}}
+
+/* ===== No-More nav 2026-12-19: every menu item out, one baseline ===== */
+.topin{flex-wrap:nowrap}
+.top nav{display:flex;flex-wrap:nowrap;align-items:center;gap:2px;margin-left:auto;min-width:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+.top nav::-webkit-scrollbar{display:none}
+.top nav a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;
+  padding:9px 10px;font-size:13.5px;font-weight:600;line-height:1;white-space:nowrap;flex:none;border-radius:999px}
+.top nav a:focus-visible{outline:3px solid var(--bronze2);outline-offset:2px}
+@media(max-width:1240px){.wordmark{display:none}.top nav a{padding:9px 8px}}
+@media(max-width:1020px){.topin{gap:8px}.top nav a{padding:8px 7px;font-size:13px}}
+@media(max-width:860px){.top nav a{padding:8px 6px;font-size:12.5px}}
+/* Mobile: nav becomes its own full-width scroll row under logo/lang/icons,
+   every item reachable, same baseline, no wrap mess. */
+@media(max-width:760px){
+  .topin{flex-wrap:wrap;height:auto;padding-top:8px;padding-bottom:6px;row-gap:2px}
+  .wordmark{display:block}
+  .top nav{order:5;flex:1 1 100%;margin-left:0;overflow-x:auto;overflow-y:hidden;
+    scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px}
+  .top nav::-webkit-scrollbar{display:none}
+  .top nav a{min-height:40px;padding:8px 10px;font-size:13px}
+  .sec{scroll-margin-top:128px}
+  #prices{scroll-margin-top:352px}
+}
+@media(max-width:480px){.wordmark{display:none}}
 </style>
 </head>
 <body>
@@ -903,8 +907,7 @@ body.dark select,body.dark .panel select,body.dark .filterrow select,body.dark .
   <div class="wrap topin">
     <a class="logolink" href="./" aria-label="Tech Verdict India home"><img class="logo" src="logo-round.png" alt=""><span class="wordmark">Tech Verdict <span>India</span></span></a>
     <nav aria-label="Main">
-      <a href="#prices" data-i18n="prices">Prices</a><a href="#drops-sec" data-i18n="dropsNav">Drops</a><a href="#builder-sec" data-i18n="builder">Builder</a><a href="#compare-sec" data-i18n="compare">Compare</a><a href="#about-sec" data-i18n="about">About</a>
-      <details class="moremenu"><summary><span data-i18n="more">More</span><svg class="morechev" width="12" height="8" viewBox="0 0 12 8" fill="none" aria-hidden="true" focusable="false"><path d="M1.5 1.75 6 6.25 10.5 1.75" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="morepanel"><a href="#finder-sec" data-i18n="budget">Budget</a><a href="#upgrade-sec" data-i18n="upgrade">Upgrade</a><a href="#budgets-sec" data-i18n="buildsNav">Builds</a><a href="#wish-sec" data-i18n="wishlist">Wishlist</a></div></details>
+      <a href="#prices" data-i18n="prices">Prices</a> <a href="#drops-sec" data-i18n="dropsNav">Drops</a> <a href="#builder-sec" data-i18n="builder">Builder</a> <a href="#compare-sec" data-i18n="compare">Compare</a> <a href="#finder-sec" data-i18n="budget">Budget</a> <a href="#upgrade-sec" data-i18n="upgrade">Upgrade</a> <a href="#budgets-sec" data-i18n="buildsNav">Builds</a> <a href="#wish-sec" data-i18n="wishlist">Wishlist</a> <a href="#about-sec" data-i18n="about">About</a> <a href="#faq-sec" data-i18n="faqNav">FAQ</a>
     </nav>
     <div class="sp"></div>
     <select class="langsel" id="langSel" aria-label="Language / भाषा" onchange="setLang(this.value)"><option value="en">EN</option><option value="hi">हिंदी</option><option value="mr">मराठी</option></select>
@@ -1907,9 +1910,9 @@ function restoreBuildFromHash(){
 /*FEATURES10*/
 /* ===== Features10: FPS, upgrade, chart, stock, EMI, i18n, autocomplete, report ===== */
 const I18N={
- en:{prices:'Prices',budget:'Budget',builder:'Builder',upgrade:'Upgrade',budgetBuilds:'Budget Builds',compare:'Compare',wishlist:'Wishlist',wishlisted:'Wishlisted',about:'About',deals:"Today's best deals",browse:'Browse by category',finder:'Build for my budget',builderH:'PC Builder',psu:'PSU wattage calculator',faq:'FAQ',upgradeH:'Upgrade checker',upgradeSub:'What should you upgrade next?',emiH:'EMI calculator',emiSub:'Monthly cost, honestly shown',emiAmt:'Amount (₹)',emiMonths:'Months',emiRate:'Interest rate (% per year)',searchPh:'Search a part or brand…  RTX 5060, Corsair, B650',showMore:'Show more parts',findBuild:'Find my build',checkStore:'Check store',tracked:'Tracked today',eyebrow:'PC Price Tracker · India',hero1:'PC prices,',hero2:'decoded.',heroSub0:'Real prices from Indian stores. Source and date on every part — one clear&nbsp;<b>BUY / WAIT / SKIP</b> verdict.',drops:'Price drops',dropsNav:'Drops',more:'More',statParts:'parts tracked',statStores:'direct Indian stores',statRecords:'dated price records',statDrops:'price drops recorded',buildsNav:'Builds',dropsSub:'Latest price below the previous recorded price',weekH:'Build of the week',weekSub:'Ready builds from real tracked prices',logH:'Daily update log',logSub:'Transparency: what was checked, and when',useGaming:'🎮 Gaming',useOffice:'💼 Office / study',useEditing:'🎬 Editing / creator',inStock:'In stock (as recorded)',outStock:'Out of stock (as recorded)',heroSub:'{parts} parts. Real prices from {stores} Indian stores. Source and date on every part — one clear&nbsp;<b>BUY / WAIT / SKIP</b> verdict.',dealsSub:'BUY verdict · below usual price',browseSub:'Every part, brand-wise',build:'Build',aboutShort:'About',checked:'Checked',today:'today',yesterday:'yesterday',datedAhead:'dated ahead — confirm'},
- hi:{prices:'कीमतें',budget:'बजट',builder:'बिल्डर',upgrade:'अपग्रेड',budgetBuilds:'बजट बिल्ड',compare:'तुलना',wishlist:'विशलिस्ट',wishlisted:'विशलिस्ट ✓',about:'हमारे बारे में',deals:'आज के सबसे अच्छे सौदे',browse:'श्रेणी के अनुसार देखें',finder:'मेरे बजट में PC बनाएँ',builderH:'PC बिल्डर',psu:'PSU वॉटेज कैलकुलेटर',faq:'आम सवाल',upgradeH:'अपग्रेड चेकर',upgradeSub:'अगला अपग्रेड क्या होना चाहिए?',emiH:'EMI कैलकुलेटर',emiSub:'मासिक खर्च, साफ़-साफ़',emiAmt:'राशि (₹)',emiMonths:'महीने',emiRate:'ब्याज दर (% प्रति वर्ष)',searchPh:'पार्ट या ब्रांड खोजें…  RTX 5060, Corsair, B650',showMore:'और पार्ट दिखाएँ',findBuild:'मेरा बिल्ड खोजें',checkStore:'स्टोर देखें',tracked:'आज ट्रैक किए गए',eyebrow:'PC कीमत ट्रैकर · भारत',hero1:'PC कीमतें,',hero2:'साफ़ समझें।',heroSub0:'भारतीय स्टोरों की असली कीमतें। हर पार्ट पर स्रोत और तारीख़ — एक साफ़&nbsp;<b>BUY / WAIT / SKIP</b> फैसला।',drops:'कीमत में गिरावट',dropsNav:'गिरावट',more:'और',statParts:'पार्ट ट्रैक किए गए',statStores:'भारतीय स्टोर',statRecords:'तारीख़ सहित कीमत रिकॉर्ड',statDrops:'दर्ज कीमत गिरावट',buildsNav:'बिल्ड',dropsSub:'पिछली दर्ज कीमत से कम ताज़ा कीमत',weekH:'इस हफ़्ते का बिल्ड',weekSub:'असली ट्रैक कीमतों से तैयार बिल्ड',logH:'रोज़ का अपडेट लॉग',logSub:'पारदर्शिता: क्या और कब जाँचा गया',useGaming:'🎮 गेमिंग',useOffice:'💼 ऑफ़िस / पढ़ाई',useEditing:'🎬 एडिटिंग / क्रिएटर',inStock:'स्टॉक में (दर्ज अनुसार)',outStock:'स्टॉक ख़त्म (दर्ज अनुसार)',heroSub:'{parts} पार्ट। {stores} भारतीय स्टोरों की असली कीमतें। हर पार्ट पर स्रोत और तारीख़ — एक साफ़&nbsp;<b>BUY / WAIT / SKIP</b> फैसला।',dealsSub:'BUY फैसला · आम कीमत से कम',browseSub:'हर पार्ट, ब्रांड के अनुसार',build:'बिल्ड',aboutShort:'हमारे बारे में',checked:'जाँचा गया',today:'आज',yesterday:'कल',datedAhead:'आगे की तारीख़ — पुष्टि करें'},
- mr:{prices:'किमती',budget:'बजेट',builder:'बिल्डर',upgrade:'अपग्रेड',budgetBuilds:'बजेट बिल्ड',compare:'तुलना',wishlist:'विशलिस्ट',wishlisted:'विशलिस्ट ✓',about:'आमच्याबद्दल',deals:'आजच्या सर्वोत्तम डील्स',browse:'प्रकारानुसार पहा',finder:'माझ्या बजेटमध्ये PC बनवा',builderH:'PC बिल्डर',psu:'PSU वॅटेज कॅल्क्युलेटर',faq:'वारंवार विचारले जाणारे प्रश्न',upgradeH:'अपग्रेड चेकर',upgradeSub:'पुढील अपग्रेड काय असावा?',emiH:'EMI कॅल्क्युलेटर',emiSub:'मासिक खर्च, स्पष्टपणे',emiAmt:'रक्कम (₹)',emiMonths:'महिने',emiRate:'व्याजदर (% दरवर्षी)',searchPh:'पार्ट किंवा ब्रँड शोधा…  RTX 5060, Corsair, B650',showMore:'आणखी पार्ट दाखवा',findBuild:'माझा बिल्ड शोधा',checkStore:'स्टोअर पहा',tracked:'आज ट्रॅक केलेले',eyebrow:'PC किंमत ट्रॅकर · भारत',hero1:'PC किमती,',hero2:'स्पष्टपणे।',heroSub0:'भारतीय स्टोअर्सच्या खऱ्या किमती. प्रत्येक पार्टवर स्रोत आणि तारीख — एक स्पष्ट&nbsp;<b>BUY / WAIT / SKIP</b> निर्णय.',drops:'किंमत घट',dropsNav:'घट',more:'आणखी',statParts:'पार्ट ट्रॅक केलेले',statStores:'भारतीय स्टोअर्स',statRecords:'तारखेसह किंमत रेकॉर्ड',statDrops:'नोंदवलेली किंमत घट',buildsNav:'बिल्ड',dropsSub:'मागील नोंदवलेल्या किमतीपेक्षा कमी ताजी किंमत',weekH:'या आठवड्याचा बिल्ड',weekSub:'खऱ्या ट्रॅक किमतींवरून तयार बिल्ड',logH:'रोजचा अपडेट लॉग',logSub:'पारदर्शकता: काय आणि कधी तपासले',useGaming:'🎮 गेमिंग',useOffice:'💼 ऑफिस / अभ्यास',useEditing:'🎬 एडिटिंग / क्रिएटर',inStock:'स्टॉकमध्ये (नोंदीनुसार)',outStock:'स्टॉक संपला (नोंदीनुसार)',heroSub:'{parts} पार्ट. {stores} भारतीय स्टोअर्सच्या खऱ्या किमती. प्रत्येक पार्टवर स्रोत आणि तारीख — एक स्पष्ट&nbsp;<b>BUY / WAIT / SKIP</b> निर्णय.',dealsSub:'BUY निर्णय · नेहमीच्या किमतीपेक्षा कमी',browseSub:'प्रत्येक पार्ट, ब्रँडनुसार',build:'बिल्ड',aboutShort:'आमच्याबद्दल',checked:'तपासले',today:'आज',yesterday:'काल',datedAhead:'पुढील तारीख — खात्री करा'}
+ en:{prices:'Prices',budget:'Budget',builder:'Builder',upgrade:'Upgrade',budgetBuilds:'Budget Builds',compare:'Compare',wishlist:'Wishlist',wishlisted:'Wishlisted',about:'About',deals:"Today's best deals",browse:'Browse by category',finder:'Build for my budget',builderH:'PC Builder',psu:'PSU wattage calculator',faq:'FAQ',faqNav:'FAQ',upgradeH:'Upgrade checker',upgradeSub:'What should you upgrade next?',emiH:'EMI calculator',emiSub:'Monthly cost, honestly shown',emiAmt:'Amount (₹)',emiMonths:'Months',emiRate:'Interest rate (% per year)',searchPh:'Search a part or brand…  RTX 5060, Corsair, B650',showMore:'Show more parts',findBuild:'Find my build',checkStore:'Check store',tracked:'Tracked today',eyebrow:'PC Price Tracker · India',hero1:'PC prices,',hero2:'decoded.',heroSub0:'Real prices from Indian stores. Source and date on every part — one clear&nbsp;<b>BUY / WAIT / SKIP</b> verdict.',drops:'Price drops',dropsNav:'Drops',statParts:'parts tracked',statStores:'direct Indian stores',statRecords:'dated price records',statDrops:'price drops recorded',buildsNav:'Builds',dropsSub:'Latest price below the previous recorded price',weekH:'Build of the week',weekSub:'Ready builds from real tracked prices',logH:'Daily update log',logSub:'Transparency: what was checked, and when',useGaming:'🎮 Gaming',useOffice:'💼 Office / study',useEditing:'🎬 Editing / creator',inStock:'In stock (as recorded)',outStock:'Out of stock (as recorded)',heroSub:'{parts} parts. Real prices from {stores} Indian stores. Source and date on every part — one clear&nbsp;<b>BUY / WAIT / SKIP</b> verdict.',dealsSub:'BUY verdict · below usual price',browseSub:'Every part, brand-wise',build:'Build',aboutShort:'About',checked:'Checked',today:'today',yesterday:'yesterday',datedAhead:'dated ahead — confirm'},
+ hi:{prices:'कीमतें',budget:'बजट',builder:'बिल्डर',upgrade:'अपग्रेड',budgetBuilds:'बजट बिल्ड',compare:'तुलना',wishlist:'विशलिस्ट',wishlisted:'विशलिस्ट ✓',about:'हमारे बारे में',deals:'आज के सबसे अच्छे सौदे',browse:'श्रेणी के अनुसार देखें',finder:'मेरे बजट में PC बनाएँ',builderH:'PC बिल्डर',psu:'PSU वॉटेज कैलकुलेटर',faq:'आम सवाल',faqNav:'सवाल',upgradeH:'अपग्रेड चेकर',upgradeSub:'अगला अपग्रेड क्या होना चाहिए?',emiH:'EMI कैलकुलेटर',emiSub:'मासिक खर्च, साफ़-साफ़',emiAmt:'राशि (₹)',emiMonths:'महीने',emiRate:'ब्याज दर (% प्रति वर्ष)',searchPh:'पार्ट या ब्रांड खोजें…  RTX 5060, Corsair, B650',showMore:'और पार्ट दिखाएँ',findBuild:'मेरा बिल्ड खोजें',checkStore:'स्टोर देखें',tracked:'आज ट्रैक किए गए',eyebrow:'PC कीमत ट्रैकर · भारत',hero1:'PC कीमतें,',hero2:'साफ़ समझें।',heroSub0:'भारतीय स्टोरों की असली कीमतें। हर पार्ट पर स्रोत और तारीख़ — एक साफ़&nbsp;<b>BUY / WAIT / SKIP</b> फैसला।',drops:'कीमत में गिरावट',dropsNav:'गिरावट',statParts:'पार्ट ट्रैक किए गए',statStores:'भारतीय स्टोर',statRecords:'तारीख़ सहित कीमत रिकॉर्ड',statDrops:'दर्ज कीमत गिरावट',buildsNav:'बिल्ड',dropsSub:'पिछली दर्ज कीमत से कम ताज़ा कीमत',weekH:'इस हफ़्ते का बिल्ड',weekSub:'असली ट्रैक कीमतों से तैयार बिल्ड',logH:'रोज़ का अपडेट लॉग',logSub:'पारदर्शिता: क्या और कब जाँचा गया',useGaming:'🎮 गेमिंग',useOffice:'💼 ऑफ़िस / पढ़ाई',useEditing:'🎬 एडिटिंग / क्रिएटर',inStock:'स्टॉक में (दर्ज अनुसार)',outStock:'स्टॉक ख़त्म (दर्ज अनुसार)',heroSub:'{parts} पार्ट। {stores} भारतीय स्टोरों की असली कीमतें। हर पार्ट पर स्रोत और तारीख़ — एक साफ़&nbsp;<b>BUY / WAIT / SKIP</b> फैसला।',dealsSub:'BUY फैसला · आम कीमत से कम',browseSub:'हर पार्ट, ब्रांड के अनुसार',build:'बिल्ड',aboutShort:'हमारे बारे में',checked:'जाँचा गया',today:'आज',yesterday:'कल',datedAhead:'आगे की तारीख़ — पुष्टि करें'},
+ mr:{prices:'किमती',budget:'बजेट',builder:'बिल्डर',upgrade:'अपग्रेड',budgetBuilds:'बजेट बिल्ड',compare:'तुलना',wishlist:'विशलिस्ट',wishlisted:'विशलिस्ट ✓',about:'आमच्याबद्दल',deals:'आजच्या सर्वोत्तम डील्स',browse:'प्रकारानुसार पहा',finder:'माझ्या बजेटमध्ये PC बनवा',builderH:'PC बिल्डर',psu:'PSU वॅटेज कॅल्क्युलेटर',faq:'वारंवार विचारले जाणारे प्रश्न',faqNav:'प्रश्न',upgradeH:'अपग्रेड चेकर',upgradeSub:'पुढील अपग्रेड काय असावा?',emiH:'EMI कॅल्क्युलेटर',emiSub:'मासिक खर्च, स्पष्टपणे',emiAmt:'रक्कम (₹)',emiMonths:'महिने',emiRate:'व्याजदर (% दरवर्षी)',searchPh:'पार्ट किंवा ब्रँड शोधा…  RTX 5060, Corsair, B650',showMore:'आणखी पार्ट दाखवा',findBuild:'माझा बिल्ड शोधा',checkStore:'स्टोअर पहा',tracked:'आज ट्रॅक केलेले',eyebrow:'PC किंमत ट्रॅकर · भारत',hero1:'PC किमती,',hero2:'स्पष्टपणे।',heroSub0:'भारतीय स्टोअर्सच्या खऱ्या किमती. प्रत्येक पार्टवर स्रोत आणि तारीख — एक स्पष्ट&nbsp;<b>BUY / WAIT / SKIP</b> निर्णय.',drops:'किंमत घट',dropsNav:'घट',statParts:'पार्ट ट्रॅक केलेले',statStores:'भारतीय स्टोअर्स',statRecords:'तारखेसह किंमत रेकॉर्ड',statDrops:'नोंदवलेली किंमत घट',buildsNav:'बिल्ड',dropsSub:'मागील नोंदवलेल्या किमतीपेक्षा कमी ताजी किंमत',weekH:'या आठवड्याचा बिल्ड',weekSub:'खऱ्या ट्रॅक किमतींवरून तयार बिल्ड',logH:'रोजचा अपडेट लॉग',logSub:'पारदर्शकता: काय आणि कधी तपासले',useGaming:'🎮 गेमिंग',useOffice:'💼 ऑफिस / अभ्यास',useEditing:'🎬 एडिटिंग / क्रिएटर',inStock:'स्टॉकमध्ये (नोंदीनुसार)',outStock:'स्टॉक संपला (नोंदीनुसार)',heroSub:'{parts} पार्ट. {stores} भारतीय स्टोअर्सच्या खऱ्या किमती. प्रत्येक पार्टवर स्रोत आणि तारीख — एक स्पष्ट&nbsp;<b>BUY / WAIT / SKIP</b> निर्णय.',dealsSub:'BUY निर्णय · नेहमीच्या किमतीपेक्षा कमी',browseSub:'प्रत्येक पार्ट, ब्रँडनुसार',build:'बिल्ड',aboutShort:'आमच्याबद्दल',checked:'तपासले',today:'आज',yesterday:'काल',datedAhead:'पुढील तारीख — खात्री करा'}
 };
 let LANG='en'; try{LANG=localStorage.getItem('tvi-lang')||'en'; if(!I18N[LANG])LANG='en';}catch(e){}
 function t(k){return (I18N[LANG]&&I18N[LANG][k])||I18N.en[k]||k;}
@@ -2304,8 +2307,6 @@ document.getElementById('sort').addEventListener('change',()=>render(true));
 document.getElementById('brandSel').addEventListener('change',e=>{activeBrand=e.target.value;render(true);});
 document.getElementById('priceSel').addEventListener('change',e=>{activePrice=e.target.value;render(true);});
 initAutocomplete(); initBottomNav(); applyLang(LANG,false);
-document.addEventListener('click',e=>{const m=document.querySelector('.moremenu');if(m&&m.open&&!m.contains(e.target))m.open=false;});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){const m=document.querySelector('.moremenu');if(m)m.open=false;}});
 addEventListener('hashchange',()=>{try{restoreBuildFromHash();}catch(e){}});
 /* Toolbar only sticks over the catalog: slide it away once the visitor
    scrolls past the prices section so it never covers later sections. */
