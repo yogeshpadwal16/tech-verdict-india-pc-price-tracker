@@ -353,6 +353,23 @@ body.dark .notice.info{background:#1c2a3d;color:#a9c8ee}
 body.dark .panel select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1.5 1.75 6 6.25 10.5 1.75' fill='none' stroke='%23e8b34b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
 .ddrnote{display:block;min-width:0;padding-top:8px}.ddrnote:empty{display:none}
 
+.gamegrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:4px;margin-bottom:16px}
+.gamebtn{border:1px solid var(--line);background:var(--surface2);color:var(--muted);border-radius:16px;padding:12px 6px;font-family:inherit;font-weight:800;font-size:13.5px;cursor:pointer;min-height:52px;line-height:1.3}
+.gamebtn.on{background:var(--dark-btn);color:var(--gold-soft);border-color:var(--dark-btn)}
+body.dark .gamebtn.on{color:#211a0e}
+.gamebtn small{display:block;font-size:10px;font-weight:700;opacity:.75;margin-top:2px}
+.gamerow{display:grid;grid-template-columns:1fr 1fr auto;gap:14px;align-items:end}
+.gamerow label{margin-top:0}
+.seg{display:flex;gap:4px;background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:4px}
+.seg button{flex:1;border:0;background:transparent;color:var(--muted);font-family:inherit;font-weight:800;font-size:13.5px;border-radius:999px;padding:10px 8px;cursor:pointer;min-height:44px;white-space:nowrap}
+.seg button.on{background:var(--dark-btn);color:var(--gold-soft)}
+body.dark .seg button.on{color:#211a0e}
+.gamecheck{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;color:var(--muted);min-height:52px;cursor:pointer}
+.gamecheck input{width:20px;height:20px;accent-color:var(--bronze)}
+.gameout{margin-top:18px}
+.valuescore{display:inline-block;background:var(--ok-bg);color:var(--ok-ink);border-radius:999px;padding:3px 10px;font-size:11.5px;font-weight:800;white-space:nowrap;margin-top:8px;font-variant-numeric:tabular-nums}
+body.dark .valuescore{background:#17301f;color:#7ddba3}
+
 /* ===== L. Tables & comparison ===== */
 td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
@@ -397,6 +414,15 @@ body.dark .wishthumb{background:#f7f4ec}
 .wishrow>:nth-child(3){grid-column:2;grid-row:2}
 .wishrow>:nth-child(4){grid-column:2;grid-row:3}
 .wishrow>:nth-child(5){grid-column:3;grid-row:1}
+
+.alertcentre{background:var(--surface2);border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin-bottom:6px}
+.alertcentre .acrow{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.alertcentre b{font-size:15px}
+.alertcentre .btn{min-height:44px}
+.aclist{margin-top:10px;display:grid;gap:6px}
+.acitem{display:flex;gap:10px;align-items:baseline;justify-content:space-between;font-size:13.5px;font-weight:600}
+.acitem .hit{color:var(--ok-ink);font-weight:800;white-space:nowrap}
+body.dark .acitem .hit{color:#7ddba3}
 
 /* ===== N. Modal sheet & overlays ===== */
 .overlay{display:none;position:fixed;inset:0;background:rgba(28,24,14,.5);backdrop-filter:blur(6px);z-index:60;padding-top:18px;padding-right:18px;padding-bottom:18px;padding-left:18px;overflow:auto}
@@ -525,6 +551,7 @@ html[lang^="hi"] h2,html[lang^="mr"] h2,html[lang^="hi"] .about h3,html[lang^="m
   .top nav a{padding-top:8px;padding-right:6px;padding-bottom:8px;padding-left:6px;font-size:12.5px}
 }
 @media(max-width:760px){
+  .gamegrid{grid-template-columns:repeat(4,minmax(0,1fr))}
   .filterbar{flex-wrap:wrap}
   .ddrrow{flex:1 1 100%}
   .ddrseg{flex:1}
@@ -611,6 +638,9 @@ html[lang^="hi"] h2,html[lang^="mr"] h2,html[lang^="hi"] .about h3,html[lang^="m
   .budgetrow{display:grid;grid-template-columns:minmax(0,1fr) auto}
   .budgetrow .morebtn{padding-top:14px;padding-right:18px;padding-bottom:14px;padding-left:18px}
   .usegrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .gamegrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .gamerow{grid-template-columns:1fr;gap:12px}
+  .gamecheck{grid-column:1/-1;min-height:44px}
   .usebtn{padding-top:10px;padding-right:6px;padding-bottom:10px;padding-left:6px;font-size:13px;line-height:1.3;min-height:52px}
   .sheet .actions{grid-template-columns:1fr}
   :root{--edge:16px}
@@ -661,7 +691,7 @@ button.wishthumb{font:inherit}
   <div class="wrap topin">
     <a class="logolink" href="./" aria-label="Tech Verdict India home"><img class="logo" src="logo-round.png" alt=""><span class="wordmark">Tech Verdict <span>India</span></span></a>
     <nav aria-label="Main">
-      <a href="#prices" data-i18n="prices">Prices</a> <a href="#drops-sec" data-i18n="dropsNav">Drops</a> <a href="#builder-sec" data-i18n="builder">Builder</a> <a href="#compare-sec" data-i18n="compare">Compare</a> <a href="#finder-sec" data-i18n="budget">Budget</a> <a href="#upgrade-sec" data-i18n="upgrade">Upgrade</a> <a href="#budgets-sec" data-i18n="buildsNav">Builds</a> <a href="#wish-sec" data-i18n="wishlist">Wishlist</a> <a href="#about-sec" data-i18n="about">About</a> <a href="#faq-sec" data-i18n="faqNav">FAQ</a>
+      <a href="#prices" data-i18n="prices">Prices</a> <a href="#drops-sec" data-i18n="dropsNav">Drops</a> <a href="#builder-sec" data-i18n="builder">Builder</a> <a href="#compare-sec" data-i18n="compare">Compare</a> <a href="#finder-sec" data-i18n="budget">Budget</a> <a href="#games-sec" data-i18n="gamesNav">Games</a> <a href="#upgrade-sec" data-i18n="upgrade">Upgrade</a> <a href="#budgets-sec" data-i18n="buildsNav">Builds</a> <a href="#wish-sec" data-i18n="wishlist">Wishlist</a> <a href="#about-sec" data-i18n="about">About</a> <a href="#faq-sec" data-i18n="faqNav">FAQ</a>
     </nav>
     <div class="sp"></div>
     <select class="langsel" id="langSel" aria-label="Language / भाषा" onchange="setLang(this.value)"><option value="en">EN</option><option value="hi">हिंदी</option><option value="mr">मराठी</option></select>
@@ -700,6 +730,7 @@ button.wishthumb{font:inherit}
         <option value="low">Price: Low to High</option>
         <option value="high">Price: High to Low</option>
         <option value="new">Recently Updated</option>
+        <option value="value">Best Value (₹/FPS · ₹/TB · ₹/GB)</option>
       </select>
     </div>
     <div class="filterbar">
@@ -751,6 +782,25 @@ button.wishthumb{font:inherit}
     </div>
     <p class="meta" style="margin-top:12px">Complete tower from real tracked prices — CPU, motherboard, RAM (16GB+), SSD, PSU and cabinet, plus a GPU when the budget allows. Socket and DDR type matched. Monitor, cooler and peripherals not included.</p>
     <div class="budgetout" id="budgetOut" aria-live="polite"></div>
+  </div>
+
+  <div class="sec" id="games-sec"><h2 data-i18n="gamesH">PC for your game</h2><p data-i18n="gamesSub">Pick a game — cheapest build that runs it</p></div>
+  <div class="panel" id="games">
+    <div class="gamegrid" id="gameGrid" role="group" aria-label="Pick a game"></div>
+    <div class="gamerow">
+      <div><label id="resLabel" data-i18n="gamesRes">Resolution</label><div class="seg" role="group" aria-labelledby="resLabel" id="resSeg">
+        <button data-res="1080" class="on" aria-pressed="true" onclick="setGameRes('1080',this)">1080p</button>
+        <button data-res="1440" aria-pressed="false" onclick="setGameRes('1440',this)">1440p</button>
+        <button data-res="4k" aria-pressed="false" onclick="setGameRes('4k',this)">4K</button>
+      </div></div>
+      <div><label id="fpsLabel" data-i18n="gamesFps">FPS target</label><div class="seg" role="group" aria-labelledby="fpsLabel" id="fpsSeg">
+        <button data-fps="60" aria-pressed="false" onclick="setGameFps(60,this)">60</button>
+        <button data-fps="120" class="on" aria-pressed="true" onclick="setGameFps(120,this)">120</button>
+        <button data-fps="144" aria-pressed="false" onclick="setGameFps(144,this)">144+</button>
+      </div></div>
+      <label class="gamecheck"><input type="checkbox" id="gameMonitor" onchange="renderGame()"> <span data-i18n="gamesMonitor">Add monitor</span></label>
+    </div>
+    <div class="gameout" id="gameOut" aria-live="polite"></div>
   </div>
 
   <div class="sec" id="builder-sec"><h2 data-i18n="builderH">PC Builder</h2><p id="builderSub">Real prices, live total</p></div>
@@ -838,6 +888,7 @@ button.wishthumb{font:inherit}
   <a href="#builder-sec" data-sec="builder-sec"><span class="bico" aria-hidden="true">🛠</span><span data-i18n="builder">Builder</span></a>
   <a href="#compare-sec" data-sec="compare-sec"><span class="bico" aria-hidden="true">⚖</span><span data-i18n="compare">Compare</span></a>
   <a href="#finder-sec" data-sec="finder-sec"><span class="bico" aria-hidden="true">🎯</span><span data-i18n="budget">Budget</span></a>
+  <a href="#games-sec" data-sec="games-sec"><span class="bico" aria-hidden="true">🎮</span><span data-i18n="gamesNav">Games</span></a>
   <a href="#upgrade-sec" data-sec="upgrade-sec"><span class="bico" aria-hidden="true">⬆</span><span data-i18n="upgrade">Upgrade</span></a>
   <a href="#budgets-sec" data-sec="budgets-sec"><span class="bico" aria-hidden="true">🖥</span><span data-i18n="buildsNav">Builds</span></a>
   <a href="#wish-sec" data-sec="wish-sec"><span class="bico" aria-hidden="true">♥</span><span data-i18n="wishlist">Wishlist</span></a>
@@ -947,7 +998,7 @@ function cardHTML(p){
     '<h3 class="part"><button class="cardopen" onclick="event.stopPropagation();openSheet('+p.idx+')">'+esc(p.part)+'</button></h3>'+
     '<div class="price">'+fmt(p.latest.price_inr)+'</div>'+
     '<div class="meta">'+esc(p.latest.source)+' · '+esc(p.latest.day)+'<br>'+note+'</div>'+
-    '<div class="badges">'+stockBadge(p)+ddrBadge(p)+freshBadge(p.latest.day)+xcheckBadge(p.latest.source)+'</div>'+
+    '<div class="badges">'+stockBadge(p)+ddrBadge(p)+freshBadge(p.latest.day)+xcheckBadge(p.latest.source)+'</div>'+valueHTML(p)+
     '<div class="actions">'+
       '<button class="btn'+(wished?' on':'')+'" data-wish="'+p.idx+'" onclick="event.stopPropagation();toggleWish('+p.idx+')">'+(wished?'♥ '+t('wishlisted'):'♡ '+t('wishlist'))+'</button>'+
       '<span style="flex:1;display:flex" onclick="event.stopPropagation()">'+storeLink(p,'btn primary')+'</span>'+
@@ -966,6 +1017,7 @@ function render(reset){
   filtered=PARTS.filter(p=>(!compatFilter||compatFilter.set.has(p.idx))&&matchesDDR(p)&&(activeCat==='All'||p.category===activeCat)&&(activeBrand==='All'||p.brand===activeBrand)&&inPriceRange(p)&&(!q||specText(p).toLowerCase().includes(q)||(p.part+' '+p.brand+' '+p.category).toLowerCase().includes(q)));
   if(sort==='low')filtered.sort((a,b)=>a.latest.price_inr-b.latest.price_inr);
   else if(sort==='high')filtered.sort((a,b)=>b.latest.price_inr-a.latest.price_inr);
+  else if(sort==='value')filtered.sort((a,b)=>{const va=valueOf(a),vb=valueOf(b);if(va&&vb)return va.v-vb.v;if(va)return -1;if(vb)return 1;return a.part.localeCompare(b.part);});
   else if(sort==='new')filtered.sort((a,b)=>a.latest.day<b.latest.day?1:a.latest.day>b.latest.day?-1:a.part.localeCompare(b.part));
   else if(activeCat==='All'&&!q)filtered.sort((a,b)=>a.category.localeCompare(b.category)||a.part.localeCompare(b.part));
   else filtered.sort((a,b)=>a.part.localeCompare(b.part));
@@ -1063,14 +1115,52 @@ function wishStatus(p){
 }
 function renderAlerts(){
   const el=document.getElementById('alertBanner'); if(!el)return;
+  notifyDrops();
   const drops=PARTS.filter(p=>{const e=wishEntry(p.part);return e&&e.alert&&wishStatus(p)&&wishStatus(p).drop;});
   el.className='alertbanner'+(drops.length?' on':'');
   el.innerHTML=drops.length?'🔔 <b>Price drop on your wishlist:</b><br>'+drops.map(p=>'<span class="alertrow"><span>'+esc(p.part)+' — '+esc(wishStatus(p).text)+'</span><button class="btn" onclick="openSheet('+p.idx+')">View</button></span>').join(''):'';
 }
+/* Alert centre: honest static-site alerts — checks on visit / app open.
+   Real background push would need a backend + subscription store (later decision). */
+function alertCentreHTML(){
+  const items=PARTS.filter(p=>inWish(p.part));
+  const hits=items.filter(p=>{const e=wishEntry(p.part);return e&&e.alert&&wishStatus(p)&&wishStatus(p).drop;});
+  const perm=('Notification' in window)?Notification.permission:'unsupported';
+  const btn=perm==='granted'?'<span class="meta" style="font-weight:800">🔔 Notifications on</span>'
+    :perm==='denied'?'<span class="meta">Notifications blocked in browser settings</span>'
+    :perm==='unsupported'?'<span class="meta">Notifications not supported here</span>'
+    :'<button class="btn" onclick="enableAlerts()">Enable notifications</button>';
+  return '<div class="alertcentre"><div class="acrow"><b>🔔 Alert centre</b>'+btn+'</div>'+
+    '<p class="meta" style="margin:8px 0 0">'+(items.length?items.length+' part'+(items.length>1?'s':'')+' watched · '+hits.length+' at/below target or dropped':'No parts watched yet — tap ♡ Wishlist on any part.')+
+    ' Alerts check <b>when you visit or open the app</b>, after each daily update — this static site cannot push in the background yet.</p>'+
+    (items.length?'<div class="aclist">'+items.map(p=>{const st=wishStatus(p);
+      return '<div class="acitem"><span>'+esc(p.part)+'</span><span class="'+(st&&st.drop?'hit':'')+'">'+fmt(p.latest.price_inr)+(st&&st.drop?' · target hit 🎯':'')+'</span></div>';}).join('')+'</div>':'')+
+    '</div>';
+}
+function enableAlerts(){
+  if(!('Notification' in window))return;
+  Notification.requestPermission().then(()=>{renderWish();notifyDrops();});
+}
+function notifyDrops(){
+  const drops=PARTS.filter(p=>{const e=wishEntry(p.part);return e&&e.alert&&wishStatus(p)&&wishStatus(p).drop;});
+  try{
+    if(navigator.setAppBadge){if(drops.length)navigator.setAppBadge(drops.length);else if(navigator.clearAppBadge)navigator.clearAppBadge();}
+  }catch(e){}
+  if(!drops.length||!('Notification' in window)||Notification.permission!=='granted')return;
+  let seen={};try{seen=JSON.parse(localStorage.getItem('tvi-notified')||'{}');}catch(e){}
+  const today=new Date().toISOString().slice(0,10);let changed=false;
+  drops.forEach(p=>{
+    const key=p.part+'|'+p.latest.price_inr;
+    if(seen[key]===today)return;
+    seen[key]=today;changed=true;
+    try{new Notification('Price drop — Tech Verdict India',{body:p.part+' now '+fmt(p.latest.price_inr)+' at '+p.latest.source,icon:'icon-192.png',tag:key});}catch(e){}
+  });
+  if(changed)try{localStorage.setItem('tvi-notified',JSON.stringify(seen));}catch(e){}
+}
 function renderWish(){
   const el=document.getElementById('wish');
   const items=PARTS.filter(p=>inWish(p.part));
-  el.innerHTML=(items.length?items.map(p=>{
+  el.innerHTML=alertCentreHTML()+(items.length?items.map(p=>{
     const e=wishEntry(p.part), st=wishStatus(p);
     return '<div class="wishrow"><button class="wishthumb" aria-label="View '+esc(p.part)+'" onclick="openSheet('+p.idx+')">'+(imgOf(p)?'<img src="'+esc(imgOf(p))+'" alt="" loading="lazy" decoding="async" onerror="this.remove()">':'<span class="noimg">'+esc(p.brand||p.category)+'</span>')+'</button><div><div><button class="wp linklike" onclick="openSheet('+p.idx+')">'+esc(p.part)+'</button></div><div class="wm">'+esc(p.latest.source)+' · '+checkedLabel(p.latest.day)+'</div></div>'+
     '<div class="'+(st&&st.drop?'dropnote':'wm')+'" style="margin-top:6px">'+esc(st?st.text:'')+'</div>'+
@@ -1081,7 +1171,7 @@ function renderWish(){
     '<button class="btn" style="min-height:42px;padding:9px 16px" onclick="toggleWish('+p.idx+')">Remove</button></div></div>';
   }).join('')
     :'<p class="meta" style="font-size:15px;margin:0">Tap “♡ Wishlist” on any part and it stays saved here on this device.</p>')
-    +'<p class="meta" style="margin-top:16px">Price-drop alerts: set a target price (or just leave the alert on) and we compare it with the latest recorded price <b>every time you visit</b>, after each daily update. No push or email — the alert shows here and at the top of the page when a price drops. Use “WhatsApp alert” to send yourself (or a friend) the part, target and current price on WhatsApp.</p>';
+    +'<p class="meta" style="margin-top:16px">Price-drop alerts: set a target price (or just leave the alert on) and we compare it with the latest recorded price <b>every time you visit</b>, after each daily update. No background push or email yet — the alert shows here, at the top of the page, and as a notification when you open the site/app if you enabled notifications. Use “WhatsApp alert” to send yourself (or a friend) the part, target and current price on WhatsApp.</p>';
 }
 function renderBuilder(){
   const cats=['CPU','GPU','RAM','SSD','Motherboard','PSU','Cabinet','Cooler','Monitor'];
@@ -1453,7 +1543,7 @@ function openSheet(idx){
     (img?'<img src="'+esc(img)+'" alt="'+esc(p.part)+'" onerror="this.remove()">':'<span style="color:var(--faint);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:13px">Tech Verdict India</span>')+'</div>'+
     '<div class="price">'+fmt(p.latest.price_inr)+'</div>'+
     '<div class="meta">'+esc(p.latest.source)+' · '+esc(p.latest.day)+(p.list.length>1?' · Recorded low '+fmt(p.low)+' · usual '+fmt(Math.round(p.med)):' · First recorded price — tracking daily.')+'</div>'+
-    '<div class="badges">'+stockBadge(p)+ddrBadge(p)+freshBadge(p.latest.day)+xcheckBadge(p.latest.source)+'</div>'+
+    '<div class="badges">'+stockBadge(p)+ddrBadge(p)+freshBadge(p.latest.day)+xcheckBadge(p.latest.source)+'</div>'+valueHTML(p)+
     '<h4>Price chart</h4>'+priceChart(p.list)+
     '<h4>Specs</h4><table>'+specsOf(p).map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+esc(r[1])+'</td></tr>').join('')+'</table>'+
     '<h4>Price history</h4><table><tr><th>Date</th><th class="num">Price</th><th>Source</th></tr>'+hist+'</table>'+
@@ -1562,6 +1652,142 @@ function cpuTier(p){
   const im=p.part.match(/Core i[3579]-1(\d)\d{2}/i);if(im)gen=+im[1]*2;
   if(/X3D/i.test(p.part))gen+=10; if(/Ultra/i.test(p.part))gen+=8;
   return cores*6+gen;}
+/* ===== Phase 1: Game-First Build Finder + Value Score =====
+   FPS model (ESTIMATE, never a benchmark): estFPS = gpuScore x gameFactor
+   x resFactor, capped by CPU class. gpuScore anchored RTX 5060 = 100
+   (1080p raster, High settings, no ray tracing, no DLSS/FSR upscaling). */
+const GPU_SCORE=[[/RTX\s*5090/i,230],[/RTX\s*5080/i,188],[/RX\s*7900\s*XTX/i,182],[/RX\s*9070\s*XT/i,177],[/RTX\s*5070\s*Ti/i,175],[/RX\s*9070\s*GRE/i,136],[/RX\s*9070(?!\s*(XT|GRE))/i,159],[/RX\s*7900\s*XT(?!X)/i,153],[/RTX\s*5070(?!\s*Ti)/i,150],[/RX\s*7800\s*XT/i,134],[/RX\s*7900\s*GRE/i,133],[/RTX\s*4070(?!\s*(Ti|Super))/i,126],[/RTX\s*5060\s*Ti.*\b16\s*G/i,119],[/RX\s*7700\s*XT/i,116],[/RTX\s*5060\s*Ti/i,113],[/RX\s*9060\s*XT.*\b16\s*G/i,111],[/RX\s*9060\s*XT/i,105],[/RTX\s*5060(?!\s*Ti)/i,100],[/RTX\s*4060\s*Ti.*\b16\s*G/i,99],[/RTX\s*4060\s*Ti/i,97],[/RX\s*6700\s*XT/i,89],[/RTX\s*4060(?!\s*Ti)/i,82],[/RX\s*7600(?!\s*S|\s*XT)/i,80],[/Arc\s*B580/i,80],[/RTX\s*5050/i,78],[/RX\s*7600\s*S\b/i,72],[/Arc\s*B570/i,70],[/RTX\s*3060/i,66],[/Arc\s*A750/i,62],[/RTX\s*3050.*\b8\s*G/i,50],[/RX\s*580/i,42],[/RTX\s*3050/i,40],[/Arc\s*A380/i,37],[/RX\s*550/i,16]];
+function gpuScore(p){if(!p||p.category!=='GPU')return 0;if(/RTX\s*Pro|Quadro/i.test(p.part))return 0;for(const [re,v] of GPU_SCORE)if(re.test(p.part))return v;return 0;}
+const CPU_CAPS=[[/(9800X3D|9850X3D|9950X3D)/i,560,340,215],[/(7800X3D|7950X3D)/i,520,320,200],[/5800X3D/i,450,270,170],[/(Threadripper|10980XE)/i,300,170,110],[/(Athlon|A8-9600)/i,140,75,45],[/(Pentium|Ryzen 3 (3200G|4100))/i,200,110,65],[/Ryzen [57] (4600G|5500|5600G|5700G|8500G|8600G|8700G)/i,320,175,115],[/(Ryzen 5 3500X|i5-10400)/i,290,160,105],[/i3-1[24]100/i,300,170,100],[/Ryzen 5 5600X?\b/i,340,185,120],[/i5-1[234]400|i5-13500/i,350,195,125],[/(Ryzen 5 (7500F|7600X?|9600X)|Ultra 5)/i,420,240,150],[/(i[579]-1[234]600|i[79]-1[234]700|i[79]-1[234]900|Ultra 7|Ryzen [79] (7900X|7950X|8700F|9700X|9900X|9950X))/i,450,260,165]];
+function cpuCapFor(p,demand){if(!p)return 0;for(const [re,lo,med,hi] of CPU_CAPS)if(re.test(p.part))return demand==='high'?hi:demand==='med'?med:lo;return 120;}
+const RES_F={'1080':1,'1440':0.68,'4k':0.38};
+const GAMES=[{id:'valorant',name:'Valorant',f:3.8,cpu:'high',ram:16,scale:3.0},
+{id:'cs2',name:'CS2',f:2.7,cpu:'high',ram:16,scale:2.6},
+{id:'gta-v',name:'GTA V',f:1.45,cpu:'med',ram:16,scale:0.9},
+{id:'gta-vi',name:'GTA VI',f:0.48,cpu:'high',ram:32,scale:0.7,flag:'PC version not announced — estimate only'},
+{id:'bgmi',name:'BGMI',f:1.7,cpu:'med',ram:16,scale:0.55,flag:'Mobile game — emulator estimate',cap:90},
+{id:'pubg-pc',name:'PUBG PC',f:1.25,cpu:'med',ram:16,scale:1.0},
+{id:'cyberpunk-2077',name:'Cyberpunk 2077',f:0.74,cpu:'high',ram:16,scale:1},
+{id:'rdr2',name:'RDR2',f:0.85,cpu:'med',ram:16,scale:1},
+{id:'elden-ring',name:'Elden Ring',f:0.88,cpu:'med',ram:16,scale:1,cap:60},
+{id:'fortnite',name:'Fortnite',f:1.35,cpu:'med',ram:16,scale:1.1},
+{id:'apex-legends',name:'Apex Legends',f:1.75,cpu:'med',ram:16,scale:1.4,cap:300},
+{id:'cod-warzone',name:'COD Warzone',f:1.15,cpu:'high',ram:32,scale:1.15},
+{id:'minecraft',name:'Minecraft',f:3.2,cpu:'high',ram:16,scale:2.4},
+{id:'forza-horizon-5',name:'Forza Horizon 5',f:1.28,cpu:'med',ram:16,scale:1},
+{id:'spider-man-remastered',name:'Spider-Man',f:1.1,cpu:'med',ram:32,scale:0.9},
+{id:'hogwarts-legacy',name:'Hogwarts Legacy',f:0.8,cpu:'med',ram:32,scale:1},
+{id:'dota-2',name:'Dota 2',f:2.3,cpu:'high',ram:16,scale:2.0},
+{id:'ea-fc',name:'EA FC',f:1.75,cpu:'med',ram:16,scale:1.0},
+{id:'witcher-3',name:'Witcher 3',f:0.98,cpu:'med',ram:16,scale:1},
+{id:'god-of-war',name:'God of War',f:1.08,cpu:'med',ram:16,scale:1},
+{id:'msfs',name:'MS Flight Simulator',f:0.47,cpu:'high',ram:32,scale:0.55}];
+let activeGame='valorant',gameRes='1080',gameFps=120;
+function estGameFps(cpu,gpu,game,res){
+  const gs=gpuScore(gpu); if(!gs)return 0;
+  const cap=cpuCapFor(cpu,game.cpu)*(game.scale||1);
+  return Math.round(Math.min(gs*game.f*RES_F[res],cap,game.cap||Infinity));
+}
+function setGame(id,el){activeGame=id;document.querySelectorAll('#gameGrid .gamebtn').forEach(b=>{const on=b.dataset.game===id;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on?'true':'false');});renderGame();}
+function setGameRes(r,el){gameRes=r;document.querySelectorAll('#resSeg button').forEach(b=>{const on=b.dataset.res===r;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on?'true':'false');});renderGame();}
+function setGameFps(f,el){gameFps=f;document.querySelectorAll('#fpsSeg button').forEach(b=>{const on=+b.dataset.fps===f;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on?'true':'false');});renderGame();}
+function monitorFor(res,fps){
+  const hzOf=p=>{const m=(p.part+' '+specText(p)).match(/(\d{2,3})\s?Hz/i);return m?+m[1]:0;};
+  const resOk=p=>{const t=p.part+' '+specText(p);
+    if(res==='4k')return /3840|4K|UHD/i.test(t);
+    if(res==='1440')return /2560|QHD|1440/i.test(t);
+    return /1920|1080|FHD/i.test(t);};
+  const cands=PARTS.filter(p=>p.category==='Monitor'&&resOk(p)&&hzOf(p)>=Math.min(fps,240))
+    .sort((a,b)=>a.latest.price_inr-b.latest.price_inr);
+  return cands[0]||null;
+}
+function findGameBuild(game,res,target,includeMonitor){
+  const byPrice=(a,b)=>a.latest.price_inr-b.latest.price_inr;
+  const psus=PARTS.filter(p=>p.category==='PSU'&&psuWatts(p)>0).sort(byPrice);
+  const psuFor=rec=>psus.find(p=>psuWatts(p)>=rec)||null;
+  const minSsd=(game.ram>=32||game.f<1)?480:240;
+  const ssds=PARTS.filter(p=>p.category==='SSD'&&ssdGB(p)>=minSsd).sort(byPrice).slice(0,2);
+  const cabinets=PARTS.filter(p=>p.category==='Cabinet').sort(byPrice).slice(0,2);
+  const coolers=PARTS.filter(p=>p.category==='Cooler').sort(byPrice).slice(0,1);
+  const gpus=PARTS.filter(p=>p.category==='GPU'&&gpuScore(p)>0).sort(byPrice);
+  const monitor=includeMonitor?monitorFor(res,target):null;
+  let best=null;
+  for(const sock of ['AM4','AM5','LGA1700','LGA1851']){
+    const boards=PARTS.filter(p=>p.category==='Motherboard'&&socketOf(p)===sock).sort(byPrice).slice(0,3);
+    const allCpus=PARTS.filter(p=>p.category==='CPU'&&socketOf(p)===sock).sort(byPrice);
+    const cpuSet=new Map();
+    allCpus.slice(0,5).forEach(p=>cpuSet.set(p.idx,p));
+    for(let i=0;i<allCpus.length;i+=Math.max(1,Math.floor(allCpus.length/6)))cpuSet.set(allCpus[i].idx,allCpus[i]);
+    if(allCpus.length)cpuSet.set(allCpus[allCpus.length-1].idx,allCpus[allCpus.length-1]);
+    const minCpuTier=game.cpu==='high'?36:game.cpu==='med'?28:20;
+    const cpus=[...cpuSet.values()].filter(c=>cpuTier(c)>=minCpuTier);
+    for(const board of boards){
+      const ddrs=platformDDR(board); if(!ddrs.length)continue;
+      const rams=PARTS.filter(p=>p.category==='RAM'&&ramGB(p)>=game.ram&&platformDDR(p).some(d=>ddrs.includes(d))).sort(byPrice).slice(0,2);
+      for(const cpu of cpus)for(const ram of rams)for(const ssd of ssds)for(const cabinet of cabinets){
+        const needCooler=tdpOf(cpu).w>=105||/X3D/i.test(cpu.part);
+        const cooler=needCooler?coolers[0]:null;
+        if(needCooler&&!cooler)continue;
+        const base=cpu.latest.price_inr+board.latest.price_inr+ram.latest.price_inr+ssd.latest.price_inr+cabinet.latest.price_inr+(cooler?cooler.latest.price_inr:0)+(monitor?monitor.latest.price_inr:0);
+        if(best&&base>=best.total)continue;
+        for(const gpu of gpus){
+          const est=estGameFps(cpu,gpu,game,res);
+          if(est<target)continue;
+          const rec=recommendedPsu(cpu,gpu).rec;
+          const psu=psuFor(rec); if(!psu)continue;
+          const total=base+gpu.latest.price_inr+psu.latest.price_inr;
+          if(!best||total<best.total)best={total,est,sock,ddr:ddrs[0],rec,
+            parts:[cpu,board,ram,gpu,ssd,psu,cabinet,...(cooler?[cooler]:[]),...(monitor?[monitor]:[])]};
+          break; /* cheapest GPU that hits target for this base */
+        }
+      }
+    }
+  }
+  return {best,monitorMissing:includeMonitor&&!monitor};
+}
+function initGame(){
+  const el=document.getElementById('gameGrid'); if(!el)return;
+  el.innerHTML=GAMES.map(g=>'<button class="gamebtn'+(g.id===activeGame?' on':'')+'" data-game="'+g.id+'" aria-pressed="'+(g.id===activeGame)+'" onclick="setGame(\''+g.id+'\',this)">'+esc(g.name)+(g.flag?'<small>'+esc(g.flag.split('—')[0].trim())+'</small>':'')+'</button>').join('');
+  renderGame();
+}
+function renderGame(){
+  const out=document.getElementById('gameOut'); if(!out||!PARTS.length)return;
+  const game=GAMES.find(g=>g.id===activeGame);
+  const includeMonitor=document.getElementById('gameMonitor').checked;
+  const {best,monitorMissing}=findGameBuild(game,gameRes,gameFps,includeMonitor);
+  const resLabel=gameRes==='4k'?'4K':gameRes+'p';
+  if(!best){
+    out.innerHTML='<p class="meta"><b>No tracked build honestly hits ≈'+gameFps+' FPS in '+esc(game.name)+' at '+resLabel+' yet.</b> Try a lower FPS target or resolution — or check back after the next daily update. We would rather say no than sell you a guess.</p>';
+    return;
+  }
+  const order=['CPU','Motherboard','RAM','GPU','SSD','PSU','Cabinet','Cooler','Monitor'];
+  const parts=[...best.parts].sort((a,b)=>order.indexOf(a.category)-order.indexOf(b.category));
+  out.innerHTML='<div class="total" style="margin-top:4px">'+fmt(best.total)+' <span style="font-size:16px;color:var(--muted)">cheapest build for '+esc(game.name)+' · '+resLabel+' · ≈'+Math.round(best.est*0.85)+'–'+Math.round(best.est*1.15)+' FPS estimated</span></div>'+
+    '<p class="meta"><b>'+best.sock+' + '+best.ddr+'</b> · '+game.ram+'GB RAM · PSU sized by the wattage calculator ('+best.rec+'W recommended)'+(includeMonitor&&!monitorMissing?' · monitor included':'')+'. FPS is an <b>estimate</b> at '+resLabel+' High settings, no ray tracing, no DLSS/FSR — real FPS varies by game updates, drivers and settings.'+(game.flag?' <b>'+esc(game.flag)+'.</b>':'')+(game.note?' '+esc(game.note)+'.':'')+(monitorMissing?' <b>No tracked '+resLabel+' monitor at '+gameFps+'Hz+ yet — monitor not included.</b>':'')+' Tap a part for specs and store link.</p>'+
+    parts.map(x=>{const [cls,label]=verdictOf(x);
+      return '<div class="bline"><span class="cat">'+esc(x.category)+'</span><span class="nm"><button class="linklike" onclick="openSheet('+x.idx+')">'+esc(x.part)+'</button> <span class="verdict '+cls+'" style="position:static">'+label+'</span><br><small style="color:var(--muted)">'+esc(x.latest.source)+' · '+esc(x.latest.day)+'</small></span><span class="bp">'+fmt(x.latest.price_inr)+'</span></div>';}).join('')+
+    '<div class="sharerow"><button class="btn primary" onclick="loadInBuilder(['+parts.map(p=>p.idx).join(',')+'])">Load this build in Builder</button><button class="btn" onclick="emiPrefill('+best.total+')">EMI for this build</button><button class="btn" onclick="shareGameBuild()">Share on WhatsApp</button></div>';
+  window._gameBuild={game:game.name,res:resLabel,est:best.est,total:best.total,parts};
+}
+function shareGameBuild(){
+  const b=window._gameBuild; if(!b)return;
+  const lines=b.parts.map(p=>p.category+': '+p.part+' — '+fmt(p.latest.price_inr));
+  const text='PC for '+b.game+' ('+b.res+', ≈'+b.est+' FPS estimated) — '+fmt(b.total)+' on Tech Verdict India:\n'+lines.join('\n')+'\n'+location.origin+location.pathname+'#games-sec';
+  window.open('https://wa.me/?text='+encodeURIComponent(text),'_blank');
+}
+/* Value Score: honest, computable only — no score without capacity/score data */
+function valueOf(p){
+  if(p.category==='GPU'){const sc=gpuScore(p);if(!sc)return null;
+    const fps=Math.round(sc*0.885);return {v:p.latest.price_inr/fps,label:'₹'+Math.round(p.latest.price_inr/fps)+'/FPS est.',title:'Estimated 1080p AAA FPS ≈'+fps+' (High, no RT/upscaling)'};}
+  if(p.category==='SSD'){const gb=ssdGB(p);if(!gb)return null;
+    return {v:p.latest.price_inr/(gb/1024),label:'₹'+Math.round(p.latest.price_inr/(gb/1024)).toLocaleString('en-IN')+'/TB',title:gb>=1024?(gb/1024)+'TB capacity':gb+'GB capacity'};}
+  if(p.category==='RAM'){let gb=0;const m=p.part.match(/(\d+)\s?x\s?(\d+)\s?GB/i);
+    if(m)gb=+m[1]*+m[2];else{const m2=p.part.match(/(\d+)\s?GB/i);gb=m2?+m2[1]:0;}
+    if(!gb||gb>256)return null;
+    return {v:p.latest.price_inr/gb,label:'₹'+Math.round(p.latest.price_inr/gb).toLocaleString('en-IN')+'/GB',title:gb+'GB kit'};}
+  return null;
+}
+function valueHTML(p){const v=valueOf(p);return v?'<span class="valuescore" title="'+esc(v.title)+'">Value: '+esc(v.label)+'</span>':'';}
 let activeUse='gaming';
 function setUse(u,el){activeUse=u;document.querySelectorAll('.usebtn').forEach(b=>{const on=b.dataset.use===u;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on?'true':'false');});findBudget();}
 const _buildCache={};
@@ -1676,9 +1902,9 @@ function restoreBuildFromHash(){
 /*FEATURES10*/
 /* ===== Features10: FPS, upgrade, chart, stock, EMI, i18n, autocomplete, report ===== */
 const I18N={
- en:{prices:'Prices',budget:'Budget',builder:'Builder',upgrade:'Upgrade',budgetBuilds:'Budget Builds',compare:'Compare',wishlist:'Wishlist',wishlisted:'Wishlisted',about:'About',deals:"Today's best deals",browse:'Browse by category',finder:'Build for my budget',builderH:'PC Builder',psu:'PSU wattage calculator',faq:'FAQ',faqNav:'FAQ',upgradeH:'Upgrade checker',upgradeSub:'What should you upgrade next?',emiH:'EMI calculator',emiSub:'Monthly cost, honestly shown',emiAmt:'Amount (₹)',emiMonths:'Months',emiRate:'Interest rate (% per year)',searchPh:'Search a part or brand…  RTX 5060, Corsair, B650',showMore:'Show more parts',findBuild:'Find my build',checkStore:'Check store',tracked:'Tracked today',eyebrow:'PC Price Tracker · India',hero1:'PC prices,',hero2:'decoded.',heroSub0:'Real prices from Indian stores. Source and date on every part — one clear&nbsp;<b>BUY / WAIT / SKIP</b> verdict.',drops:'Price drops',dropsNav:'Drops',statParts:'parts tracked',statStores:'direct Indian stores',statRecords:'dated price records',statDrops:'price drops recorded',buildsNav:'Builds',dropsSub:'Latest price below the previous recorded price',weekH:'Build of the week',weekSub:'Ready builds from real tracked prices',logH:'Daily update log',logSub:'Transparency: what was checked, and when',useGaming:'🎮 Gaming',useOffice:'💼 Office / study',useEditing:'🎬 Editing / creator',inStock:'In stock (as recorded)',outStock:'Out of stock (as recorded)',heroSub:'{parts} parts. Real prices from {stores} Indian stores. Source and date on every part — one clear&nbsp;<b>BUY / WAIT / SKIP</b> verdict.',dealsSub:'BUY verdict · below usual price',browseSub:'Every part, brand-wise',build:'Build',aboutShort:'About',checked:'Checked',today:'today',yesterday:'yesterday',datedAhead:'dated ahead — confirm'},
- hi:{prices:'कीमतें',budget:'बजट',builder:'बिल्डर',upgrade:'अपग्रेड',budgetBuilds:'बजट बिल्ड',compare:'तुलना',wishlist:'विशलिस्ट',wishlisted:'विशलिस्ट ✓',about:'हमारे बारे में',deals:'आज के सबसे अच्छे सौदे',browse:'श्रेणी के अनुसार देखें',finder:'मेरे बजट में PC बनाएँ',builderH:'PC बिल्डर',psu:'PSU वॉटेज कैलकुलेटर',faq:'आम सवाल',faqNav:'सवाल',upgradeH:'अपग्रेड चेकर',upgradeSub:'अगला अपग्रेड क्या होना चाहिए?',emiH:'EMI कैलकुलेटर',emiSub:'मासिक खर्च, साफ़-साफ़',emiAmt:'राशि (₹)',emiMonths:'महीने',emiRate:'ब्याज दर (% प्रति वर्ष)',searchPh:'पार्ट या ब्रांड खोजें…  RTX 5060, Corsair, B650',showMore:'और पार्ट दिखाएँ',findBuild:'मेरा बिल्ड खोजें',checkStore:'स्टोर देखें',tracked:'आज ट्रैक किए गए',eyebrow:'PC कीमत ट्रैकर · भारत',hero1:'PC कीमतें,',hero2:'साफ़ समझें।',heroSub0:'भारतीय स्टोरों की असली कीमतें। हर पार्ट पर स्रोत और तारीख़ — एक साफ़&nbsp;<b>BUY / WAIT / SKIP</b> फैसला।',drops:'कीमत में गिरावट',dropsNav:'गिरावट',statParts:'पार्ट ट्रैक किए गए',statStores:'भारतीय स्टोर',statRecords:'तारीख़ सहित कीमत रिकॉर्ड',statDrops:'दर्ज कीमत गिरावट',buildsNav:'बिल्ड',dropsSub:'पिछली दर्ज कीमत से कम ताज़ा कीमत',weekH:'इस हफ़्ते का बिल्ड',weekSub:'असली ट्रैक कीमतों से तैयार बिल्ड',logH:'रोज़ का अपडेट लॉग',logSub:'पारदर्शिता: क्या और कब जाँचा गया',useGaming:'🎮 गेमिंग',useOffice:'💼 ऑफ़िस / पढ़ाई',useEditing:'🎬 एडिटिंग / क्रिएटर',inStock:'स्टॉक में (दर्ज अनुसार)',outStock:'स्टॉक ख़त्म (दर्ज अनुसार)',heroSub:'{parts} पार्ट। {stores} भारतीय स्टोरों की असली कीमतें। हर पार्ट पर स्रोत और तारीख़ — एक साफ़&nbsp;<b>BUY / WAIT / SKIP</b> फैसला।',dealsSub:'BUY फैसला · आम कीमत से कम',browseSub:'हर पार्ट, ब्रांड के अनुसार',build:'बिल्ड',aboutShort:'हमारे बारे में',checked:'जाँचा गया',today:'आज',yesterday:'कल',datedAhead:'आगे की तारीख़ — पुष्टि करें'},
- mr:{prices:'किमती',budget:'बजेट',builder:'बिल्डर',upgrade:'अपग्रेड',budgetBuilds:'बजेट बिल्ड',compare:'तुलना',wishlist:'विशलिस्ट',wishlisted:'विशलिस्ट ✓',about:'आमच्याबद्दल',deals:'आजच्या सर्वोत्तम डील्स',browse:'प्रकारानुसार पहा',finder:'माझ्या बजेटमध्ये PC बनवा',builderH:'PC बिल्डर',psu:'PSU वॅटेज कॅल्क्युलेटर',faq:'वारंवार विचारले जाणारे प्रश्न',faqNav:'प्रश्न',upgradeH:'अपग्रेड चेकर',upgradeSub:'पुढील अपग्रेड काय असावा?',emiH:'EMI कॅल्क्युलेटर',emiSub:'मासिक खर्च, स्पष्टपणे',emiAmt:'रक्कम (₹)',emiMonths:'महिने',emiRate:'व्याजदर (% दरवर्षी)',searchPh:'पार्ट किंवा ब्रँड शोधा…  RTX 5060, Corsair, B650',showMore:'आणखी पार्ट दाखवा',findBuild:'माझा बिल्ड शोधा',checkStore:'स्टोअर पहा',tracked:'आज ट्रॅक केलेले',eyebrow:'PC किंमत ट्रॅकर · भारत',hero1:'PC किमती,',hero2:'स्पष्टपणे।',heroSub0:'भारतीय स्टोअर्सच्या खऱ्या किमती. प्रत्येक पार्टवर स्रोत आणि तारीख — एक स्पष्ट&nbsp;<b>BUY / WAIT / SKIP</b> निर्णय.',drops:'किंमत घट',dropsNav:'घट',statParts:'पार्ट ट्रॅक केलेले',statStores:'भारतीय स्टोअर्स',statRecords:'तारखेसह किंमत रेकॉर्ड',statDrops:'नोंदवलेली किंमत घट',buildsNav:'बिल्ड',dropsSub:'मागील नोंदवलेल्या किमतीपेक्षा कमी ताजी किंमत',weekH:'या आठवड्याचा बिल्ड',weekSub:'खऱ्या ट्रॅक किमतींवरून तयार बिल्ड',logH:'रोजचा अपडेट लॉग',logSub:'पारदर्शकता: काय आणि कधी तपासले',useGaming:'🎮 गेमिंग',useOffice:'💼 ऑफिस / अभ्यास',useEditing:'🎬 एडिटिंग / क्रिएटर',inStock:'स्टॉकमध्ये (नोंदीनुसार)',outStock:'स्टॉक संपला (नोंदीनुसार)',heroSub:'{parts} पार्ट. {stores} भारतीय स्टोअर्सच्या खऱ्या किमती. प्रत्येक पार्टवर स्रोत आणि तारीख — एक स्पष्ट&nbsp;<b>BUY / WAIT / SKIP</b> निर्णय.',dealsSub:'BUY निर्णय · नेहमीच्या किमतीपेक्षा कमी',browseSub:'प्रत्येक पार्ट, ब्रँडनुसार',build:'बिल्ड',aboutShort:'आमच्याबद्दल',checked:'तपासले',today:'आज',yesterday:'काल',datedAhead:'पुढील तारीख — खात्री करा'}
+ en:{prices:'Prices',budget:'Budget',builder:'Builder',upgrade:'Upgrade',budgetBuilds:'Budget Builds',compare:'Compare',wishlist:'Wishlist',wishlisted:'Wishlisted',about:'About',deals:"Today's best deals",browse:'Browse by category',finder:'Build for my budget',builderH:'PC Builder',psu:'PSU wattage calculator',faq:'FAQ',faqNav:'FAQ',upgradeH:'Upgrade checker',upgradeSub:'What should you upgrade next?',emiH:'EMI calculator',emiSub:'Monthly cost, honestly shown',emiAmt:'Amount (₹)',emiMonths:'Months',emiRate:'Interest rate (% per year)',searchPh:'Search a part or brand…  RTX 5060, Corsair, B650',showMore:'Show more parts',findBuild:'Find my build',checkStore:'Check store',tracked:'Tracked today',eyebrow:'PC Price Tracker · India',hero1:'PC prices,',hero2:'decoded.',heroSub0:'Real prices from Indian stores. Source and date on every part — one clear&nbsp;<b>BUY / WAIT / SKIP</b> verdict.',drops:'Price drops',dropsNav:'Drops',statParts:'parts tracked',statStores:'direct Indian stores',statRecords:'dated price records',statDrops:'price drops recorded',buildsNav:'Builds',gamesNav:'Games',gamesH:'PC for your game',gamesSub:'Pick a game — cheapest build that runs it',gamesRes:'Resolution',gamesFps:'FPS target',gamesMonitor:'Add monitor',dropsSub:'Latest price below the previous recorded price',weekH:'Build of the week',weekSub:'Ready builds from real tracked prices',logH:'Daily update log',logSub:'Transparency: what was checked, and when',useGaming:'🎮 Gaming',useOffice:'💼 Office / study',useEditing:'🎬 Editing / creator',inStock:'In stock (as recorded)',outStock:'Out of stock (as recorded)',heroSub:'{parts} parts. Real prices from {stores} Indian stores. Source and date on every part — one clear&nbsp;<b>BUY / WAIT / SKIP</b> verdict.',dealsSub:'BUY verdict · below usual price',browseSub:'Every part, brand-wise',build:'Build',aboutShort:'About',checked:'Checked',today:'today',yesterday:'yesterday',datedAhead:'dated ahead — confirm'},
+ hi:{prices:'कीमतें',budget:'बजट',builder:'बिल्डर',upgrade:'अपग्रेड',budgetBuilds:'बजट बिल्ड',compare:'तुलना',wishlist:'विशलिस्ट',wishlisted:'विशलिस्ट ✓',about:'हमारे बारे में',deals:'आज के सबसे अच्छे सौदे',browse:'श्रेणी के अनुसार देखें',finder:'मेरे बजट में PC बनाएँ',builderH:'PC बिल्डर',psu:'PSU वॉटेज कैलकुलेटर',faq:'आम सवाल',faqNav:'सवाल',upgradeH:'अपग्रेड चेकर',upgradeSub:'अगला अपग्रेड क्या होना चाहिए?',emiH:'EMI कैलकुलेटर',emiSub:'मासिक खर्च, साफ़-साफ़',emiAmt:'राशि (₹)',emiMonths:'महीने',emiRate:'ब्याज दर (% प्रति वर्ष)',searchPh:'पार्ट या ब्रांड खोजें…  RTX 5060, Corsair, B650',showMore:'और पार्ट दिखाएँ',findBuild:'मेरा बिल्ड खोजें',checkStore:'स्टोर देखें',tracked:'आज ट्रैक किए गए',eyebrow:'PC कीमत ट्रैकर · भारत',hero1:'PC कीमतें,',hero2:'साफ़ समझें।',heroSub0:'भारतीय स्टोरों की असली कीमतें। हर पार्ट पर स्रोत और तारीख़ — एक साफ़&nbsp;<b>BUY / WAIT / SKIP</b> फैसला।',drops:'कीमत में गिरावट',dropsNav:'गिरावट',statParts:'पार्ट ट्रैक किए गए',statStores:'भारतीय स्टोर',statRecords:'तारीख़ सहित कीमत रिकॉर्ड',statDrops:'दर्ज कीमत गिरावट',buildsNav:'बिल्ड',gamesNav:'गेम',gamesH:'आपके गेम के लिए PC',gamesSub:'गेम चुनें — सबसे सस्ता बिल्ड जो उसे चलाए',gamesRes:'रेज़ोल्यूशन',gamesFps:'FPS लक्ष्य',gamesMonitor:'मॉनिटर जोड़ें',dropsSub:'पिछली दर्ज कीमत से कम ताज़ा कीमत',weekH:'इस हफ़्ते का बिल्ड',weekSub:'असली ट्रैक कीमतों से तैयार बिल्ड',logH:'रोज़ का अपडेट लॉग',logSub:'पारदर्शिता: क्या और कब जाँचा गया',useGaming:'🎮 गेमिंग',useOffice:'💼 ऑफ़िस / पढ़ाई',useEditing:'🎬 एडिटिंग / क्रिएटर',inStock:'स्टॉक में (दर्ज अनुसार)',outStock:'स्टॉक ख़त्म (दर्ज अनुसार)',heroSub:'{parts} पार्ट। {stores} भारतीय स्टोरों की असली कीमतें। हर पार्ट पर स्रोत और तारीख़ — एक साफ़&nbsp;<b>BUY / WAIT / SKIP</b> फैसला।',dealsSub:'BUY फैसला · आम कीमत से कम',browseSub:'हर पार्ट, ब्रांड के अनुसार',build:'बिल्ड',aboutShort:'हमारे बारे में',checked:'जाँचा गया',today:'आज',yesterday:'कल',datedAhead:'आगे की तारीख़ — पुष्टि करें'},
+ mr:{prices:'किमती',budget:'बजेट',builder:'बिल्डर',upgrade:'अपग्रेड',budgetBuilds:'बजेट बिल्ड',compare:'तुलना',wishlist:'विशलिस्ट',wishlisted:'विशलिस्ट ✓',about:'आमच्याबद्दल',deals:'आजच्या सर्वोत्तम डील्स',browse:'प्रकारानुसार पहा',finder:'माझ्या बजेटमध्ये PC बनवा',builderH:'PC बिल्डर',psu:'PSU वॅटेज कॅल्क्युलेटर',faq:'वारंवार विचारले जाणारे प्रश्न',faqNav:'प्रश्न',upgradeH:'अपग्रेड चेकर',upgradeSub:'पुढील अपग्रेड काय असावा?',emiH:'EMI कॅल्क्युलेटर',emiSub:'मासिक खर्च, स्पष्टपणे',emiAmt:'रक्कम (₹)',emiMonths:'महिने',emiRate:'व्याजदर (% दरवर्षी)',searchPh:'पार्ट किंवा ब्रँड शोधा…  RTX 5060, Corsair, B650',showMore:'आणखी पार्ट दाखवा',findBuild:'माझा बिल्ड शोधा',checkStore:'स्टोअर पहा',tracked:'आज ट्रॅक केलेले',eyebrow:'PC किंमत ट्रॅकर · भारत',hero1:'PC किमती,',hero2:'स्पष्टपणे।',heroSub0:'भारतीय स्टोअर्सच्या खऱ्या किमती. प्रत्येक पार्टवर स्रोत आणि तारीख — एक स्पष्ट&nbsp;<b>BUY / WAIT / SKIP</b> निर्णय.',drops:'किंमत घट',dropsNav:'घट',statParts:'पार्ट ट्रॅक केलेले',statStores:'भारतीय स्टोअर्स',statRecords:'तारखेसह किंमत रेकॉर्ड',statDrops:'नोंदवलेली किंमत घट',buildsNav:'बिल्ड',gamesNav:'गेम',gamesH:'तुमच्या गेमसाठी PC',gamesSub:'गेम निवडा — तो चालवणारा सर्वात स्वस्त बिल्ड',gamesRes:'रिझोल्यूशन',gamesFps:'FPS लक्ष्य',gamesMonitor:'मॉनिटर जोडा',dropsSub:'मागील नोंदवलेल्या किमतीपेक्षा कमी ताजी किंमत',weekH:'या आठवड्याचा बिल्ड',weekSub:'खऱ्या ट्रॅक किमतींवरून तयार बिल्ड',logH:'रोजचा अपडेट लॉग',logSub:'पारदर्शकता: काय आणि कधी तपासले',useGaming:'🎮 गेमिंग',useOffice:'💼 ऑफिस / अभ्यास',useEditing:'🎬 एडिटिंग / क्रिएटर',inStock:'स्टॉकमध्ये (नोंदीनुसार)',outStock:'स्टॉक संपला (नोंदीनुसार)',heroSub:'{parts} पार्ट. {stores} भारतीय स्टोअर्सच्या खऱ्या किमती. प्रत्येक पार्टवर स्रोत आणि तारीख — एक स्पष्ट&nbsp;<b>BUY / WAIT / SKIP</b> निर्णय.',dealsSub:'BUY निर्णय · नेहमीच्या किमतीपेक्षा कमी',browseSub:'प्रत्येक पार्ट, ब्रँडनुसार',build:'बिल्ड',aboutShort:'आमच्याबद्दल',checked:'तपासले',today:'आज',yesterday:'काल',datedAhead:'पुढील तारीख — खात्री करा'}
 };
 let LANG='en'; try{LANG=localStorage.getItem('tvi-lang')||'en'; if(!I18N[LANG])LANG='en';}catch(e){}
 function t(k){return (I18N[LANG]&&I18N[LANG][k])||I18N.en[k]||k;}
@@ -1900,7 +2126,7 @@ function initBottomNav(){
   links.forEach(a=>a.addEventListener('click',()=>setOn(a.dataset.sec)));
   if('IntersectionObserver' in window){
     const obs=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting)setOn(en.target.id);});},{rootMargin:'-30% 0px -55% 0px'});
-    ['prices','drops-sec','builder-sec','compare-sec','finder-sec','upgrade-sec','budgets-sec','wish-sec','about-sec','faq-sec'].forEach(id=>{const el=document.getElementById(id);if(el)obs.observe(el);});
+    ['prices','drops-sec','builder-sec','compare-sec','finder-sec','games-sec','upgrade-sec','budgets-sec','wish-sec','about-sec','faq-sec'].forEach(id=>{const el=document.getElementById(id);if(el)obs.observe(el);});
   }
   setOn('prices');
 }
@@ -2044,7 +2270,7 @@ fetch('data/prices.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r
   const brandCounts={}; PARTS.forEach(p=>brandCounts[p.brand]=(brandCounts[p.brand]||0)+1);
   document.getElementById('brandSel').innerHTML='<option value="All">All brands ('+PARTS.length+')</option>'+
     Object.keys(brandCounts).sort().map(b=>'<option value="'+esc(b)+'">'+esc(b)+' ('+brandCounts[b]+')</option>').join('');
-  [()=>render(true),renderDeals,renderDrops,renderTiles,renderBuilder,renderBudgets,renderWeekBuilds,renderCompare,renderWish,renderAlerts,renderUpdateLog,initFinder,initPsu,initUpgrade,initEmi,restoreBuildFromHash,()=>applyLang(LANG,true)].forEach(f=>{try{f()}catch(e){console.error(e)}});
+  [()=>render(true),renderDeals,renderDrops,renderTiles,renderBuilder,renderBudgets,renderWeekBuilds,renderCompare,renderWish,renderAlerts,renderUpdateLog,initFinder,initGame,initPsu,initUpgrade,initEmi,restoreBuildFromHash,()=>applyLang(LANG,true)].forEach(f=>{try{f()}catch(e){console.error(e)}});
 }).catch(()=>{document.getElementById('cards').innerHTML='<div class="empty">Prices could not be loaded.<br><br><button class="morebtn" onclick="location.reload()">Retry</button></div>';['deals','drops','tiles','builder','budgets','weekBuilds','wish','updateLog','cmpOut','budgetOut','upgOut','psuOut','emiOut','chips','stats','updated','aboutStats'].forEach(id=>{const e=document.getElementById(id);if(e)e.innerHTML='<div class="panel"><p class="meta" style="margin:0">Could not load — please retry above.</p></div>';});});
 function syncDarkBtn(){const d=document.body.classList.contains('dark');document.documentElement.classList.toggle('darkpre',d);const b=document.getElementById('darkBtn');if(b){b.textContent=d?'☀️':'🌙';b.setAttribute('aria-pressed',d);}const m=document.querySelector('meta[name="theme-color"]:not([media])');if(m)m.setAttribute('content',d?'#14110c':'#faf7f0');}
 function toggleDark(){document.body.classList.toggle('dark');const d=document.body.classList.contains('dark');try{localStorage.setItem('tvi-dark',d?'1':'0');}catch(e){}syncDarkBtn();}
