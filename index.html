@@ -156,6 +156,15 @@ body.dark .ddrbtn.on{color:#211a0e}
 .ddrrow{display:flex;align-items:center;padding-top:0;gap:8px;flex:none;flex-wrap:nowrap}
 .ddrseg{display:inline-flex;gap:4px;background:var(--surface2);border:1px solid var(--line);border-radius:999px;box-shadow:inset 0 1px 4px rgba(90,70,20,.06);padding-top:3px;padding-right:3px;padding-bottom:3px;padding-left:3px}
 .filterrow{display:flex;padding-top:0;flex:1;flex-wrap:nowrap;gap:8px;min-width:0}
+.filterbar2{display:flex;align-items:stretch;gap:8px;padding-top:8px;flex-wrap:wrap}
+.filterbar2 select{flex:1 1 220px;border:0;border-radius:999px;font-weight:700;font-family:inherit;background:var(--surface);color:var(--ink);box-shadow:0 6px 22px rgba(90,70,20,.08);min-width:0;font-size:14px;height:48px;min-height:48px;outline:none;appearance:none;-webkit-appearance:none;-moz-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1.5 1.75 6 6.25 10.5 1.75' fill='none' stroke='%2396690a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-size:12px 8px;cursor:pointer;background-position:right 16px center;padding-left:16px;padding-right:40px!important}
+body.dark .filterbar2 select{background-color:var(--surface2);color:var(--ink);border:1px solid var(--line);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1.5 1.75 6 6.25 10.5 1.75' fill='none' stroke='%23e8b34b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.filterbar2 select:focus-visible,.stocktoggle:focus-visible,.clearfilters:focus-visible{outline:3px solid #96690a;outline-offset:2px}
+.stocktoggle{flex:1 1 200px;border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:999px;font-family:inherit;font-weight:800;font-size:14px;cursor:pointer;min-height:48px;padding:10px 18px;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.stocktoggle.on{background:var(--ok-bg);color:var(--ok-ink);border-color:var(--ok-ink)}
+body.dark .stocktoggle{background:var(--surface2)}
+.clearfilters{flex:0 1 auto;border:1px solid var(--line);background:transparent;color:var(--bronze);border-radius:999px;font-family:inherit;font-weight:800;font-size:14px;cursor:pointer;min-height:48px;padding:10px 18px}
+.clearfilters[hidden]{display:none}
 .ddrbtn{border:0;background:transparent;color:var(--muted);border-radius:999px;font-weight:800;cursor:pointer;transition:background .2s,color .2s;width:72px;min-width:72px;padding-top:7px;padding-right:0;padding-bottom:7px;padding-left:0;font-size:14px;display:inline-flex;align-items:center;justify-content:center;min-height:48px}
 .chip{flex:none;border:0;background:var(--chip);color:var(--ink);border-radius:999px;font-weight:700;cursor:pointer;box-shadow:0 3px 12px rgba(90,70,20,.06);padding-top:9px;padding-right:16px;padding-bottom:9px;padding-left:16px;font-size:14px;display:inline-flex;align-items:center;justify-content:center;min-height:44px}
 .budgetpresets .chip{min-height:44px}
@@ -185,7 +194,7 @@ body.dark .chip.on{background:var(--dark-btn);color:#211a0e}
 body.dark .budgetpresets .chip.on{color:#211a0e}
 .searchrow{display:flex;align-items:stretch;gap:8px;min-height:48px}
 .filterrow select{flex:1;border:0;border-radius:999px;font-weight:700;font-family:inherit;background:var(--surface);color:var(--ink);box-shadow:0 6px 22px rgba(90,70,20,.08);min-width:0;padding-top:0;padding-bottom:0;font-size:14px;height:48px;min-height:48px;outline:none;appearance:none;-webkit-appearance:none;-moz-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1.5 1.75 6 6.25 10.5 1.75' fill='none' stroke='%2396690a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-size:12px 8px;cursor:pointer;background-position:right 16px center;padding-left:16px;padding-right:40px!important}
-.sortsel{border:0;border-radius:999px;font-weight:700;font-family:inherit;background:var(--surface);color:var(--ink);box-shadow:0 10px 36px rgba(90,70,20,.10);padding-top:0;padding-bottom:0;font-size:14px;height:48px;min-height:48px;outline:none;appearance:none;-webkit-appearance:none;-moz-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1.5 1.75 6 6.25 10.5 1.75' fill='none' stroke='%2396690a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-size:12px 8px;cursor:pointer;background-position:right 16px center;padding-left:16px;padding-right:40px!important}
+.sortsel{min-width:0;text-overflow:ellipsis;border:0;border-radius:999px;font-weight:700;font-family:inherit;background:var(--surface);color:var(--ink);box-shadow:0 10px 36px rgba(90,70,20,.10);padding-top:0;padding-bottom:0;font-size:14px;height:48px;min-height:48px;outline:none;appearance:none;-webkit-appearance:none;-moz-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1.5 1.75 6 6.25 10.5 1.75' fill='none' stroke='%2396690a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-size:12px 8px;cursor:pointer;background-position:right 16px center;padding-left:16px;padding-right:40px!important}
 body.dark .filterrow select{background-color:var(--surface2);color:var(--ink);border:1px solid var(--line);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1.5 1.75 6 6.25 10.5 1.75' fill='none' stroke='%23e8b34b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
 body.dark .sortsel{background-color:var(--surface2);color:var(--ink);border:1px solid var(--line);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1.5 1.75 6 6.25 10.5 1.75' fill='none' stroke='%23e8b34b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
 
@@ -215,6 +224,11 @@ body.dark .xcheck{background:#2a2140;color:#c4b0f5}
 .actions>span{flex:1 1 0;min-width:0;width:100%;display:flex}
 .actions .btn{flex:1 1 0;min-width:0;width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding-top:12px;padding-right:6px;padding-bottom:12px;padding-left:6px;font-size:13.5px;line-height:1.2}
 .badge.instock{background:var(--ok-bg);color:var(--ok-ink)}
+.badge.lowest{background:var(--ok-bg);color:var(--ok-ink);border:1px solid var(--ok-ink)}
+.badge.dropfrom{background:var(--warn-bg);color:var(--warn-ink)}
+.cardreport{width:100%;margin-top:8px;border:0;background:transparent;color:var(--faint);font-family:inherit;font-weight:700;font-size:12.5px;cursor:pointer;min-height:44px;padding:8px 6px;border-radius:999px}
+.cardreport:hover{color:var(--bronze);background:var(--surface2)}
+.cardreport:focus-visible{outline:3px solid #96690a;outline-offset:2px}
 .card{background:var(--surface);overflow:hidden;box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease;display:flex;flex-direction:column;cursor:pointer;height:100%;border-radius:var(--radius)}
 .skiplink{position:absolute;left:-9999px;top:8px;z-index:99;background:var(--dark-btn);color:var(--gold-soft);padding-top:12px;padding-right:20px;padding-bottom:12px;padding-left:20px;border-radius:999px}
 .skiplink:focus{left:8px}
@@ -436,6 +450,13 @@ body.dark .acitem .hit{color:#7ddba3}
 .chartwrap{margin-top:8px;background:var(--surface2);border:1px solid var(--line);border-radius:20px;padding-top:16px;padding-right:16px;padding-bottom:16px;padding-left:16px}
 .chartwrap svg{width:100%;height:auto;display:block}
 body.dark .sheet{background:var(--surface);border:1px solid var(--line)}
+.reportform{background:var(--surface2);border:1px solid var(--line);border-radius:20px;padding:18px;margin-top:14px}
+.reportform[hidden]{display:none}
+.reportform label{display:block;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--bronze);margin-top:14px;margin-bottom:6px}
+.reportform label:first-of-type{margin-top:0}
+.reportform input{width:100%;box-sizing:border-box;padding:13px 16px;border-radius:14px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-family:inherit;font-size:16px;min-height:48px;outline:none}
+.reportform input:focus-visible{outline:3px solid #96690a;outline-offset:2px}
+.reporterr{color:var(--bad-ink);font-weight:700;font-size:13.5px;min-height:1.4em;margin-top:10px}
 .sheet .actions:has(> .btn:only-child){grid-template-columns:minmax(0,1fr)}
 .sheet .actions:has(> span:only-child){grid-template-columns:minmax(0,1fr)}
 .stars{display:flex;gap:4px;align-items:center;flex-wrap:wrap}
@@ -731,6 +752,7 @@ button.wishthumb{font:inherit}
         <option value="high">Price: High to Low</option>
         <option value="new">Recently Updated</option>
         <option value="value">Best Value (₹/FPS · ₹/TB · ₹/GB)</option>
+        <option value="drop" data-i18n="sortDrop">Biggest drop from highest recorded</option>
       </select>
     </div>
     <div class="filterbar">
@@ -753,6 +775,11 @@ button.wishthumb{font:inherit}
           <option value="50000-">₹50,000+</option>
         </select>
       </div>
+    </div>
+    <div class="filterbar2">
+      <select id="storeSel" aria-label="Filter by store"><option value="All">All stores</option></select>
+      <button class="stocktoggle" id="stockToggle" aria-pressed="false" onclick="toggleInStock(this)"><span data-i18n="inStockOnly">In stock only</span></button>
+      <button class="clearfilters" id="clearFiltersBtn" hidden onclick="clearFilters()" data-i18n="clearAll">Clear all filters</button>
     </div>
     <span class="ddrnote" id="ddrNote"></span>
     <div class="chips" id="chips"></div>
@@ -913,7 +940,7 @@ const fmt=n=>'₹'+n.toLocaleString('en-IN');
 const scrollBehavior=()=>matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth';
 const esc=s=>String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
 function median(a){const s=[...a].sort((x,y)=>x-y);const m=Math.floor(s.length/2);return s.length%2?s[m]:(s[m-1]+s[m])/2;}
-let PARTS=[], activeCat='All', activeDDR='All', compatFilter=null, activeBrand='All', activePrice='all';
+let PARTS=[], activeCat='All', activeDDR='All', compatFilter=null, activeBrand='All', activePrice='all', activeStore='All', inStockOnly=false;
 const PAGE=24; let shown=PAGE, filtered=[];
 function ageDays(day){const ist=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Kolkata'}));ist.setHours(0,0,0,0);const d=new Date(day+'T00:00:00');return Math.round((ist-d)/86400000);}
 function checkedLabel(day){const d=new Date(day+'T00:00:00');
@@ -985,6 +1012,36 @@ function verdictOf(p){
 function dailySeries(p){const byDay={};p.list.forEach(r=>{const cur=byDay[r.day];
   if(!cur||(isCrossCheck(cur.source)&&!isCrossCheck(r.source))||(isCrossCheck(cur.source)===isCrossCheck(r.source)&&r.price_inr<cur.price_inr))byDay[r.day]=r;});
   return Object.keys(byDay).sort().map(d=>byDay[d]);}
+function dropPct(p){return p.high&&p.high>p.latest.price_inr?(p.high-p.latest.price_inr)/p.high*100:0;}
+function isLowestRecorded(p){return p.daily&&p.daily.length>1&&p.latest.price_inr<=p.low;}
+function lowestBadge(p){
+  if(!isLowestRecorded(p))return '';
+  return '<span class="badge lowest">▼ '+t('lowestRec')+' · '+t('since')+' '+esc(p.daily[0].day)+'</span>';
+}
+function dropBadge(p){
+  const d=dropPct(p);
+  if(d<1)return '';
+  return '<span class="badge dropfrom">−'+d.toFixed(1)+'% '+t('fromHighest')+'</span>';
+}
+function stockOfRecord(r){
+  const explicit=String((r&&r.stock)||(r&&r.availability)||'').trim().toLowerCase();
+  if(/out|sold|unavail|no stock/.test(explicit))return 'out';
+  if(/in stock|available|instock|in_stock/.test(explicit))return 'in';
+  return null;
+}
+function toggleInStock(el){
+  inStockOnly=!inStockOnly;
+  el.classList.toggle('on',inStockOnly);
+  el.setAttribute('aria-pressed',inStockOnly?'true':'false');
+  render(true);
+}
+function activeFilterCount(){
+  let n=0;
+  if(activeCat!=='All')n++; if(activeDDR!=='All')n++; if(activeBrand!=='All')n++;
+  if(activePrice!=='all')n++; if(activeStore!=='All')n++; if(inStockOnly)n++;
+  if(document.getElementById('q').value.trim())n++; if(compatFilter)n++;
+  return n;
+}
 function cardHTML(p){
   const [cls,label]=verdictOf(p);
   const note=(!p.daily||p.daily.length===1)?'First recorded price — tracking daily.':'Recorded low '+fmt(p.low)+' · usual '+fmt(Math.round(p.med));
@@ -998,11 +1055,11 @@ function cardHTML(p){
     '<h3 class="part"><button class="cardopen" onclick="event.stopPropagation();openSheet('+p.idx+')">'+esc(p.part)+'</button></h3>'+
     '<div class="price">'+fmt(p.latest.price_inr)+'</div>'+
     '<div class="meta">'+esc(p.latest.source)+' · '+esc(p.latest.day)+'<br>'+note+'</div>'+
-    '<div class="badges">'+stockBadge(p)+ddrBadge(p)+freshBadge(p.latest.day)+xcheckBadge(p.latest.source)+'</div>'+valueHTML(p)+
+     '<div class="badges">'+lowestBadge(p)+dropBadge(p)+stockBadge(p)+ddrBadge(p)+freshBadge(p.latest.day)+xcheckBadge(p.latest.source)+'</div>'+valueHTML(p)+
     '<div class="actions">'+
       '<button class="btn'+(wished?' on':'')+'" data-wish="'+p.idx+'" onclick="event.stopPropagation();toggleWish('+p.idx+')">'+(wished?'♥ '+t('wishlisted'):'♡ '+t('wishlist'))+'</button>'+
       '<span style="flex:1;display:flex" onclick="event.stopPropagation()">'+storeLink(p,'btn primary')+'</span>'+
-    '</div></div></article>';
+    '</div><button class="cardreport" onclick="event.stopPropagation();openSheet('+p.idx+',true)">⚠ '+t('reportWrong')+'</button></div></article>';
 }
 function inPriceRange(p){
   if(activePrice==='all')return true;
@@ -1014,10 +1071,11 @@ function render(reset){
   const _hq=document.getElementById('heroQ');if(_hq&&document.activeElement!==_hq)_hq.value=document.getElementById('q').value;
   const q=document.getElementById('q').value.trim().toLowerCase();
   const sort=document.getElementById('sort').value;
-  filtered=PARTS.filter(p=>(!compatFilter||compatFilter.set.has(p.idx))&&matchesDDR(p)&&(activeCat==='All'||p.category===activeCat)&&(activeBrand==='All'||p.brand===activeBrand)&&inPriceRange(p)&&(!q||specText(p).toLowerCase().includes(q)||(p.part+' '+p.brand+' '+p.category).toLowerCase().includes(q)));
+  filtered=PARTS.filter(p=>(!compatFilter||compatFilter.set.has(p.idx))&&matchesDDR(p)&&(activeCat==='All'||p.category===activeCat)&&(activeBrand==='All'||p.brand===activeBrand)&&inPriceRange(p)&&(activeStore==='All'||p.latest.source===activeStore)&&(!inStockOnly||stockOf(p)==='in')&&(!q||specText(p).toLowerCase().includes(q)||(p.part+' '+p.brand+' '+p.category).toLowerCase().includes(q)));
   if(sort==='low')filtered.sort((a,b)=>a.latest.price_inr-b.latest.price_inr);
   else if(sort==='high')filtered.sort((a,b)=>b.latest.price_inr-a.latest.price_inr);
   else if(sort==='value')filtered.sort((a,b)=>{const va=valueOf(a),vb=valueOf(b);if(va&&vb)return va.v-vb.v;if(va)return -1;if(vb)return 1;return a.part.localeCompare(b.part);});
+  else if(sort==='drop')filtered.sort((a,b)=>dropPct(b)-dropPct(a)||a.part.localeCompare(b.part));
   else if(sort==='new')filtered.sort((a,b)=>a.latest.day<b.latest.day?1:a.latest.day>b.latest.day?-1:a.part.localeCompare(b.part));
   else if(activeCat==='All'&&!q)filtered.sort((a,b)=>a.category.localeCompare(b.category)||a.part.localeCompare(b.part));
   else filtered.sort((a,b)=>a.part.localeCompare(b.part));
@@ -1030,8 +1088,11 @@ function render(reset){
     activeDDR!=='All'?(activeCat==='All'?activeDDR+' build parts':activeCat+' · '+activeDDR):
     activeCat==='All'?t('tracked'):activeCat;
   const neutralN=activeDDR==='All'?0:filtered.filter(p=>NEUTRAL_CATS.includes(p.category)).length;
-  document.getElementById('cardsSub').textContent=activeDDR==='All'?'Tap a card for specs →':
-    filtered.length+' parts · incl. '+neutralN+' platform-neutral (GPU, SSD, PSU, cabinet, monitor, cooler work in either build)';
+  const _fc=activeFilterCount();
+  document.getElementById('cardsSub').textContent=
+    filtered.length+' '+t('partsWord')+(_fc?' · '+_fc+' '+t('filtersActive'):'')+
+    (activeDDR==='All'?' · '+t('tapCard'):' · incl. '+neutralN+' platform-neutral (GPU, SSD, PSU, cabinet, monitor, cooler work in either build)');
+  const _cf=document.getElementById('clearFiltersBtn'); if(_cf)_cf.hidden=!_fc;
   const main=document.getElementById('cards');
   const more=document.getElementById('morewrap');
   if(!filtered.length){
@@ -1039,7 +1100,7 @@ function render(reset){
     more.style.display='none';return;
   }
   const visible=filtered.slice(0,shown);
-  if(activeCat==='All'&&!q&&!compatFilter&&activeBrand==='All'&&activePrice==='all'&&sort==='name'){
+  if(activeCat==='All'&&!q&&!compatFilter&&activeBrand==='All'&&activePrice==='all'&&activeStore==='All'&&!inStockOnly&&sort==='name'){
     const byCat={}; filtered.forEach(p=>{(byCat[p.category]=byCat[p.category]||[]).push(p);});
     const cats=Object.keys(byCat).sort(), mixed=[]; let i=0;
     while(mixed.length<filtered.length){let added=false;for(const c of cats){if(byCat[c][i]){mixed.push(byCat[c][i]);added=true;}}if(!added)break;i++;}
@@ -1520,7 +1581,9 @@ function showCompatible(idx){
   const p=PARTS[idx]; if(!p)return;
   const c=compatibleWith(p); if(!c.verified)return;
   compatFilter={idx,name:p.part,set:new Set(c.all.map(x=>x.idx))};
-  activeCat='All'; activeDDR='All'; activeBrand='All'; activePrice='all';
+  activeCat='All'; activeDDR='All'; activeBrand='All'; activePrice='all'; activeStore='All'; inStockOnly=false;
+  const ss2=document.getElementById('storeSel'); if(ss2)ss2.value='All';
+  const st2=document.getElementById('stockToggle'); if(st2){st2.classList.remove('on');st2.setAttribute('aria-pressed','false');}
   const bs=document.getElementById('brandSel'); if(bs)bs.value='All';
   const ps=document.getElementById('priceSel'); if(ps)ps.value='all';
   document.getElementById('q').value='';
@@ -1530,7 +1593,7 @@ function showCompatible(idx){
   document.getElementById('prices').scrollIntoView({behavior:scrollBehavior()});
 }
 function clearCompat(){compatFilter=null;render(true);}
-function openSheet(idx){
+function openSheet(idx,openReport){
   const p=PARTS[idx]; if(!p)return;
   const [cls,label]=verdictOf(p);
   const img=imgOf(p);
@@ -1543,8 +1606,8 @@ function openSheet(idx){
     (img?'<img src="'+esc(img)+'" alt="'+esc(p.part)+'" onerror="this.remove()">':'<span style="color:var(--faint);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:13px">Tech Verdict India</span>')+'</div>'+
     '<div class="price">'+fmt(p.latest.price_inr)+'</div>'+
     '<div class="meta">'+esc(p.latest.source)+' · '+esc(p.latest.day)+(p.list.length>1?' · Recorded low '+fmt(p.low)+' · usual '+fmt(Math.round(p.med)):' · First recorded price — tracking daily.')+'</div>'+
-    '<div class="badges">'+stockBadge(p)+ddrBadge(p)+freshBadge(p.latest.day)+xcheckBadge(p.latest.source)+'</div>'+valueHTML(p)+
-    '<h4>Price chart</h4>'+priceChart(p.list)+
+    '<div class="badges">'+lowestBadge(p)+dropBadge(p)+stockBadge(p)+ddrBadge(p)+freshBadge(p.latest.day)+xcheckBadge(p.latest.source)+'</div>'+valueHTML(p)+
+    '<h4>'+t('priceChart')+'</h4>'+priceChart(p.daily)+(dropPct(p)>=1?'<p class="meta" style="margin-top:8px"><b>'+t('droppedFromHigh').replace('{x}',dropPct(p).toFixed(1))+'</b> ('+fmt(p.high)+' → '+fmt(p.latest.price_inr)+')</p>':'')+
     '<h4>Specs</h4><table>'+specsOf(p).map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+esc(r[1])+'</td></tr>').join('')+'</table>'+
     '<h4>Price history</h4><table><tr><th>Date</th><th class="num">Price</th><th>Source</th></tr>'+hist+'</table>'+
     storeCompareHTML(p)+ratingHTML(p)+compatHTML(p)+
@@ -1554,7 +1617,18 @@ function openSheet(idx){
       '<button class="btn" onclick="emiFromPart('+p.idx+')">EMI for this part</button>'+
     '</div>'+
     '<div class="actions" style="padding-top:10px">'+storeLink(p,'btn primary')+'</div>'+
-    '<div class="actions" style="padding-top:10px;flex-wrap:wrap"><a class="btn" target="_blank" rel="noopener" href="'+reportIssueURL(p)+'">⚠ Report wrong price</a><a class="btn" target="_blank" rel="noopener" href="'+reportWhatsAppURL(p)+'">Report on WhatsApp</a></div>'+
+    '<div class="actions" style="padding-top:10px"><button class="btn" aria-expanded="'+(openReport?'true':'false')+'" onclick="toggleReportForm(this)">⚠ '+t('reportWrong')+'</button></div>'+
+    '<form class="reportform" id="reportForm" '+(openReport?'':'hidden')+' onsubmit="return false">'+
+      '<p class="meta" style="margin:0">'+t('recordedNow')+': <b>'+fmt(p.latest.price_inr)+'</b> · '+esc(p.latest.source)+' · '+esc(p.latest.day)+'</p>'+
+      '<label for="repPrice">'+t('correctPrice')+'</label><input id="repPrice" type="number" inputmode="numeric" min="1" step="1" placeholder="e.g. 54999">'+
+      '<label for="repStore">'+t('storeName')+'</label><input id="repStore" type="text" maxlength="80" placeholder="e.g. PrimeABGB">'+
+      '<label for="repLink">'+t('storeLinkOpt')+'</label><input id="repLink" type="url" maxlength="300" placeholder="https://…">'+
+      '<label for="repNote">'+t('noteOpt')+'</label><input id="repNote" type="text" maxlength="200">'+
+      '<div class="reporterr" id="repErr" role="alert"></div>'+
+      '<div class="actions" style="padding-top:6px"><button class="btn primary" onclick="submitReport('+p.idx+',\'github\')">'+t('submitGithub')+'</button>'+
+      '<button class="btn" onclick="submitReport('+p.idx+',\'wa\')">'+t('reportWa')+'</button></div>'+
+      '<p class="meta" style="margin-top:10px">Opens a prefilled GitHub issue (you submit it there) or WhatsApp with the report text. Nothing is sent from this page.</p>'+
+    '</form>'+
     '<p class="note">Specs above come from the price record, manufacturer-verified data for listed parts, or the exact model name — never guessed. If a detail is not shown, it is not verified yet. Always confirm the exact model, socket/RAM match and connectors before buying.</p>';
   const ov=document.getElementById('overlay');
   if(!ov.classList.contains('open'))window._sheetReturnFocus=document.activeElement;
@@ -1902,9 +1976,9 @@ function restoreBuildFromHash(){
 /*FEATURES10*/
 /* ===== Features10: FPS, upgrade, chart, stock, EMI, i18n, autocomplete, report ===== */
 const I18N={
- en:{prices:'Prices',budget:'Budget',builder:'Builder',upgrade:'Upgrade',budgetBuilds:'Budget Builds',compare:'Compare',wishlist:'Wishlist',wishlisted:'Wishlisted',about:'About',deals:"Today's best deals",browse:'Browse by category',finder:'Build for my budget',builderH:'PC Builder',psu:'PSU wattage calculator',faq:'FAQ',faqNav:'FAQ',upgradeH:'Upgrade checker',upgradeSub:'What should you upgrade next?',emiH:'EMI calculator',emiSub:'Monthly cost, honestly shown',emiAmt:'Amount (₹)',emiMonths:'Months',emiRate:'Interest rate (% per year)',searchPh:'Search a part or brand…  RTX 5060, Corsair, B650',showMore:'Show more parts',findBuild:'Find my build',checkStore:'Check store',tracked:'Tracked today',eyebrow:'PC Price Tracker · India',hero1:'PC prices,',hero2:'decoded.',heroSub0:'Real prices from Indian stores. Source and date on every part — one clear&nbsp;<b>BUY / WAIT / SKIP</b> verdict.',drops:'Price drops',dropsNav:'Drops',statParts:'parts tracked',statStores:'direct Indian stores',statRecords:'dated price records',statDrops:'price drops recorded',buildsNav:'Builds',gamesNav:'Games',gamesH:'PC for your game',gamesSub:'Pick a game — cheapest build that runs it',gamesRes:'Resolution',gamesFps:'FPS target',gamesMonitor:'Add monitor',dropsSub:'Latest price below the previous recorded price',weekH:'Build of the week',weekSub:'Ready builds from real tracked prices',logH:'Daily update log',logSub:'Transparency: what was checked, and when',useGaming:'🎮 Gaming',useOffice:'💼 Office / study',useEditing:'🎬 Editing / creator',inStock:'In stock (as recorded)',outStock:'Out of stock (as recorded)',heroSub:'{parts} parts. Real prices from {stores} Indian stores. Source and date on every part — one clear&nbsp;<b>BUY / WAIT / SKIP</b> verdict.',dealsSub:'BUY verdict · below usual price',browseSub:'Every part, brand-wise',build:'Build',aboutShort:'About',checked:'Checked',today:'today',yesterday:'yesterday',datedAhead:'dated ahead — confirm'},
- hi:{prices:'कीमतें',budget:'बजट',builder:'बिल्डर',upgrade:'अपग्रेड',budgetBuilds:'बजट बिल्ड',compare:'तुलना',wishlist:'विशलिस्ट',wishlisted:'विशलिस्ट ✓',about:'हमारे बारे में',deals:'आज के सबसे अच्छे सौदे',browse:'श्रेणी के अनुसार देखें',finder:'मेरे बजट में PC बनाएँ',builderH:'PC बिल्डर',psu:'PSU वॉटेज कैलकुलेटर',faq:'आम सवाल',faqNav:'सवाल',upgradeH:'अपग्रेड चेकर',upgradeSub:'अगला अपग्रेड क्या होना चाहिए?',emiH:'EMI कैलकुलेटर',emiSub:'मासिक खर्च, साफ़-साफ़',emiAmt:'राशि (₹)',emiMonths:'महीने',emiRate:'ब्याज दर (% प्रति वर्ष)',searchPh:'पार्ट या ब्रांड खोजें…  RTX 5060, Corsair, B650',showMore:'और पार्ट दिखाएँ',findBuild:'मेरा बिल्ड खोजें',checkStore:'स्टोर देखें',tracked:'आज ट्रैक किए गए',eyebrow:'PC कीमत ट्रैकर · भारत',hero1:'PC कीमतें,',hero2:'साफ़ समझें।',heroSub0:'भारतीय स्टोरों की असली कीमतें। हर पार्ट पर स्रोत और तारीख़ — एक साफ़&nbsp;<b>BUY / WAIT / SKIP</b> फैसला।',drops:'कीमत में गिरावट',dropsNav:'गिरावट',statParts:'पार्ट ट्रैक किए गए',statStores:'भारतीय स्टोर',statRecords:'तारीख़ सहित कीमत रिकॉर्ड',statDrops:'दर्ज कीमत गिरावट',buildsNav:'बिल्ड',gamesNav:'गेम',gamesH:'आपके गेम के लिए PC',gamesSub:'गेम चुनें — सबसे सस्ता बिल्ड जो उसे चलाए',gamesRes:'रेज़ोल्यूशन',gamesFps:'FPS लक्ष्य',gamesMonitor:'मॉनिटर जोड़ें',dropsSub:'पिछली दर्ज कीमत से कम ताज़ा कीमत',weekH:'इस हफ़्ते का बिल्ड',weekSub:'असली ट्रैक कीमतों से तैयार बिल्ड',logH:'रोज़ का अपडेट लॉग',logSub:'पारदर्शिता: क्या और कब जाँचा गया',useGaming:'🎮 गेमिंग',useOffice:'💼 ऑफ़िस / पढ़ाई',useEditing:'🎬 एडिटिंग / क्रिएटर',inStock:'स्टॉक में (दर्ज अनुसार)',outStock:'स्टॉक ख़त्म (दर्ज अनुसार)',heroSub:'{parts} पार्ट। {stores} भारतीय स्टोरों की असली कीमतें। हर पार्ट पर स्रोत और तारीख़ — एक साफ़&nbsp;<b>BUY / WAIT / SKIP</b> फैसला।',dealsSub:'BUY फैसला · आम कीमत से कम',browseSub:'हर पार्ट, ब्रांड के अनुसार',build:'बिल्ड',aboutShort:'हमारे बारे में',checked:'जाँचा गया',today:'आज',yesterday:'कल',datedAhead:'आगे की तारीख़ — पुष्टि करें'},
- mr:{prices:'किमती',budget:'बजेट',builder:'बिल्डर',upgrade:'अपग्रेड',budgetBuilds:'बजेट बिल्ड',compare:'तुलना',wishlist:'विशलिस्ट',wishlisted:'विशलिस्ट ✓',about:'आमच्याबद्दल',deals:'आजच्या सर्वोत्तम डील्स',browse:'प्रकारानुसार पहा',finder:'माझ्या बजेटमध्ये PC बनवा',builderH:'PC बिल्डर',psu:'PSU वॅटेज कॅल्क्युलेटर',faq:'वारंवार विचारले जाणारे प्रश्न',faqNav:'प्रश्न',upgradeH:'अपग्रेड चेकर',upgradeSub:'पुढील अपग्रेड काय असावा?',emiH:'EMI कॅल्क्युलेटर',emiSub:'मासिक खर्च, स्पष्टपणे',emiAmt:'रक्कम (₹)',emiMonths:'महिने',emiRate:'व्याजदर (% दरवर्षी)',searchPh:'पार्ट किंवा ब्रँड शोधा…  RTX 5060, Corsair, B650',showMore:'आणखी पार्ट दाखवा',findBuild:'माझा बिल्ड शोधा',checkStore:'स्टोअर पहा',tracked:'आज ट्रॅक केलेले',eyebrow:'PC किंमत ट्रॅकर · भारत',hero1:'PC किमती,',hero2:'स्पष्टपणे।',heroSub0:'भारतीय स्टोअर्सच्या खऱ्या किमती. प्रत्येक पार्टवर स्रोत आणि तारीख — एक स्पष्ट&nbsp;<b>BUY / WAIT / SKIP</b> निर्णय.',drops:'किंमत घट',dropsNav:'घट',statParts:'पार्ट ट्रॅक केलेले',statStores:'भारतीय स्टोअर्स',statRecords:'तारखेसह किंमत रेकॉर्ड',statDrops:'नोंदवलेली किंमत घट',buildsNav:'बिल्ड',gamesNav:'गेम',gamesH:'तुमच्या गेमसाठी PC',gamesSub:'गेम निवडा — तो चालवणारा सर्वात स्वस्त बिल्ड',gamesRes:'रिझोल्यूशन',gamesFps:'FPS लक्ष्य',gamesMonitor:'मॉनिटर जोडा',dropsSub:'मागील नोंदवलेल्या किमतीपेक्षा कमी ताजी किंमत',weekH:'या आठवड्याचा बिल्ड',weekSub:'खऱ्या ट्रॅक किमतींवरून तयार बिल्ड',logH:'रोजचा अपडेट लॉग',logSub:'पारदर्शकता: काय आणि कधी तपासले',useGaming:'🎮 गेमिंग',useOffice:'💼 ऑफिस / अभ्यास',useEditing:'🎬 एडिटिंग / क्रिएटर',inStock:'स्टॉकमध्ये (नोंदीनुसार)',outStock:'स्टॉक संपला (नोंदीनुसार)',heroSub:'{parts} पार्ट. {stores} भारतीय स्टोअर्सच्या खऱ्या किमती. प्रत्येक पार्टवर स्रोत आणि तारीख — एक स्पष्ट&nbsp;<b>BUY / WAIT / SKIP</b> निर्णय.',dealsSub:'BUY निर्णय · नेहमीच्या किमतीपेक्षा कमी',browseSub:'प्रत्येक पार्ट, ब्रँडनुसार',build:'बिल्ड',aboutShort:'आमच्याबद्दल',checked:'तपासले',today:'आज',yesterday:'काल',datedAhead:'पुढील तारीख — खात्री करा'}
+ en:{prices:'Prices',budget:'Budget',builder:'Builder',upgrade:'Upgrade',budgetBuilds:'Budget Builds',compare:'Compare',wishlist:'Wishlist',wishlisted:'Wishlisted',about:'About',deals:"Today's best deals",browse:'Browse by category',finder:'Build for my budget',builderH:'PC Builder',psu:'PSU wattage calculator',faq:'FAQ',faqNav:'FAQ',upgradeH:'Upgrade checker',upgradeSub:'What should you upgrade next?',emiH:'EMI calculator',emiSub:'Monthly cost, honestly shown',emiAmt:'Amount (₹)',emiMonths:'Months',emiRate:'Interest rate (% per year)',searchPh:'Search a part or brand…  RTX 5060, Corsair, B650',showMore:'Show more parts',findBuild:'Find my build',checkStore:'Check store',tracked:'Tracked today',eyebrow:'PC Price Tracker · India',hero1:'PC prices,',hero2:'decoded.',heroSub0:'Real prices from Indian stores. Source and date on every part — one clear&nbsp;<b>BUY / WAIT / SKIP</b> verdict.',drops:'Price drops',dropsNav:'Drops',statParts:'parts tracked',statStores:'direct Indian stores',statRecords:'dated price records',statDrops:'price drops recorded',buildsNav:'Builds',gamesNav:'Games',gamesH:'PC for your game',gamesSub:'Pick a game — cheapest build that runs it',gamesRes:'Resolution',gamesFps:'FPS target',gamesMonitor:'Add monitor',dropsSub:'Latest price below the previous recorded price',weekH:'Build of the week',weekSub:'Ready builds from real tracked prices',logH:'Daily update log',logSub:'Transparency: what was checked, and when',useGaming:'🎮 Gaming',useOffice:'💼 Office / study',useEditing:'🎬 Editing / creator',inStock:'In stock (as recorded)',outStock:'Out of stock (as recorded)',heroSub:'{parts} parts. Real prices from {stores} Indian stores. Source and date on every part — one clear&nbsp;<b>BUY / WAIT / SKIP</b> verdict.',dealsSub:'BUY verdict · below usual price',browseSub:'Every part, brand-wise',build:'Build',aboutShort:'About',checked:'Checked',today:'today',yesterday:'yesterday',datedAhead:'dated ahead — confirm',lowestRec:'Lowest recorded',since:'since',fromHighest:'from highest recorded',cheapest:'Cheapest',storeCompare:'Store comparison',singleStore:'Only one store price recorded so far — more stores are added as daily checks find them. We never invent a comparison.',inStockOnly:'In stock only',allStores:'All stores',clearAll:'Clear all filters',filtersActive:'filter(s) active',partsWord:'parts',tapCard:'Tap a card for specs →',reportWrong:'Report wrong price',correctPrice:'Correct price (₹)',storeName:'Store name',storeLinkOpt:'Store link (optional)',noteOpt:'Note (optional)',submitGithub:'Submit on GitHub',reportWa:'Send on WhatsApp',recordedNow:'Recorded now',priceChart:'Price chart',droppedFromHigh:'Price dropped {x}% from highest recorded',sortDrop:'Biggest drop from highest recorded'},
+ hi:{prices:'कीमतें',budget:'बजट',builder:'बिल्डर',upgrade:'अपग्रेड',budgetBuilds:'बजट बिल्ड',compare:'तुलना',wishlist:'विशलिस्ट',wishlisted:'विशलिस्ट ✓',about:'हमारे बारे में',deals:'आज के सबसे अच्छे सौदे',browse:'श्रेणी के अनुसार देखें',finder:'मेरे बजट में PC बनाएँ',builderH:'PC बिल्डर',psu:'PSU वॉटेज कैलकुलेटर',faq:'आम सवाल',faqNav:'सवाल',upgradeH:'अपग्रेड चेकर',upgradeSub:'अगला अपग्रेड क्या होना चाहिए?',emiH:'EMI कैलकुलेटर',emiSub:'मासिक खर्च, साफ़-साफ़',emiAmt:'राशि (₹)',emiMonths:'महीने',emiRate:'ब्याज दर (% प्रति वर्ष)',searchPh:'पार्ट या ब्रांड खोजें…  RTX 5060, Corsair, B650',showMore:'और पार्ट दिखाएँ',findBuild:'मेरा बिल्ड खोजें',checkStore:'स्टोर देखें',tracked:'आज ट्रैक किए गए',eyebrow:'PC कीमत ट्रैकर · भारत',hero1:'PC कीमतें,',hero2:'साफ़ समझें।',heroSub0:'भारतीय स्टोरों की असली कीमतें। हर पार्ट पर स्रोत और तारीख़ — एक साफ़&nbsp;<b>BUY / WAIT / SKIP</b> फैसला।',drops:'कीमत में गिरावट',dropsNav:'गिरावट',statParts:'पार्ट ट्रैक किए गए',statStores:'भारतीय स्टोर',statRecords:'तारीख़ सहित कीमत रिकॉर्ड',statDrops:'दर्ज कीमत गिरावट',buildsNav:'बिल्ड',gamesNav:'गेम',gamesH:'आपके गेम के लिए PC',gamesSub:'गेम चुनें — सबसे सस्ता बिल्ड जो उसे चलाए',gamesRes:'रेज़ोल्यूशन',gamesFps:'FPS लक्ष्य',gamesMonitor:'मॉनिटर जोड़ें',dropsSub:'पिछली दर्ज कीमत से कम ताज़ा कीमत',weekH:'इस हफ़्ते का बिल्ड',weekSub:'असली ट्रैक कीमतों से तैयार बिल्ड',logH:'रोज़ का अपडेट लॉग',logSub:'पारदर्शिता: क्या और कब जाँचा गया',useGaming:'🎮 गेमिंग',useOffice:'💼 ऑफ़िस / पढ़ाई',useEditing:'🎬 एडिटिंग / क्रिएटर',inStock:'स्टॉक में (दर्ज अनुसार)',outStock:'स्टॉक ख़त्म (दर्ज अनुसार)',heroSub:'{parts} पार्ट। {stores} भारतीय स्टोरों की असली कीमतें। हर पार्ट पर स्रोत और तारीख़ — एक साफ़&nbsp;<b>BUY / WAIT / SKIP</b> फैसला।',dealsSub:'BUY फैसला · आम कीमत से कम',browseSub:'हर पार्ट, ब्रांड के अनुसार',build:'बिल्ड',aboutShort:'हमारे बारे में',checked:'जाँचा गया',today:'आज',yesterday:'कल',datedAhead:'आगे की तारीख़ — पुष्टि करें',lowestRec:'सबसे कम दर्ज कीमत',since:'से',fromHighest:'सबसे ज़्यादा दर्ज कीमत से कम',cheapest:'सबसे सस्ता',storeCompare:'स्टोर तुलना',singleStore:'अभी सिर्फ़ एक स्टोर की कीमत दर्ज है — रोज़ की जाँच में और स्टोर जुड़ेंगे। हम तुलना गढ़ते नहीं।',inStockOnly:'सिर्फ़ स्टॉक में',allStores:'सभी स्टोर',clearAll:'सभी फ़िल्टर हटाएँ',filtersActive:'फ़िल्टर चालू',partsWord:'पार्ट',tapCard:'जानकारी के लिए कार्ड छुएँ →',reportWrong:'ग़लत कीमत बताएँ',correctPrice:'सही कीमत (₹)',storeName:'स्टोर का नाम',storeLinkOpt:'स्टोर लिंक (वैकल्पिक)',noteOpt:'नोट (वैकल्पिक)',submitGithub:'GitHub पर भेजें',reportWa:'WhatsApp पर भेजें',recordedNow:'अभी दर्ज',priceChart:'कीमत चार्ट',droppedFromHigh:'सबसे ज़्यादा दर्ज कीमत से {x}% कम',sortDrop:'सबसे बड़ी गिरावट पहले'},
+ mr:{prices:'किमती',budget:'बजेट',builder:'बिल्डर',upgrade:'अपग्रेड',budgetBuilds:'बजेट बिल्ड',compare:'तुलना',wishlist:'विशलिस्ट',wishlisted:'विशलिस्ट ✓',about:'आमच्याबद्दल',deals:'आजच्या सर्वोत्तम डील्स',browse:'प्रकारानुसार पहा',finder:'माझ्या बजेटमध्ये PC बनवा',builderH:'PC बिल्डर',psu:'PSU वॅटेज कॅल्क्युलेटर',faq:'वारंवार विचारले जाणारे प्रश्न',faqNav:'प्रश्न',upgradeH:'अपग्रेड चेकर',upgradeSub:'पुढील अपग्रेड काय असावा?',emiH:'EMI कॅल्क्युलेटर',emiSub:'मासिक खर्च, स्पष्टपणे',emiAmt:'रक्कम (₹)',emiMonths:'महिने',emiRate:'व्याजदर (% दरवर्षी)',searchPh:'पार्ट किंवा ब्रँड शोधा…  RTX 5060, Corsair, B650',showMore:'आणखी पार्ट दाखवा',findBuild:'माझा बिल्ड शोधा',checkStore:'स्टोअर पहा',tracked:'आज ट्रॅक केलेले',eyebrow:'PC किंमत ट्रॅकर · भारत',hero1:'PC किमती,',hero2:'स्पष्टपणे।',heroSub0:'भारतीय स्टोअर्सच्या खऱ्या किमती. प्रत्येक पार्टवर स्रोत आणि तारीख — एक स्पष्ट&nbsp;<b>BUY / WAIT / SKIP</b> निर्णय.',drops:'किंमत घट',dropsNav:'घट',statParts:'पार्ट ट्रॅक केलेले',statStores:'भारतीय स्टोअर्स',statRecords:'तारखेसह किंमत रेकॉर्ड',statDrops:'नोंदवलेली किंमत घट',buildsNav:'बिल्ड',gamesNav:'गेम',gamesH:'तुमच्या गेमसाठी PC',gamesSub:'गेम निवडा — तो चालवणारा सर्वात स्वस्त बिल्ड',gamesRes:'रिझोल्यूशन',gamesFps:'FPS लक्ष्य',gamesMonitor:'मॉनिटर जोडा',dropsSub:'मागील नोंदवलेल्या किमतीपेक्षा कमी ताजी किंमत',weekH:'या आठवड्याचा बिल्ड',weekSub:'खऱ्या ट्रॅक किमतींवरून तयार बिल्ड',logH:'रोजचा अपडेट लॉग',logSub:'पारदर्शकता: काय आणि कधी तपासले',useGaming:'🎮 गेमिंग',useOffice:'💼 ऑफिस / अभ्यास',useEditing:'🎬 एडिटिंग / क्रिएटर',inStock:'स्टॉकमध्ये (नोंदीनुसार)',outStock:'स्टॉक संपला (नोंदीनुसार)',heroSub:'{parts} पार्ट. {stores} भारतीय स्टोअर्सच्या खऱ्या किमती. प्रत्येक पार्टवर स्रोत आणि तारीख — एक स्पष्ट&nbsp;<b>BUY / WAIT / SKIP</b> निर्णय.',dealsSub:'BUY निर्णय · नेहमीच्या किमतीपेक्षा कमी',browseSub:'प्रत्येक पार्ट, ब्रँडनुसार',build:'बिल्ड',aboutShort:'आमच्याबद्दल',checked:'तपासले',today:'आज',yesterday:'काल',datedAhead:'पुढील तारीख — खात्री करा',lowestRec:'सर्वात कमी नोंदवलेली किंमत',since:'पासून',fromHighest:'सर्वात जास्त नोंदवलेल्या किमतीपेक्षा कमी',cheapest:'सर्वात स्वस्त',storeCompare:'स्टोअर तुलना',singleStore:'सध्या फक्त एका स्टोअरची किंमत नोंदवली आहे — रोजच्या तपासणीत आणखी स्टोअर्स जोडले जातील. आम्ही तुलना बनवत नाही.',inStockOnly:'फक्त स्टॉकमध्ये',allStores:'सर्व स्टोअर्स',clearAll:'सर्व फिल्टर काढा',filtersActive:'फिल्टर चालू',partsWord:'पार्ट',tapCard:'माहितीसाठी कार्डवर टॅप करा →',reportWrong:'चुकीची किंमत कळवा',correctPrice:'बरोबर किंमत (₹)',storeName:'स्टोअरचे नाव',storeLinkOpt:'स्टोअर लिंक (ऐच्छिक)',noteOpt:'नोंद (ऐच्छिक)',submitGithub:'GitHub वर पाठवा',reportWa:'WhatsApp वर पाठवा',recordedNow:'सध्या नोंदवलेले',priceChart:'किंमत चार्ट',droppedFromHigh:'सर्वात जास्त नोंदवलेल्या किमतीपेक्षा {x}% कमी',sortDrop:'सर्वात मोठी घट आधी'}
 };
 let LANG='en'; try{LANG=localStorage.getItem('tvi-lang')||'en'; if(!I18N[LANG])LANG='en';}catch(e){}
 function t(k){return (I18N[LANG]&&I18N[LANG][k])||I18N.en[k]||k;}
@@ -1916,6 +1990,12 @@ function applyLang(l,rerender){
   document.querySelectorAll('[data-i18n-ph]').forEach(el=>{el.placeholder=t(el.dataset.i18nPh);});
   const sel=document.getElementById('langSel'); if(sel)sel.value=LANG;
   updateHero();
+  if(typeof PARTS!=='undefined'&&PARTS.length){
+    const _st=document.getElementById('stockToggle');
+    if(_st)_st.innerHTML='<span>'+t('inStockOnly')+' ('+PARTS.filter(p=>stockOf(p)==='in').length+')</span>';
+    const _ss=document.getElementById('storeSel');
+    if(_ss&&_ss.options.length)_ss.options[0].textContent=t('allStores')+' ('+PARTS.length+')';
+  }
   if(rerender&&typeof PARTS!=='undefined'&&PARTS.length){[()=>render(false),renderDeals,renderDrops,renderTiles,renderWish,renderAlerts,renderWeekBuilds,renderUpdateLog,renderBuilder,renderBudgets,renderCompare,findBudget,renderUpgrade,renderEmi,renderPsu].forEach(f=>{try{f()}catch(e){}});}
 }
 let HERO_COUNTS=null;
@@ -2076,16 +2156,41 @@ function renderUpgrade(){
 }
 
 /* --- Report wrong price --- */
-function reportIssueURL(p){
-  const title='[Price report] '+p.part;
-  const body='Part: '+p.part+'\nRecorded price: '+fmt(p.latest.price_inr)+'\nRecorded source: '+p.latest.source+'\nRecorded date: '+p.latest.day+(p.latest.url?'\nRecorded store link: '+p.latest.url:'')+'\n\nWhat looks wrong / correct price:\n\nStore link for the correct price:\n';
-  return 'https://github.com/yogeshpadwal16/tech-verdict-india-pc-price-tracker/issues/new?title='+encodeURIComponent(title)+'&body='+encodeURIComponent(body);
+function reportValues(){
+  const price=document.getElementById('repPrice').value.trim();
+  const store=document.getElementById('repStore').value.trim();
+  const link=document.getElementById('repLink').value.trim();
+  const note=document.getElementById('repNote').value.trim();
+  const err=document.getElementById('repErr');
+  if(price&&(!/^\d+$/.test(price)||+price<=0)){err.textContent='Enter the correct price as a whole number of rupees, or leave it blank.';return null;}
+  if(link&&!/^https?:\/\/[^\s]+\.[^\s]+$/.test(link)){err.textContent='Store link must start with http:// or https://, or leave it blank.';return null;}
+  if(!price&&!note){err.textContent='Add the correct price or a short note so we can check it.';return null;}
+  err.textContent='';
+  return {price,store,link,note};
 }
-function reportWhatsAppURL(p){
-  const text='Price report — Tech Verdict India PC Price Tracker\nPart: '+p.part+'\nRecorded: '+fmt(p.latest.price_inr)+' at '+p.latest.source+' on '+p.latest.day+'\nCorrect price / store link: ';
-  return 'https://wa.me/?text='+encodeURIComponent(text);
+function toggleReportForm(btn){
+  const f=document.getElementById('reportForm'); if(!f)return;
+  f.hidden=!f.hidden;
+  btn.setAttribute('aria-expanded',f.hidden?'false':'true');
+  if(!f.hidden){const i=document.getElementById('repPrice'); if(i)i.focus();}
 }
-
+function submitReport(idx,via){
+  const p=PARTS[idx]; if(!p)return;
+  const v=reportValues(); if(!v)return;
+  const lines=['Part: '+p.part,
+    'Recorded price: '+fmt(p.latest.price_inr)+' at '+p.latest.source+' on '+p.latest.day];
+  if(p.latest.url)lines.push('Recorded store link: '+p.latest.url);
+  if(v.price)lines.push('Correct price: '+fmt(+v.price));
+  if(v.store)lines.push('Store: '+v.store);
+  if(v.link)lines.push('Store link: '+v.link);
+  if(v.note)lines.push('Note: '+v.note);
+  if(via==='wa'){
+    window.open('https://wa.me/?text='+encodeURIComponent('Price report — Tech Verdict India PC Price Tracker\n'+lines.join('\n')),'_blank');
+  }else{
+    const title='[Price report] '+p.part;
+    window.open('https://github.com/yogeshpadwal16/tech-verdict-india-pc-price-tracker/issues/new?title='+encodeURIComponent(title)+'&body='+encodeURIComponent(lines.join('\n')),'_blank');
+  }
+}
 /* --- Search autocomplete --- */
 let acItems=[],acSel=-1;
 function acHide(){const b=document.getElementById('acBox');if(b)b.classList.remove('open');acSel=-1;const q=document.getElementById('q');if(q){q.setAttribute('aria-expanded','false');q.removeAttribute('aria-activedescendant');}}
@@ -2202,13 +2307,16 @@ function renderUpdateLog(){
     '<p class="meta" style="margin-top:14px">Every price is recorded directly from the named Indian store on the date shown — never invented, estimated, or carried forward as today’s price. Stock is shown only where explicitly recorded ('+stockKnown+' of '+PARTS.length+' '+(PARTS.length===1?'part currently has':'parts currently have')+' a recorded stock status; no badge = not recorded, confirm at the store). Raw data is open on GitHub for anyone to audit.</p>';
 }
 function storeCompareHTML(p){
-  const _bs={};[...p.list].sort((a,b)=>a.day<b.day?-1:1).forEach(r=>_bs[r.source.toLowerCase()]=r);const rows=Object.values(_bs).sort((a,b)=>a.price_inr-b.price_inr);
-  const cheap=rows[0];
-  return '<h4>Cheapest recorded store</h4>'+
-    (rows.length===1?'<p class="meta">Only one store price recorded so far — more stores are added as daily checks find them. We never invent a comparison.</p>':'')+
-    '<table><tr><th>Store</th><th class="num">Price</th><th>Date</th></tr>'+
-    rows.map(r=>'<tr'+(r===cheap&&rows.length>1?' class="cheapest"':'')+'><td>'+(r.url?'<a target="_blank" rel="noopener" href="'+esc(r.url)+'">'+esc(r.source)+' ↗</a>':esc(r.source))+(isCrossCheck(r.source)?' (cross-check only)':'')+(r===cheap&&rows.length>1?' <span class="cheapbadge">CHEAPEST RECORDED</span>':'')+'</td><td class="num"><b>'+fmt(r.price_inr)+'</b></td><td>'+esc(r.day)+'</td></tr>').join('')+
-    '</table><p class="meta" style="margin-top:8px">Recorded prices only, each with source and date — confirm the current price and stock at the store before paying.</p>';
+  const _bs={};[...p.list].sort((a,b)=>a.day<b.day?-1:1).forEach(r=>_bs[r.source.toLowerCase()]=r);
+  const rows=Object.values(_bs).sort((a,b)=>a.price_inr-b.price_inr);
+  const direct=rows.filter(r=>!isCrossCheck(r.source));
+  const cheap=direct[0]||rows[0];
+  return '<h4>'+t('storeCompare')+'</h4>'+
+    (rows.length===1?'<p class="meta">'+t('singleStore')+'</p>':'')+
+    '<table><tr><th>Store</th><th class="num">Price</th><th>Date</th><th>Stock</th></tr>'+
+    rows.map(r=>{const st=stockOfRecord(r);
+      return '<tr'+(r===cheap&&rows.length>1?' class="cheapest"':'')+'><td>'+(r.url?'<a target="_blank" rel="noopener" href="'+esc(r.url)+'">'+esc(r.source)+' ↗</a>':esc(r.source))+(isCrossCheck(r.source)?' (cross-check only)':'')+(r===cheap&&rows.length>1?' <span class="cheapbadge">'+t('cheapest').toUpperCase()+'</span>':'')+'</td><td class="num"><b>'+fmt(r.price_inr)+'</b>'+(r!==cheap&&r.price_inr>cheap.price_inr?'<br><span class="meta">+'+fmt(r.price_inr-cheap.price_inr)+'</span>':'')+'</td><td>'+esc(r.day)+'</td><td>'+(st==='in'?'<span class="badge instock">'+t('inStock')+'</span>':st==='out'?'<span class="badge stock">'+t('outStock')+'</span>':'<span class="meta">—</span>')+'</td></tr>';}).join('')+
+    '</table><p class="meta" style="margin-top:8px">Latest recorded price per store, cheapest first — confirm the current price and stock at the store before paying.</p>';
 }
 let ratings={}; try{ratings=JSON.parse(localStorage.getItem('tvi-ratings')||'{}');if(!ratings||typeof ratings!=='object')ratings={};}catch(e){ratings={};}
 function setRating(idx,n){
@@ -2239,7 +2347,9 @@ fetch('data/prices.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r
   window._rows=rows;
   const byPart={}; rows.forEach(r=>{(byPart[r.part]=byPart[r.part]||[]).push(r);});
   PARTS=Object.keys(byPart).map((part,i)=>{
-    const list=byPart[part].sort((a,b)=>a.day<b.day?-1:a.day>b.day?1:a.price_inr-b.price_inr);
+    const _seen={};
+    byPart[part].forEach(r=>{const k=r.day+'|'+String(r.source).toLowerCase();const c=_seen[k];if(!c||r.price_inr<c.price_inr)_seen[k]=r;});
+    const list=Object.values(_seen).sort((a,b)=>a.day<b.day?-1:a.day>b.day?1:a.price_inr-b.price_inr);
     const _bd={};list.forEach(r=>{const c=_bd[r.day];if(!c||(isCrossCheck(c.source)&&!isCrossCheck(r.source))||(isCrossCheck(c.source)===isCrossCheck(r.source)&&r.price_inr<c.price_inr))_bd[r.day]=r;});
     const daily=Object.keys(_bd).sort().map(d=>_bd[d]);
     const prices=daily.map(r=>r.price_inr);
@@ -2248,7 +2358,7 @@ fetch('data/prices.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r
     const withSpecs=[...list].reverse().find(r=>r.specs);
     return {idx:i,part,category:latest.category||list[0].category||'Other',brand:canonBrand(latest.brand||list[0].brand||''),
       image:withImg?withImg.image:'',specs:withSpecs?withSpecs.specs:null,
-      list,daily,latest,low:Math.min(...prices),med:median(prices)};
+      list,daily,latest,low:Math.min(...prices),high:Math.max(...prices),med:median(prices)};
   });
   const last=rows.map(r=>r.day).sort().pop();
   const normStore=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'').replace(/^(mdcomputers)$/,'mdcomputers').replace(/^(computechstore|computech)$/,'computech').replace(/^(ezpzsolutions)$/,'ezpz').replace(/^(storagehub)$/,'storagehub').replace(/^(illionpc)$/,'illionpc').replace(/^(theitdepot)$/,'theitdepot').replace(/^(clarioncomputers|clarion)$/,'clarion').replace(/^(easyshoppi)$/,'easyshoppi').replace(/^(krgkart)$/,'krgkart').replace(/^(pcstudio)$/,'pcstudio');
@@ -2270,6 +2380,12 @@ fetch('data/prices.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r
   const brandCounts={}; PARTS.forEach(p=>brandCounts[p.brand]=(brandCounts[p.brand]||0)+1);
   document.getElementById('brandSel').innerHTML='<option value="All">All brands ('+PARTS.length+')</option>'+
     Object.keys(brandCounts).sort().map(b=>'<option value="'+esc(b)+'">'+esc(b)+' ('+brandCounts[b]+')</option>').join('');
+  const storeCounts={}; PARTS.forEach(p=>storeCounts[p.latest.source]=(storeCounts[p.latest.source]||0)+1);
+  document.getElementById('storeSel').innerHTML='<option value="All">'+t('allStores')+' ('+PARTS.length+')</option>'+
+    Object.keys(storeCounts).sort((a,b)=>storeCounts[b]-storeCounts[a]).map(st=>'<option value="'+esc(st)+'">'+esc(st)+' ('+storeCounts[st]+')</option>').join('');
+  const _inN=PARTS.filter(p=>stockOf(p)==='in').length;
+  const _st=document.getElementById('stockToggle');
+  if(_st)_st.innerHTML='<span>'+t('inStockOnly')+' ('+_inN+')</span>';
   [()=>render(true),renderDeals,renderDrops,renderTiles,renderBuilder,renderBudgets,renderWeekBuilds,renderCompare,renderWish,renderAlerts,renderUpdateLog,initFinder,initGame,initPsu,initUpgrade,initEmi,restoreBuildFromHash,()=>applyLang(LANG,true)].forEach(f=>{try{f()}catch(e){console.error(e)}});
 }).catch(()=>{document.getElementById('cards').innerHTML='<div class="empty">Prices could not be loaded.<br><br><button class="morebtn" onclick="location.reload()">Retry</button></div>';['deals','drops','tiles','builder','budgets','weekBuilds','wish','updateLog','cmpOut','budgetOut','upgOut','psuOut','emiOut','chips','stats','updated','aboutStats'].forEach(id=>{const e=document.getElementById(id);if(e)e.innerHTML='<div class="panel"><p class="meta" style="margin:0">Could not load — please retry above.</p></div>';});});
 function syncDarkBtn(){const d=document.body.classList.contains('dark');document.documentElement.classList.toggle('darkpre',d);const b=document.getElementById('darkBtn');if(b){b.textContent=d?'☀️':'🌙';b.setAttribute('aria-pressed',d);}const m=document.querySelector('meta[name="theme-color"]:not([media])');if(m)m.setAttribute('content',d?'#14110c':'#faf7f0');}
@@ -2287,9 +2403,11 @@ function setDDR(d,el){
   render(true); renderBuilder(); renderBudgets();
 }
 function clearFilters(){
-  compatFilter=null; activeBrand='All'; activePrice='all';
+  compatFilter=null; activeBrand='All'; activePrice='all'; activeStore='All'; inStockOnly=false;
   const bs=document.getElementById('brandSel'); if(bs)bs.value='All';
   const ps=document.getElementById('priceSel'); if(ps)ps.value='all';
+  const ss=document.getElementById('storeSel'); if(ss)ss.value='All';
+  const st=document.getElementById('stockToggle'); if(st){st.classList.remove('on');st.setAttribute('aria-pressed','false');}
   document.getElementById('q').value='';
   activeCat='All';
   document.querySelectorAll('#chips .chip').forEach(x=>x.classList.toggle('on',x.textContent==='All'));
@@ -2300,6 +2418,7 @@ document.getElementById('q').addEventListener('input',()=>{clearTimeout(qTimer);
 document.getElementById('sort').addEventListener('change',()=>render(true));
 document.getElementById('brandSel').addEventListener('change',e=>{activeBrand=e.target.value;render(true);});
 document.getElementById('priceSel').addEventListener('change',e=>{activePrice=e.target.value;render(true);});
+document.getElementById('storeSel').addEventListener('change',e=>{activeStore=e.target.value;render(true);});
 initAutocomplete(); initBottomNav(); applyLang(LANG,false);
 addEventListener('hashchange',()=>{try{restoreBuildFromHash();}catch(e){}});
 /* Toolbar only sticks over the catalog: slide it away once the visitor
