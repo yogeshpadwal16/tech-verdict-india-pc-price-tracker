@@ -16,10 +16,10 @@ See [METHODOLOGY.md](METHODOLOGY.md).
 ### No code needed
 
 - **Wrong price?** Open a
-  [wrong-price report](../../issues/new?template=wrong-price.yml) with the
+  [wrong-price report](https://github.com/yogeshpadwal16/tech-verdict-india-pc-price-tracker/issues/new?template=wrong-price.yml) with the
   part name, the price you saw, the store and a direct product link.
 - **Missing part or store?** Open a
-  [new part/store suggestion](../../issues/new?template=new-part-store.yml).
+  [new part/store suggestion](https://github.com/yogeshpadwal16/tech-verdict-india-pc-price-tracker/issues/new?template=new-part-store.yml).
 - **Translation fixes** (हिन्दी / मराठी strings live in the `I18N`
   dictionary in `index.html`).
 
@@ -43,7 +43,7 @@ See [METHODOLOGY.md](METHODOLOGY.md).
 6. Open a PR describing what changed and how you verified it (screenshots
    for UI changes, please).
 
-Look for [`good first issue`](../../issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
+Look for [`good first issue`](https://github.com/yogeshpadwal16/tech-verdict-india-pc-price-tracker/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
 labels for a first task. If an issue is unclear, comment and ask — that's
 a contribution too.
 

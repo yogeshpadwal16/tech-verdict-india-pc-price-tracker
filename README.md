@@ -66,13 +66,13 @@ python3 -m pytest tests/
 
 Contributions are welcome — and you don't need to write code to help:
 
-- **Spotted a wrong price?** [Report it](../../issues/new?template=wrong-price.yml)
+- **Spotted a wrong price?** [Report it](https://github.com/yogeshpadwal16/tech-verdict-india-pc-price-tracker/issues/new?template=wrong-price.yml)
   with the store link. Corrections are made in the open.
 - **A part or store we don't track?**
-  [Suggest it](../../issues/new?template=new-part-store.yml).
+  [Suggest it](https://github.com/yogeshpadwal16/tech-verdict-india-pc-price-tracker/issues/new?template=new-part-store.yml).
 - **Code, translations, design fixes?** See
   [CONTRIBUTING.md](CONTRIBUTING.md) and look for
-  [`good first issue`](../../issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
+  [`good first issue`](https://github.com/yogeshpadwal16/tech-verdict-india-pc-price-tracker/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
   labels.
 
 One rule above all: **never invent a price, spec or FPS number.** Every
