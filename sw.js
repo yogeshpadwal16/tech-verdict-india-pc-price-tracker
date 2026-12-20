@@ -1,20 +1,18 @@
 /* Tech Verdict India PC Price Tracker — service worker.
    App shell + price data: stale-while-revalidate, so the tracker opens
    instantly and works offline, then refreshes in the background. */
-const VERSION = 'tvi-pwa-v8';
+const VERSION = 'tvi-pwa-v9';
 const SHELL_CACHE = VERSION + '-shell';
 const RUNTIME_CACHE = VERSION + '-runtime';
+/* Precache only the small shell. Large install icons and price data are
+   cached at runtime when actually fetched, so first install does not
+   download ~450KB of icons nobody may ever install with. */
 const SHELL = [
   './',
   './index.html',
   './offline.html',
   './manifest.webmanifest',
-  './logo-round.png',
-  './icon-192.png',
-  './icon-512.png',
-  './icon-maskable-512.png',
-  './apple-touch-icon.png',
-  './data/prices.json'
+  './logo-round.png'
 ];
 
 self.addEventListener('install', (event) => {

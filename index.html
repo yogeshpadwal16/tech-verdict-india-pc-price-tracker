@@ -29,9 +29,10 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"Tech Verdict India — PC Price Tracker","url":"https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/","description":"Real recorded PC part prices from Indian stores, source and date on every part, BUY / WAIT / SKIP verdict.","inLanguage":["en-IN","hi-IN","mr-IN"],"author":{"@type":"Person","name":"Yogesh Padwal"},"publisher":{"@type":"Organization","name":"Tech Verdict India","logo":"https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/logo-round.png","sameAs":["https://x.com/TechVerdictIN","https://www.instagram.com/techverdict.india/","https://www.threads.com/@techverdict.india"]}}
 </script>
+<link rel="preload" href="data/prices.json" as="fetch" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700;800&display=swap" rel="stylesheet">
 <script>try{var d=localStorage.getItem("tvi-dark");if(d==="1")document.documentElement.classList.add("darkpre");var l=localStorage.getItem("tvi-lang");if(l)document.documentElement.lang=l+"-IN";}catch(e){}</script>
 <style>
 /* ============================================================
@@ -710,7 +711,7 @@ button.wishthumb{font:inherit}
 
 <header class="top">
   <div class="wrap topin">
-    <a class="logolink" href="./" aria-label="Tech Verdict India home"><img class="logo" src="logo-round.png" alt=""><span class="wordmark">Tech Verdict <span>India</span></span></a>
+    <a class="logolink" href="./" aria-label="Tech Verdict India home"><img class="logo" src="logo-round.png" alt="" width="40" height="40" fetchpriority="high" decoding="async"><span class="wordmark">Tech Verdict <span>India</span></span></a>
     <nav aria-label="Main">
       <a href="#prices" data-i18n="prices">Prices</a> <a href="#drops-sec" data-i18n="dropsNav">Drops</a> <a href="#builder-sec" data-i18n="builder">Builder</a> <a href="#compare-sec" data-i18n="compare">Compare</a> <a href="#finder-sec" data-i18n="budget">Budget</a> <a href="#games-sec" data-i18n="gamesNav">Games</a> <a href="#upgrade-sec" data-i18n="upgrade">Upgrade</a> <a href="#budgets-sec" data-i18n="buildsNav">Builds</a> <a href="#wish-sec" data-i18n="wishlist">Wishlist</a> <a href="#about-sec" data-i18n="about">About</a> <a href="#faq-sec" data-i18n="faqNav">FAQ</a>
     </nav>
@@ -926,7 +927,7 @@ button.wishthumb{font:inherit}
 <div class="overlay" id="overlay" onclick="if(event.target===this)closeSheet()"><div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle"></div></div>
 
 <footer class="wrap">
-  <img class="flogo" src="logo-round.png" alt="Tech Verdict India"><br>
+  <img class="flogo" src="logo-round.png" alt="Tech Verdict India" width="68" height="68" loading="lazy" decoding="async"><br>
   <b>No fake prices. Ever.</b><br>
   Every price shows its source and date. See <a href="https://github.com/yogeshpadwal16/tech-verdict-india-pc-price-tracker/blob/main/METHODOLOGY.md" target="_blank" rel="noopener">how we record prices</a>.<br>
   <div class="flinks"><a href="parts/rtx-5060-price-in-india.html">RTX 5060 price</a><a href="parts/ryzen-5-5600-price-in-india.html">Ryzen 5 5600 price</a><a href="parts/rx-9060-xt-price-in-india.html">RX 9060 XT price</a><a href="parts/samsung-990-pro-1tb-price-in-india.html">990 PRO price</a><a href="parts/ryzen-7-7800x3d-price-in-india.html">7800X3D price</a></div>
@@ -941,7 +942,7 @@ const scrollBehavior=()=>matchMedia('(prefers-reduced-motion: reduce)').matches?
 const esc=s=>String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
 function median(a){const s=[...a].sort((x,y)=>x-y);const m=Math.floor(s.length/2);return s.length%2?s[m]:(s[m-1]+s[m])/2;}
 let PARTS=[], activeCat='All', activeDDR='All', compatFilter=null, activeBrand='All', activePrice='all', activeStore='All', inStockOnly=false;
-const PAGE=24; let shown=PAGE, filtered=[];
+const PAGE=(window.innerWidth<760?12:24); let shown=PAGE, filtered=[];
 function ageDays(day){const ist=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Kolkata'}));ist.setHours(0,0,0,0);const d=new Date(day+'T00:00:00');return Math.round((ist-d)/86400000);}
 function checkedLabel(day){const d=new Date(day+'T00:00:00');
   return t('checked')+' '+d.toLocaleDateString((typeof LANG!=='undefined'?LANG:'en')+'-IN',{day:'numeric',month:'short'});}
@@ -962,8 +963,9 @@ function canonBrand(b){
 function isCrossCheck(src){return /pickpcparts/i.test(src||'');}
 function xcheckBadge(src){return isCrossCheck(src)?'<span class="badge xcheck">Cross-check only</span>':'';}
 const NEUTRAL_CATS=['GPU','SSD','PSU','Cabinet','Monitor','Cooler'];
-function specText(p){const sp=(p.latest&&p.latest.specs)||p.specs||'';
-  return p.part+' '+(typeof sp==='string'?sp:Object.entries(sp).map(([k,v])=>k+' '+v).join(' '));}
+function specText(p){if(p._specText)return p._specText;
+  const sp=(p.latest&&p.latest.specs)||p.specs||'';
+  return p._specText=p.part+' '+(typeof sp==='string'?sp:Object.entries(sp).map(([k,v])=>k+' '+v).join(' '));}
 function ddrOf(p){
   if(NEUTRAL_CATS.includes(p.category))return ['DDR4','DDR5'];
   const t=specText(p);
@@ -1693,6 +1695,7 @@ function initPsu(){
   renderPsu();
 }
 function psuFromBuilder(){
+  ensureTool('psu-sec');
   const bc=document.getElementById('b-CPU'),bg=document.getElementById('b-GPU');
   const cpuSel=document.getElementById('psuCpu'),gpuSel=document.getElementById('psuGpu');
   if(bc&&cpuSel&&[...cpuSel.options].some(o=>o.value===bc.value))cpuSel.value=bc.value;
@@ -1932,6 +1935,7 @@ function findBudget(){
     '<div class="sharerow"><button class="btn primary" onclick="loadInBuilder(['+parts.map(p=>p.idx).join(',')+'])">Load this build in Builder</button><button class="btn" onclick="emiPrefill('+best.total+')">EMI for this build</button></div>';
 }
 function loadInBuilder(idxs){
+  ensureTool('builder-sec');
   const byCat={}; idxs.forEach(i=>{const p=PARTS[i]; if(p)byCat[p.category]=p;});
   if(byCat.Motherboard){
     const mb=document.getElementById('b-Motherboard');
@@ -1996,7 +2000,22 @@ function applyLang(l,rerender){
     const _ss=document.getElementById('storeSel');
     if(_ss&&_ss.options.length)_ss.options[0].textContent=t('allStores')+' ('+PARTS.length+')';
   }
-  if(rerender&&typeof PARTS!=='undefined'&&PARTS.length){[()=>render(false),renderDeals,renderDrops,renderTiles,renderWish,renderAlerts,renderWeekBuilds,renderUpdateLog,renderBuilder,renderBudgets,renderCompare,findBudget,renderUpgrade,renderEmi,renderPsu].forEach(f=>{try{f()}catch(e){}});}
+  if(rerender&&typeof PARTS!=='undefined'&&PARTS.length){
+    const fns=[()=>render(false),renderDeals,renderDrops,renderTiles,renderWish,renderAlerts];
+    if(typeof toolsDone!=='undefined'){
+      if(toolsDone['week-sec'])fns.push(renderWeekBuilds);
+      if(toolsDone['log-sec'])fns.push(renderUpdateLog);
+      if(toolsDone['builder-sec'])fns.push(renderBuilder);
+      if(toolsDone['budgets-sec'])fns.push(renderBudgets);
+      if(toolsDone['compare-sec'])fns.push(renderCompare);
+      if(toolsDone['finder-sec'])fns.push(findBudget);
+      if(toolsDone['upgrade-sec'])fns.push(renderUpgrade);
+      if(toolsDone['emi-sec'])fns.push(renderEmi);
+      if(toolsDone['psu-sec'])fns.push(renderPsu);
+      if(toolsDone['games-sec'])fns.push(initGame);
+    }
+    fns.forEach(f=>{try{f()}catch(e){}});
+  }
 }
 let HERO_COUNTS=null;
 function updateHero(){const el=document.getElementById('herosub');if(!el)return;
@@ -2092,7 +2111,7 @@ function renderEmi(){
     :'<p class="meta">Enter an amount to see the monthly EMI.</p>';
 }
 function initEmi(){['emiAmt','emiMonths','emiRate'].forEach(id=>{const el=document.getElementById(id);if(el){el.addEventListener('input',renderEmi);el.addEventListener('change',renderEmi);}});renderEmi();}
-function emiPrefill(amount){const el=document.getElementById('emiAmt');if(el&&amount>0)el.value=Math.round(amount);renderEmi();document.getElementById('emi-sec').scrollIntoView({behavior:scrollBehavior()});}
+function emiPrefill(amount){ensureTool('emi-sec');const el=document.getElementById('emiAmt');if(el&&amount>0)el.value=Math.round(amount);renderEmi();document.getElementById('emi-sec').scrollIntoView({behavior:scrollBehavior()});}
 function emiFromBuilder(){emiPrefill(window._builderTotal||0);}
 function emiFromPart(idx){const p=PARTS[idx];if(!p)return;closeSheet();emiPrefill(p.latest.price_inr);}
 
@@ -2343,6 +2362,37 @@ function wishWhatsAppURL(p){
 }
 
 function heroSearch(e){e.preventDefault();const v=document.getElementById('heroQ').value;const q=document.getElementById('q');q.value=v;render(true);document.getElementById('prices').scrollIntoView({behavior:scrollBehavior()});return false;}
+/* Below-fold tools render when their section approaches the viewport
+   (or on demand via ensureTool), so first paint is not blocked building
+   thousands of <option> nodes nobody has scrolled to yet. */
+const TOOLS={
+  'finder-sec':[initFinder],
+  'games-sec':[initGame],
+  'builder-sec':[renderBuilder,restoreBuildFromHash],
+  'upgrade-sec':[initUpgrade],
+  'emi-sec':[initEmi],
+  'psu-sec':[initPsu],
+  'budgets-sec':[renderBudgets],
+  'week-sec':[renderWeekBuilds],
+  'compare-sec':[renderCompare],
+  'log-sec':[renderUpdateLog]
+};
+const toolsDone={};
+function ensureTool(id){
+  if(toolsDone[id]||!TOOLS[id])return;
+  toolsDone[id]=true;
+  TOOLS[id].forEach(f=>{try{f()}catch(e){console.error(e)}});
+}
+function deferTools(){
+  if(/#build=/.test(location.hash))ensureTool('builder-sec');
+  if(!('IntersectionObserver' in window)){
+    Object.keys(TOOLS).forEach(ensureTool);return;
+  }
+  const io=new IntersectionObserver(es=>{
+    es.forEach(e=>{if(e.isIntersecting){ensureTool(e.target.id);io.unobserve(e.target);}});
+  },{rootMargin:'900px 0px'});
+  Object.keys(TOOLS).forEach(id=>{const el=document.getElementById(id);if(el)io.observe(el);});
+}
 fetch('data/prices.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(rows=>{
   window._rows=rows;
   const byPart={}; rows.forEach(r=>{(byPart[r.part]=byPart[r.part]||[]).push(r);});
@@ -2386,7 +2436,7 @@ fetch('data/prices.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r
   const _inN=PARTS.filter(p=>stockOf(p)==='in').length;
   const _st=document.getElementById('stockToggle');
   if(_st)_st.innerHTML='<span>'+t('inStockOnly')+' ('+_inN+')</span>';
-  [()=>render(true),renderDeals,renderDrops,renderTiles,renderBuilder,renderBudgets,renderWeekBuilds,renderCompare,renderWish,renderAlerts,renderUpdateLog,initFinder,initGame,initPsu,initUpgrade,initEmi,restoreBuildFromHash,()=>applyLang(LANG,true)].forEach(f=>{try{f()}catch(e){console.error(e)}});
+  [()=>render(true),renderDeals,renderDrops,renderTiles,renderWish,renderAlerts,deferTools,()=>applyLang(LANG,false)].forEach(f=>{try{f()}catch(e){console.error(e)}});
 }).catch(()=>{document.getElementById('cards').innerHTML='<div class="empty">Prices could not be loaded.<br><br><button class="morebtn" onclick="location.reload()">Retry</button></div>';['deals','drops','tiles','builder','budgets','weekBuilds','wish','updateLog','cmpOut','budgetOut','upgOut','psuOut','emiOut','chips','stats','updated','aboutStats'].forEach(id=>{const e=document.getElementById(id);if(e)e.innerHTML='<div class="panel"><p class="meta" style="margin:0">Could not load — please retry above.</p></div>';});});
 function syncDarkBtn(){const d=document.body.classList.contains('dark');document.documentElement.classList.toggle('darkpre',d);const b=document.getElementById('darkBtn');if(b){b.textContent=d?'☀️':'🌙';b.setAttribute('aria-pressed',d);}const m=document.querySelector('meta[name="theme-color"]:not([media])');if(m)m.setAttribute('content',d?'#14110c':'#faf7f0');}
 function toggleDark(){document.body.classList.toggle('dark');const d=document.body.classList.contains('dark');try{localStorage.setItem('tvi-dark',d?'1':'0');}catch(e){}syncDarkBtn();}
