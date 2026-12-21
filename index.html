@@ -400,7 +400,10 @@ body.dark th{border-color:var(--line)}
 .cheapbadge{background:var(--ok-ink);color:#fff;border-radius:999px;padding-top:2px;padding-right:10px;padding-bottom:2px;padding-left:10px;font-size:11px;font-weight:800;white-space:nowrap}
 #cmpOut{overflow-x:auto}
 #cmpOut table{min-width:640px;table-layout:fixed}
-#cmpOut td:first-child{width:24%}
+#cmpOut caption{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#cmpOut td:first-child,#cmpOut th[scope="row"]{width:24%}
+#cmpOut th[scope="row"]{color:var(--muted);font-weight:600}
+#cmpOut tr:last-child th[scope="row"]{border-bottom-style:none}
 .cmpthumb img{width:auto;height:auto;max-width:100%;max-height:100%;min-width:0;min-height:0;object-fit:contain;object-position:center;align-self:center;justify-self:center;display:block;margin-top:auto;margin-right:auto;margin-bottom:auto;margin-left:auto}
 .cmpthumb{display:grid;place-items:center;align-content:center;justify-content:center;overflow:hidden;box-sizing:border-box;height:150px;background:#fff;border:1px solid var(--line);border-radius:18px;padding-top:16px;padding-right:16px;padding-bottom:16px;padding-left:16px}
 body.dark .cmpthumb{background:#f7f4ec}
@@ -1392,17 +1395,20 @@ function renderCompare(){
     if(!pa||!pb)return;
     const sa=Object.fromEntries(specsOf(pa)), sb=Object.fromEntries(specsOf(pb));
     const keys=[...new Set([...Object.keys(sa),...Object.keys(sb)])].filter(k=>k!=='Category'&&k!=='Brand');
-    const specRows=keys.map(k=>'<tr><td>'+esc(k)+'</td><td>'+esc(sa[k]||'—')+'</td><td>'+esc(sb[k]||'—')+'</td></tr>').join('');
+    const rowHead=k=>'<th scope="row">'+esc(k)+'</th>';
+    const specRows=keys.map(k=>'<tr>'+rowHead(k)+'<td>'+esc(sa[k]||'—')+'</td><td>'+esc(sb[k]||'—')+'</td></tr>').join('');
     const cmpImg=q=>'<span class="cmpthumb">'+(imgOf(q)?'<img src="'+esc(imgOf(q))+'" alt="" loading="lazy" decoding="async" onerror="this.remove()">':'<span class="noimg">'+esc(q.brand||q.category)+'</span>')+'</span>';
-    document.getElementById('cmpOut').innerHTML='<table><tr><th></th><th>'+esc(pa.part)+'</th><th>'+esc(pb.part)+'</th></tr>'+
+    const caption=esc(t('compare')+': '+pa.part+' / '+pb.part);
+    document.getElementById('cmpOut').innerHTML='<table><caption>'+caption+'</caption>'+
+      '<tr><th aria-hidden="true"></th><th scope="col">'+esc(pa.part)+'</th><th scope="col">'+esc(pb.part)+'</th></tr>'+
       '<tr><td></td><td>'+cmpImg(pa)+'</td><td>'+cmpImg(pb)+'</td></tr>'+
-      '<tr><td>Category</td><td>'+esc(pa.category)+'</td><td>'+esc(pb.category)+'</td></tr>'+
-      '<tr><td>Brand</td><td>'+esc(pa.brand)+'</td><td>'+esc(pb.brand)+'</td></tr>'+
-      '<tr><td>Price</td><td><b>'+fmt(pa.latest.price_inr)+'</b></td><td><b>'+fmt(pb.latest.price_inr)+'</b></td></tr>'+
-      '<tr><td>Source</td><td>'+esc(pa.latest.source)+' · '+esc(pa.latest.day)+'</td><td>'+esc(pb.latest.source)+' · '+esc(pb.latest.day)+'</td></tr>'+
-      '<tr><td>Verdict</td><td>'+verdictOf(pa)[1]+'</td><td>'+verdictOf(pb)[1]+'</td></tr>'+
-      '<tr><td>Recorded low / usual</td><td>'+fmt(pa.low)+' / '+fmt(Math.round(pa.med))+'</td><td>'+fmt(pb.low)+' / '+fmt(Math.round(pb.med))+'</td></tr>'+
-      '<tr><td>Price difference</td><td colspan="2">'+(pa.latest.price_inr===pb.latest.price_inr?'Same recorded price':esc(pa.latest.price_inr<pb.latest.price_inr?pa.part:pb.part)+' is '+fmt(Math.abs(pa.latest.price_inr-pb.latest.price_inr))+' cheaper')+'</td></tr>'+
+      '<tr>'+rowHead('Category')+'<td>'+esc(pa.category)+'</td><td>'+esc(pb.category)+'</td></tr>'+
+      '<tr>'+rowHead('Brand')+'<td>'+esc(pa.brand)+'</td><td>'+esc(pb.brand)+'</td></tr>'+
+      '<tr>'+rowHead('Price')+'<td><b>'+fmt(pa.latest.price_inr)+'</b></td><td><b>'+fmt(pb.latest.price_inr)+'</b></td></tr>'+
+      '<tr>'+rowHead('Source')+'<td>'+esc(pa.latest.source)+' · '+esc(pa.latest.day)+'</td><td>'+esc(pb.latest.source)+' · '+esc(pb.latest.day)+'</td></tr>'+
+      '<tr>'+rowHead('Verdict')+'<td>'+verdictOf(pa)[1]+'</td><td>'+verdictOf(pb)[1]+'</td></tr>'+
+      '<tr>'+rowHead('Recorded low / usual')+'<td>'+fmt(pa.low)+' / '+fmt(Math.round(pa.med))+'</td><td>'+fmt(pb.low)+' / '+fmt(Math.round(pb.med))+'</td></tr>'+
+      '<tr>'+rowHead('Price difference')+'<td colspan="2">'+(pa.latest.price_inr===pb.latest.price_inr?'Same recorded price':esc(pa.latest.price_inr<pb.latest.price_inr?pa.part:pb.part)+' is '+fmt(Math.abs(pa.latest.price_inr-pb.latest.price_inr))+' cheaper')+'</td></tr>'+
       specRows+'</table>';
   };
   a.onchange=draw;b.onchange=draw;draw();
