@@ -12,7 +12,7 @@ jobs:
     name: Secret scan (Gitleaks)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - uses: gitleaks/gitleaks-action@v3
@@ -22,7 +22,7 @@ jobs:
     name: Broken link check (Lychee)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: lycheeverse/lychee-action@v2
         with:
           args: --no-progress --accept 200,403,429 --exclude 'github.com/yogeshpadwal16/tech-verdict-india-pc-price-tracker/issues' README.md CONTRIBUTING.md index.html
@@ -31,7 +31,7 @@ jobs:
     name: Lighthouse (live site)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: treosh/lighthouse-ci-action@v12
         with:
           urls: |
