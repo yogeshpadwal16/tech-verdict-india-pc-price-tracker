@@ -103,10 +103,10 @@ body.dark .iconbtn{background:var(--surface2);color:var(--ink);border:1px solid 
 .logolink{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex:none;min-width:0}
 .langsel{border:0;background:var(--surface);color:var(--ink);border-radius:999px;box-shadow:0 2px 10px rgba(0,0,0,.07);font-size:13.5px;font-weight:800;flex:none;font-family:inherit;height:44px;width:auto;min-width:0;padding-top:0;padding-bottom:0;appearance:none;-webkit-appearance:none;-moz-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1.5 1.75 6 6.25 10.5 1.75' fill='none' stroke='%2396690a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;cursor:pointer;background-position:right 12px center;background-size:10px 7px;padding-left:14px;padding-right:32px!important;line-height:1.25}
 body.dark .langsel{background-color:var(--surface2);color:var(--ink);border:1px solid var(--line);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1.5 1.75 6 6.25 10.5 1.75' fill='none' stroke='%23e8b34b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
-.topin{display:flex;align-items:center;height:64px;padding-top:0;padding-bottom:0;gap:12px;flex-wrap:nowrap;max-width:1600px}
+.topin{display:flex;align-items:center;height:64px;padding-top:0;padding-bottom:0;gap:8px;flex-wrap:nowrap;max-width:1240px}
 .top nav{display:flex;flex-wrap:nowrap;align-items:center;gap:1px;margin-left:auto;min-width:0;overflow:visible}
 .top nav::-webkit-scrollbar{display:none}
-.top nav a{color:var(--muted);text-decoration:none;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding-top:9px;padding-right:10px;padding-bottom:9px;padding-left:10px;font-size:13.5px;font-weight:600;line-height:1;white-space:nowrap;flex:none;border-radius:999px}
+.top nav a{color:var(--muted);text-decoration:none;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding-top:9px;padding-right:7px;padding-bottom:9px;padding-left:7px;font-size:13px;font-weight:600;line-height:1;white-space:nowrap;flex:none;border-radius:999px}
 .top nav a:focus-visible{outline:3px solid var(--bronze);outline-offset:2px}
 .top nav a.on,.top nav a[aria-current="page"]{background:var(--surface2);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
 .viewhidden{display:none!important}
@@ -460,7 +460,9 @@ td.win{background:var(--ok-bg);font-weight:800}
 #cmpOut th:first-child,#cmpOut td:first-child{position:sticky;left:0;background:var(--surface);z-index:2;min-width:104px;max-width:128px}
 @media(max-width:760px){#cmpOut table{min-width:560px}#cmpOut th:first-child,#cmpOut td:first-child{width:110px;min-width:110px;max-width:110px}#cmpOut th,#cmpOut td{min-width:190px}#cmpOut::before{content:'Swipe sideways to see all parts →';display:block;color:var(--faint);font-size:12.5px;font-weight:700;padding:0 0 8px}}
 #cmpOut table{min-width:640px;table-layout:fixed}
-#cmpOut td:first-child{width:24%}
+#cmpOut caption{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#cmpOut td:first-child,#cmpOut th[scope="row"]{width:24%}
+#cmpOut th[scope="row"]{color:var(--muted);font-weight:600;text-align:left}
 .cmpthumb img{width:auto;height:auto;max-width:100%;max-height:100%;min-width:0;min-height:0;object-fit:contain;object-position:center;align-self:center;justify-self:center;display:block;margin-top:auto;margin-right:auto;margin-bottom:auto;margin-left:auto}
 .cmpthumb{display:grid;place-items:center;align-content:center;justify-content:center;overflow:hidden;box-sizing:border-box;height:150px;background:#fff;border:1px solid var(--line);border-radius:18px;padding-top:16px;padding-right:16px;padding-bottom:16px;padding-left:16px}
 body.dark .cmpthumb{background:#f7f4ec}
@@ -1600,14 +1602,14 @@ function renderCompare(){
       const nums=vals.map(v=>v==null?null:+v).filter(v=>v!=null&&isFinite(v));
       const target=nums.length>1?(best==='min'?Math.min(...nums):Math.max(...nums)):null;
       const unique=target!=null&&nums.some(v=>v!==target); /* ties share BEST */
-      return '<tr><td>'+label+'</td>'+vals.map(v=>{
+      return '<tr><th scope="row">'+label+'</th>'+vals.map(v=>{
         const isWin=unique&&v!=null&&+v===target;
         return '<td'+(isWin?' class="win"':'')+'>'+fmtFn(v)+(isWin?'<span class="winbadge">BEST</span>':'')+'</td>';
       }).join('')+'</tr>';
     };
-    const plainRow=(label,fn)=>'<tr><td>'+label+'</td>'+parts.map(p=>'<td>'+fn(p)+'</td>').join('')+'</tr>';
+    const plainRow=(label,fn)=>'<tr><th scope="row">'+label+'</th>'+parts.map(p=>'<td>'+fn(p)+'</td>').join('')+'</tr>';
     const cheapest=Math.min(...parts.map(p=>p.latest.price_inr));
-    document.getElementById('cmpOut').innerHTML='<table style="min-width:'+(parts.length<=2?640:parts.length===3?860:1080)+'px"><tr><th></th>'+parts.map(p=>'<th>'+esc(p.part)+'</th>').join('')+'</tr>'+
+    document.getElementById('cmpOut').innerHTML='<table style="min-width:'+(parts.length<=2?640:parts.length===3?860:1080)+'px"><caption>'+esc(t('compare')+': '+parts.map(p=>p.part).join(' / '))+'</caption><tr><th aria-hidden="true"></th>'+parts.map(p=>'<th scope="col">'+esc(p.part)+'</th>').join('')+'</tr>'+
       '<tr><td></td>'+parts.map(p=>'<td>'+cmpImg(p)+'</td>').join('')+'</tr>'+
       plainRow('Category',p=>esc(p.category))+
       plainRow('Brand',p=>esc(p.brand))+
@@ -1618,8 +1620,8 @@ function renderCompare(){
       winRow('Value score',parts.map(p=>{const v=valueOf(p);return v?v.v:null;}),v=>v==null?'—':esc('₹'+Math.round(v).toLocaleString('en-IN')),'min')+
       winRow('Capacity / VRAM',parts.map(capOf),v=>v==null?'—':(v>=1024?(v/1024)+'TB':v+'GB'),'max')+
       plainRow('Recorded low / usual',p=>fmt(p.low)+' / '+fmt(Math.round(p.med)))+
-      '<tr><td>Price difference</td><td colspan="'+parts.length+'">'+esc(parts.find(p=>p.latest.price_inr===cheapest).part)+' is cheapest'+(parts.length>2?' — up to '+fmt(Math.max(...parts.map(p=>p.latest.price_inr))-cheapest)+' less than the priciest here':' by '+fmt(Math.abs(parts[0].latest.price_inr-parts[1].latest.price_inr)))+'</td></tr>'+
-      keys.map(k=>'<tr><td>'+esc(k)+'</td>'+specMaps.map(m=>'<td>'+esc(m[k]||'—')+'</td>').join('')+'</tr>').join('')+
+      '<tr><th scope="row">Price difference</th><td colspan="'+parts.length+'">'+esc(parts.find(p=>p.latest.price_inr===cheapest).part)+' is cheapest'+(parts.length>2?' — up to '+fmt(Math.max(...parts.map(p=>p.latest.price_inr))-cheapest)+' less than the priciest here':' by '+fmt(Math.abs(parts[0].latest.price_inr-parts[1].latest.price_inr)))+'</td></tr>'+
+      keys.map(k=>'<tr><th scope="row">'+esc(k)+'</th>'+specMaps.map(m=>'<td>'+esc(m[k]||'—')+'</td>').join('')+'</tr>').join('')+
       '</table><p class="meta" style="margin-top:8px">BEST marks the winner only where numbers are directly comparable (price, value score, capacity/VRAM). Specs are shown as recorded — never guessed.</p>';
   };
   sels.forEach(sel=>sel.onchange=draw);
