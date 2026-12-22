@@ -1,7 +1,7 @@
 /* Tech Verdict India PC Price Tracker — service worker.
    App shell + price data: stale-while-revalidate, so the tracker opens
    instantly and works offline, then refreshes in the background. */
-const VERSION = 'tvi-pwa-v20';
+const VERSION = 'tvi-pwa-v21';
 const SHELL_CACHE = VERSION + '-shell';
 const RUNTIME_CACHE = VERSION + '-runtime';
 /* Precache only the small shell. Large install icons and price data are
