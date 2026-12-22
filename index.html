@@ -18,16 +18,16 @@
 <meta property="og:title" content="Tech Verdict India — PC Price Tracker">
 <meta property="og:description" content="Real recorded PC part prices from Indian stores, source and date on every part, BUY / WAIT / SKIP verdict.">
 <meta property="og:url" content="https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/">
-<meta property="og:image" content="https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/logo-round.png">
+<meta property="og:image" content="https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/docs/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:site_name" content="Tech Verdict India">
 <meta property="og:locale" content="en_IN">
-<meta property="og:image:alt" content="Tech Verdict India logo">
+<meta property="og:image:alt" content="Tech Verdict India PC Price Tracker — PC prices, decoded for India">
 <meta name="twitter:title" content="Tech Verdict India — PC Price Tracker">
 <meta name="twitter:description" content="Real recorded PC part prices from Indian stores, source and date on every part.">
-<meta name="twitter:image" content="https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/logo-round.png">
+<meta name="twitter:image" content="https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/docs/og.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"Tech Verdict India — PC Price Tracker","url":"https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/","description":"Real recorded PC part prices from Indian stores, source and date on every part, BUY / WAIT / SKIP verdict.","inLanguage":["en-IN","hi-IN","mr-IN"],"author":{"@type":"Person","name":"Yogesh Padwal"},"publisher":{"@type":"Organization","name":"Tech Verdict India","logo":"https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/logo-round.png","sameAs":["https://x.com/TechVerdictIN","https://www.instagram.com/techverdict.india/","https://www.threads.com/@techverdict.india"]}}
+{"@context":"https://schema.org","@type":"WebSite","name":"Tech Verdict India — PC Price Tracker","url":"https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/","description":"Real recorded PC part prices from Indian stores, source and date on every part, BUY / WAIT / SKIP verdict.","inLanguage":["en-IN","hi-IN","mr-IN"],"author":{"@type":"Person","name":"Yogesh Padwal"},"publisher":{"@type":"Organization","name":"Tech Verdict India","logo":"https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/docs/og.png","sameAs":["https://x.com/TechVerdictIN","https://www.instagram.com/techverdict.india/","https://www.threads.com/@techverdict.india"]}}
 </script>
 <link rel="preload" href="data/prices.json" as="fetch" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1237,7 +1237,7 @@ function spark(list){
   return '<svg width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'"><polyline points="'+pts+'" fill="none" stroke="#b8860b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></svg><div class="meta">Price history · '+list.length+' records · low '+fmt(min)+'</div>';
 }
 function verdictOf(p){
-  if(p.daily&&p.daily.length>1&&p.latest.price_inr<=p.med) return ['buy','BUY'];
+  if(p.daily&&p.daily.length>1&&p.latest.price_inr<=p.low&&p.high>p.low&&p.latest.price_inr<=p.med) return ['buy','BUY'];
   if(p.daily&&p.daily.length>1&&p.latest.price_inr>p.med*1.10) return ['skip','SKIP FOR NOW'];
   return ['wait','WAIT'];
 }
@@ -2530,7 +2530,7 @@ function renderDrops(){
     '<span class="brandtag">'+esc(d.p.brand)+' · '+esc(d.p.category)+'</span>'+
     '<span class="dn">'+esc(d.p.part)+'</span>'+
     '<span class="dp">'+fmt(d.cur.price_inr)+'</span>'+
-    '<span class="dmeta"><span>Was '+fmt(d.prev.price_inr)+' on '+esc(d.prev.day)+'</span><span>'+esc(d.cur.source)+' · '+checkedLabel(d.cur.day)+'</span></span></span></button>').join('')+
+    '<span class="dmeta"><span>'+(d.prev.source===d.cur.source?'Was ':'Cheaper than ')+fmt(d.prev.price_inr)+' on '+esc(d.prev.day)+(d.prev.source===d.cur.source?'':' at '+esc(d.prev.source))+'</span><span>'+esc(d.cur.source)+' · '+checkedLabel(d.cur.day)+'</span></span></span></button>').join('')+
     (drops.length>12?'<div class="morewrap" style="grid-column:1/-1"><p class="showing">'+t('showingOf').replace('{a}',_shownDrops.length).replace('{b}',drops.length)+'</p><button class="morebtn" onclick="window._dropsAll=!window._dropsAll;renderDrops()">'+(window._dropsAll?t('showLess'):t('showAll').replace('{n}',drops.length))+'</button></div>':'');
 }
 function shareWeekWhatsApp(budget,total,lines){
@@ -3062,14 +3062,14 @@ function deferTools(){
 fetch('data/prices.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(rows=>{
   window._rows=rows;
   const byPart={}; rows.forEach(r=>{(byPart[r.part]=byPart[r.part]||[]).push(r);});
-  PARTS=Object.keys(byPart).map((part,i)=>{
+  PARTS=Object.keys(byPart).filter(part=>byPart[part].some(r=>!isCrossCheck(r.source))).map((part,i)=>{
     const _seen={};
     byPart[part].forEach(r=>{const k=r.day+'|'+String(r.source).toLowerCase();const c=_seen[k];if(!c||r.price_inr<c.price_inr)_seen[k]=r;});
     const list=Object.values(_seen).sort((a,b)=>a.day<b.day?-1:a.day>b.day?1:a.price_inr-b.price_inr);
     const _bd={};list.forEach(r=>{const c=_bd[r.day];if(!c||(isCrossCheck(c.source)&&!isCrossCheck(r.source))||(isCrossCheck(c.source)===isCrossCheck(r.source)&&r.price_inr<c.price_inr))_bd[r.day]=r;});
-    const daily=Object.keys(_bd).sort().map(d=>_bd[d]);
+    const daily=Object.keys(_bd).sort().map(d=>_bd[d]).filter(r=>!isCrossCheck(r.source));
     const prices=daily.map(r=>r.price_inr);
-    const latest=daily[daily.length-1];
+    const latest=daily[daily.length-1]||list[list.length-1];
     const withImg=[...list].reverse().find(r=>r.image);
     const withSpecs=[...list].reverse().find(r=>r.specs);
     return {idx:i,part,category:latest.category||list[0].category||'Other',brand:canonBrand(latest.brand||list[0].brand||''),
@@ -3077,8 +3077,7 @@ fetch('data/prices.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r
       list,daily,latest,low:Math.min(...prices),high:Math.max(...prices),med:median(prices)};
   });
   const last=rows.map(r=>r.day).sort().pop();
-  const normStore=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'').replace(/^(mdcomputers)$/,'mdcomputers').replace(/^(computechstore|computech)$/,'computech').replace(/^(ezpzsolutions)$/,'ezpz').replace(/^(storagehub)$/,'storagehub').replace(/^(illionpc)$/,'illionpc').replace(/^(theitdepot)$/,'theitdepot').replace(/^(clarioncomputers|clarion)$/,'clarion').replace(/^(easyshoppi)$/,'easyshoppi').replace(/^(krgkart)$/,'krgkart').replace(/^(pcstudio)$/,'pcstudio');
-  const stores=new Set(rows.filter(r=>!isCrossCheck(r.source)).map(r=>normStore(r.source)));
+  const stores=new Set(Object.keys(STORE_TRUST));
   const xchecks=PARTS.filter(p=>isCrossCheck(p.latest.source)).length;
   HERO_COUNTS={parts:PARTS.length,stores:stores.size}; updateHero();
   document.getElementById('aboutNParts').textContent=PARTS.length;document.getElementById('aboutNStores').textContent=stores.size;document.getElementById('aboutNRecords').textContent=rows.length;
