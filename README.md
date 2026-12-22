@@ -6,7 +6,19 @@ stores — every price with its source and date, and one clear
 
 🌐 **Live site:** https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/
 
-![Tech Verdict India PC Price Tracker](docs/screenshot.png)
+![Tech Verdict India PC Price Tracker — screenshot tour](docs/screenshots/carousel.gif)
+
+| Prices & deals | Price drops |
+|---|---|
+| ![Prices](docs/screenshots/home.png) | ![Drops](docs/screenshots/drops.png) |
+| **PC Builder** | **Compare up to 4** |
+| ![Builder](docs/screenshots/builder.png) | ![Compare](docs/screenshots/compare.png) |
+| **Game-First Build Finder** | **Tools: AI VRAM, UPS, bijli** |
+| ![Games](docs/screenshots/games.png) | ![Tools](docs/screenshots/tools.png) |
+| **Store trust** | **About** |
+| ![Store trust](docs/screenshots/store-trust.png) | ![About](docs/screenshots/about.png) |
+
+<p align="center"><img src="docs/screenshots/mobile-home.png" width="280" alt="Mobile view with bottom pill navigation"></p>
 
 PC prices in India move a lot, especially RAM and GPUs. Store asking prices
 can be inflated, so this tracker records what parts actually cost, day by
