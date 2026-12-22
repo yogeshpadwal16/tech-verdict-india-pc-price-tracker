@@ -1,7 +1,7 @@
 /* Tech Verdict India PC Price Tracker — service worker.
    App shell + price data: stale-while-revalidate, so the tracker opens
    instantly and works offline, then refreshes in the background. */
-const VERSION = 'tvi-pwa-v10';
+const VERSION = 'tvi-pwa-v11';
 const SHELL_CACHE = VERSION + '-shell';
 const RUNTIME_CACHE = VERSION + '-runtime';
 /* Precache only the small shell. Large install icons and price data are
@@ -63,6 +63,23 @@ self.addEventListener('fetch', (event) => {
         })
         .catch(() => caches.match('./index.html', { ignoreSearch: true })
           .then((cached) => cached || caches.match('./offline.html')))
+    );
+    return;
+  }
+
+  /* Price data: network-first so daily updates show immediately;
+     cache is only the offline fallback. */
+  if (url.pathname.endsWith('/data/prices.json')) {
+    event.respondWith(
+      fetch(request)
+        .then((response) => {
+          if (response && response.ok) {
+            const copy = response.clone();
+            caches.open(RUNTIME_CACHE).then((cache) => cache.put(request, copy));
+          }
+          return response;
+        })
+        .catch(() => caches.match(request, { ignoreSearch: true }))
     );
     return;
   }
