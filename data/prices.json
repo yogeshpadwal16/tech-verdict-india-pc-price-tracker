@@ -1851,22 +1851,6 @@
   "image": "https://www.gskill.com/img/pr/2022.08.30-gskill-announces-trident-z5-neo-flare-x5-series/06-flare-x5-2.jpg"
  },
  {
-  "brand": "Kingston",
-  "category": "RAM",
-  "day": "2026-12-19",
-  "part": "Kingston Fury Beast 16GB DDR5-6000 CL30",
-  "price_inr": 33199,
-  "source": "Storage Hub",
-  "specs": {
-   "Capacity": "16GB",
-   "Latency": "CL30",
-   "Memory type": "DDR5",
-   "Speed": "6000MHz"
-  },
-  "url": "https://storagehub.in/product/kingston-fury-beast-ddr5-ram-16gb-6000mhz-cl30-kf560c30bbe-16/",
-  "image": "https://media.kingston.com/kingston/key-features/ktc-keyfeatures-memory-beast-ddr5-7-lg.jpg"
- },
- {
   "brand": "TeamGroup",
   "category": "RAM",
   "day": "2026-12-19",
@@ -2026,25 +2010,6 @@
   },
   "url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-x870-aorus-tachyon-ice-e-atx-motherboard/",
   "image": "https://vertexpc.net/static/uploads/products/K21311437/5.jpg"
- },
- {
-  "brand": "Kingston",
-  "category": "SSD",
-  "day": "2026-12-19",
-  "part": "Kingston NV3 500GB NVMe",
-  "price_inr": 10499,
-  "source": "Storage Hub",
-  "specs": {
-   "Capacity": "500GB",
-   "Form factor": "M.2 2280",
-   "Interface": "PCIe 4.0 x4 NVMe",
-   "Read speed": "Up to 5,000MB/s",
-   "TBW": "160TB",
-   "Warranty": "5-year limited",
-   "Write speed": "Up to 3,000MB/s"
-  },
-  "url": "https://storagehub.in/product/kingston-nv3-500gb-m-2-2280-pcie-4-0-nvme-internal-solid-state-drive-ssd-snv3s-500g/",
-  "image": "https://storagehub.in/wp-content/uploads/2026/12/Group-1-1-Photoroom-2.png"
  },
  {
   "brand": "ADATA",
@@ -4326,28 +4291,6 @@
  },
  {
   "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston Fury Renegade RGB 32GB (2x16GB) DDR5-7200 CL38",
-  "price_inr": 76299,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "url": "https://storagehub.in/product/kingston-fury-renegade-rgb-32gb-ddr5-7200mt-s-ram-kit-2x16gb-kf572c38rsak2-32-cl38-intel-xmp-3-0/",
-  "specs": "KF572C38RSAK2-32, 2x16GB DDR5-7200 CL38 38-44-44 1.45V UDIMM RGB silver/black, Intel XMP 3.0",
-  "image": "https://media.kingston.com/kingston/key-features/ktc-keyfeatures-memory-renegade-ddr5-rgb-1-lg.jpg"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston Fury Beast RGB White 16GB (1x16GB) DDR5-6000 CL36",
-  "price_inr": 36250,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "url": "https://storagehub.in/product/kingston-fury-beast-rgb-white-16gb-ddr5-ram-at-6000mhz-cl36-model-kf560c36bwe2a-16-cl36/",
-  "specs": "KF560C36BWE2A-16, 1x16GB DDR5-6000 CL36 36-44-44 1.35V UDIMM RGB white, AMD EXPO / Intel XMP, limited lifetime warranty",
-  "image": "https://media.kingston.com/kingston/key-features/ktc-keyfeatures-memory-beast-ddr5-rgb-1-lg.jpg"
- },
- {
-  "category": "RAM",
   "brand": "ADATA",
   "part": "ADATA XPG Lancer RGB 16GB (1x16GB) DDR5-6000 CL30 Black",
   "price_inr": 30450,
@@ -5008,17 +4951,6 @@
  },
  {
   "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston FURY Beast RGB 16GB DDR5-6000 CL30 Black",
-  "price_inr": 36599,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "url": "https://storagehub.in/product/kingston-fury-beast-rgb-ddr5-ram-16gb-6000mhz-cl30-kf560c30bbea-16/",
-  "specs": "16GB (1x16GB), DDR5-6000, CL30 30-36-36, 1.4V, UDIMM, RGB Infrared Sync, AMD EXPO + Intel XMP 3.0, KF560C30BBEA-16, lifetime warranty",
-  "image": "https://cdn11.bigcommerce.com/s-c3wyt792ty/images/stencil/960w/products/490475/2439640/347e47f6c6a5441e22665ce719d3cb2d__34237.1711336708.jpg?c=3"
- },
- {
-  "category": "RAM",
   "brand": "ADATA",
   "part": "ADATA XPG Lancer Blade 16GB DDR5-6000 CL30 White",
   "price_inr": 33930,
@@ -5251,28 +5183,6 @@
  },
  {
   "category": "RAM",
-  "brand": "Corsair",
-  "part": "Corsair Vengeance RGB 64GB (2x32GB) DDR5-6000 CL40",
-  "price_inr": 105799,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "url": "https://storagehub.in/product/corsair-vengeance-rgb-64gb-2-x-32gb-ddr5-6000mhz-cl40-amd-expo-intel-xmp-desktop-ram-kit-cmh64gx5m2d6000z40/",
-  "specs": "64GB (2x32GB) DDR5-6000 PC5-48000 CL40 40-50-50-96 1.35V, AMD EXPO + Intel XMP 3.0, ten-zone RGB, CMH64GX5M2D6000Z40",
-  "image": "https://assets.corsair.com/image/upload/f_auto,q_auto/v1/akamai/pdp/dram/vengeance-rgb-ddr5/rgb-amd/vengeance_ddr5_amd_feat.png"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston FURY Beast RGB 32GB (1x32GB) DDR5-6000 CL30 Black",
-  "price_inr": 73799,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "url": "https://storagehub.in/product/kingston-fury-beast-rgb-32gb-1-x-32gb-ddr5-6000mt-s-cl30-amd-expo-intel-xmp-3-0-desktop-ram-black-kf560c30bbea-32/",
-  "specs": "32GB single module DDR5-6000 CL30 30-36-36 1.4V, AMD EXPO + Intel XMP 3.0, RGB black heatsink, KF560C30BBEA-32",
-  "image": "https://storagehub.in/wp-content/uploads/2026/11/Group-121.png"
- },
- {
-  "category": "RAM",
   "brand": "TeamGroup",
   "part": "TeamGroup T-Force Delta RGB 64GB (2x32GB) DDR5-6000 CL30",
   "price_inr": 140599,
@@ -5292,17 +5202,6 @@
   "url": "https://www.ezpzsolutions.in/teamgroup-t-create-expert-32gb-16gbx2-6400mhz-cl32/",
   "specs": "32GB (2x16GB) DDR5-6400 CL32 1.35V UDIMM, Intel XMP 3.0 + AMD EXPO, CTCED532G6400HC32ADC01",
   "image": "https://www.ezpzsolutions.in/wp-content/uploads/2026/10/ctced532g6400hc32adc01-image-mai.jpg"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston FURY Beast 64GB (2x32GB) DDR5-6000 CL36",
-  "price_inr": 141499,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "url": "https://storagehub.in/product/kingston-fury-beast-64gb-ddr5-6000mt-s-desktop-ram-2x32gb-kf560c36bbek2-64/",
-  "specs": "64GB (2x32GB) DDR5-6000 CL36 36-38-38 1.35V, AMD EXPO + Intel XMP 3.0, black heatsink, KF560C36BBEK2-64",
-  "image": "https://media.kingston.com/kingston/key-features/ktc-keyfeatures-memory-beast-ddr5-7-lg.jpg"
  },
  {
   "category": "RAM",
@@ -5347,17 +5246,6 @@
   "url": "https://shop.clarioncomputers.in/product/wd-blue-sa510-1tb-sata-ssd",
   "specs": "1TB 2.5-inch 7mm SATA III 6Gb/s, up to 560/520 MB/s read/write, SanDisk TLC, 400TBW, 5yr, WDS100T5B0A-00LMP0",
   "image": "https://shop.clarioncomputers.in/storage/media/XvG8X3bgdhdiJCOltKJFjT4rxAJWqtbEyE96VQkM.jpg"
- },
- {
-  "category": "SSD",
-  "brand": "Kioxia",
-  "part": "Kioxia Exceria Pro 2TB NVMe Gen4",
-  "price_inr": 24999,
-  "source": "KS Computech",
-  "day": "2026-12-19",
-  "url": "https://kscomputech.com/product/kioxia-exceria-pro-2tb-m-2-nvme-gen4-internal-ssd/",
-  "specs": "2TB M.2 2280 PCIe Gen4 x4 NVMe 1.4, up to 7300/6400 MB/s read/write, BiCS FLASH TLC, 800TBW, 5yr, LSE10Z002TG8",
-  "image": "https://kscomputech.com/wp-content/uploads/2026/11/lse10z002tg8-image-main.webp"
  },
  {
   "category": "SSD",
@@ -6020,17 +5908,6 @@
   "url": "https://comzone.in/product/g-skill-ripjaws-v-16gb-3200mhz-cl16-ddr4-ram/"
  },
  {
-  "part": "Corsair Vengeance LPX 16GB DDR4-3200",
-  "category": "RAM",
-  "brand": "Corsair",
-  "price_inr": 13899,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "image": "https://assets.corsair.com/image/upload/c_limit,w_3840,f_auto,q_auto/v1658877356/products/Memory/CMK32GX4M2A2133C13/Gallery/VENG_LPX_BLK_05.png",
-  "specs": "16GB (1x16GB), DDR4-3200, CL16, low-profile UDIMM",
-  "url": "https://storagehub.in/product/corsair-vengeance-lpx-16gb-ddr4-3200mhz-cl16-desktop-ram-memory-black-cmk16gx4m1e3200c16/"
- },
- {
   "part": "Kingston Fury Beast 8GB DDR4-3200",
   "category": "RAM",
   "brand": "Kingston",
@@ -6040,17 +5917,6 @@
   "image": "https://storagehub.in/wp-content/uploads/2026/04/kingston-fury-beast-ddr4.png",
   "specs": "8GB (1x8GB), DDR4-3200, CL16, UDIMM",
   "url": "https://bitkart.com/collections/rams/products/8gb-fury-beast-3200-mhz-cl16-ddr4-black"
- },
- {
-  "part": "EVM 16GB DDR4-3200 CL19",
-  "category": "RAM",
-  "brand": "EVM",
-  "price_inr": 8699,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "image": "https://storagehub.in/wp-content/uploads/2026/12/Group-4-Photoroom-8.png",
-  "specs": "16GB (1x16GB), DDR4-3200, CL19, UDIMM",
-  "url": "https://storagehub.in/product/evm-16gb-ddr4-3200mhz-cl19-288-pin-dimm-desktop-memory-ram-evmt16g3200u88p/"
  },
  {
   "category": "PSU",
@@ -6120,17 +5986,6 @@
  },
  {
   "category": "RAM",
-  "brand": "Apacer",
-  "part": "Apacer NOX RGB 16GB DDR5-6000",
-  "price_inr": 26499,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "image": "https://www.apacer.com/upload/media/personal/products/DRAM/Gaming/NOX%20RGB%20DDR5%20gaming%20DRAM/NOX_RGB_DDR5_feature_960x592_02.jpg",
-  "specs": "16GB (1x16GB), DDR5-6000, CL38, RGB UDIMM",
-  "url": "https://storagehub.in/product/apacer-nox-rgb-16gb-ddr5-6000mhz-gaming-desktop-ram-ah5u16g60c22nbaa-1/"
- },
- {
-  "category": "RAM",
   "brand": "G.Skill",
   "part": "G.Skill Ripjaws S5 16GB DDR5-5200",
   "price_inr": 24300,
@@ -6139,17 +5994,6 @@
   "image": "https://sclgaming.in/wp-content/uploads/2024/12/GSkill-Ripjaws-S5-16Gb-16GBX1-Ddr5-5200Mhz-Desktop-Ram-2-1.webp",
   "specs": "16GB (1x16GB), DDR5-5200, CL40, low-profile UDIMM",
   "url": "https://comzone.in/product/g-skill-ripjaws-s5-16gb-5200mhz-cl40-ddr5-ram/"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston Fury Beast 16GB DDR5-5200",
-  "price_inr": 30699,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "image": "https://media.kingston.com/kingston/key-features/ktc-keyfeatures-memory-beast-ddr5-7-lg.jpg",
-  "specs": "16GB (1x16GB), DDR5-5200, CL40, UDIMM",
-  "url": "https://storagehub.in/product/kingston-16gb-kf552c40bb-16-833/"
  },
  {
   "category": "Motherboard",
@@ -6216,16 +6060,6 @@
   "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/1024_7deb50f4-3227-41fa-ae77-0d3cb71cba25.png?v=1748328877",
   "specs": "RTX 5060, 8GB GDDR7, 128-bit",
   "url": "https://mdcomputers.in/product/inno3d-rtx5060-twin-x2-oc-graphics-card-n50602-08d7x-195070w"
- },
- {
-  "category": "RAM",
-  "brand": "Corsair",
-  "part": "Corsair Vengeance 16GB DDR5-6000",
-  "price_inr": 27699,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "image": "https://assets.corsair.com/image/upload/f_auto,q_auto/akamai/pdp/vengeance-ddr5/images/vengeance_ddr5_feat.png",
-  "url": "https://storagehub.in/product/corsair-vengeance-16gb-1-x-16gb-ddr5-6000mhz-cl38-amd-expo-intel-xmp-3-0-desktop-ram-cmk16gx5m1d6000z38/"
  },
  {
   "category": "RAM",
@@ -10969,18 +10803,6 @@
  },
  {
   "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston FURY Beast RGB 32GB (1x32GB) DDR5-6000 CL36 Black",
-  "price_inr": 66880,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "url": "https://storagehub.in/product/kingston-fury-beast-rgb-ddr5-ram-32gb-6000mhz-cl36-kf560c36bbe2a-32/",
-  "specs": "32GB (1x32GB) DDR5 6000MHz CL36",
-  "stock": "InStock",
-  "image": "https://doc.smarty.sk/pic/792L300401-600-600.jpg"
- },
- {
-  "category": "RAM",
   "brand": "TeamGroup",
   "part": "TeamGroup T-Force Delta RGB 32GB (2x16GB) DDR4-3200 CL16 Black",
   "price_inr": 28599,
@@ -11026,191 +10848,6 @@
   "specs": "16GB (2x8GB) DDR4 3200MHz CL14",
   "stock": "OutOfStock",
   "image": "https://m.media-amazon.com/images/I/71IIlil-6WL._SL1500_.jpg"
- },
- {
-  "category": "RAM",
-  "brand": "ADATA",
-  "part": "ADATA Premier 16GB (1x16GB) DDR5-4800 CL40",
-  "price_inr": 22799,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "url": "https://storagehub.in/product/adata-premier-16gb-1-x-16gb-ddr5-4800mhz-cl40-u-dimm-desktop-ram-ad5u480016g-s/",
-  "specs": "16GB (1x16GB) DDR5 4800MHz CL40",
-  "image": "https://storagehub.in/wp-content/uploads/2026/11/Group-69-Photoroom-400x400.png"
- },
- {
-  "category": "RAM",
-  "brand": "ADATA",
-  "part": "ADATA Premier 32GB (1x32GB) DDR5-5600 CL46",
-  "price_inr": 51199,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "url": "https://storagehub.in/product/adata-premier-32gb-1-x-32gb-ddr5-5600mhz-cl46-u-dimm-desktop-ram-ad5u560032g-s/",
-  "specs": "32GB (1x32GB) DDR5 5600MHz CL46",
-  "image": "https://storagehub.in/wp-content/uploads/2026/11/Group-82-Photoroom-400x400.png",
-  "stock": "InStock"
- },
- {
-  "category": "RAM",
-  "brand": "Apacer",
-  "part": "Apacer NOX 32GB (1x32GB) DDR5-5600 CL40",
-  "price_inr": 51350,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "url": "https://storagehub.in/product/apacer-nox-32gb-ddr5-5600mhz-udimm-desktop-ram-ah5u32g56c522mbaa-1-cl40-gaming-memory/",
-  "specs": "32GB (1x32GB) DDR5 5600MHz CL40",
-  "image": "https://storagehub.in/wp-content/uploads/2026/09/Group-14-Photoroom-400x400.png",
-  "stock": "InStock"
- },
- {
-  "category": "RAM",
-  "brand": "ADATA",
-  "part": "ADATA XPG Lancer Blade 16GB (1x16GB) DDR5-5600 CL46 Black",
-  "price_inr": 25299,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "url": "https://storagehub.in/product/adata-xpg-lancer-blade-16gb-1-x-16gb-ddr5-5600mt-s-cl46-non-ecc-unbuffered-u-dimm-desktop-ram-black-ax5u5600c4616g-slabbk/",
-  "specs": "16GB (1x16GB) DDR5 5600MHz CL46",
-  "image": "https://storagehub.in/wp-content/uploads/2026/11/Group-1-Photoroom-2-400x400.png"
- },
- {
-  "category": "RAM",
-  "brand": "Corsair",
-  "part": "Corsair Vengeance RGB 96GB (2x48GB) DDR5-5600 CL40 Black",
-  "price_inr": 132899,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "url": "https://storagehub.in/product/corsair-vengeance-rgb-96gb-2-x-48gb-ddr5-5600mt-s-cl40-desktop-ram-kit-black-cmh96gx5m2b5600c40/",
-  "specs": "96GB (2x48GB) DDR5 5600MHz CL40",
-  "image": "https://greenapplecompunet.com/wp-content/uploads/2026/01/CORSAIR-VENGEANCE-RGB-DDR5-RAM-96GB-2x48GB-5600MHz-CL40-%E2%80%93-Black.webp"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston ValueRAM 64GB (1x64GB) DDR5-5600 CL46",
-  "price_inr": 124299,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "url": "https://storagehub.in/product/kingston-valueram-64gb-1-x-64gb-ddr5-5600mt-s-cl46-non-ecc-unbuffered-u-dimm-desktop-ram-kvr56u46bd8-64/",
-  "specs": "64GB (1x64GB) DDR5 5600MHz CL46",
-  "image": "https://acf.geeknetic.es/cpi/imgk681/products/39000/39000-memoria-ram-kingston-valueram-64gb-1x64gb-ddr5-5600mhz-cl46-dimm-unbuffered-1774119674.png?f=webp"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston FURY Beast 32GB (1x32GB) DDR5-5200 CL40 Black",
-  "price_inr": 52899,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "url": "https://storagehub.in/product/kingston-32gb-2x16gb-837/",
-  "specs": "32GB (1x32GB) DDR5 5200MHz CL40",
-  "stock": "OutOfStock",
-  "image": "https://commpol.com/images/f12/1318000-1319000/Kingston-FURY-DDR5-32GB-1-32GB-5200MHz-CL40-Beast-Black_%5B1318925%5D_480.jpg"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston FURY Beast 32GB (1x32GB) DDR5-5600 CL36 Black",
-  "price_inr": 57199,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "url": "https://storagehub.in/product/kingston-32gb-2x16gb-851/",
-  "specs": "32GB (1x32GB) DDR5 5600MHz CL36",
-  "stock": "OutOfStock",
-  "image": "https://8bit.by/imagesaver/product/big/i_g96srgni0bbzydeai7ro_1779220657.jpg"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston FURY Beast RGB 32GB (2x16GB) DDR5-6000 CL30 Black",
-  "price_inr": 73799,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "url": "https://storagehub.in/product/kingston-fury-beast-rgb-32gb-2x16gb-ddr5-6000mt-s-cl30-desktop-ram-kit-kf560c30bbeak2-32/",
-  "specs": "32GB (2x16GB) DDR5 6000MHz CL30",
-  "stock": "InStock",
-  "image": "https://catalog.cdn.bixoto.com/assets/es/B1246A5BCE/images/d556055997d5/51fdd714-9a92735d4cbc26ad594ac793ef2abdaf_1d2551d2-fd7c-4a33-98e6-8831fa1485ed.jpg?class=s700"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston FURY Beast 16GB (1x16GB) DDR5-5600 CL40 Black",
-  "price_inr": 31399,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "url": "https://storagehub.in/product/kingston-fury-beast-16gb-ddr5-5600mt-s-cl40-desktop-ram-black-kf556c40bb-16/",
-  "specs": "16GB (1x16GB) DDR5 5600MHz CL40",
-  "stock": "OutOfStock",
-  "image": "https://cdn.promotech.app/products/a6786649-fc19-4ff2-808b-6c08d69d9f1b.jpeg"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston FURY Beast 16GB (1x16GB) DDR5-5600 CL36 Black",
-  "price_inr": 29399,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "url": "https://storagehub.in/product/kingston-16gb-kf556c36bbe-16-847/",
-  "specs": "16GB (1x16GB) DDR5 5600MHz CL36",
-  "stock": "OutOfStock",
-  "image": "https://static.komputronik.pl/product-picture/11/RAMKF556C36BBE-16-1.jpg"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston FURY Beast RGB 16GB (1x16GB) DDR5-6000 CL36 Black",
-  "price_inr": 31299,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "url": "https://storagehub.in/product/kingston-fury-beast-rgb-ddr5-ram-16gb-6000mhz-cl36-kf560c36bbe2a-16/",
-  "specs": "16GB (1x16GB) DDR5 6000MHz CL36",
-  "stock": "InStock",
-  "image": "https://kotofoto.ru/product_img/2065/740281/740281_kingston-fury-beast-ddr5-16gb-1x16gb-6000mhz-cl36-dimm-rgb_1m.webp?v=1785337980"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston FURY Beast 16GB (1x16GB) DDR5-6000 CL36 Black",
-  "price_inr": 31999,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "url": "https://storagehub.in/product/kingston-fury-beast-ddr5-ram-16gb-6000mhz-cl36-kf560c36bbe2-16/",
-  "specs": "16GB (1x16GB) DDR5 6000MHz CL36",
-  "image": "https://mygear.io.vn/media/product/8570-ram-kingston-fury-beast-16gb-ddr5-6000mhz-cl36-1x16gb-kf560c36bbe2a-16-1.png"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston FURY Beast White 16GB (1x16GB) DDR5-6000 CL36",
-  "price_inr": 31999,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "url": "https://storagehub.in/product/kingston-fury-beast-white-16gb-ddr5-6000mt-s-cl36-desktop-ram-kf560c36bwe2-16/",
-  "specs": "16GB (1x16GB) DDR5 6000MHz CL36",
-  "stock": "InStock",
-  "image": "https://xm.cz/data/tmp/102/3/310133_102.jpg?1739624077_1"
- },
- {
-  "category": "RAM",
-  "brand": "Corsair",
-  "part": "Corsair Vengeance LPX 8GB (1x8GB) DDR4-3200 CL16 Black",
-  "price_inr": 7399,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "url": "https://storagehub.in/product/corsair-vengeance-lpx-8gb-1-x-8gb-ddr4-3200mhz-cl16-non-ecc-unbuffered-desktop-ram-black-cmk8gx4m1e3200c16/",
-  "specs": "8GB (1x8GB) DDR4 3200MHz CL16",
-  "image": "https://i.pepita.hu/images/product/9026815/8gb-3200mhz-ddr4-ram-corsair-vengeance-lpx-black-cl16-cmk8gx4m1e3200c16_123971684_1200x630.jpg"
- },
- {
-  "category": "RAM",
-  "brand": "Corsair",
-  "part": "Corsair Vengeance LPX 16GB (1x16GB) DDR4-2400 CL16 Black",
-  "price_inr": 9599,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "url": "https://storagehub.in/product/corsair-vengeance-lpx-16gb-1-x-16gb-ddr4-2400mhz-cl16-desktop-ram-black-cmk16gx4m1a2400c16/",
-  "specs": "16GB (1x16GB) DDR4 2400MHz CL16",
-  "image": "https://cdn.helloedge.fr/assets/images/products/custom/1200x1200/image-1747000652409-206293802.jpg"
  },
  {
   "category": "RAM",
@@ -11703,78 +11340,6 @@
  },
  {
   "category": "SSD",
-  "brand": "Zion",
-  "part": "Zion 512GB SATA III SSD",
-  "price_inr": 5999,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "url": "https://storagehub.in/product/zion-512gb-2-5-inch-sata-iii-ssd-zss250512/",
-  "specs": {
-   "capacity": "512GB",
-   "form_factor": "2.5-inch",
-   "interface": "SATA III",
-   "read_write": "550/500 MB/s",
-   "model": "ZSS250512"
-  },
-  "stock": "in stock",
-  "image": "https://shop.clarioncomputers.in/storage/media/B2AkBmxLQhuXbCe2V8Ig8qUP27HmPbHhooaF2kRI.jpg"
- },
- {
-  "category": "SSD",
-  "brand": "Patriot",
-  "part": "Patriot P210 512GB SATA III SSD",
-  "price_inr": 5699,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "url": "https://storagehub.in/product/patriot-p210-512gb-sata-iii-2-5-inch-internal-ssd-p210s512g25/",
-  "specs": {
-   "capacity": "512GB",
-   "form_factor": "2.5-inch",
-   "interface": "SATA III",
-   "read_write": "520/430 MB/s",
-   "model": "P210S512G25"
-  },
-  "stock": "in stock",
-  "image": "https://bigbyte.com.np/wp-content/uploads/2020/08/P210_C-1-scaled.jpg"
- },
- {
-  "category": "SSD",
-  "brand": "Foxin",
-  "part": "Foxin FX 512GB PRO SATA III SSD",
-  "price_inr": 5399,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "url": "https://storagehub.in/product/foxin-fx-512-pro-512gb-sata-iii-2-5-inch-internal-ssd-3d-nand-up-to-550mb-s/",
-  "specs": {
-   "capacity": "512GB",
-   "form_factor": "2.5-inch",
-   "interface": "SATA III",
-   "nand": "3D NAND",
-   "model": "FX 512 PRO"
-  },
-  "stock": "in stock",
-  "image": "https://golchhacomputer.com/uploads/products/6a9a7e2aafc3e.jpg"
- },
- {
-  "category": "SSD",
-  "brand": "Foxin",
-  "part": "Foxin FX 256 Express 256GB NVMe SSD",
-  "price_inr": 4399,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "url": "https://storagehub.in/product/foxin-fx-256-express-256gb-nvme-m-2-internal-ssd-pcie-gen-3-0-x4-up-to-3200mb-s/",
-  "specs": {
-   "capacity": "256GB",
-   "form_factor": "M.2",
-   "interface": "PCIe Gen3 x4 NVMe",
-   "read": "3200 MB/s",
-   "model": "FOXSSD0009"
-  },
-  "stock": "in stock",
-  "image": "https://djcomputers.in/images/images/7262/2026/09/29/1790667342/Foxin256NVME.jpg"
- },
- {
-  "category": "SSD",
   "brand": "Lexar",
   "part": "Lexar NS100 256GB SATA SSD",
   "price_inr": 5299,
@@ -12170,24 +11735,6 @@
  },
  {
   "category": "SSD",
-  "brand": "Kingston",
-  "part": "Kingston NV3 2TB M.2 2230 NVMe Gen4 SSD",
-  "price_inr": 30799,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "url": "https://storagehub.in/product/kingston-nv3-2tb-m-2-2230-pcie-4-0-x4-nvme-internal-solid-state-drive-ssd-snv3sm3-2t0/",
-  "specs": {
-   "capacity": "2TB",
-   "form_factor": "M.2 2230",
-   "interface": "PCIe 4.0 x4 NVMe",
-   "read_write": "6000/5000 MB/s",
-   "model": "SNV3SM3/2T0"
-  },
-  "stock": "in stock",
-  "image": "https://img.terabyteshop.com.br/produto/g/ssd-mini-kingston-nv3-2tb-m2-nvme-2230-pcie-40-leitura-6000mbs-e-gravacao-5000mbs-snv3sm32t0_242983.jpg"
- },
- {
-  "category": "SSD",
   "brand": "EVM",
   "part": "EVM 128GB NVMe SSD",
   "price_inr": 2885,
@@ -12218,22 +11765,6 @@
    "model": "SP002TBSS3A55S25"
   },
   "image": "https://roua.ro/490919-thickbox_default/ssd-sp-ace-a55-2tb-25-sata-6gb-s.jpg"
- },
- {
-  "category": "SSD",
-  "brand": "Crucial",
-  "part": "Crucial E100 2TB NVMe Gen4 SSD",
-  "price_inr": 27199,
-  "source": "Storage Hub",
-  "day": "2026-12-19",
-  "url": "https://storagehub.in/product/crucial-e100-2tb-pcie-gen4-nvme-m-2-ssd-ct2000e100ssd8/",
-  "specs": {
-   "capacity": "2TB",
-   "form_factor": "M.2 2280",
-   "interface": "PCIe Gen4 x4 NVMe",
-   "model": "CT2000E100SSD8"
-  },
-  "image": "https://framerusercontent.com/images/eDVh7CnWkYaQIL861ornkDubCVI.png?width=1024&height=1024"
  },
  {
   "category": "Cabinet",
@@ -15046,18 +14577,6 @@
  {
   "category": "GPU",
   "brand": "MSI",
-  "part": "MSI RTX 5060 Ti Shadow 2X OC Plus 16GB GDDR7 Graphics Card",
-  "price_inr": 101000,
-  "source": "KS Computech",
-  "day": "2026-12-20",
-  "url": "https://kscomputech.com/product/msi-rtx-5060-ti-shadow-2x-oc-plus-16gb-gddr7-graphics-card/",
-  "specs": "RTX 5060 Ti, 16GB GDDR7",
-  "image": "https://img.modxcomputers.com/modx/1753701529570-g506t-16s2cp-image-main.jpg",
-  "stock": "in stock"
- },
- {
-  "category": "GPU",
-  "brand": "MSI",
   "part": "MSI RTX 5060 Ti Ventus 2X Plus 8GB GDDR7 Graphics Card",
   "price_inr": 62949,
   "source": "Green Apple Compunet",
@@ -15304,18 +14823,6 @@
  {
   "category": "RAM",
   "brand": "ADATA",
-  "part": "ADATA Premier 32GB (1x32GB) DDR5-5600 CL46",
-  "price_inr": 51199,
-  "source": "Storage Hub",
-  "day": "2026-12-20",
-  "url": "https://storagehub.in/product/adata-premier-32gb-1-x-32gb-ddr5-5600mhz-cl46-u-dimm-desktop-ram-ad5u560032g-s/",
-  "specs": "32GB (1x32GB) DDR5 5600MHz CL46",
-  "image": "https://storagehub.in/wp-content/uploads/2026/11/Group-82-Photoroom-400x400.png",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "ADATA",
   "part": "ADATA XPG Lancer Blade 16GB (1x16GB) DDR5-5600 CL46 Black",
   "price_inr": 24500,
   "source": "Comzone",
@@ -15440,30 +14947,6 @@
  },
  {
   "category": "RAM",
-  "brand": "Apacer",
-  "part": "Apacer NOX 32GB (1x32GB) DDR5-5600 CL40",
-  "price_inr": 51350,
-  "source": "Storage Hub",
-  "day": "2026-12-20",
-  "url": "https://storagehub.in/product/apacer-nox-32gb-ddr5-5600mhz-udimm-desktop-ram-ah5u32g56c522mbaa-1-cl40-gaming-memory/",
-  "specs": "32GB (1x32GB) DDR5 5600MHz CL40",
-  "image": "https://storagehub.in/wp-content/uploads/2026/09/Group-14-Photoroom-400x400.png",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Apacer",
-  "part": "Apacer NOX RGB 16GB DDR5-6000",
-  "price_inr": 26499,
-  "source": "Storage Hub",
-  "day": "2026-12-20",
-  "url": "https://storagehub.in/product/apacer-nox-rgb-16gb-ddr5-6000mhz-gaming-desktop-ram-ah5u16g60c22nbaa-1/",
-  "specs": "16GB (1x16GB), DDR5-6000, CL38, RGB UDIMM",
-  "image": "https://www.apacer.com/upload/media/personal/products/DRAM/Gaming/NOX%20RGB%20DDR5%20gaming%20DRAM/NOX_RGB_DDR5_feature_960x592_02.jpg",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
   "brand": "Biwin",
   "part": "Biwin DW100 RGB 16GB (1x16GB) DDR5-6000 CL28 Black",
   "price_inr": 24990,
@@ -15507,17 +14990,6 @@
   "day": "2026-12-20",
   "url": "https://mehtabrothers.in/collections/ram-1/products/corsair-vengeance-16gb-ram-1x16gb-ddr5-dram-5200mhz-memory-kit-black-cmk16gx5m1b5200c40",
   "specs": "16GB (1x16GB), DDR5-5200, CL40, UDIMM",
-  "image": "https://assets.corsair.com/image/upload/f_auto,q_auto/akamai/pdp/vengeance-ddr5/images/vengeance_ddr5_feat.png",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Corsair",
-  "part": "Corsair Vengeance 16GB DDR5-6000",
-  "price_inr": 27699,
-  "source": "Storage Hub",
-  "day": "2026-12-20",
-  "url": "https://storagehub.in/product/corsair-vengeance-16gb-1-x-16gb-ddr5-6000mhz-cl38-amd-expo-intel-xmp-3-0-desktop-ram-cmk16gx5m1d6000z38/",
   "image": "https://assets.corsair.com/image/upload/f_auto,q_auto/akamai/pdp/vengeance-ddr5/images/vengeance_ddr5_feat.png",
   "stock": "in stock"
  },
@@ -15571,18 +15043,6 @@
  {
   "category": "RAM",
   "brand": "Corsair",
-  "part": "Corsair Vengeance LPX 16GB (1x16GB) DDR4-2400 CL16 Black",
-  "price_inr": 9599,
-  "source": "Storage Hub",
-  "day": "2026-12-20",
-  "url": "https://storagehub.in/product/corsair-vengeance-lpx-16gb-1-x-16gb-ddr4-2400mhz-cl16-desktop-ram-black-cmk16gx4m1a2400c16/",
-  "specs": "16GB (1x16GB) DDR4 2400MHz CL16",
-  "image": "https://cdn.helloedge.fr/assets/images/products/custom/1200x1200/image-1747000652409-206293802.jpg",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Corsair",
   "part": "Corsair Vengeance LPX 32GB (2x16GB) DDR4-3200 CL16 Black",
   "price_inr": 26300,
   "source": "Comzone",
@@ -15595,18 +15055,6 @@
  {
   "category": "RAM",
   "brand": "Corsair",
-  "part": "Corsair Vengeance LPX 8GB (1x8GB) DDR4-3200 CL16 Black",
-  "price_inr": 7399,
-  "source": "Storage Hub",
-  "day": "2026-12-20",
-  "url": "https://storagehub.in/product/corsair-vengeance-lpx-8gb-1-x-8gb-ddr4-3200mhz-cl16-non-ecc-unbuffered-desktop-ram-black-cmk8gx4m1e3200c16/",
-  "specs": "8GB (1x8GB) DDR4 3200MHz CL16",
-  "image": "https://i.pepita.hu/images/product/9026815/8gb-3200mhz-ddr4-ram-corsair-vengeance-lpx-black-cl16-cmk8gx4m1e3200c16_123971684_1200x630.jpg",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Corsair",
   "part": "Corsair Vengeance RGB 128GB (2x64GB) DDR5-6400 CL42 Black",
   "price_inr": 239999,
   "source": "Green Apple Compunet",
@@ -15614,18 +15062,6 @@
   "url": "https://greenapplecompunet.com/product/corsair-vengeance-rgb-128gb-2x64gb-ddr5-6400mt-s-cl42-desktop-memory-kit-black/",
   "specs": "128GB (2x64GB) DDR5 UDIMM, 6400MT/s, CL42-52-52-104, 1.35V, Intel XMP 3.0, 10-zone RGB, black",
   "image": "https://img.pccomponentes.com/articles/1100/11001324/1495-memoria-ram-corsair-vengeance-rgb-cmh128gx5m2b6400c42-128gb-2x64gb-ddr5-6400mhz-cl42-xmp-heatsink-negro.jpg",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Corsair",
-  "part": "Corsair Vengeance RGB 64GB (2x32GB) DDR5-6000 CL40",
-  "price_inr": 105799,
-  "source": "Storage Hub",
-  "day": "2026-12-20",
-  "url": "https://storagehub.in/product/corsair-vengeance-rgb-64gb-2-x-32gb-ddr5-6000mhz-cl40-amd-expo-intel-xmp-desktop-ram-kit-cmh64gx5m2d6000z40/",
-  "specs": "64GB (2x32GB) DDR5-6000 PC5-48000 CL40 40-50-50-96 1.35V, AMD EXPO + Intel XMP 3.0, ten-zone RGB, CMH64GX5M2D6000Z40",
-  "image": "https://assets.corsair.com/image/upload/f_auto,q_auto/v1/akamai/pdp/dram/vengeance-rgb-ddr5/rgb-amd/vengeance_ddr5_amd_feat.png",
   "stock": "in stock"
  },
  {
@@ -15673,114 +15109,6 @@
  {
   "category": "RAM",
   "brand": "Kingston",
-  "part": "Kingston FURY Beast 16GB (1x16GB) DDR5-6000 CL36 Black",
-  "price_inr": 31999,
-  "source": "Storage Hub",
-  "day": "2026-12-20",
-  "url": "https://storagehub.in/product/kingston-fury-beast-ddr5-ram-16gb-6000mhz-cl36-kf560c36bbe2-16/",
-  "specs": "16GB (1x16GB) DDR5 6000MHz CL36",
-  "image": "https://mygear.io.vn/media/product/8570-ram-kingston-fury-beast-16gb-ddr5-6000mhz-cl36-1x16gb-kf560c36bbe2a-16-1.png",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston FURY Beast 64GB (2x32GB) DDR5-6000 CL36",
-  "price_inr": 141499,
-  "source": "Storage Hub",
-  "day": "2026-12-20",
-  "url": "https://storagehub.in/product/kingston-fury-beast-64gb-ddr5-6000mt-s-desktop-ram-2x32gb-kf560c36bbek2-64/",
-  "specs": "64GB (2x32GB) DDR5-6000 CL36 36-38-38 1.35V, AMD EXPO + Intel XMP 3.0, black heatsink, KF560C36BBEK2-64",
-  "image": "https://media.kingston.com/kingston/key-features/ktc-keyfeatures-memory-beast-ddr5-7-lg.jpg",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston FURY Beast RGB 16GB (1x16GB) DDR5-6000 CL36 Black",
-  "price_inr": 31299,
-  "source": "Storage Hub",
-  "day": "2026-12-20",
-  "url": "https://storagehub.in/product/kingston-fury-beast-rgb-ddr5-ram-16gb-6000mhz-cl36-kf560c36bbe2a-16/",
-  "specs": "16GB (1x16GB) DDR5 6000MHz CL36",
-  "image": "https://kotofoto.ru/product_img/2065/740281/740281_kingston-fury-beast-ddr5-16gb-1x16gb-6000mhz-cl36-dimm-rgb_1m.webp?v=1785337980",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston FURY Beast RGB 16GB DDR5-6000 CL30 Black",
-  "price_inr": 36599,
-  "source": "Storage Hub",
-  "day": "2026-12-20",
-  "url": "https://storagehub.in/product/kingston-fury-beast-rgb-ddr5-ram-16gb-6000mhz-cl30-kf560c30bbea-16/",
-  "specs": "16GB (1x16GB), DDR5-6000, CL30 30-36-36, 1.4V, UDIMM, RGB Infrared Sync, AMD EXPO + Intel XMP 3.0, KF560C30BBEA-16, lifetime warranty",
-  "image": "https://cdn11.bigcommerce.com/s-c3wyt792ty/images/stencil/960w/products/490475/2439640/347e47f6c6a5441e22665ce719d3cb2d__34237.1711336708.jpg?c=3",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston FURY Beast RGB 32GB (1x32GB) DDR5-6000 CL30 Black",
-  "price_inr": 73799,
-  "source": "Storage Hub",
-  "day": "2026-12-20",
-  "url": "https://storagehub.in/product/kingston-fury-beast-rgb-32gb-1-x-32gb-ddr5-6000mt-s-cl30-amd-expo-intel-xmp-3-0-desktop-ram-black-kf560c30bbea-32/",
-  "specs": "32GB single module DDR5-6000 CL30 30-36-36 1.4V, AMD EXPO + Intel XMP 3.0, RGB black heatsink, KF560C30BBEA-32",
-  "image": "https://storagehub.in/wp-content/uploads/2026/11/Group-121.png",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston FURY Beast RGB 32GB (1x32GB) DDR5-6000 CL36 Black",
-  "price_inr": 66880,
-  "source": "Storage Hub",
-  "day": "2026-12-20",
-  "url": "https://storagehub.in/product/kingston-fury-beast-rgb-ddr5-ram-32gb-6000mhz-cl36-kf560c36bbe2a-32/",
-  "specs": "32GB (1x32GB) DDR5 6000MHz CL36",
-  "image": "https://doc.smarty.sk/pic/792L300401-600-600.jpg",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston FURY Beast RGB 32GB (2x16GB) DDR5-6000 CL30 Black",
-  "price_inr": 73799,
-  "source": "Storage Hub",
-  "day": "2026-12-20",
-  "url": "https://storagehub.in/product/kingston-fury-beast-rgb-32gb-2x16gb-ddr5-6000mt-s-cl30-desktop-ram-kit-kf560c30bbeak2-32/",
-  "specs": "32GB (2x16GB) DDR5 6000MHz CL30",
-  "image": "https://catalog.cdn.bixoto.com/assets/es/B1246A5BCE/images/d556055997d5/51fdd714-9a92735d4cbc26ad594ac793ef2abdaf_1d2551d2-fd7c-4a33-98e6-8831fa1485ed.jpg?class=s700",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston FURY Beast White 16GB (1x16GB) DDR5-6000 CL36",
-  "price_inr": 31999,
-  "source": "Storage Hub",
-  "day": "2026-12-20",
-  "url": "https://storagehub.in/product/kingston-fury-beast-white-16gb-ddr5-6000mt-s-cl36-desktop-ram-kf560c36bwe2-16/",
-  "specs": "16GB (1x16GB) DDR5 6000MHz CL36",
-  "image": "https://xm.cz/data/tmp/102/3/310133_102.jpg?1739624077_1",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston Fury Beast 16GB DDR5-5200",
-  "price_inr": 30699,
-  "source": "Storage Hub",
-  "day": "2026-12-20",
-  "url": "https://storagehub.in/product/kingston-16gb-kf552c40bb-16-833/",
-  "specs": "16GB (1x16GB), DDR5-5200, CL40, UDIMM",
-  "image": "https://media.kingston.com/kingston/key-features/ktc-keyfeatures-memory-beast-ddr5-7-lg.jpg",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
   "part": "Kingston Fury Beast 8GB DDR4-3200",
   "price_inr": 7990,
   "source": "Bitkart",
@@ -15788,30 +15116,6 @@
   "url": "https://bitkart.com/collections/rams/products/8gb-fury-beast-3200-mhz-cl16-ddr4-black",
   "specs": "8GB (1x8GB), DDR4-3200, CL16, UDIMM",
   "image": "https://storagehub.in/wp-content/uploads/2026/04/kingston-fury-beast-ddr4.png",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston Fury Beast RGB White 16GB (1x16GB) DDR5-6000 CL36",
-  "price_inr": 36250,
-  "source": "Storage Hub",
-  "day": "2026-12-20",
-  "url": "https://storagehub.in/product/kingston-fury-beast-rgb-white-16gb-ddr5-ram-at-6000mhz-cl36-model-kf560c36bwe2a-16-cl36/",
-  "specs": "KF560C36BWE2A-16, 1x16GB DDR5-6000 CL36 36-44-44 1.35V UDIMM RGB white, AMD EXPO / Intel XMP, limited lifetime warranty",
-  "image": "https://media.kingston.com/kingston/key-features/ktc-keyfeatures-memory-beast-ddr5-rgb-1-lg.jpg",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston Fury Renegade RGB 32GB (2x16GB) DDR5-7200 CL38",
-  "price_inr": 76299,
-  "source": "Storage Hub",
-  "day": "2026-12-20",
-  "url": "https://storagehub.in/product/kingston-fury-renegade-rgb-32gb-ddr5-7200mt-s-ram-kit-2x16gb-kf572c38rsak2-32-cl38-intel-xmp-3-0/",
-  "specs": "KF572C38RSAK2-32, 2x16GB DDR5-7200 CL38 38-44-44 1.45V UDIMM RGB silver/black, Intel XMP 3.0",
-  "image": "https://media.kingston.com/kingston/key-features/ktc-keyfeatures-memory-renegade-ddr5-rgb-1-lg.jpg",
   "stock": "in stock"
  },
  {
@@ -16401,42 +15705,6 @@
  },
  {
   "category": "SSD",
-  "brand": "Foxin",
-  "part": "Foxin FX 256 Express 256GB NVMe SSD",
-  "price_inr": 4399,
-  "source": "Storage Hub",
-  "day": "2026-12-20",
-  "url": "https://storagehub.in/product/foxin-fx-256-express-256gb-nvme-m-2-internal-ssd-pcie-gen-3-0-x4-up-to-3200mb-s/",
-  "specs": {
-   "capacity": "256GB",
-   "form_factor": "M.2",
-   "interface": "PCIe Gen3 x4 NVMe",
-   "read": "3200 MB/s",
-   "model": "FOXSSD0009"
-  },
-  "image": "https://djcomputers.in/images/images/7262/2026/09/29/1790667342/Foxin256NVME.jpg",
-  "stock": "in stock"
- },
- {
-  "category": "SSD",
-  "brand": "Foxin",
-  "part": "Foxin FX 512GB PRO SATA III SSD",
-  "price_inr": 5399,
-  "source": "Storage Hub",
-  "day": "2026-12-20",
-  "url": "https://storagehub.in/product/foxin-fx-512-pro-512gb-sata-iii-2-5-inch-internal-ssd-3d-nand-up-to-550mb-s/",
-  "specs": {
-   "capacity": "512GB",
-   "form_factor": "2.5-inch",
-   "interface": "SATA III",
-   "nand": "3D NAND",
-   "model": "FX 512 PRO"
-  },
-  "image": "https://golchhacomputer.com/uploads/products/6a9a7e2aafc3e.jpg",
-  "stock": "in stock"
- },
- {
-  "category": "SSD",
   "brand": "Kingston",
   "part": "Fury Renegade G5 1TB",
   "price_inr": 29990,
@@ -16534,24 +15802,6 @@
    "Model": "SNV3S/1000G"
   },
   "image": "https://img.modxcomputers.com/modx/1753702093219-Kingston-NV3-1TB-M.2-NVMe-Gen4.jpg",
-  "stock": "in stock"
- },
- {
-  "category": "SSD",
-  "brand": "Kingston",
-  "part": "Kingston NV3 2TB M.2 2230 NVMe Gen4 SSD",
-  "price_inr": 30799,
-  "source": "Storage Hub",
-  "day": "2026-12-20",
-  "url": "https://storagehub.in/product/kingston-nv3-2tb-m-2-2230-pcie-4-0-x4-nvme-internal-solid-state-drive-ssd-snv3sm3-2t0/",
-  "specs": {
-   "capacity": "2TB",
-   "form_factor": "M.2 2230",
-   "interface": "PCIe 4.0 x4 NVMe",
-   "read_write": "6000/5000 MB/s",
-   "model": "SNV3SM3/2T0"
-  },
-  "image": "https://img.terabyteshop.com.br/produto/g/ssd-mini-kingston-nv3-2tb-m2-nvme-2230-pcie-40-leitura-6000mbs-e-gravacao-5000mbs-snv3sm32t0_242983.jpg",
   "stock": "in stock"
  },
  {
@@ -16666,24 +15916,6 @@
    "model": "LNS100-256RB"
   },
   "image": "https://c1.neweggimages.com/productimage/nb640/B4UBD250606039CR4B8.jpg",
-  "stock": "in stock"
- },
- {
-  "category": "SSD",
-  "brand": "Patriot",
-  "part": "Patriot P210 512GB SATA III SSD",
-  "price_inr": 5699,
-  "source": "Storage Hub",
-  "day": "2026-12-20",
-  "url": "https://storagehub.in/product/patriot-p210-512gb-sata-iii-2-5-inch-internal-ssd-p210s512g25/",
-  "specs": {
-   "capacity": "512GB",
-   "form_factor": "2.5-inch",
-   "interface": "SATA III",
-   "read_write": "520/430 MB/s",
-   "model": "P210S512G25"
-  },
-  "image": "https://bigbyte.com.np/wp-content/uploads/2020/08/P210_C-1-scaled.jpg",
   "stock": "in stock"
  },
  {
@@ -16944,24 +16176,6 @@
    "Interface": "PCIe Gen4 NVMe"
   },
   "image": "https://tlggaming.b-cdn.net/image/cache/catalog/products/ssd/adata/s70%20blade/s70%20blade%201%20tb%20tlg-600x400h.jpg.webp",
-  "stock": "in stock"
- },
- {
-  "category": "SSD",
-  "brand": "Zion",
-  "part": "Zion 512GB SATA III SSD",
-  "price_inr": 5999,
-  "source": "Storage Hub",
-  "day": "2026-12-20",
-  "url": "https://storagehub.in/product/zion-512gb-2-5-inch-sata-iii-ssd-zss250512/",
-  "specs": {
-   "capacity": "512GB",
-   "form_factor": "2.5-inch",
-   "interface": "SATA III",
-   "read_write": "550/500 MB/s",
-   "model": "ZSS250512"
-  },
-  "image": "https://shop.clarioncomputers.in/storage/media/B2AkBmxLQhuXbCe2V8Ig8qUP27HmPbHhooaF2kRI.jpg",
   "stock": "in stock"
  },
  {
@@ -19794,23 +19008,6 @@
  {
   "category": "Monitor",
   "brand": "AOC",
-  "part": "AOC 24G11ZE 23.8-inch FHD 240Hz Fast IPS Gaming Monitor",
-  "price_inr": 9000,
-  "source": "KS Computech",
-  "day": "2026-12-20",
-  "url": "https://kscomputech.com/product/aoc-24g11ze-24-inch-gaming-monitor/",
-  "specs": {
-   "size": "23.8 inch",
-   "resolution": "1920x1080",
-   "refresh_rate": "240Hz",
-   "panel": "Fast IPS"
-  },
-  "image": "https://wbpc.vn/wp-content/uploads/2025/08/AOC-24G11ZE.jpg",
-  "stock": "in stock"
- },
- {
-  "category": "Monitor",
-  "brand": "AOC",
   "part": "AOC 25G42E 24.5-inch FHD 200Hz IPS Gaming Monitor",
   "price_inr": 9499,
   "source": "MDComputers",
@@ -19881,18 +19078,6 @@
    "panel": "VA"
   },
   "image": "https://s1.cel.ro/images/mari/2023/10/19/Monitor-LED-AOC-Gaming-AGON-AG493UCX2-Curbat-49-inch-DQHD-VA-1-ms-165-Hz-USB-C-HDR-FreeSync-Premium-Pro-G-Sync-Compatible.jpg",
-  "stock": "in stock"
- },
- {
-  "category": "Monitor",
-  "brand": "AOC",
-  "part": "AOC Agon Pro AG276QZD2 27in QHD QD-OLED 240Hz",
-  "price_inr": 45500,
-  "source": "KS Computech",
-  "day": "2026-12-20",
-  "url": "https://kscomputech.com/product/aoc-agon-pro-ag276qzd2-27-inch-gaming-monitor/",
-  "specs": "27in QD-OLED, QHD, 240Hz, HDR TrueBlack / VESA DisplayHDR True Black 400, AG276QZD2",
-  "image": "https://www.pcstudio.in/wp-content/uploads/2026/09/AOC-Agon-Pro-AG276QZD2-27-Inch-QHD-OLED-Monitor-1.webp",
   "stock": "in stock"
  },
  {
@@ -24860,18 +24045,6 @@
  {
   "category": "GPU",
   "brand": "MSI",
-  "part": "MSI RTX 5060 Ti Shadow 2X OC Plus 16GB GDDR7 Graphics Card",
-  "price_inr": 101000,
-  "source": "KS Computech",
-  "day": "2026-12-21",
-  "url": "https://kscomputech.com/product/msi-rtx-5060-ti-shadow-2x-oc-plus-16gb-gddr7-graphics-card/",
-  "specs": "RTX 5060 Ti, 16GB GDDR7",
-  "image": "https://img.modxcomputers.com/modx/1753701529570-g506t-16s2cp-image-main.jpg",
-  "stock": "in stock"
- },
- {
-  "category": "GPU",
-  "brand": "MSI",
   "part": "MSI RTX 5060 Ti Ventus 2X Plus 8GB GDDR7 Graphics Card",
   "price_inr": 62949,
   "source": "Green Apple Compunet",
@@ -27209,23 +26382,6 @@
  {
   "category": "Monitor",
   "brand": "AOC",
-  "part": "AOC 24G11ZE 23.8-inch FHD 240Hz Fast IPS Gaming Monitor",
-  "price_inr": 9000,
-  "source": "KS Computech",
-  "day": "2026-12-21",
-  "url": "https://kscomputech.com/product/aoc-24g11ze-24-inch-gaming-monitor/",
-  "specs": {
-   "size": "23.8 inch",
-   "resolution": "1920x1080",
-   "refresh_rate": "240Hz",
-   "panel": "Fast IPS"
-  },
-  "image": "https://wbpc.vn/wp-content/uploads/2025/08/AOC-24G11ZE.jpg",
-  "stock": "in stock"
- },
- {
-  "category": "Monitor",
-  "brand": "AOC",
   "part": "AOC 25G42E 24.5-inch FHD 200Hz IPS Gaming Monitor",
   "price_inr": 9499,
   "source": "MDComputers",
@@ -27296,18 +26452,6 @@
    "panel": "VA"
   },
   "image": "https://s1.cel.ro/images/mari/2023/10/19/Monitor-LED-AOC-Gaming-AGON-AG493UCX2-Curbat-49-inch-DQHD-VA-1-ms-165-Hz-USB-C-HDR-FreeSync-Premium-Pro-G-Sync-Compatible.jpg",
-  "stock": "in stock"
- },
- {
-  "category": "Monitor",
-  "brand": "AOC",
-  "part": "AOC Agon Pro AG276QZD2 27in QHD QD-OLED 240Hz",
-  "price_inr": 45500,
-  "source": "KS Computech",
-  "day": "2026-12-21",
-  "url": "https://kscomputech.com/product/aoc-agon-pro-ag276qzd2-27-inch-gaming-monitor/",
-  "specs": "27in QD-OLED, QHD, 240Hz, HDR TrueBlack / VESA DisplayHDR True Black 400, AG276QZD2",
-  "image": "https://www.pcstudio.in/wp-content/uploads/2026/09/AOC-Agon-Pro-AG276QZD2-27-Inch-QHD-OLED-Monitor-1.webp",
   "stock": "in stock"
  },
  {
@@ -30796,18 +29940,6 @@
  },
  {
   "category": "SSD",
-  "brand": "Kioxia",
-  "part": "Kioxia Exceria Pro 2TB NVMe Gen4",
-  "price_inr": 24999,
-  "source": "KS Computech",
-  "day": "2026-12-21",
-  "url": "https://kscomputech.com/product/kioxia-exceria-pro-2tb-m-2-nvme-gen4-internal-ssd/",
-  "specs": "2TB M.2 2280 PCIe Gen4 x4 NVMe 1.4, up to 7300/6400 MB/s read/write, BiCS FLASH TLC, 800TBW, 5yr, LSE10Z002TG8",
-  "image": "https://kscomputech.com/wp-content/uploads/2026/11/lse10z002tg8-image-main.webp",
-  "stock": "in stock"
- },
- {
-  "category": "SSD",
   "brand": "ADATA",
   "part": "Legend 960 1TB",
   "price_inr": 21999,
@@ -32120,317 +31252,6 @@
    "model": "WDS500G5G0E"
   },
   "image": "https://cdn.multitronic.fi/images/prod/0/3/WDS500G4G0E-00CPS0-5.webp",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Apacer",
-  "part": "Apacer NOX RGB 16GB DDR5-6000",
-  "price_inr": 26499,
-  "source": "Storage Hub",
-  "day": "2026-12-22",
-  "url": "https://storagehub.in/product/apacer-nox-rgb-16gb-ddr5-6000mhz-gaming-desktop-ram-ah5u16g60c22nbaa-1/",
-  "specs": "16GB (1x16GB), DDR5-6000, CL38, RGB UDIMM",
-  "image": "https://www.apacer.com/upload/media/personal/products/DRAM/Gaming/NOX%20RGB%20DDR5%20gaming%20DRAM/NOX_RGB_DDR5_feature_960x592_02.jpg",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Corsair",
-  "part": "Corsair Vengeance 16GB DDR5-6000",
-  "price_inr": 27699,
-  "source": "Storage Hub",
-  "day": "2026-12-22",
-  "url": "https://storagehub.in/product/corsair-vengeance-16gb-1-x-16gb-ddr5-6000mhz-cl38-amd-expo-intel-xmp-3-0-desktop-ram-cmk16gx5m1d6000z38/",
-  "image": "https://assets.corsair.com/image/upload/f_auto,q_auto/akamai/pdp/vengeance-ddr5/images/vengeance_ddr5_feat.png",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston Fury Renegade RGB 32GB (2x16GB) DDR5-7200 CL38",
-  "price_inr": 76299,
-  "source": "Storage Hub",
-  "day": "2026-12-22",
-  "url": "https://storagehub.in/product/kingston-fury-renegade-rgb-32gb-ddr5-7200mt-s-ram-kit-2x16gb-kf572c38rsak2-32-cl38-intel-xmp-3-0/",
-  "specs": "KF572C38RSAK2-32, 2x16GB DDR5-7200 CL38 38-44-44 1.45V UDIMM RGB silver/black, Intel XMP 3.0",
-  "image": "https://media.kingston.com/kingston/key-features/ktc-keyfeatures-memory-renegade-ddr5-rgb-1-lg.jpg",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston Fury Beast RGB White 16GB (1x16GB) DDR5-6000 CL36",
-  "price_inr": 36250,
-  "source": "Storage Hub",
-  "day": "2026-12-22",
-  "url": "https://storagehub.in/product/kingston-fury-beast-rgb-white-16gb-ddr5-ram-at-6000mhz-cl36-model-kf560c36bwe2a-16-cl36/",
-  "specs": "KF560C36BWE2A-16, 1x16GB DDR5-6000 CL36 36-44-44 1.35V UDIMM RGB white, AMD EXPO / Intel XMP, limited lifetime warranty",
-  "image": "https://media.kingston.com/kingston/key-features/ktc-keyfeatures-memory-beast-ddr5-rgb-1-lg.jpg",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston FURY Beast RGB 16GB DDR5-6000 CL30 Black",
-  "price_inr": 36599,
-  "source": "Storage Hub",
-  "day": "2026-12-22",
-  "url": "https://storagehub.in/product/kingston-fury-beast-rgb-ddr5-ram-16gb-6000mhz-cl30-kf560c30bbea-16/",
-  "specs": "16GB (1x16GB), DDR5-6000, CL30 30-36-36, 1.4V, UDIMM, RGB Infrared Sync, AMD EXPO + Intel XMP 3.0, KF560C30BBEA-16, lifetime warranty",
-  "image": "https://cdn11.bigcommerce.com/s-c3wyt792ty/images/stencil/960w/products/490475/2439640/347e47f6c6a5441e22665ce719d3cb2d__34237.1711336708.jpg?c=3",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Corsair",
-  "part": "Corsair Vengeance RGB 64GB (2x32GB) DDR5-6000 CL40",
-  "price_inr": 105799,
-  "source": "Storage Hub",
-  "day": "2026-12-22",
-  "url": "https://storagehub.in/product/corsair-vengeance-rgb-64gb-2-x-32gb-ddr5-6000mhz-cl40-amd-expo-intel-xmp-desktop-ram-kit-cmh64gx5m2d6000z40/",
-  "specs": "64GB (2x32GB) DDR5-6000 PC5-48000 CL40 40-50-50-96 1.35V, AMD EXPO + Intel XMP 3.0, ten-zone RGB, CMH64GX5M2D6000Z40",
-  "image": "https://assets.corsair.com/image/upload/f_auto,q_auto/v1/akamai/pdp/dram/vengeance-rgb-ddr5/rgb-amd/vengeance_ddr5_amd_feat.png",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston FURY Beast RGB 32GB (1x32GB) DDR5-6000 CL30 Black",
-  "price_inr": 73799,
-  "source": "Storage Hub",
-  "day": "2026-12-22",
-  "url": "https://storagehub.in/product/kingston-fury-beast-rgb-32gb-1-x-32gb-ddr5-6000mt-s-cl30-amd-expo-intel-xmp-3-0-desktop-ram-black-kf560c30bbea-32/",
-  "specs": "32GB single module DDR5-6000 CL30 30-36-36 1.4V, AMD EXPO + Intel XMP 3.0, RGB black heatsink, KF560C30BBEA-32",
-  "image": "https://storagehub.in/wp-content/uploads/2026/11/Group-121.png",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston FURY Beast 64GB (2x32GB) DDR5-6000 CL36",
-  "price_inr": 141499,
-  "source": "Storage Hub",
-  "day": "2026-12-22",
-  "url": "https://storagehub.in/product/kingston-fury-beast-64gb-ddr5-6000mt-s-desktop-ram-2x32gb-kf560c36bbek2-64/",
-  "specs": "64GB (2x32GB) DDR5-6000 CL36 36-38-38 1.35V, AMD EXPO + Intel XMP 3.0, black heatsink, KF560C36BBEK2-64",
-  "image": "https://media.kingston.com/kingston/key-features/ktc-keyfeatures-memory-beast-ddr5-7-lg.jpg",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston FURY Beast RGB 32GB (1x32GB) DDR5-6000 CL36 Black",
-  "price_inr": 66880,
-  "source": "Storage Hub",
-  "day": "2026-12-22",
-  "url": "https://storagehub.in/product/kingston-fury-beast-rgb-ddr5-ram-32gb-6000mhz-cl36-kf560c36bbe2a-32/",
-  "specs": "32GB (1x32GB) DDR5 6000MHz CL36",
-  "image": "https://doc.smarty.sk/pic/792L300401-600-600.jpg",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "ADATA",
-  "part": "ADATA Premier 16GB (1x16GB) DDR5-4800 CL40",
-  "price_inr": 22799,
-  "source": "Storage Hub",
-  "day": "2026-12-22",
-  "url": "https://storagehub.in/product/adata-premier-16gb-1-x-16gb-ddr5-4800mhz-cl40-u-dimm-desktop-ram-ad5u480016g-s/",
-  "specs": "16GB (1x16GB) DDR5 4800MHz CL40",
-  "image": "https://storagehub.in/wp-content/uploads/2026/11/Group-69-Photoroom-400x400.png",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "ADATA",
-  "part": "ADATA Premier 32GB (1x32GB) DDR5-5600 CL46",
-  "price_inr": 51199,
-  "source": "Storage Hub",
-  "day": "2026-12-22",
-  "url": "https://storagehub.in/product/adata-premier-32gb-1-x-32gb-ddr5-5600mhz-cl46-u-dimm-desktop-ram-ad5u560032g-s/",
-  "specs": "32GB (1x32GB) DDR5 5600MHz CL46",
-  "image": "https://storagehub.in/wp-content/uploads/2026/11/Group-82-Photoroom-400x400.png",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Corsair",
-  "part": "Corsair Vengeance RGB 96GB (2x48GB) DDR5-5600 CL40 Black",
-  "price_inr": 132899,
-  "source": "Storage Hub",
-  "day": "2026-12-22",
-  "url": "https://storagehub.in/product/corsair-vengeance-rgb-96gb-2-x-48gb-ddr5-5600mt-s-cl40-desktop-ram-kit-black-cmh96gx5m2b5600c40/",
-  "specs": "96GB (2x48GB) DDR5 5600MHz CL40",
-  "image": "https://greenapplecompunet.com/wp-content/uploads/2026/01/CORSAIR-VENGEANCE-RGB-DDR5-RAM-96GB-2x48GB-5600MHz-CL40-%E2%80%93-Black.webp",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston ValueRAM 64GB (1x64GB) DDR5-5600 CL46",
-  "price_inr": 124299,
-  "source": "Storage Hub",
-  "day": "2026-12-22",
-  "url": "https://storagehub.in/product/kingston-valueram-64gb-1-x-64gb-ddr5-5600mt-s-cl46-non-ecc-unbuffered-u-dimm-desktop-ram-kvr56u46bd8-64/",
-  "specs": "64GB (1x64GB) DDR5 5600MHz CL46",
-  "image": "https://acf.geeknetic.es/cpi/imgk681/products/39000/39000-memoria-ram-kingston-valueram-64gb-1x64gb-ddr5-5600mhz-cl46-dimm-unbuffered-1774119674.png?f=webp",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston FURY Beast 32GB (1x32GB) DDR5-5200 CL40 Black",
-  "price_inr": 52899,
-  "source": "Storage Hub",
-  "day": "2026-12-22",
-  "url": "https://storagehub.in/product/kingston-32gb-2x16gb-837/",
-  "specs": "32GB (1x32GB) DDR5 5200MHz CL40",
-  "image": "https://commpol.com/images/f12/1318000-1319000/Kingston-FURY-DDR5-32GB-1-32GB-5200MHz-CL40-Beast-Black_%5B1318925%5D_480.jpg",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston FURY Beast 32GB (1x32GB) DDR5-5600 CL36 Black",
-  "price_inr": 57199,
-  "source": "Storage Hub",
-  "day": "2026-12-22",
-  "url": "https://storagehub.in/product/kingston-32gb-2x16gb-851/",
-  "specs": "32GB (1x32GB) DDR5 5600MHz CL36",
-  "image": "https://8bit.by/imagesaver/product/big/i_g96srgni0bbzydeai7ro_1779220657.jpg",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston FURY Beast RGB 32GB (2x16GB) DDR5-6000 CL30 Black",
-  "price_inr": 73799,
-  "source": "Storage Hub",
-  "day": "2026-12-22",
-  "url": "https://storagehub.in/product/kingston-fury-beast-rgb-32gb-2x16gb-ddr5-6000mt-s-cl30-desktop-ram-kit-kf560c30bbeak2-32/",
-  "specs": "32GB (2x16GB) DDR5 6000MHz CL30",
-  "image": "https://catalog.cdn.bixoto.com/assets/es/B1246A5BCE/images/d556055997d5/51fdd714-9a92735d4cbc26ad594ac793ef2abdaf_1d2551d2-fd7c-4a33-98e6-8831fa1485ed.jpg?class=s700",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston FURY Beast 16GB (1x16GB) DDR5-6000 CL36 Black",
-  "price_inr": 31999,
-  "source": "Storage Hub",
-  "day": "2026-12-22",
-  "url": "https://storagehub.in/product/kingston-fury-beast-ddr5-ram-16gb-6000mhz-cl36-kf560c36bbe2-16/",
-  "specs": "16GB (1x16GB) DDR5 6000MHz CL36",
-  "image": "https://mygear.io.vn/media/product/8570-ram-kingston-fury-beast-16gb-ddr5-6000mhz-cl36-1x16gb-kf560c36bbe2a-16-1.png",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Kingston",
-  "part": "Kingston FURY Beast White 16GB (1x16GB) DDR5-6000 CL36",
-  "price_inr": 31999,
-  "source": "Storage Hub",
-  "day": "2026-12-22",
-  "url": "https://storagehub.in/product/kingston-fury-beast-white-16gb-ddr5-6000mt-s-cl36-desktop-ram-kf560c36bwe2-16/",
-  "specs": "16GB (1x16GB) DDR5 6000MHz CL36",
-  "image": "https://xm.cz/data/tmp/102/3/310133_102.jpg?1739624077_1",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Corsair",
-  "part": "Corsair Vengeance LPX 8GB (1x8GB) DDR4-3200 CL16 Black",
-  "price_inr": 7399,
-  "source": "Storage Hub",
-  "day": "2026-12-22",
-  "url": "https://storagehub.in/product/corsair-vengeance-lpx-8gb-1-x-8gb-ddr4-3200mhz-cl16-non-ecc-unbuffered-desktop-ram-black-cmk8gx4m1e3200c16/",
-  "specs": "8GB (1x8GB) DDR4 3200MHz CL16",
-  "image": "https://i.pepita.hu/images/product/9026815/8gb-3200mhz-ddr4-ram-corsair-vengeance-lpx-black-cl16-cmk8gx4m1e3200c16_123971684_1200x630.jpg",
-  "stock": "in stock"
- },
- {
-  "category": "RAM",
-  "brand": "Corsair",
-  "part": "Corsair Vengeance LPX 16GB (1x16GB) DDR4-2400 CL16 Black",
-  "price_inr": 9599,
-  "source": "Storage Hub",
-  "day": "2026-12-22",
-  "url": "https://storagehub.in/product/corsair-vengeance-lpx-16gb-1-x-16gb-ddr4-2400mhz-cl16-desktop-ram-black-cmk16gx4m1a2400c16/",
-  "specs": "16GB (1x16GB) DDR4 2400MHz CL16",
-  "image": "https://cdn.helloedge.fr/assets/images/products/custom/1200x1200/image-1747000652409-206293802.jpg",
-  "stock": "in stock"
- },
- {
-  "category": "SSD",
-  "brand": "Zion",
-  "part": "Zion 512GB SATA III SSD",
-  "price_inr": 5999,
-  "source": "Storage Hub",
-  "day": "2026-12-22",
-  "url": "https://storagehub.in/product/zion-512gb-2-5-inch-sata-iii-ssd-zss250512/",
-  "specs": {
-   "capacity": "512GB",
-   "form_factor": "2.5-inch",
-   "interface": "SATA III",
-   "read_write": "550/500 MB/s",
-   "model": "ZSS250512"
-  },
-  "image": "https://shop.clarioncomputers.in/storage/media/B2AkBmxLQhuXbCe2V8Ig8qUP27HmPbHhooaF2kRI.jpg",
-  "stock": "in stock"
- },
- {
-  "category": "SSD",
-  "brand": "Patriot",
-  "part": "Patriot P210 512GB SATA III SSD",
-  "price_inr": 5699,
-  "source": "Storage Hub",
-  "day": "2026-12-22",
-  "url": "https://storagehub.in/product/patriot-p210-512gb-sata-iii-2-5-inch-internal-ssd-p210s512g25/",
-  "specs": {
-   "capacity": "512GB",
-   "form_factor": "2.5-inch",
-   "interface": "SATA III",
-   "read_write": "520/430 MB/s",
-   "model": "P210S512G25"
-  },
-  "image": "https://bigbyte.com.np/wp-content/uploads/2020/08/P210_C-1-scaled.jpg",
-  "stock": "in stock"
- },
- {
-  "category": "SSD",
-  "brand": "Foxin",
-  "part": "Foxin FX 512GB PRO SATA III SSD",
-  "price_inr": 5399,
-  "source": "Storage Hub",
-  "day": "2026-12-22",
-  "url": "https://storagehub.in/product/foxin-fx-512-pro-512gb-sata-iii-2-5-inch-internal-ssd-3d-nand-up-to-550mb-s/",
-  "specs": {
-   "capacity": "512GB",
-   "form_factor": "2.5-inch",
-   "interface": "SATA III",
-   "nand": "3D NAND",
-   "model": "FX 512 PRO"
-  },
-  "image": "https://golchhacomputer.com/uploads/products/6a9a7e2aafc3e.jpg",
-  "stock": "in stock"
- },
- {
-  "category": "SSD",
-  "brand": "Foxin",
-  "part": "Foxin FX 256 Express 256GB NVMe SSD",
-  "price_inr": 4399,
-  "source": "Storage Hub",
-  "day": "2026-12-22",
-  "url": "https://storagehub.in/product/foxin-fx-256-express-256gb-nvme-m-2-internal-ssd-pcie-gen-3-0-x4-up-to-3200mb-s/",
-  "specs": {
-   "capacity": "256GB",
-   "form_factor": "M.2",
-   "interface": "PCIe Gen3 x4 NVMe",
-   "read": "3200 MB/s",
-   "model": "FOXSSD0009"
-  },
-  "image": "https://djcomputers.in/images/images/7262/2026/09/29/1790667342/Foxin256NVME.jpg",
   "stock": "in stock"
  },
  {
@@ -38552,59 +37373,6 @@
    "color": "Black"
   },
   "image": "https://img.modxcomputers.com/modx-images/1790662318089-01.avif",
-  "stock": "in stock"
- },
- {
-  "category": "SSD",
-  "brand": "Kioxia",
-  "part": "Kioxia Exceria Pro 2TB NVMe Gen4",
-  "price_inr": 24999,
-  "source": "KS Computech",
-  "day": "2026-12-22",
-  "url": "https://kscomputech.com/product/kioxia-exceria-pro-2tb-m-2-nvme-gen4-internal-ssd/",
-  "specs": "2TB M.2 2280 PCIe Gen4 x4 NVMe 1.4, up to 7300/6400 MB/s read/write, BiCS FLASH TLC, 800TBW, 5yr, LSE10Z002TG8",
-  "image": "https://kscomputech.com/wp-content/uploads/2026/11/lse10z002tg8-image-main.webp",
-  "stock": "in stock"
- },
- {
-  "category": "Monitor",
-  "brand": "AOC",
-  "part": "AOC Agon Pro AG276QZD2 27in QHD QD-OLED 240Hz",
-  "price_inr": 45500,
-  "source": "KS Computech",
-  "day": "2026-12-22",
-  "url": "https://kscomputech.com/product/aoc-agon-pro-ag276qzd2-27-inch-gaming-monitor/",
-  "specs": "27in QD-OLED, QHD, 240Hz, HDR TrueBlack / VESA DisplayHDR True Black 400, AG276QZD2",
-  "image": "https://www.pcstudio.in/wp-content/uploads/2026/09/AOC-Agon-Pro-AG276QZD2-27-Inch-QHD-OLED-Monitor-1.webp",
-  "stock": "in stock"
- },
- {
-  "category": "GPU",
-  "brand": "MSI",
-  "part": "MSI RTX 5060 Ti Shadow 2X OC Plus 16GB GDDR7 Graphics Card",
-  "price_inr": 101000,
-  "source": "KS Computech",
-  "day": "2026-12-22",
-  "url": "https://kscomputech.com/product/msi-rtx-5060-ti-shadow-2x-oc-plus-16gb-gddr7-graphics-card/",
-  "specs": "RTX 5060 Ti, 16GB GDDR7",
-  "image": "https://img.modxcomputers.com/modx/1753701529570-g506t-16s2cp-image-main.jpg",
-  "stock": "in stock"
- },
- {
-  "category": "Monitor",
-  "brand": "AOC",
-  "part": "AOC 24G11ZE 23.8-inch FHD 240Hz Fast IPS Gaming Monitor",
-  "price_inr": 9000,
-  "source": "KS Computech",
-  "day": "2026-12-22",
-  "url": "https://kscomputech.com/product/aoc-24g11ze-24-inch-gaming-monitor/",
-  "specs": {
-   "size": "23.8 inch",
-   "resolution": "1920x1080",
-   "refresh_rate": "240Hz",
-   "panel": "Fast IPS"
-  },
-  "image": "https://wbpc.vn/wp-content/uploads/2025/08/AOC-24G11ZE.jpg",
   "stock": "in stock"
  },
  {
