@@ -566,7 +566,7 @@ body.dark details{border:1px solid var(--line);box-shadow:0 14px 40px rgba(0,0,0
 .updnote{color:var(--faint);font-size:13.5px;line-height:1.6;margin-top:16px}
 .visitcount{display:none;align-items:center;justify-content:center;gap:10px;margin-top:18px;font-weight:700;color:var(--muted)}
 .visitcount.on{display:flex}
-.visitcount img{height:26px;width:auto;display:block}
+.visitcount b{color:var(--bronze);font-variant-numeric:tabular-nums}
 
 /* ===== P. Mobile bottom navigation ===== */
 .bottomnav{display:none}
@@ -1116,7 +1116,8 @@ button.wishthumb{font:inherit}
        enables "Allow adding visitor counts" in settings, and if the chosen code differs,
        change "techverdictindia" in BOTH places below. Until the account is live the
        counter image fails and stays hidden — no fake count is ever shown. -->
-  <div class="visitcount" id="visitCount"><span data-i18n="visitors">Visitors</span><img src="https://techverdictindia.goatcounter.com/counter/TOTAL.svg" alt="Visitor count" loading="lazy" onload="document.getElementById('visitCount').classList.add('on')" onerror="this.parentNode.remove()"></div>
+  <div class="visitcount" id="visitCount"><span data-i18n="visitors">Visitors</span><b id="visitNum"></b></div>
+<script>fetch('https://techverdictindia.goatcounter.com/counter/TOTAL.json').then(r=>r.ok?r.json():Promise.reject()).then(d=>{var n=parseInt(d.count_unique||d.count,10);if(!isNaN(n)){document.getElementById('visitNum').textContent=n.toLocaleString('en-IN');document.getElementById('visitCount').classList.add('on')}}).catch(function(){var e=document.getElementById('visitCount');if(e)e.remove()})</script>
 </footer>
 <script data-goatcounter="https://techverdictindia.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 
