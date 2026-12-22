@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Tech Verdict India — PC Price Tracker</title>
 <meta name="description" content="Real recorded PC part prices from Indian stores, source and date on every part, with a clear BUY / WAIT / SKIP verdict.">
-<link rel="icon" href="logo-round.png">
+<link rel="icon" href="logo-round-v2.png">
 <meta name="theme-color" content="#faf7f0">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon-v2.png">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -831,7 +831,7 @@ button.wishthumb{font:inherit}
 
 <header class="top">
   <div class="wrap topin">
-    <a class="logolink" href="./" aria-label="Tech Verdict India home"><img class="logo" src="logo-round.png" alt="" width="40" height="40" fetchpriority="high" decoding="async"><span class="wordmark">Tech Verdict <span>India</span></span></a>
+    <a class="logolink" href="./" aria-label="Tech Verdict India home"><img class="logo" src="logo-round-v2.png" alt="" width="40" height="40" fetchpriority="high" decoding="async"><span class="wordmark">Tech Verdict <span>India</span></span></a>
     <nav aria-label="Main">
       <a href="#prices" data-i18n="prices">Prices</a> <a href="#drops-sec" data-i18n="dropsNav">Drops</a> <a href="#builder-sec" data-i18n="builder">Builder</a> <a href="#compare-sec" data-i18n="compare">Compare</a> <a href="#finder-sec" data-i18n="budget">Budget</a> <a href="#games-sec" data-i18n="gamesNav">Games</a> <a href="#upgrade-sec" data-i18n="upgrade">Upgrade</a> <a href="#wish-sec" data-i18n="wishlist">Wishlist</a> <a href="#ai-sec" data-i18n="aiNav">Tools</a> <a href="#trust-sec" data-i18n="trustNav">Store trust</a> <a href="#about-sec" data-i18n="about">About</a> <a href="#faq-sec" data-i18n="faqNav">FAQ</a>
     </nav>
@@ -1153,7 +1153,7 @@ button.wishthumb{font:inherit}
 <div class="overlay" id="overlay" onclick="if(event.target===this)closeSheet()"><div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle"></div></div>
 
 <footer class="wrap">
-  <img class="flogo" src="logo-round.png" alt="Tech Verdict India" width="68" height="68" loading="lazy" decoding="async"><br>
+  <img class="flogo" src="logo-round-v2.png" alt="Tech Verdict India" width="68" height="68" loading="lazy" decoding="async"><br>
   <b>No fake prices. Ever.</b><br>
   Every price shows its source and date. See <a href="https://github.com/yogeshpadwal16/tech-verdict-india-pc-price-tracker/blob/main/METHODOLOGY.md" target="_blank" rel="noopener">how prices are recorded</a>.<br>
   <div class="flinks"><a href="parts/rtx-5060-price-in-india.html">RTX 5060 price</a><a href="parts/ryzen-5-5600-price-in-india.html">Ryzen 5 5600 price</a><a href="parts/rx-9060-xt-price-in-india.html">RX 9060 XT price</a><a href="parts/samsung-990-pro-1tb-price-in-india.html">990 PRO price</a><a href="parts/ryzen-7-7800x3d-price-in-india.html">7800X3D price</a></div>
@@ -1452,7 +1452,7 @@ function notifyDrops(){
     const key=p.part+'|'+p.latest.price_inr;
     if(seen[key]===today)return;
     seen[key]=today;changed=true;
-    try{new Notification('Price drop — Tech Verdict India',{body:p.part+' now '+fmt(p.latest.price_inr)+' at '+p.latest.source,icon:'icon-192.png',tag:key});}catch(e){}
+    try{new Notification('Price drop — Tech Verdict India',{body:p.part+' now '+fmt(p.latest.price_inr)+' at '+p.latest.source,icon:'icon-192-v2.png',tag:key});}catch(e){}
   });
   if(changed)try{localStorage.setItem('tvi-notified',JSON.stringify(seen));}catch(e){}
 }
@@ -3284,7 +3284,7 @@ initAutocomplete(); initBottomNav(); applyLang(LANG,false); initRouting();
 
 <div class="installfloat" id="installFloat" hidden>
   <button class="installmain" id="installBtn" type="button" aria-label="Install Tech Verdict app — free, no Play Store needed">
-    <img class="installlogo" src="logo-round.png" alt="" width="40" height="40">
+    <img class="installlogo" src="logo-round-v2.png" alt="" width="40" height="40">
     <span class="installtxt"><b>Install app</b><small>Free · no Play Store needed</small></span>
     <span class="installdl" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v11"/><path d="m6.5 10 5.5 5.5L17.5 10"/><path d="M4.5 20h15"/></svg></span>
   </button>
