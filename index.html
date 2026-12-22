@@ -1483,7 +1483,7 @@ function renderBuilder(){
       .map(p=>'<option value="'+p.idx+'" title="'+esc(p.part)+' — '+fmt(p.latest.price_inr)+'">'+fmt(p.latest.price_inr)+' · '+esc(p.part)+'</option>').join('');
     const none=['GPU','Cooler','Monitor'].includes(c)?'<option value="-1">None</option>':'';
     return '<div><label for="b-'+c+'">'+c+'</label><select id="b-'+c+'" data-cat="'+c+'" onchange="builderChange(\''+c+'\')">'+none+opts+'</select></div>';
-  }).join('')+'</div><div class="total" id="btotal"></div><div id="bfps"></div><div id="bcompat"></div><div id="bwarn"></div><div class="sharerow"><button class="btn primary" onclick="copyBuildLink()">🔗 Copy build link</button><button class="btn" onclick="shareBuildWhatsApp()">Share build on WhatsApp</button><button class="btn" onclick="emiFromBuilder()">EMI for this build</button><button class="btn" onclick="shareBuildPoster()">Build image — share / download</button></div><p class="meta" id="shareMsg"></p><p class="meta">'+(activeDDR==='All'?'':'Showing '+activeDDR+'-build CPU, motherboard and RAM options only (other parts work in either build). ')+'Compatibility note: match CPU socket with motherboard (AM4 / AM5 / LGA1700) and RAM type (DDR4 / DDR5) before buying. PSU wattage should cover your GPU.</p>';
+  }).join('')+'</div><div class="total" id="btotal"></div><div id="bfps"></div><div id="bcompat"></div><div id="bwarn"></div><div class="sharerow"><button class="btn primary" onclick="copyBuildLink()">🔗 Copy build link</button><button class="btn" onclick="shareBuildWhatsApp()">Share build on WhatsApp</button><button class="btn" onclick="copyPartsList(false)">Copy list for local shop (no prices)</button><button class="btn" onclick="copyPartsList(true)">Copy list with prices</button><button class="btn" onclick="emiFromBuilder()">EMI for this build</button><button class="btn" onclick="shareBuildPoster()">Build image — share / download</button></div><p class="meta" id="shareMsg"></p><p class="meta">'+(activeDDR==='All'?'':'Showing '+activeDDR+'-build CPU, motherboard and RAM options only (other parts work in either build). ')+'Compatibility note: match CPU socket with motherboard (AM4 / AM5 / LGA1700) and RAM type (DDR4 / DDR5) before buying. PSU wattage should cover your GPU.</p>';
   cats.forEach(c=>{const s=document.getElementById('b-'+c);
     if(s&&prev[c]!=null&&[...s.options].some(o=>o.value===prev[c]))s.value=prev[c];});
   const mb=document.getElementById('b-Motherboard');
@@ -2209,8 +2209,19 @@ function loadInBuilder(idxs){
   goToSection('builder-sec');
 }
 function buildShareURL(){
-  const vals=BUILD_CATS.map(c=>{const sel=document.getElementById('b-'+c);return sel&&sel.value!==''?sel.value:'-1';});
-  return location.origin+location.pathname+'#build='+vals.join('.');
+  const items=[];
+  BUILD_CATS.forEach(c=>{const sel=document.getElementById('b-'+c);const p=sel?PARTS[+sel.value]:null;
+    if(p)items.push(c+'~'+encodeURIComponent(p.part));});
+  return location.origin+location.pathname+'#b='+items.join('|');
+}
+function copyPartsList(withPrices){
+  let total=0;const lines=[];
+  BUILD_CATS.forEach(c=>{const sel=document.getElementById('b-'+c);const p=sel?PARTS[+sel.value]:null;
+    if(p){total+=p.latest.price_inr;lines.push(c+': '+p.part+(withPrices?' — '+fmt(p.latest.price_inr)+' ('+p.latest.source+', '+p.latest.day+')':''));}});
+  const text=(withPrices?'My PC build — Tech Verdict India\n':'PC parts list (please quote each part):\n')+lines.join('\n')+(withPrices?'\nTotal: '+fmt(total)+'\n'+buildShareURL():'');
+  const done=()=>{const m=document.getElementById('shareMsg');if(m)m.textContent=withPrices?'Parts list with prices copied.':'Parts list copied without prices — paste it to any local shop for a quote.';};
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(text).then(done).catch(()=>{window.prompt('Copy your parts list:',text);});
+  else window.prompt('Copy your parts list:',text);
 }
 function copyBuildLink(){
   const url=buildShareURL();
@@ -2226,6 +2237,13 @@ function shareBuildWhatsApp(){
   window.open('https://wa.me/?text='+encodeURIComponent(text),'_blank');
 }
 function restoreBuildFromHash(){
+  const nm=location.hash.match(/#b=(.+)/);
+  if(nm){const idxs=[];decodeURIComponent(nm[1]).split('|').forEach(pair=>{const i=pair.indexOf('~');
+    if(i>0){const cat=pair.slice(0,i),name=pair.slice(i+1);
+      const p=PARTS.find(x=>x.category===cat&&x.part===name);if(p)idxs.push(p.idx);}});
+    if(idxs.length){loadInBuilder(idxs);
+      const msg=document.getElementById('shareMsg');
+      if(msg)msg.textContent='Shared build loaded from link.';return;}}
   const m=location.hash.match(/#build=([0-9.\-]+)/); if(!m)return;
   const vals=m[1].split('.').map(v=>parseInt(v,10));
   if(vals.length!==BUILD_CATS.length||vals.some(v=>isNaN(v)||v<-1||v>=PARTS.length))return;
