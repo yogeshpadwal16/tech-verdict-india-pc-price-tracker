@@ -227,6 +227,10 @@ body.dark .xcheck{background:#2a2140;color:#c4b0f5}
 .badge.instock{background:var(--ok-bg);color:var(--ok-ink)}
 .badge.lowest{background:var(--ok-bg);color:var(--ok-ink);border:1px solid var(--ok-ink)}
 .badge.dropfrom{background:var(--warn-bg);color:var(--warn-ink)}
+.badge.trustok{background:var(--ok-bg);color:var(--ok-ink)}
+.badge.trustwarn{background:var(--warn-bg);color:var(--warn-ink)}
+.badge.timing-good{background:var(--ok-bg);color:var(--ok-ink);border:1px solid var(--ok-ink)}
+.badge.timing-high{background:var(--bad-bg);color:var(--bad-ink)}
 .cardreport{width:100%;margin-top:8px;border:0;background:transparent;color:var(--faint);font-family:inherit;font-weight:700;font-size:12.5px;cursor:pointer;min-height:44px;padding:8px 6px;border-radius:999px}
 .cardreport:hover{color:var(--bronze);background:var(--surface2)}
 .cardreport:focus-visible{outline:3px solid #96690a;outline-offset:2px}
@@ -367,6 +371,53 @@ body.dark .notice.info{background:#1c2a3d;color:#a9c8ee}
 .panel select{width:100%;padding-top:15px;padding-bottom:15px;padding-left:18px;border-radius:16px;border:1px solid var(--line);font-size:15px;font-family:inherit;background:var(--surface2);color:var(--ink);height:54px;min-height:54px;outline:none;appearance:none;-webkit-appearance:none;-moz-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1.5 1.75 6 6.25 10.5 1.75' fill='none' stroke='%2396690a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 18px center;background-size:12px 8px;padding-right:42px!important;cursor:pointer}
 body.dark .panel select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1.5 1.75 6 6.25 10.5 1.75' fill='none' stroke='%23e8b34b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
 .ddrnote{display:block;min-width:0;padding-top:8px}.ddrnote:empty{display:none}
+/* Phase 3 tools: store trust, AI VRAM, markup meter, UPS backup, timing signal */
+.trustgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 36px;align-items:start}
+.trustcol h3{font-family:Fraunces,Georgia,serif;font-size:20px;margin-top:0;margin-bottom:6px;letter-spacing:-.01em;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.trustrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;padding-top:11px;padding-bottom:11px;border-top:1px solid var(--line);align-items:baseline}
+.trustrow .tn{font-weight:800;font-size:14.5px;line-height:1.4;overflow-wrap:anywhere}
+.trustrow .tr{grid-column:1/-1;color:var(--muted);font-size:13px;line-height:1.55}
+.trustrow .tc{color:var(--faint);font-size:12.5px;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.trustpill{border-radius:999px;padding-top:3px;padding-right:11px;padding-bottom:3px;padding-left:11px;font-size:11.5px;font-weight:800;white-space:nowrap}
+.trustpill.ok{background:var(--ok-bg);color:var(--ok-ink)}
+.trustpill.warn{background:var(--warn-bg);color:var(--warn-ink)}
+#ai .bgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+#ups .bgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.bigresult{margin-top:18px;background:linear-gradient(135deg,var(--surface2),var(--surface));border:1px solid var(--line);border-radius:18px;padding-top:18px;padding-right:20px;padding-bottom:18px;padding-left:20px}
+.bigresult .brk{font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--bronze);font-size:12px;line-height:1.45}
+.bigresult .brv{font-size:clamp(26px,5vw,34px);font-weight:800;letter-spacing:-.03em;line-height:1.15;margin-top:4px;font-variant-numeric:tabular-nums}
+.bigresult .meta{margin-top:6px}
+.fitrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding-top:12px;padding-bottom:12px;border-bottom:1px solid var(--line);align-items:baseline}
+.fitrow:last-child{border-bottom:0}
+.fitrow .fn{font-weight:700;font-size:14.5px;line-height:1.45;overflow-wrap:anywhere}
+.fitrow .fm{grid-column:1/-1;color:var(--muted);font-size:13px;line-height:1.55;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.fitrow .fp{font-weight:800;font-size:17px;white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right}
+.vrampill{background:var(--surface2);border:1px solid var(--line);color:var(--ink);border-radius:999px;padding-top:2px;padding-right:10px;padding-bottom:2px;padding-left:10px;font-size:11.5px;font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
+.markwrap{overflow-x:auto;margin-top:6px}
+.markwrap table{min-width:680px}
+.markwrap td:first-child{width:auto;color:var(--ink);font-weight:700}
+.markupbar{display:block;height:8px;border-radius:999px;background:var(--surface2);border:1px solid var(--line);margin-top:6px;overflow:hidden;min-width:110px}
+.markupbar i{display:block;height:100%;background:linear-gradient(90deg,var(--bronze2),var(--bronze));border-radius:999px}
+.markpct{font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+.timingbox{margin-top:14px;border-radius:18px;padding-top:16px;padding-right:18px;padding-bottom:16px;padding-left:18px;border:1px solid var(--line);background:var(--surface2)}
+.timingbox.good{background:var(--ok-bg)}
+.timingbox.high{background:var(--bad-bg)}
+.timingbox .tk{font-weight:800;letter-spacing:.1em;text-transform:uppercase;font-size:11.5px;color:var(--bronze);line-height:1.45}
+.timingbox .tv{font-weight:800;font-size:17px;line-height:1.4;margin-top:3px}
+.timingbox .meta{margin-top:5px}
+.upscheck{display:flex;align-items:center;gap:10px;font-weight:700;font-size:14.5px;color:var(--muted);min-height:54px;cursor:pointer;margin-top:14px}
+.upscheck input{width:20px;height:20px;accent-color:var(--bronze);flex:none}
+.posterwrap{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:24px;align-items:start}
+.posterwrap img{width:100%;height:auto;display:block;border-radius:20px;border:1px solid var(--line);box-shadow:var(--shadow)}
+.posterbtns{display:grid;gap:10px;align-content:start}
+.posterbtns .btn{min-height:52px}
+#builder .sharerow{grid-template-columns:repeat(2,minmax(0,1fr))}
+#netupgrade .bgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+#bijli .bgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.panel input[type=text]{width:100%;padding-top:15px;padding-right:18px;padding-bottom:15px;padding-left:18px;border-radius:16px;border:1px solid var(--line);font-family:inherit;background:var(--surface2);color:var(--ink);outline:none;min-height:54px;font-size:16px}
+.panel input[type=text]:focus-visible{outline:3px solid #96690a;outline-offset:2px}
+body.dark .panel input[type=text]:focus-visible{outline-color:#e8b34b}
+.cmpgrid{grid-template-columns:repeat(4,minmax(0,1fr))}
 
 .gamegrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:4px;margin-bottom:16px}
 .gamebtn{border:1px solid var(--line);background:var(--surface2);color:var(--muted);border-radius:16px;padding:12px 6px;font-family:inherit;font-weight:800;font-size:13.5px;cursor:pointer;min-height:52px;line-height:1.3}
@@ -397,6 +448,8 @@ th{border-bottom:1px solid var(--line);text-align:left;overflow-wrap:anywhere;pa
 body.dark td{border-color:var(--line)}
 body.dark th{border-color:var(--line)}
 .cheapest{background:var(--ok-bg)}
+td.win{background:var(--ok-bg);font-weight:800}
+.winbadge{background:var(--ok-ink);color:#fff;border-radius:999px;padding-top:2px;padding-right:10px;padding-bottom:2px;padding-left:10px;font-size:11px;font-weight:800;white-space:nowrap;margin-left:8px}
 .cheapbadge{background:var(--ok-ink);color:#fff;border-radius:999px;padding-top:2px;padding-right:10px;padding-bottom:2px;padding-left:10px;font-size:11px;font-weight:800;white-space:nowrap}
 #cmpOut{overflow-x:auto}
 #cmpOut table{min-width:640px;table-layout:fixed}
@@ -504,6 +557,9 @@ body.dark details{border:1px solid var(--line);box-shadow:0 14px 40px rgba(0,0,0
 .updlist li:first-child{border-top:0;padding-top:0}
 .updlist time{display:block;color:var(--bronze);font-weight:800;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:2px;font-variant-numeric:tabular-nums}
 .updnote{color:var(--faint);font-size:13.5px;line-height:1.6;margin-top:16px}
+.visitcount{display:none;align-items:center;justify-content:center;gap:10px;margin-top:18px;font-weight:700;color:var(--muted)}
+.visitcount.on{display:flex}
+.visitcount img{height:26px;width:auto;display:block}
 
 /* ===== P. Mobile bottom navigation ===== */
 .bottomnav{display:none}
@@ -611,6 +667,13 @@ html[lang^="hi"] h2,html[lang^="mr"] h2,html[lang^="hi"] .about h3,html[lang^="m
   .toolbar{padding-top:8px}
   .sortsel{flex-basis:148px}
   .bgrid{grid-template-columns:1fr}
+  .trustgrid{grid-template-columns:minmax(0,1fr);gap:26px}
+  #ai .bgrid{grid-template-columns:1fr}
+  #ups .bgrid{grid-template-columns:1fr}
+  .posterwrap{grid-template-columns:minmax(0,1fr)}
+  #netupgrade .bgrid{grid-template-columns:1fr}
+  #bijli .bgrid{grid-template-columns:1fr}
+  .cmpgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
   #emi .bgrid{grid-template-columns:1fr}
   #upgrade .bgrid{grid-template-columns:1fr}
   #builder .bgrid{grid-template-columns:1fr}
@@ -725,7 +788,7 @@ button.wishthumb{font:inherit}
   <div class="wrap topin">
     <a class="logolink" href="./" aria-label="Tech Verdict India home"><img class="logo" src="logo-round.png" alt="" width="40" height="40" fetchpriority="high" decoding="async"><span class="wordmark">Tech Verdict <span>India</span></span></a>
     <nav aria-label="Main">
-      <a href="#prices" data-i18n="prices">Prices</a> <a href="#drops-sec" data-i18n="dropsNav">Drops</a> <a href="#builder-sec" data-i18n="builder">Builder</a> <a href="#compare-sec" data-i18n="compare">Compare</a> <a href="#finder-sec" data-i18n="budget">Budget</a> <a href="#games-sec" data-i18n="gamesNav">Games</a> <a href="#upgrade-sec" data-i18n="upgrade">Upgrade</a> <a href="#budgets-sec" data-i18n="buildsNav">Builds</a> <a href="#wish-sec" data-i18n="wishlist">Wishlist</a> <a href="#about-sec" data-i18n="about">About</a> <a href="#faq-sec" data-i18n="faqNav">FAQ</a>
+      <a href="#prices" data-i18n="prices">Prices</a> <a href="#drops-sec" data-i18n="dropsNav">Drops</a> <a href="#builder-sec" data-i18n="builder">Builder</a> <a href="#compare-sec" data-i18n="compare">Compare</a> <a href="#finder-sec" data-i18n="budget">Budget</a> <a href="#games-sec" data-i18n="gamesNav">Games</a> <a href="#upgrade-sec" data-i18n="upgrade">Upgrade</a> <a href="#budgets-sec" data-i18n="buildsNav">Builds</a> <a href="#wish-sec" data-i18n="wishlist">Wishlist</a> <a href="#ai-sec" data-i18n="aiNav">AI</a> <a href="#trust-sec" data-i18n="trustNav">Store trust</a> <a href="#about-sec" data-i18n="about">About</a> <a href="#faq-sec" data-i18n="faqNav">FAQ</a>
     </nav>
     <div class="sp"></div>
     <select class="langsel" id="langSel" aria-label="Language / भाषा" onchange="setLang(this.value)"><option value="en">EN</option><option value="hi">हिंदी</option><option value="mr">मराठी</option></select>
@@ -751,6 +814,19 @@ button.wishthumb{font:inherit}
   <div class="deals" id="deals"><p class="loadnote">Loading today’s deals…</p></div>
   <div class="sec" id="drops-sec"><h2 data-i18n="drops">Price drops</h2><p data-i18n="dropsSub">Latest price below the previous recorded price</p></div>
   <div class="dropsgrid" id="drops"><p class="loadnote">Loading price drops…</p></div>
+  <div class="sec" id="poster-sec"><h2 data-i18n="posterH">Deals poster</h2><p data-i18n="posterSub">Share today’s drops as an image</p></div>
+  <div class="panel" id="poster">
+    <div class="posterwrap">
+      <img id="posterImg" alt="Today’s best price drops poster preview" width="1080" height="1350">
+      <div class="posterbtns">
+        <p class="meta" id="posterNote" style="margin:0">Making today’s poster from real recorded drops…</p>
+        <button class="btn primary" onclick="downloadDealsPoster()">Download poster PNG</button>
+        <button class="btn" onclick="shareDealsPoster()">Share poster (WhatsApp / apps)</button>
+        <p class="meta" style="margin:0">1080 × 1350, ready for X, Instagram and WhatsApp. Only real recorded drops appear — if there are none, the poster says so.</p>
+      </div>
+    </div>
+  </div>
+
   <div class="sec" id="cats-sec"><h2 data-i18n="browse">Browse by category</h2><p data-i18n="browseSub">Every part, brand-wise</p></div>
   <div class="tiles" id="tiles"><p class="loadnote">Loading categories…</p></div>
 </div>
@@ -856,6 +932,17 @@ button.wishthumb{font:inherit}
     <div id="upgOut" aria-live="polite"></div>
   </div>
 
+  <div class="sec" id="net-sec"><h2 data-i18n="netH">Net upgrade cost</h2><p data-i18n="netSub">Sell old, buy new — asli kharcha</p></div>
+  <div class="panel" id="netupgrade">
+    <div class="bgrid">
+      <div><label for="netCurrent" data-i18n="netCurrent">Your current part</label><input id="netCurrent" type="text" list="netPartList" placeholder="Start typing… e.g. RTX 3060" autocomplete="off"></div>
+      <div><label for="netResale" data-i18n="netResale">Expected resale (₹, your estimate)</label><input id="netResale" type="number" inputmode="numeric" min="0" step="500" placeholder="e.g. 15000"></div>
+      <div><label for="netNew" data-i18n="netNew">Part you want</label><input id="netNew" type="text" list="netPartList" placeholder="Start typing… e.g. RTX 5060" autocomplete="off"></div>
+    </div>
+    <datalist id="netPartList"></datalist>
+    <div id="netOut" aria-live="polite"></div>
+  </div>
+
   <div class="sec" id="emi-sec"><h2 data-i18n="emiH">EMI calculator</h2><p data-i18n="emiSub">Monthly cost, honestly shown</p></div>
   <div class="panel" id="emi">
     <div class="bgrid">
@@ -877,16 +964,54 @@ button.wishthumb{font:inherit}
     <div class="psuresult" id="psuOut" aria-live="polite"></div>
   </div>
 
+  <div class="sec" id="ai-sec"><h2 data-i18n="aiH">AI VRAM checker</h2><p data-i18n="aiSub">Will this GPU run your AI model?</p></div>
+  <div class="panel" id="ai">
+    <div class="bgrid">
+      <div><label for="aiModel" data-i18n="aiModel">AI model</label><select id="aiModel"></select></div>
+      <div><label for="aiQuant" data-i18n="aiQuant">Quantization</label><select id="aiQuant"><option value="fp16">FP16 — full quality, most VRAM</option><option value="q8">Q8 — near-full quality</option><option value="q4" selected>Q4 — smallest, slight quality loss</option></select></div>
+    </div>
+    <div id="aiOut" aria-live="polite"></div>
+    <p class="meta" style="margin-top:14px">VRAM figures are honest estimates (model weights + overhead + context). Real use varies with context length, batch size and software. “Fits” means enough VRAM — speed also depends on the GPU itself. Only GPUs whose VRAM is stated in the tracked part name/specs are listed; unknown VRAM is never guessed.</p>
+  </div>
+
+  <!-- India markup meter built but held by owner 2026-12-22 until GPU prices refreshed; renderMarkup code retained dormant. -->
+
+  <div class="sec" id="ups-sec"><h2 data-i18n="upsH">UPS / inverter backup</h2><p data-i18n="upsSub">Bijli gayi toh PC kitna chalega?</p></div>
+  <div class="panel" id="ups">
+    <div class="bgrid">
+      <div><label for="upsWatts" data-i18n="upsWatts">PC power draw (watts)</label><input id="upsWatts" type="number" inputmode="numeric" min="30" max="2000" step="10" value="450"></div>
+      <div><label for="upsMode" data-i18n="upsMode">Backup type</label><select id="upsMode"><option value="ups">UPS (VA rating)</option><option value="inv">Home inverter battery (Ah)</option></select></div>
+      <div id="upsVaWrap"><label for="upsVa">UPS size</label><select id="upsVa"><option value="600">600 VA</option><option value="800">800 VA</option><option value="1100" selected>1100 VA</option><option value="1500">1500 VA</option><option value="2000">2000 VA</option></select></div>
+      <div id="upsAhWrap" hidden><label for="upsAh">Battery size (Ah, 12V)</label><select id="upsAh"><option value="100">100 Ah</option><option value="150" selected>150 Ah</option><option value="200">200 Ah</option><option value="220">220 Ah</option></select></div>
+    </div>
+    <label class="upscheck"><input type="checkbox" id="upsMonitor" checked> <span data-i18n="upsMonitor">Include monitor (+35W approx.)</span></label>
+    <div id="upsOut" aria-live="polite"></div>
+    <p class="meta" style="margin-top:14px">Estimate only. Assumptions: UPS power factor 0.6, typical battery inside each VA class, inverter efficiency and safe battery discharge included in the range. An old/weak battery gives much less. Gaming load draws far more than idle — use your gaming wattage for a realistic number.</p>
+  </div>
+
+  <div class="sec" id="bijli-sec"><h2 data-i18n="bijliH">Bijli kharcha calculator</h2><p data-i18n="bijliSub">PC chalane ka monthly bill</p></div>
+  <div class="panel" id="bijli">
+    <div class="bgrid">
+      <div><label for="bijliWatts" data-i18n="upsWatts">PC power draw (watts)</label><input id="bijliWatts" type="number" inputmode="numeric" min="10" max="2000" step="10" value="450"></div>
+      <div><label for="bijliHours" data-i18n="bijliHours">Hours per day</label><input id="bijliHours" type="number" inputmode="decimal" min="0" max="24" step="0.5" value="6"></div>
+      <div><label for="bijliState" data-i18n="bijliState">State</label><select id="bijliState"></select></div>
+    </div>
+    <label class="upscheck"><input type="checkbox" id="bijliMonitor" checked> <span data-i18n="upsMonitor">Include monitor (+35W approx.)</span></label>
+    <div id="bijliOut" aria-live="polite"></div>
+  </div>
+
   <div class="sec" id="budgets-sec"><h2 data-i18n="budgetBuilds">Budget Builds</h2><p id="budgetsSub">Compatible parts only</p></div>
   <div class="grid" id="budgets"></div>
 
   <div class="sec" id="week-sec"><h2 data-i18n="weekH">Build of the week</h2><p data-i18n="weekSub">Ready builds from real tracked prices</p></div>
   <div class="weekgrid" id="weekBuilds"><p class="loadnote">Loading builds…</p></div>
 
-  <div class="sec" id="compare-sec"><h2 data-i18n="compare">Compare</h2><p>Pick two parts — price, specs and verdict next to each other</p></div>
+  <div class="sec" id="compare-sec"><h2 data-i18n="compare">Compare</h2><p>Pick up to four parts — price, specs and verdict next to each other</p></div>
   <div class="panel">
-    <div class="bgrid"><div><label for="cmpA">Part A</label><select id="cmpA"></select></div>
-    <div><label for="cmpB">Part B</label><select id="cmpB"></select></div></div>
+    <div class="bgrid cmpgrid"><div><label for="cmpA">Part A</label><select id="cmpA"></select></div>
+    <div><label for="cmpB">Part B</label><select id="cmpB"></select></div>
+    <div><label for="cmpC">Part C (optional)</label><select id="cmpC"></select></div>
+    <div><label for="cmpD">Part D (optional)</label><select id="cmpD"></select></div></div>
     <div id="cmpOut" style="margin-top:16px" tabindex="0" role="region" aria-label="Comparison table"></div>
   </div>
 
@@ -895,6 +1020,9 @@ button.wishthumb{font:inherit}
 
   <div class="sec" id="log-sec"><h2 data-i18n="logH">Daily update log</h2><p data-i18n="logSub">Transparency: what was checked, and when</p></div>
   <div class="panel" id="updateLog"><p class="meta" style="margin:0">Loading update log…</p></div>
+
+  <div class="sec" id="trust-sec"><h2 data-i18n="trustH">Store trust</h2><p data-i18n="trustSub">Every store checked — 22 Dec 2026 audit</p></div>
+  <div class="panel" id="storeTrust"><p class="loadnote" style="padding:0">Loading store trust…</p></div>
 
   <div class="sec" id="about-sec"><h2 data-i18n="about">About</h2><p data-i18n="aboutSub">Why I built this</p></div>
   <div class="about">
@@ -959,6 +1087,8 @@ button.wishthumb{font:inherit}
   <a href="#upgrade-sec" data-sec="upgrade-sec"><span class="bico" aria-hidden="true">⬆</span><span data-i18n="upgrade">Upgrade</span></a>
   <a href="#budgets-sec" data-sec="budgets-sec"><span class="bico" aria-hidden="true">🖥</span><span data-i18n="buildsNav">Builds</span></a>
   <a href="#wish-sec" data-sec="wish-sec"><span class="bico" aria-hidden="true">♥</span><span data-i18n="wishlist">Wishlist</span></a>
+  <a href="#ai-sec" data-sec="ai-sec"><span class="bico" aria-hidden="true">✦</span><span data-i18n="aiNav">AI</span></a>
+  <a href="#trust-sec" data-sec="trust-sec"><span class="bico" aria-hidden="true">✓</span><span data-i18n="trustNav">Store trust</span></a>
   <a href="#about-sec" data-sec="about-sec"><span class="bico" aria-hidden="true">ⓘ</span><span data-i18n="aboutShort">About</span></a>
   <a href="#faq-sec" data-sec="faq-sec"><span class="bico" aria-hidden="true">?</span><span data-i18n="faqNav">FAQ</span></a>
 </nav>
@@ -973,7 +1103,13 @@ button.wishthumb{font:inherit}
   <div class="flinks"><a href="#prices">Prices</a><a href="#drops-sec">Price drops</a><a href="#week-sec">Build of the week</a><a href="#log-sec">Update log</a><a href="#updates-sec">Updates &amp; corrections</a><a href="#builder-sec">Builder</a><a href="#budgets-sec">Budget Builds</a><a href="#compare-sec">Compare</a><a href="#about-sec">About</a><a href="https://x.com/TechVerdictIN" target="_blank" rel="noopener">X</a><a href="https://www.instagram.com/techverdict.india/" target="_blank" rel="noopener">Instagram</a><a href="https://www.threads.com/@techverdict.india" target="_blank" rel="noopener">Threads</a></div>
   <p class="disclosure">Store links may become affiliate links later; verdicts stay independent and no store pays for placement. Prices are recorded with source and date — always confirm the current price and stock at the store before paying.</p>
   Built &amp; maintained by <b>Yogesh Padwal</b> · Tech Verdict India — PC prices checked daily, with source and date on every part.
+  <!-- Visitor counter (GoatCounter, free): owner creates the account at goatcounter.com,
+       enables "Allow adding visitor counts" in settings, and if the chosen code differs,
+       change "techverdictindia" in BOTH places below. Until the account is live the
+       counter image fails and stays hidden — no fake count is ever shown. -->
+  <div class="visitcount" id="visitCount"><span data-i18n="visitors">Visitors</span><img src="https://techverdictindia.goatcounter.com/counter/TOTAL.svg" alt="Visitor count" loading="lazy" onload="document.getElementById('visitCount').classList.add('on')" onerror="this.parentNode.remove()"></div>
 </footer>
+<script data-goatcounter="https://techverdictindia.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 
 <script>
 const fmt=n=>'₹'+n.toLocaleString('en-IN');
@@ -1096,7 +1232,7 @@ function cardHTML(p){
     '<h3 class="part"><button class="cardopen" onclick="event.stopPropagation();openSheet('+p.idx+')">'+esc(p.part)+'</button></h3>'+
     '<div class="price">'+fmt(p.latest.price_inr)+'</div>'+
     '<div class="meta">'+esc(p.latest.source)+' · '+esc(p.latest.day)+'<br>'+note+'</div>'+
-     '<div class="badges">'+lowestBadge(p)+dropBadge(p)+stockBadge(p)+ddrBadge(p)+freshBadge(p.latest.day)+xcheckBadge(p.latest.source)+'</div>'+valueHTML(p)+
+     '<div class="badges">'+trustBadge(p.latest.source)+timingBadge(p)+lowestBadge(p)+dropBadge(p)+stockBadge(p)+ddrBadge(p)+freshBadge(p.latest.day)+xcheckBadge(p.latest.source)+'</div>'+valueHTML(p)+
     '<div class="actions">'+
       '<button class="btn'+(wished?' on':'')+'" data-wish="'+p.idx+'" onclick="event.stopPropagation();toggleWish('+p.idx+')">'+(wished?'♥ '+t('wishlisted'):'♡ '+t('wishlist'))+'</button>'+
       '<span style="flex:1;display:flex" onclick="event.stopPropagation()">'+storeLink(p,'btn primary')+'</span>'+
@@ -1290,7 +1426,7 @@ function renderBuilder(){
       .map(p=>'<option value="'+p.idx+'" title="'+esc(p.part)+' — '+fmt(p.latest.price_inr)+'">'+fmt(p.latest.price_inr)+' · '+esc(p.part)+'</option>').join('');
     const none=['GPU','Cooler','Monitor'].includes(c)?'<option value="-1">None</option>':'';
     return '<div><label for="b-'+c+'">'+c+'</label><select id="b-'+c+'" data-cat="'+c+'" onchange="builderChange(\''+c+'\')">'+none+opts+'</select></div>';
-  }).join('')+'</div><div class="total" id="btotal"></div><div id="bfps"></div><div id="bcompat"></div><div id="bwarn"></div><div class="sharerow"><button class="btn primary" onclick="copyBuildLink()">🔗 Copy build link</button><button class="btn" onclick="shareBuildWhatsApp()">Share build on WhatsApp</button><button class="btn" onclick="emiFromBuilder()">EMI for this build</button></div><p class="meta" id="shareMsg"></p><p class="meta">'+(activeDDR==='All'?'':'Showing '+activeDDR+'-build CPU, motherboard and RAM options only (other parts work in either build). ')+'Compatibility note: match CPU socket with motherboard (AM4 / AM5 / LGA1700) and RAM type (DDR4 / DDR5) before buying. PSU wattage should cover your GPU.</p>';
+  }).join('')+'</div><div class="total" id="btotal"></div><div id="bfps"></div><div id="bcompat"></div><div id="bwarn"></div><div class="sharerow"><button class="btn primary" onclick="copyBuildLink()">🔗 Copy build link</button><button class="btn" onclick="shareBuildWhatsApp()">Share build on WhatsApp</button><button class="btn" onclick="emiFromBuilder()">EMI for this build</button><button class="btn" onclick="shareBuildPoster()">Build image — share / download</button></div><p class="meta" id="shareMsg"></p><p class="meta">'+(activeDDR==='All'?'':'Showing '+activeDDR+'-build CPU, motherboard and RAM options only (other parts work in either build). ')+'Compatibility note: match CPU socket with motherboard (AM4 / AM5 / LGA1700) and RAM type (DDR4 / DDR5) before buying. PSU wattage should cover your GPU.</p>';
   cats.forEach(c=>{const s=document.getElementById('b-'+c);
     if(s&&prev[c]!=null&&[...s.options].some(o=>o.value===prev[c]))s.value=prev[c];});
   const mb=document.getElementById('b-Motherboard');
@@ -1382,30 +1518,57 @@ function renderBudgets(){
 }
 function renderCompare(){
   const opts=PARTS.map(p=>'<option value="'+p.idx+'">'+esc(p.part)+'</option>').join('');
-  const a=document.getElementById('cmpA'),b=document.getElementById('cmpB');
-  a.innerHTML=opts;b.innerHTML=opts;
-  const gi=PARTS.findIndex(p=>/RTX 5060/i.test(p.part)&&p.category==='GPU');
-  const gj=PARTS.findIndex(p=>/RX 9060/i.test(p.part)&&p.category==='GPU');
-  if(gi>=0)a.selectedIndex=gi; if(gj>=0)b.selectedIndex=gj; else if(PARTS[1])b.selectedIndex=1;
-  const draw=()=>{
-    const pa=PARTS[+a.value],pb=PARTS[+b.value];
-    if(!pa||!pb)return;
-    const sa=Object.fromEntries(specsOf(pa)), sb=Object.fromEntries(specsOf(pb));
-    const keys=[...new Set([...Object.keys(sa),...Object.keys(sb)])].filter(k=>k!=='Category'&&k!=='Brand');
-    const specRows=keys.map(k=>'<tr><td>'+esc(k)+'</td><td>'+esc(sa[k]||'—')+'</td><td>'+esc(sb[k]||'—')+'</td></tr>').join('');
-    const cmpImg=q=>'<span class="cmpthumb">'+(imgOf(q)?'<img src="'+esc(imgOf(q))+'" alt="" loading="lazy" decoding="async" onerror="this.remove()">':'<span class="noimg">'+esc(q.brand||q.category)+'</span>')+'</span>';
-    document.getElementById('cmpOut').innerHTML='<table><tr><th></th><th>'+esc(pa.part)+'</th><th>'+esc(pb.part)+'</th></tr>'+
-      '<tr><td></td><td>'+cmpImg(pa)+'</td><td>'+cmpImg(pb)+'</td></tr>'+
-      '<tr><td>Category</td><td>'+esc(pa.category)+'</td><td>'+esc(pb.category)+'</td></tr>'+
-      '<tr><td>Brand</td><td>'+esc(pa.brand)+'</td><td>'+esc(pb.brand)+'</td></tr>'+
-      '<tr><td>Price</td><td><b>'+fmt(pa.latest.price_inr)+'</b></td><td><b>'+fmt(pb.latest.price_inr)+'</b></td></tr>'+
-      '<tr><td>Source</td><td>'+esc(pa.latest.source)+' · '+esc(pa.latest.day)+'</td><td>'+esc(pb.latest.source)+' · '+esc(pb.latest.day)+'</td></tr>'+
-      '<tr><td>Verdict</td><td>'+verdictOf(pa)[1]+'</td><td>'+verdictOf(pb)[1]+'</td></tr>'+
-      '<tr><td>Recorded low / usual</td><td>'+fmt(pa.low)+' / '+fmt(Math.round(pa.med))+'</td><td>'+fmt(pb.low)+' / '+fmt(Math.round(pb.med))+'</td></tr>'+
-      '<tr><td>Price difference</td><td colspan="2">'+(pa.latest.price_inr===pb.latest.price_inr?'Same recorded price':esc(pa.latest.price_inr<pb.latest.price_inr?pa.part:pb.part)+' is '+fmt(Math.abs(pa.latest.price_inr-pb.latest.price_inr))+' cheaper')+'</td></tr>'+
-      specRows+'</table>';
+  const sels=['cmpA','cmpB','cmpC','cmpD'].map(id=>document.getElementById(id));
+  if(sels.some(x=>!x))return;
+  const prev=sels.map(x=>x.value);
+  sels.forEach((sel,i)=>{sel.innerHTML=(i>=2?'<option value="-1">None</option>':'')+opts;
+    if(prev[i]!==''&&[...sel.options].some(o=>o.value===prev[i]))sel.value=prev[i];});
+  if(prev[0]===''){
+    const gi=PARTS.findIndex(p=>/RTX 5060/i.test(p.part)&&p.category==='GPU');
+    const gj=PARTS.findIndex(p=>/RX 9060/i.test(p.part)&&p.category==='GPU');
+    if(gi>=0)sels[0].value=String(PARTS[gi].idx);
+    if(gj>=0)sels[1].value=String(PARTS[gj].idx); else if(PARTS[1])sels[1].value=String(PARTS[1].idx);
+  }
+  const capOf=p=>{
+    if(p.category==='GPU')return vramOf(p)||null;
+    if(p.category==='SSD')return ssdGB(p)||null;
+    if(p.category==='RAM'){const m=p.part.match(/(\d+)\s?x\s?(\d+)\s?GB/i);if(m)return +m[1]*+m[2];const m2=p.part.match(/(\d+)\s?GB/i);return m2?+m2[1]:null;}
+    return null;
   };
-  a.onchange=draw;b.onchange=draw;draw();
+  const draw=()=>{
+    const parts=sels.map(x=>PARTS[+x.value]).filter(Boolean);
+    if(parts.length<2){document.getElementById('cmpOut').innerHTML='<p class="meta">Pick at least two parts to compare.</p>';return;}
+    const specMaps=parts.map(p=>Object.fromEntries(specsOf(p)));
+    const keys=[...new Set(specMaps.flatMap(m=>Object.keys(m)))].filter(k=>k!=='Category'&&k!=='Brand');
+    const cmpImg=q=>'<span class="cmpthumb">'+(imgOf(q)?'<img src="'+esc(imgOf(q))+'" alt="" loading="lazy" decoding="async" onerror="this.remove()">':'<span class="noimg">'+esc(q.brand||q.category)+'</span>')+'</span>';
+    const winRow=(label,vals,fmtFn,best)=>{
+      const nums=vals.map(v=>v==null?null:+v).filter(v=>v!=null&&isFinite(v));
+      const target=nums.length>1?(best==='min'?Math.min(...nums):Math.max(...nums)):null;
+      const unique=target!=null&&nums.some(v=>v!==target); /* ties share BEST */
+      return '<tr><td>'+label+'</td>'+vals.map(v=>{
+        const isWin=unique&&v!=null&&+v===target;
+        return '<td'+(isWin?' class="win"':'')+'>'+fmtFn(v)+(isWin?'<span class="winbadge">BEST</span>':'')+'</td>';
+      }).join('')+'</tr>';
+    };
+    const plainRow=(label,fn)=>'<tr><td>'+label+'</td>'+parts.map(p=>'<td>'+fn(p)+'</td>').join('')+'</tr>';
+    const cheapest=Math.min(...parts.map(p=>p.latest.price_inr));
+    document.getElementById('cmpOut').innerHTML='<table style="min-width:'+(parts.length<=2?640:parts.length===3?860:1080)+'px"><tr><th></th>'+parts.map(p=>'<th>'+esc(p.part)+'</th>').join('')+'</tr>'+
+      '<tr><td></td>'+parts.map(p=>'<td>'+cmpImg(p)+'</td>').join('')+'</tr>'+
+      plainRow('Category',p=>esc(p.category))+
+      plainRow('Brand',p=>esc(p.brand))+
+      winRow('Price',parts.map(p=>p.latest.price_inr),v=>'<b>'+fmt(v)+'</b>','min')+
+      plainRow('Source',p=>esc(p.latest.source)+' · '+esc(p.latest.day)+' '+trustBadge(p.latest.source))+
+      plainRow('Verdict',p=>verdictOf(p)[1])+
+      plainRow('Timing',p=>{const s2=timingOf(p);return s2?(s2.k==='good'?t('timingGood'):s2.k==='high'?t('timingHigh'):t('timingUsual')):t('timingThin');})+
+      winRow('Value score',parts.map(p=>{const v=valueOf(p);return v?v.v:null;}),v=>v==null?'—':esc('₹'+Math.round(v).toLocaleString('en-IN')),'min')+
+      winRow('Capacity / VRAM',parts.map(capOf),v=>v==null?'—':(v>=1024?(v/1024)+'TB':v+'GB'),'max')+
+      plainRow('Recorded low / usual',p=>fmt(p.low)+' / '+fmt(Math.round(p.med)))+
+      '<tr><td>Price difference</td><td colspan="'+parts.length+'">'+esc(parts.find(p=>p.latest.price_inr===cheapest).part)+' is cheapest'+(parts.length>2?' — up to '+fmt(Math.max(...parts.map(p=>p.latest.price_inr))-cheapest)+' less than the priciest here':' by '+fmt(Math.abs(parts[0].latest.price_inr-parts[1].latest.price_inr)))+'</td></tr>'+
+      keys.map(k=>'<tr><td>'+esc(k)+'</td>'+specMaps.map(m=>'<td>'+esc(m[k]||'—')+'</td>').join('')+'</tr>').join('')+
+      '</table><p class="meta" style="margin-top:8px">BEST marks the winner only where numbers are directly comparable (price, value score, capacity/VRAM). Specs are shown as recorded — never guessed.</p>';
+  };
+  sels.forEach(sel=>sel.onchange=draw);
+  draw();
 }
 const VERIFIED_SPECS={
  'AMD Ryzen 5 5600':[['Socket','AM4'],['Cores / Threads','6 / 12'],['Base / Boost','3.5 / 4.4 GHz'],['L3 cache','32MB'],['TDP','65W'],['Integrated graphics','No'],['Memory support','DDR4-3200']],
@@ -1647,7 +1810,7 @@ function openSheet(idx,openReport){
     (img?'<img src="'+esc(img)+'" alt="'+esc(p.part)+'" onerror="this.remove()">':'<span style="color:var(--faint);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:13px">Tech Verdict India</span>')+'</div>'+
     '<div class="price">'+fmt(p.latest.price_inr)+'</div>'+
     '<div class="meta">'+esc(p.latest.source)+' · '+esc(p.latest.day)+(p.list.length>1?' · Recorded low '+fmt(p.low)+' · usual '+fmt(Math.round(p.med)):' · First recorded price — tracking daily.')+'</div>'+
-    '<div class="badges">'+lowestBadge(p)+dropBadge(p)+stockBadge(p)+ddrBadge(p)+freshBadge(p.latest.day)+xcheckBadge(p.latest.source)+'</div>'+valueHTML(p)+
+    '<div class="badges">'+trustBadge(p.latest.source,true)+lowestBadge(p)+dropBadge(p)+stockBadge(p)+ddrBadge(p)+freshBadge(p.latest.day)+xcheckBadge(p.latest.source)+'</div>'+valueHTML(p)+timingHTML(p)+
     '<h4>'+t('priceChart')+'</h4>'+priceChart(p.daily)+(dropPct(p)>=1?'<p class="meta" style="margin-top:8px"><b>'+t('droppedFromHigh').replace('{x}',dropPct(p).toFixed(1))+'</b> ('+fmt(p.high)+' → '+fmt(p.latest.price_inr)+')</p>':'')+
     '<h4>Specs</h4><table>'+specsOf(p).map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+esc(r[1])+'</td></tr>').join('')+'</table>'+
     '<h4>Price history</h4><table><tr><th>Date</th><th class="num">Price</th><th>Source</th></tr>'+hist+'</table>'+
@@ -2019,9 +2182,9 @@ function restoreBuildFromHash(){
 /*FEATURES10*/
 /* ===== Features10: FPS, upgrade, chart, stock, EMI, i18n, autocomplete, report ===== */
 const I18N={
- en:{prices:'Prices',budget:'Budget',builder:'Builder',upgrade:'Upgrade',budgetBuilds:'Budget Builds',compare:'Compare',wishlist:'Wishlist',wishlisted:'Wishlisted',about:'About',deals:"Today's best deals",browse:'Browse by category',finder:'Build for my budget',builderH:'PC Builder',psu:'PSU wattage calculator',faq:'FAQ',faqNav:'FAQ',upgradeH:'Upgrade checker',upgradeSub:'What should you upgrade next?',emiH:'EMI calculator',emiSub:'Monthly cost, honestly shown',emiAmt:'Amount (₹)',emiMonths:'Months',emiRate:'Interest rate (% per year)',searchPh:'Search a part or brand…  RTX 5060, Corsair, B650',showMore:'Show more parts',findBuild:'Find my build',checkStore:'Check store',tracked:'Tracked today',eyebrow:'PC Price Tracker · India',hero1:'PC prices,',hero2:'decoded.',heroSub0:'Real prices from Indian stores. Source and date on every part — one clear&nbsp;<b>BUY / WAIT / SKIP</b> verdict.',drops:'Price drops',dropsNav:'Drops',statParts:'parts tracked',statStores:'direct Indian stores',statRecords:'dated price records',statDrops:'price drops recorded',buildsNav:'Builds',gamesNav:'Games',gamesH:'PC for your game',gamesSub:'Pick a game — cheapest build that runs it',gamesRes:'Resolution',gamesFps:'FPS target',gamesMonitor:'Add monitor',dropsSub:'Latest price below the previous recorded price',weekH:'Build of the week',weekSub:'Ready builds from real tracked prices',logH:'Daily update log',logSub:'What was checked, and when',useGaming:'Gaming',useOffice:'Office / study',useEditing:'Editing / creator',inStock:'In stock (as recorded)',outStock:'Out of stock (as recorded)',heroSub:'{parts} parts. Real prices from {stores} Indian stores. Source and date on every part — one clear&nbsp;<b>BUY / WAIT / SKIP</b> verdict.',dealsSub:'BUY verdict · below usual price',browseSub:'Every part, brand-wise',build:'Build',aboutShort:'About',checked:'Checked',today:'today',yesterday:'yesterday',datedAhead:'dated ahead — confirm',lowestRec:'Lowest recorded',since:'since',fromHighest:'from highest recorded',cheapest:'Cheapest',storeCompare:'Store comparison',singleStore:'Only one store price recorded so far — more stores are added as daily checks find them. I never invent a comparison.',inStockOnly:'In stock only',allStores:'All stores',clearAll:'Clear all filters',filtersActive:'filter(s) active',partsWord:'parts',tapCard:'Tap a card for specs →',reportWrong:'Report wrong price',correctPrice:'Correct price (₹)',storeName:'Store name',storeLinkOpt:'Store link (optional)',noteOpt:'Note (optional)',submitGithub:'Submit on GitHub',reportWa:'Send on WhatsApp',recordedNow:'Recorded now',priceChart:'Price chart',droppedFromHigh:'Price dropped {x}% from highest recorded',sortDrop:'Biggest drop from highest recorded',aboutSub:'Why I built this',aboutH:'Why I built this',updatesH:'Updates & corrections',updatesSub:'What changed, and what I got wrong',changelogH:'Changelog',correctionsH:'Corrections'},
- hi:{prices:'कीमतें',budget:'बजट',builder:'बिल्डर',upgrade:'अपग्रेड',budgetBuilds:'बजट बिल्ड',compare:'तुलना',wishlist:'विशलिस्ट',wishlisted:'विशलिस्ट ✓',about:'मेरे बारे में',deals:'आज के सबसे अच्छे सौदे',browse:'श्रेणी के अनुसार देखें',finder:'मेरे बजट में PC बनाएँ',builderH:'PC बिल्डर',psu:'PSU वॉटेज कैलकुलेटर',faq:'आम सवाल',faqNav:'सवाल',upgradeH:'अपग्रेड चेकर',upgradeSub:'अगला अपग्रेड क्या होना चाहिए?',emiH:'EMI कैलकुलेटर',emiSub:'मासिक खर्च, साफ़-साफ़',emiAmt:'राशि (₹)',emiMonths:'महीने',emiRate:'ब्याज दर (% प्रति वर्ष)',searchPh:'पार्ट या ब्रांड खोजें…  RTX 5060, Corsair, B650',showMore:'और पार्ट दिखाएँ',findBuild:'मेरा बिल्ड खोजें',checkStore:'स्टोर देखें',tracked:'आज ट्रैक किए गए',eyebrow:'PC कीमत ट्रैकर · भारत',hero1:'PC कीमतें,',hero2:'साफ़ समझें।',heroSub0:'भारतीय स्टोरों की असली कीमतें। हर पार्ट पर स्रोत और तारीख़ — एक साफ़&nbsp;<b>BUY / WAIT / SKIP</b> फैसला।',drops:'कीमत में गिरावट',dropsNav:'गिरावट',statParts:'पार्ट ट्रैक किए गए',statStores:'भारतीय स्टोर',statRecords:'तारीख़ सहित कीमत रिकॉर्ड',statDrops:'दर्ज कीमत गिरावट',buildsNav:'बिल्ड',gamesNav:'गेम',gamesH:'आपके गेम के लिए PC',gamesSub:'गेम चुनें — सबसे सस्ता बिल्ड जो उसे चलाए',gamesRes:'रेज़ोल्यूशन',gamesFps:'FPS लक्ष्य',gamesMonitor:'मॉनिटर जोड़ें',dropsSub:'पिछली दर्ज कीमत से कम ताज़ा कीमत',weekH:'इस हफ़्ते का बिल्ड',weekSub:'असली ट्रैक कीमतों से तैयार बिल्ड',logH:'रोज़ का अपडेट लॉग',logSub:'क्या और कब जाँचा गया',useGaming:'गेमिंग',useOffice:'ऑफ़िस / पढ़ाई',useEditing:'एडिटिंग / क्रिएटर',inStock:'स्टॉक में (दर्ज अनुसार)',outStock:'स्टॉक ख़त्म (दर्ज अनुसार)',heroSub:'{parts} पार्ट। {stores} भारतीय स्टोरों की असली कीमतें। हर पार्ट पर स्रोत और तारीख़ — एक साफ़&nbsp;<b>BUY / WAIT / SKIP</b> फैसला।',dealsSub:'BUY फैसला · आम कीमत से कम',browseSub:'हर पार्ट, ब्रांड के अनुसार',build:'बिल्ड',aboutShort:'मेरे बारे में',checked:'जाँचा गया',today:'आज',yesterday:'कल',datedAhead:'आगे की तारीख़ — पुष्टि करें',lowestRec:'सबसे कम दर्ज कीमत',since:'से',fromHighest:'सबसे ज़्यादा दर्ज कीमत से कम',cheapest:'सबसे सस्ता',storeCompare:'स्टोर तुलना',singleStore:'अभी सिर्फ़ एक स्टोर की कीमत दर्ज है — रोज़ की जाँच में और स्टोर जुड़ेंगे। मैं तुलना नहीं गढ़ता।',inStockOnly:'सिर्फ़ स्टॉक में',allStores:'सभी स्टोर',clearAll:'सभी फ़िल्टर हटाएँ',filtersActive:'फ़िल्टर चालू',partsWord:'पार्ट',tapCard:'जानकारी के लिए कार्ड छुएँ →',reportWrong:'ग़लत कीमत बताएँ',correctPrice:'सही कीमत (₹)',storeName:'स्टोर का नाम',storeLinkOpt:'स्टोर लिंक (वैकल्पिक)',noteOpt:'नोट (वैकल्पिक)',submitGithub:'GitHub पर भेजें',reportWa:'WhatsApp पर भेजें',recordedNow:'अभी दर्ज',priceChart:'कीमत चार्ट',droppedFromHigh:'सबसे ज़्यादा दर्ज कीमत से {x}% कम',sortDrop:'सबसे बड़ी गिरावट पहले',aboutSub:'मैंने यह क्यों बनाया',aboutH:'मैंने यह क्यों बनाया',updatesH:'अपडेट और सुधार',updatesSub:'क्या बदला, और मुझसे क्या ग़लती हुई',changelogH:'बदलावों की सूची',correctionsH:'सुधार'},
- mr:{prices:'किमती',budget:'बजेट',builder:'बिल्डर',upgrade:'अपग्रेड',budgetBuilds:'बजेट बिल्ड',compare:'तुलना',wishlist:'विशलिस्ट',wishlisted:'विशलिस्ट ✓',about:'माझ्याबद्दल',deals:'आजच्या सर्वोत्तम डील्स',browse:'प्रकारानुसार पहा',finder:'माझ्या बजेटमध्ये PC बनवा',builderH:'PC बिल्डर',psu:'PSU वॅटेज कॅल्क्युलेटर',faq:'वारंवार विचारले जाणारे प्रश्न',faqNav:'प्रश्न',upgradeH:'अपग्रेड चेकर',upgradeSub:'पुढील अपग्रेड काय असावा?',emiH:'EMI कॅल्क्युलेटर',emiSub:'मासिक खर्च, स्पष्टपणे',emiAmt:'रक्कम (₹)',emiMonths:'महिने',emiRate:'व्याजदर (% दरवर्षी)',searchPh:'पार्ट किंवा ब्रँड शोधा…  RTX 5060, Corsair, B650',showMore:'आणखी पार्ट दाखवा',findBuild:'माझा बिल्ड शोधा',checkStore:'स्टोअर पहा',tracked:'आज ट्रॅक केलेले',eyebrow:'PC किंमत ट्रॅकर · भारत',hero1:'PC किमती,',hero2:'स्पष्टपणे।',heroSub0:'भारतीय स्टोअर्सच्या खऱ्या किमती. प्रत्येक पार्टवर स्रोत आणि तारीख — एक स्पष्ट&nbsp;<b>BUY / WAIT / SKIP</b> निर्णय.',drops:'किंमत घट',dropsNav:'घट',statParts:'पार्ट ट्रॅक केलेले',statStores:'भारतीय स्टोअर्स',statRecords:'तारखेसह किंमत रेकॉर्ड',statDrops:'नोंदवलेली किंमत घट',buildsNav:'बिल्ड',gamesNav:'गेम',gamesH:'तुमच्या गेमसाठी PC',gamesSub:'गेम निवडा — तो चालवणारा सर्वात स्वस्त बिल्ड',gamesRes:'रिझोल्यूशन',gamesFps:'FPS लक्ष्य',gamesMonitor:'मॉनिटर जोडा',dropsSub:'मागील नोंदवलेल्या किमतीपेक्षा कमी ताजी किंमत',weekH:'या आठवड्याचा बिल्ड',weekSub:'खऱ्या ट्रॅक किमतींवरून तयार बिल्ड',logH:'रोजचा अपडेट लॉग',logSub:'काय आणि कधी तपासले',useGaming:'गेमिंग',useOffice:'ऑफिस / अभ्यास',useEditing:'एडिटिंग / क्रिएटर',inStock:'स्टॉकमध्ये (नोंदीनुसार)',outStock:'स्टॉक संपला (नोंदीनुसार)',heroSub:'{parts} पार्ट. {stores} भारतीय स्टोअर्सच्या खऱ्या किमती. प्रत्येक पार्टवर स्रोत आणि तारीख — एक स्पष्ट&nbsp;<b>BUY / WAIT / SKIP</b> निर्णय.',dealsSub:'BUY निर्णय · नेहमीच्या किमतीपेक्षा कमी',browseSub:'प्रत्येक पार्ट, ब्रँडनुसार',build:'बिल्ड',aboutShort:'माझ्याबद्दल',checked:'तपासले',today:'आज',yesterday:'काल',datedAhead:'पुढील तारीख — खात्री करा',lowestRec:'सर्वात कमी नोंदवलेली किंमत',since:'पासून',fromHighest:'सर्वात जास्त नोंदवलेल्या किमतीपेक्षा कमी',cheapest:'सर्वात स्वस्त',storeCompare:'स्टोअर तुलना',singleStore:'सध्या फक्त एका स्टोअरची किंमत नोंदवली आहे — रोजच्या तपासणीत आणखी स्टोअर्स जोडले जातील. मी तुलना बनवत नाही.',inStockOnly:'फक्त स्टॉकमध्ये',allStores:'सर्व स्टोअर्स',clearAll:'सर्व फिल्टर काढा',filtersActive:'फिल्टर चालू',partsWord:'पार्ट',tapCard:'माहितीसाठी कार्डवर टॅप करा →',reportWrong:'चुकीची किंमत कळवा',correctPrice:'बरोबर किंमत (₹)',storeName:'स्टोअरचे नाव',storeLinkOpt:'स्टोअर लिंक (ऐच्छिक)',noteOpt:'नोंद (ऐच्छिक)',submitGithub:'GitHub वर पाठवा',reportWa:'WhatsApp वर पाठवा',recordedNow:'सध्या नोंदवलेले',priceChart:'किंमत चार्ट',droppedFromHigh:'सर्वात जास्त नोंदवलेल्या किमतीपेक्षा {x}% कमी',sortDrop:'सर्वात मोठी घट आधी',aboutSub:'मी हे का बनवले',aboutH:'मी हे का बनवले',updatesH:'अपडेट आणि दुरुस्त्या',updatesSub:'काय बदलले, आणि माझी चूक कुठे झाली',changelogH:'बदलांची यादी',correctionsH:'दुरुस्त्या'}
+ en:{prices:'Prices',budget:'Budget',builder:'Builder',upgrade:'Upgrade',budgetBuilds:'Budget Builds',compare:'Compare',wishlist:'Wishlist',wishlisted:'Wishlisted',about:'About',deals:"Today's best deals",browse:'Browse by category',finder:'Build for my budget',builderH:'PC Builder',psu:'PSU wattage calculator',faq:'FAQ',faqNav:'FAQ',upgradeH:'Upgrade checker',upgradeSub:'What should you upgrade next?',emiH:'EMI calculator',emiSub:'Monthly cost, honestly shown',emiAmt:'Amount (₹)',emiMonths:'Months',emiRate:'Interest rate (% per year)',searchPh:'Search a part or brand…  RTX 5060, Corsair, B650',showMore:'Show more parts',findBuild:'Find my build',checkStore:'Check store',tracked:'Tracked today',eyebrow:'PC Price Tracker · India',hero1:'PC prices,',hero2:'decoded.',heroSub0:'Real prices from Indian stores. Source and date on every part — one clear&nbsp;<b>BUY / WAIT / SKIP</b> verdict.',drops:'Price drops',dropsNav:'Drops',statParts:'parts tracked',statStores:'direct Indian stores',statRecords:'dated price records',statDrops:'price drops recorded',buildsNav:'Builds',gamesNav:'Games',gamesH:'PC for your game',gamesSub:'Pick a game — cheapest build that runs it',gamesRes:'Resolution',gamesFps:'FPS target',gamesMonitor:'Add monitor',dropsSub:'Latest price below the previous recorded price',weekH:'Build of the week',weekSub:'Ready builds from real tracked prices',logH:'Daily update log',logSub:'What was checked, and when',useGaming:'Gaming',useOffice:'Office / study',useEditing:'Editing / creator',inStock:'In stock (as recorded)',outStock:'Out of stock (as recorded)',heroSub:'{parts} parts. Real prices from {stores} Indian stores. Source and date on every part — one clear&nbsp;<b>BUY / WAIT / SKIP</b> verdict.',dealsSub:'BUY verdict · below usual price',browseSub:'Every part, brand-wise',build:'Build',aboutShort:'About',checked:'Checked',today:'today',yesterday:'yesterday',datedAhead:'dated ahead — confirm',lowestRec:'Lowest recorded',since:'since',fromHighest:'from highest recorded',cheapest:'Cheapest',storeCompare:'Store comparison',singleStore:'Only one store price recorded so far — more stores are added as daily checks find them. I never invent a comparison.',inStockOnly:'In stock only',allStores:'All stores',clearAll:'Clear all filters',filtersActive:'filter(s) active',partsWord:'parts',tapCard:'Tap a card for specs →',reportWrong:'Report wrong price',correctPrice:'Correct price (₹)',storeName:'Store name',storeLinkOpt:'Store link (optional)',noteOpt:'Note (optional)',submitGithub:'Submit on GitHub',reportWa:'Send on WhatsApp',recordedNow:'Recorded now',priceChart:'Price chart',droppedFromHigh:'Price dropped {x}% from highest recorded',sortDrop:'Biggest drop from highest recorded',aboutSub:'Why I built this',aboutH:'Why I built this',updatesH:'Updates & corrections',updatesSub:'What changed, and what I got wrong',changelogH:'Changelog',correctionsH:'Corrections',aiNav:'AI',trustNav:'Store trust',aiH:'AI VRAM checker',aiSub:'Will this GPU run your AI model?',aiModel:'AI model',aiQuant:'Quantization',markupH:'India markup meter',markupSub:'US launch price vs India street price',upsH:'UPS / inverter backup',upsSub:'Power cut? How long will the PC run?',upsWatts:'PC power draw (watts)',upsMode:'Backup type',upsMonitor:'Include monitor (+35W approx.)',trustH:'Store trust',trustSub:'Every store checked — 22 Dec 2026 audit',trustedStore:'Trusted store',cautionStore:'Caution store',cautionFull:'Caution — confirm stock & final price',trustedGroup:'Trusted stores',cautionGroup:'Caution — confirm stock & final price first',visitors:'Visitors',timingK:'Timing signal',timingGood:'Near lowest recorded — good time to buy',timingUsual:'Usual price range',timingHigh:'Above usual — wait if you can',timingThin:'Not enough history yet for a timing signal',posterH:'Deals poster',posterSub:'Share today’s drops as an image',netH:'Net upgrade cost',netSub:'Sell old, buy new — the real cost',netCurrent:'Your current part',netResale:'Expected resale (₹, your estimate)',netNew:'Part you want',bijliH:'Electricity cost calculator',bijliSub:'Monthly bill for running your PC',bijliHours:'Hours per day',bijliState:'State'},
+ hi:{prices:'कीमतें',budget:'बजट',builder:'बिल्डर',upgrade:'अपग्रेड',budgetBuilds:'बजट बिल्ड',compare:'तुलना',wishlist:'विशलिस्ट',wishlisted:'विशलिस्ट ✓',about:'मेरे बारे में',deals:'आज के सबसे अच्छे सौदे',browse:'श्रेणी के अनुसार देखें',finder:'मेरे बजट में PC बनाएँ',builderH:'PC बिल्डर',psu:'PSU वॉटेज कैलकुलेटर',faq:'आम सवाल',faqNav:'सवाल',upgradeH:'अपग्रेड चेकर',upgradeSub:'अगला अपग्रेड क्या होना चाहिए?',emiH:'EMI कैलकुलेटर',emiSub:'मासिक खर्च, साफ़-साफ़',emiAmt:'राशि (₹)',emiMonths:'महीने',emiRate:'ब्याज दर (% प्रति वर्ष)',searchPh:'पार्ट या ब्रांड खोजें…  RTX 5060, Corsair, B650',showMore:'और पार्ट दिखाएँ',findBuild:'मेरा बिल्ड खोजें',checkStore:'स्टोर देखें',tracked:'आज ट्रैक किए गए',eyebrow:'PC कीमत ट्रैकर · भारत',hero1:'PC कीमतें,',hero2:'साफ़ समझें।',heroSub0:'भारतीय स्टोरों की असली कीमतें। हर पार्ट पर स्रोत और तारीख़ — एक साफ़&nbsp;<b>BUY / WAIT / SKIP</b> फैसला।',drops:'कीमत में गिरावट',dropsNav:'गिरावट',statParts:'पार्ट ट्रैक किए गए',statStores:'भारतीय स्टोर',statRecords:'तारीख़ सहित कीमत रिकॉर्ड',statDrops:'दर्ज कीमत गिरावट',buildsNav:'बिल्ड',gamesNav:'गेम',gamesH:'आपके गेम के लिए PC',gamesSub:'गेम चुनें — सबसे सस्ता बिल्ड जो उसे चलाए',gamesRes:'रेज़ोल्यूशन',gamesFps:'FPS लक्ष्य',gamesMonitor:'मॉनिटर जोड़ें',dropsSub:'पिछली दर्ज कीमत से कम ताज़ा कीमत',weekH:'इस हफ़्ते का बिल्ड',weekSub:'असली ट्रैक कीमतों से तैयार बिल्ड',logH:'रोज़ का अपडेट लॉग',logSub:'क्या और कब जाँचा गया',useGaming:'गेमिंग',useOffice:'ऑफ़िस / पढ़ाई',useEditing:'एडिटिंग / क्रिएटर',inStock:'स्टॉक में (दर्ज अनुसार)',outStock:'स्टॉक ख़त्म (दर्ज अनुसार)',heroSub:'{parts} पार्ट। {stores} भारतीय स्टोरों की असली कीमतें। हर पार्ट पर स्रोत और तारीख़ — एक साफ़&nbsp;<b>BUY / WAIT / SKIP</b> फैसला।',dealsSub:'BUY फैसला · आम कीमत से कम',browseSub:'हर पार्ट, ब्रांड के अनुसार',build:'बिल्ड',aboutShort:'मेरे बारे में',checked:'जाँचा गया',today:'आज',yesterday:'कल',datedAhead:'आगे की तारीख़ — पुष्टि करें',lowestRec:'सबसे कम दर्ज कीमत',since:'से',fromHighest:'सबसे ज़्यादा दर्ज कीमत से कम',cheapest:'सबसे सस्ता',storeCompare:'स्टोर तुलना',singleStore:'अभी सिर्फ़ एक स्टोर की कीमत दर्ज है — रोज़ की जाँच में और स्टोर जुड़ेंगे। मैं तुलना नहीं गढ़ता।',inStockOnly:'सिर्फ़ स्टॉक में',allStores:'सभी स्टोर',clearAll:'सभी फ़िल्टर हटाएँ',filtersActive:'फ़िल्टर चालू',partsWord:'पार्ट',tapCard:'जानकारी के लिए कार्ड छुएँ →',reportWrong:'ग़लत कीमत बताएँ',correctPrice:'सही कीमत (₹)',storeName:'स्टोर का नाम',storeLinkOpt:'स्टोर लिंक (वैकल्पिक)',noteOpt:'नोट (वैकल्पिक)',submitGithub:'GitHub पर भेजें',reportWa:'WhatsApp पर भेजें',recordedNow:'अभी दर्ज',priceChart:'कीमत चार्ट',droppedFromHigh:'सबसे ज़्यादा दर्ज कीमत से {x}% कम',sortDrop:'सबसे बड़ी गिरावट पहले',aboutSub:'मैंने यह क्यों बनाया',aboutH:'मैंने यह क्यों बनाया',updatesH:'अपडेट और सुधार',updatesSub:'क्या बदला, और मुझसे क्या ग़लती हुई',changelogH:'बदलावों की सूची',correctionsH:'सुधार',aiNav:'AI',trustNav:'स्टोर भरोसा',aiH:'AI VRAM चेकर',aiSub:'क्या यह GPU आपका AI मॉडल चलाएगा?',aiModel:'AI मॉडल',aiQuant:'क्वांटाइज़ेशन',markupH:'India मार्कअप मीटर',markupSub:'US लॉन्च कीमत बनाम India की कीमत',upsH:'UPS / इन्वर्टर बैकअप',upsSub:'बिजली गई तो PC कितनी देर चलेगा?',upsWatts:'PC की बिजली खपत (वॉट)',upsMode:'बैकअप का प्रकार',upsMonitor:'मॉनिटर जोड़ें (लगभग +35W)',trustH:'स्टोर भरोसा',trustSub:'हर स्टोर जाँचा गया — 22 दिसंबर 2026 ऑडिट',trustedStore:'भरोसेमंद स्टोर',cautionStore:'सावधानी वाला स्टोर',cautionFull:'सावधानी — स्टॉक और अंतिम कीमत पहले पक्की करें',trustedGroup:'भरोसेमंद स्टोर',cautionGroup:'सावधानी — स्टॉक और अंतिम कीमत पहले पक्की करें',visitors:'विज़िटर',timingK:'समय का संकेत',timingGood:'सबसे कम दर्ज कीमत के पास — खरीदने का अच्छा समय',timingUsual:'आम कीमत के आसपास',timingHigh:'आम कीमत से ऊपर — हो सके तो रुकें',timingThin:'समय संकेत के लिए अभी इतिहास कम है',posterH:'डील्स पोस्टर',posterSub:'आज की गिरावट इमेज में शेयर करें',netH:'नेट अपग्रेड खर्च',netSub:'पुराना बेचो, नया लो — असली खर्च',netCurrent:'आपका मौजूदा पार्ट',netResale:'उम्मीद की रीसेल कीमत (₹, आपका अनुमान)',netNew:'चाहिए वाला पार्ट',bijliH:'बिजली खर्च कैलकुलेटर',bijliSub:'PC चलाने का मासिक बिल',bijliHours:'रोज़ के घंटे',bijliState:'राज्य'},
+ mr:{prices:'किमती',budget:'बजेट',builder:'बिल्डर',upgrade:'अपग्रेड',budgetBuilds:'बजेट बिल्ड',compare:'तुलना',wishlist:'विशलिस्ट',wishlisted:'विशलिस्ट ✓',about:'माझ्याबद्दल',deals:'आजच्या सर्वोत्तम डील्स',browse:'प्रकारानुसार पहा',finder:'माझ्या बजेटमध्ये PC बनवा',builderH:'PC बिल्डर',psu:'PSU वॅटेज कॅल्क्युलेटर',faq:'वारंवार विचारले जाणारे प्रश्न',faqNav:'प्रश्न',upgradeH:'अपग्रेड चेकर',upgradeSub:'पुढील अपग्रेड काय असावा?',emiH:'EMI कॅल्क्युलेटर',emiSub:'मासिक खर्च, स्पष्टपणे',emiAmt:'रक्कम (₹)',emiMonths:'महिने',emiRate:'व्याजदर (% दरवर्षी)',searchPh:'पार्ट किंवा ब्रँड शोधा…  RTX 5060, Corsair, B650',showMore:'आणखी पार्ट दाखवा',findBuild:'माझा बिल्ड शोधा',checkStore:'स्टोअर पहा',tracked:'आज ट्रॅक केलेले',eyebrow:'PC किंमत ट्रॅकर · भारत',hero1:'PC किमती,',hero2:'स्पष्टपणे।',heroSub0:'भारतीय स्टोअर्सच्या खऱ्या किमती. प्रत्येक पार्टवर स्रोत आणि तारीख — एक स्पष्ट&nbsp;<b>BUY / WAIT / SKIP</b> निर्णय.',drops:'किंमत घट',dropsNav:'घट',statParts:'पार्ट ट्रॅक केलेले',statStores:'भारतीय स्टोअर्स',statRecords:'तारखेसह किंमत रेकॉर्ड',statDrops:'नोंदवलेली किंमत घट',buildsNav:'बिल्ड',gamesNav:'गेम',gamesH:'तुमच्या गेमसाठी PC',gamesSub:'गेम निवडा — तो चालवणारा सर्वात स्वस्त बिल्ड',gamesRes:'रिझोल्यूशन',gamesFps:'FPS लक्ष्य',gamesMonitor:'मॉनिटर जोडा',dropsSub:'मागील नोंदवलेल्या किमतीपेक्षा कमी ताजी किंमत',weekH:'या आठवड्याचा बिल्ड',weekSub:'खऱ्या ट्रॅक किमतींवरून तयार बिल्ड',logH:'रोजचा अपडेट लॉग',logSub:'काय आणि कधी तपासले',useGaming:'गेमिंग',useOffice:'ऑफिस / अभ्यास',useEditing:'एडिटिंग / क्रिएटर',inStock:'स्टॉकमध्ये (नोंदीनुसार)',outStock:'स्टॉक संपला (नोंदीनुसार)',heroSub:'{parts} पार्ट. {stores} भारतीय स्टोअर्सच्या खऱ्या किमती. प्रत्येक पार्टवर स्रोत आणि तारीख — एक स्पष्ट&nbsp;<b>BUY / WAIT / SKIP</b> निर्णय.',dealsSub:'BUY निर्णय · नेहमीच्या किमतीपेक्षा कमी',browseSub:'प्रत्येक पार्ट, ब्रँडनुसार',build:'बिल्ड',aboutShort:'माझ्याबद्दल',checked:'तपासले',today:'आज',yesterday:'काल',datedAhead:'पुढील तारीख — खात्री करा',lowestRec:'सर्वात कमी नोंदवलेली किंमत',since:'पासून',fromHighest:'सर्वात जास्त नोंदवलेल्या किमतीपेक्षा कमी',cheapest:'सर्वात स्वस्त',storeCompare:'स्टोअर तुलना',singleStore:'सध्या फक्त एका स्टोअरची किंमत नोंदवली आहे — रोजच्या तपासणीत आणखी स्टोअर्स जोडले जातील. मी तुलना बनवत नाही.',inStockOnly:'फक्त स्टॉकमध्ये',allStores:'सर्व स्टोअर्स',clearAll:'सर्व फिल्टर काढा',filtersActive:'फिल्टर चालू',partsWord:'पार्ट',tapCard:'माहितीसाठी कार्डवर टॅप करा →',reportWrong:'चुकीची किंमत कळवा',correctPrice:'बरोबर किंमत (₹)',storeName:'स्टोअरचे नाव',storeLinkOpt:'स्टोअर लिंक (ऐच्छिक)',noteOpt:'नोंद (ऐच्छिक)',submitGithub:'GitHub वर पाठवा',reportWa:'WhatsApp वर पाठवा',recordedNow:'सध्या नोंदवलेले',priceChart:'किंमत चार्ट',droppedFromHigh:'सर्वात जास्त नोंदवलेल्या किमतीपेक्षा {x}% कमी',sortDrop:'सर्वात मोठी घट आधी',aboutSub:'मी हे का बनवले',aboutH:'मी हे का बनवले',updatesH:'अपडेट आणि दुरुस्त्या',updatesSub:'काय बदलले, आणि माझी चूक कुठे झाली',changelogH:'बदलांची यादी',correctionsH:'दुरुस्त्या',aiNav:'AI',trustNav:'स्टोअर विश्वास',aiH:'AI VRAM चेकर',aiSub:'हा GPU तुमचा AI मॉडेल चालवेल का?',aiModel:'AI मॉडेल',aiQuant:'क्वांटायझेशन',markupH:'India मार्कअप मीटर',markupSub:'US लॉन्च किंमत विरुद्ध India ची किंमत',upsH:'UPS / इन्व्हर्टर बॅकअप',upsSub:'वीज गेली तर PC किती वेळ चालेल?',upsWatts:'PC ची वीज वापर (वॅट)',upsMode:'बॅकअपचा प्रकार',upsMonitor:'मॉनिटर जोडा (सुमारे +35W)',trustH:'स्टोअर विश्वास',trustSub:'प्रत्येक स्टोअर तपासले — 22 डिसेंबर 2026 ऑडिट',trustedStore:'विश्वासार्ह स्टोअर',cautionStore:'सावधगिरीचे स्टोअर',cautionFull:'सावधगिरी — स्टॉक आणि अंतिम किंमत आधी खात्री करा',trustedGroup:'विश्वासार्ह स्टोअर्स',cautionGroup:'सावधगिरी — स्टॉक आणि अंतिम किंमत आधी खात्री करा',visitors:'भेट देणारे',timingK:'वेळेचा संकेत',timingGood:'सर्वात कमी नोंदवलेल्या किमतीजवळ — घ्यायची चांगली वेळ',timingUsual:'नेहमीच्या किमतीच्या आसपास',timingHigh:'नेहमीच्या किमतीपेक्षा वर — शक्य असल्यास थांबा',timingThin:'वेळेच्या संकेतासाठी अजून इतिहास कमी आहे',posterH:'डील्स पोस्टर',posterSub:'आजची घट इमेजमध्ये शेअर करा',netH:'नेट अपग्रेड खर्च',netSub:'जुना विका, नवा घ्या — खरा खर्च',netCurrent:'तुमचा सध्याचा पार्ट',netResale:'अपेक्षित रीसेल (₹, तुमचा अंदाज)',netNew:'हवा असलेला पार्ट',bijliH:'वीज खर्च कॅल्क्युलेटर',bijliSub:'PC चालवण्याचे मासिक बिल',bijliHours:'रोजचे तास',bijliState:'राज्य'}
 };
 let LANG='en'; try{LANG=localStorage.getItem('tvi-lang')||'en'; if(!I18N[LANG])LANG='en';}catch(e){}
 function t(k){return (I18N[LANG]&&I18N[LANG][k])||I18N.en[k]||k;}
@@ -2052,6 +2215,12 @@ function applyLang(l,rerender){
       if(toolsDone['emi-sec'])fns.push(renderEmi);
       if(toolsDone['psu-sec'])fns.push(renderPsu);
       if(toolsDone['games-sec'])fns.push(initGame);
+      if(toolsDone['ai-sec'])fns.push(renderAi);
+      if(toolsDone['ups-sec'])fns.push(renderUps);
+      if(toolsDone['trust-sec'])fns.push(renderStoreTrust);
+      if(toolsDone['poster-sec'])fns.push(initPoster);
+      if(toolsDone['net-sec'])fns.push(renderNetUpgrade);
+      if(toolsDone['bijli-sec'])fns.push(renderBijli);
     }
     fns.forEach(f=>{try{f()}catch(e){}});
   }
@@ -2373,7 +2542,7 @@ function storeCompareHTML(p){
     (rows.length===1?'<p class="meta">'+t('singleStore')+'</p>':'')+
     '<table><tr><th>Store</th><th class="num">Price</th><th>Date</th><th>Stock</th></tr>'+
     rows.map(r=>{const st=stockOfRecord(r);
-      return '<tr'+(r===cheap&&rows.length>1?' class="cheapest"':'')+'><td>'+(r.url?'<a target="_blank" rel="noopener" href="'+esc(r.url)+'">'+esc(r.source)+' ↗</a>':esc(r.source))+(isCrossCheck(r.source)?' (cross-check only)':'')+(r===cheap&&rows.length>1?' <span class="cheapbadge">'+t('cheapest').toUpperCase()+'</span>':'')+'</td><td class="num"><b>'+fmt(r.price_inr)+'</b>'+(r!==cheap&&r.price_inr>cheap.price_inr?'<br><span class="meta">+'+fmt(r.price_inr-cheap.price_inr)+'</span>':'')+'</td><td>'+esc(r.day)+'</td><td>'+(st==='in'?'<span class="badge instock">'+t('inStock')+'</span>':st==='out'?'<span class="badge stock">'+t('outStock')+'</span>':'<span class="meta">—</span>')+'</td></tr>';}).join('')+
+      return '<tr'+(r===cheap&&rows.length>1?' class="cheapest"':'')+'><td>'+(r.url?'<a target="_blank" rel="noopener" href="'+esc(r.url)+'">'+esc(r.source)+' ↗</a>':esc(r.source))+(isCrossCheck(r.source)?' (cross-check only)':' '+trustBadge(r.source))+(r===cheap&&rows.length>1?' <span class="cheapbadge">'+t('cheapest').toUpperCase()+'</span>':'')+'</td><td class="num"><b>'+fmt(r.price_inr)+'</b>'+(r!==cheap&&r.price_inr>cheap.price_inr?'<br><span class="meta">+'+fmt(r.price_inr-cheap.price_inr)+'</span>':'')+'</td><td>'+esc(r.day)+'</td><td>'+(st==='in'?'<span class="badge instock">'+t('inStock')+'</span>':st==='out'?'<span class="badge stock">'+t('outStock')+'</span>':'<span class="meta">—</span>')+'</td></tr>';}).join('')+
     '</table><p class="meta" style="margin-top:8px">Latest recorded price per store, cheapest first — confirm the current price and stock at the store before paying.</p>';
 }
 let ratings={}; try{ratings=JSON.parse(localStorage.getItem('tvi-ratings')||'{}');if(!ratings||typeof ratings!=='object')ratings={};}catch(e){ratings={};}
@@ -2401,6 +2570,407 @@ function wishWhatsAppURL(p){
 }
 
 function heroSearch(e){e.preventDefault();const v=document.getElementById('heroQ').value;const q=document.getElementById('q');q.value=v;render(true);document.getElementById('prices').scrollIntoView({behavior:scrollBehavior()});return false;}
+/* ===== Phase 3: store trust, AI VRAM, markup meter, timing signal, UPS,
+   deals poster, net upgrade cost, bijli calculator =====
+   Store verdicts from the 22 Dec 2026 re-audit (STORE-REAUDIT-2026-12-22.md).
+   Caution = genuine store, service/stock caveats — never called a scammer. */
+const STORE_TRUST={
+ /* Trusted (audit KEEP) */
+ 'Clarion Computers':['ok','Kolkata since 1984, company + GST records verified, strong reviews.'],
+ 'Bitkart':['ok','Nehru Place LLP, GSTIN published, strong local reviews. Note: 2% cancellation fee.'],
+ 'PCStudio':['ok','Ankit Infotech, SP Road Bengaluru since 1993, positive buyer reports.'],
+ 'FGTech Store':['ok','Mumbai LLP since 2019, GST + IndiaMART record verified. Networking/storage specialist.'],
+ 'Vedant Computers':['ok','Kolkata since 2003, GSTIN published, trouble-free orders reported since 2019.'],
+ 'ITGadgetsOnline':['ok','Retail arm of Mek Peripherals (2008), GST address matches site.'],
+ 'The Value Store':['ok','Navkar Computers, Chennai since 1998. No complaints found; online brand is newer.'],
+ 'Aashirwad Computers':['ok','SP Road Bengaluru, listed on ASUS official store locator.'],
+ 'NCL Computer':['ok','Ranchi store, company record verified. Also sells refurbished laptops — check listing is new.'],
+ 'Rehan Computers':['ok','Ranchi since 2009, no complaint pattern. Replacement-only returns.'],
+ 'Croma':['ok','Tata chain, 540+ stores, own inventory.'],
+ 'Amazon India':['ok','Marketplace — seller matters: prefer Fulfilled-by-Amazon / brand stores, check GST invoice.'],
+ 'Flipkart':['ok','Marketplace — seller matters: prefer Assured / authorised sellers, verify GST invoice + India warranty.'],
+ /* Caution (audit CAUTION) — genuine, confirm stock & final landed price */
+ 'MDComputers':['warn','Real Kolkata company since 2009; complaints are delayed dispatch, cancellation charges, poor after-sales.'],
+ 'ModxComputers':['warn','Real Nehru Place store; no published GSTIN found, rude-staff/no-response complaints.'],
+ 'SCL Gaming':['warn','Bengaluru store; price-raised-after-order and slow dispatch complaints, refunds eventually processed.'],
+ 'PrimeABGB':['warn','Mumbai since 1998; stale/clickbait prices and slow refunds reported — confirm price is GST-inclusive.'],
+ 'Green Apple Compunet':['warn','Thane store since 2013; website only from 2024, almost no online-order reviews yet.'],
+ 'Computech Store':['warn','Strongest caution: inaccurate stock, extra gateway/shipping fees erase headline price, Trustpilot 2.3/5. Confirm stock + final landed price before paying.'],
+ 'TheITDepot':['warn','Chennai since 2000; long pattern of stale stock — payment taken, then “out of stock” call, slow refunds.'],
+ 'EliteHubs':['warn','Real Mumbai retailer; cancellations after payment and custom-PC delay complaints.'],
+ 'Comzone':['warn','Kolkata store, no GSTIN published; openly sells refurbished builds — ensure listing is new.'],
+ 'Ezpz Solutions':['warn','Mumbai company since 2020; weak shipped-order reviews. Impersonated on OLX — buy only via official domain.'],
+ 'KRG Kart':['warn','Kolkata company; paid orders stuck/unanswered complaints.'],
+ 'Uniq InfoTech':['warn','Ahmedabad, GST active since 2017; historical used-parts trade — ensure listing is new.'],
+ 'The IT Gear':['warn','SP Road Bengaluru; two empty-package allegations — record an unboxing video.'],
+ 'Avika Retails':['warn','Real Nehru Place shop, but website domain only from May 2026; punitive returns (25–50% restocking).'],
+ 'Aadinath Peripherals':['warn','Real Mumbai distributor, but the tracked domain variant is unverified — confirm before paying.'],
+ 'Gamesncomps':['warn','Chandigarh store; thin online record and one serious 2019 non-delivery allegation.'],
+ 'Easyshoppi':['warn','Chandigarh online store, confirmed legit; slow dispatch (5–10 days), gateway charges extra.'],
+ 'Mehta Brothers':['warn','Ahmedabad since 1984, but listings often stale/out of stock and unresponsive — listed price may not be buyable.'],
+ 'TLG Gaming':['warn','Ahmedabad LLP since 2018; defective-item refund dispute and long out-of-stock periods.'],
+ 'SMC International':['warn','Nehru Place, GST verified; overpricing and refund-chasing complaints.'],
+ 'DigiBuggy':['warn','Nehru Place builder; inflated claims, no GSTIN/legal entity verified, thin independent record.'],
+ 'Connecting Point':['warn','Tamil Nadu stores; one complaint of a cracked software licence sold. Inflated claims.'],
+ 'GBS Systems':['warn','Chennai chain; faulty-item deflection and overpriced repair complaints.'],
+ 'Supreme IT Mall':['warn','Kolkata distributor since 1995; mediocre service, promised stock often unavailable.'],
+ 'ADS Store':['warn','Lamington Road shop; almost no independent online-order reviews. Confirm stock before paying.'],
+ 'Vishal Peripherals':['warn','Secunderabad since 1998; genuine store, weak online fulfilment, likely stale stock listings.'],
+ 'Antec India':['warn','Seller of record is Hardware Corpus (small proprietorship), not Antec directly; official link unverified.']
+};
+function trustOf(source){
+  const clean=String(source||'').replace(/\s*\([^)]*\)\s*$/,'').trim();
+  return STORE_TRUST[clean]||null;
+}
+function trustBadge(source,full){
+  if(isCrossCheck(source))return '';
+  const tr=trustOf(source); if(!tr)return '';
+  return tr[0]==='ok'
+    ? '<span class="badge trustok" title="'+esc(tr[1])+'">✓ '+t('trustedStore')+'</span>'
+    : '<span class="badge trustwarn" title="'+esc(tr[1])+'">⚠ '+(full?t('cautionFull'):t('cautionStore'))+'</span>';
+}
+function renderStoreTrust(){
+  const el=document.getElementById('storeTrust'); if(!el)return;
+  const counts={}; PARTS.forEach(p=>{const c=String(p.latest.source).replace(/\s*\([^)]*\)\s*$/,'').trim();counts[c]=(counts[c]||0)+1;});
+  const group=kind=>Object.keys(STORE_TRUST).filter(n=>STORE_TRUST[n][0]===kind)
+    .sort((a,b)=>(counts[b]||0)-(counts[a]||0)||a.localeCompare(b))
+    .map(n=>'<div class="trustrow"><span class="tn">'+esc(n)+'</span><span class="tc">'+(counts[n]?counts[n]+' parts':'—')+'</span><span class="tr">'+esc(STORE_TRUST[n][1])+'</span></div>').join('');
+  el.innerHTML='<p class="meta" style="margin-top:0">I re-checked every store on 22 Dec 2026 — physical address, GST/company records, reviews and complaints. Two stores I could not verify were removed completely. <b>Caution does not mean scam</b> — these are genuine stores where buyers report stale stock, slow refunds or extra fees, so confirm stock and the final landed price before paying. No store pays for its place here.</p>'+
+    '<div class="trustgrid"><div class="trustcol"><h3>'+t('trustedGroup')+' <span class="trustpill ok">✓ 13</span></h3>'+group('ok')+'</div>'+
+    '<div class="trustcol"><h3>'+t('cautionGroup')+' <span class="trustpill warn">⚠ 27</span></h3>'+group('warn')+'</div></div>';
+}
+
+/* --- Timing signal: where today's price sits in its own recorded history.
+   Different from the BUY/WAIT/SKIP verdict (vs usual/median price): this is
+   about timing. Withheld until >=5 records across >=3 distinct days. --- */
+function timingOf(p){
+  if(!p.daily||p.list.length<5||p.daily.length<3)return null;
+  const cur=p.latest.price_inr, prices=p.daily.map(r=>r.price_inr);
+  const below=prices.filter(x=>x<cur).length, equal=prices.filter(x=>x===cur).length;
+  const pct=(below+equal/2)/prices.length;
+  if(pct<=0.25)return {k:'good',pct};
+  if(pct>=0.75)return {k:'high',pct};
+  return {k:'usual',pct};
+}
+function timingBadge(p){
+  const s=timingOf(p); if(!s||s.k==='usual')return '';
+  return s.k==='good'
+    ? '<span class="badge timing-good">◷ '+t('timingGood')+'</span>'
+    : '<span class="badge timing-high">◷ '+t('timingHigh')+'</span>';
+}
+function timingHTML(p){
+  const s=timingOf(p);
+  if(!s)return '<div class="timingbox"><div class="tk">'+t('timingK')+'</div><div class="tv">'+t('timingThin')+'</div><p class="meta">The verdict above compares today’s price with the usual recorded price. The timing signal needs at least 5 records over 3+ days — this part has '+p.list.length+' record(s) over '+(p.daily?p.daily.length:1)+' day(s) so far. I will not fake a signal from thin history.</p></div>';
+  const label=s.k==='good'?t('timingGood'):s.k==='high'?t('timingHigh'):t('timingUsual');
+  return '<div class="timingbox '+(s.k==='good'?'good':s.k==='high'?'high':'')+'"><div class="tk">'+t('timingK')+'</div><div class="tv">◷ '+label+'</div><p class="meta">Today’s '+fmt(p.latest.price_inr)+' sits at the '+Math.round(s.pct*100)+'th percentile of '+p.daily.length+' recorded days (low '+fmt(p.low)+' · usual '+fmt(Math.round(p.med))+' · high '+fmt(p.high)+'). The verdict above is about price vs usual; this signal is only about timing.</p></div>';
+}
+
+/* --- AI VRAM checker --- */
+const AI_MODELS=[
+ {id:'llama8',name:'Llama 3.1 8B (chat)',vram:{fp16:18,q8:10,q4:6}},
+ {id:'qwen14',name:'Qwen 14B (chat / coding)',vram:{fp16:32,q8:17,q4:10}},
+ {id:'qwen32',name:'Qwen 32B (chat / coding)',vram:{fp16:68,q8:36,q4:21}},
+ {id:'llama70',name:'Llama 3.1 70B (chat)',vram:{fp16:145,q8:76,q4:43}},
+ {id:'sdxl',name:'Stable Diffusion XL (images)',vram:{fp16:8,q8:6,q4:5}},
+ {id:'flux',name:'FLUX.1 dev (images)',vram:{fp16:26,q8:15,q4:10}},
+ {id:'whisper',name:'Whisper large-v3 (speech to text)',vram:{fp16:5,q8:4,q4:3}}
+];
+function vramOf(p){
+  const name=p.part;
+  let m=name.match(/\b(\d{1,2})\s?GB\b/i)||name.match(/\b(\d{1,2})G\b/);
+  if(m)return +m[1];
+  const sp=typeof p.specs==='string'?p.specs:'';
+  m=sp.match(/\b(\d{1,2})\s?GB\s*(?:GDDR|VRAM)/i)||sp.match(/VRAM[^0-9]{0,8}(\d{1,2})\s?GB/i);
+  return m?+m[1]:0;
+}
+function initAi(){
+  const sel=document.getElementById('aiModel'); if(!sel)return;
+  if(!sel.options.length)sel.innerHTML=AI_MODELS.map(m=>'<option value="'+m.id+'">'+esc(m.name)+'</option>').join('');
+  sel.onchange=renderAi;
+  const q=document.getElementById('aiQuant'); if(q)q.onchange=renderAi;
+  renderAi();
+}
+function renderAi(){
+  const out=document.getElementById('aiOut'); if(!out)return;
+  const sel=document.getElementById('aiModel'), q=document.getElementById('aiQuant');
+  const model=AI_MODELS.find(m=>m.id===(sel&&sel.value))||AI_MODELS[0];
+  const quant=(q&&q.value)||'q4';
+  const need=model.vram[quant];
+  const fits=PARTS.filter(p=>p.category==='GPU'&&!isCrossCheck(p.latest.source))
+    .map(p=>({p,v:vramOf(p)})).filter(x=>x.v>=need)
+    .sort((a,b)=>a.p.latest.price_inr-b.p.latest.price_inr);
+  const qlabel={fp16:'FP16',q8:'Q8',q4:'Q4'}[quant];
+  let html='<div class="bigresult"><div class="brk">'+esc(model.name)+' · '+qlabel+' · estimated VRAM needed</div><div class="brv">≈ '+need+' GB VRAM</div>'+
+    '<p class="meta">'+(fits.length?fits.length+' tracked GPU(s) have enough VRAM. Cheapest first:':'No tracked GPU has enough VRAM for this.')+'</p></div>';
+  if(fits.length){
+    html+=fits.slice(0,5).map(x=>'<div class="fitrow"><span class="fn"><button class="linklike" onclick="openSheet('+x.p.idx+')">'+esc(x.p.part)+'</button></span><span class="fp">'+fmt(x.p.latest.price_inr)+'</span>'+
+      '<span class="fm"><span class="vrampill">'+x.v+'GB VRAM</span><span>'+esc(x.p.latest.source)+' · '+checkedLabel(x.p.latest.day)+'</span>'+trustBadge(x.p.latest.source)+(stockOf(x.p)==='out'?'<span class="badge stock">'+t('outStock')+'</span>':'')+'</span></div>').join('');
+    if(fits.length>5)html+='<p class="meta" style="margin-top:10px">+ '+(fits.length-5)+' more tracked GPUs fit — search the catalog above and check the VRAM in the part name.</p>';
+  }else{
+    html+='<p class="notice warn">Honest answer: this needs more VRAM than any single GPU I track (max tracked is 32GB). Options: a smaller quantization, CPU/RAM offload (much slower), multi-GPU, or a cloud GPU. I will not pretend a smaller card runs it well.</p>';
+  }
+  out.innerHTML=html;
+}
+
+/* --- India markup meter --- */
+/* Editable: approximate ₹ per US$ used only to convert US MSRP for comparison.
+   Update the rate + date when it moves materially. Dec 2026: ~₹88/$. */
+const USD_INR=88, USD_INR_DATE='Dec 2026';
+const MARKUP_MODELS=[
+ {name:'RTX 5060 8GB',usd:299,re:/RTX 5060(?!\s*Ti)/i},
+ {name:'RTX 5060 Ti 8GB',usd:379,re:/RTX 5060 Ti[^0-9]*8\s?GB/i},
+ {name:'RTX 5060 Ti 16GB',usd:429,re:/RTX 5060 Ti[^0-9]*(?:16\s?GB|16G\b)/i},
+ {name:'RTX 5070 12GB',usd:549,re:/RTX 5070(?!\s*Ti)/i},
+ {name:'RTX 5070 Ti 16GB',usd:749,re:/RTX 5070 Ti/i},
+ {name:'RTX 5080 16GB',usd:999,re:/RTX 5080/i},
+ {name:'RTX 5090 32GB',usd:1999,re:/RTX 5090/i},
+ {name:'RX 9060 XT 8GB',usd:299,re:/RX 9060 XT[^0-9]*8\s?GB/i},
+ {name:'RX 9060 XT 16GB',usd:349,re:/RX 9060 XT[^0-9]*16\s?GB/i},
+ {name:'RX 9070 16GB',usd:549,re:/RX 9070(?!\s*(?:XT|GRE))/i},
+ {name:'RX 9070 XT 16GB',usd:599,re:/RX 9070 XT/i},
+ {name:'Ryzen 5 9600X',usd:279,exact:'AMD Ryzen 5 9600X'},
+ {name:'Ryzen 7 9700X',usd:359,exact:'AMD Ryzen 7 9700X'},
+ {name:'Ryzen 7 9800X3D',usd:479,exact:'AMD Ryzen 7 9800X3D'},
+ {name:'Ryzen 9 9900X',usd:499,exact:'AMD Ryzen 9 9900X'},
+ {name:'Ryzen 9 9950X',usd:649,exact:'AMD Ryzen 9 9950X'}
+];
+function cheapestTracked(match){
+  const cands=PARTS.filter(p=>!isCrossCheck(p.latest.source)&&(match.exact?p.part===match.exact:match.re.test(p.part)));
+  if(!cands.length)return null;
+  const usable=cands.filter(p=>stockOf(p)!=='out');
+  return (usable.length?usable:cands).sort((a,b)=>a.latest.price_inr-b.latest.price_inr)[0];
+}
+function renderMarkup(){
+  const el=document.getElementById('markup'); if(!el)return;
+  const rows=MARKUP_MODELS.map(m=>{
+    const p=cheapestTracked(m); if(!p)return null;
+    const converted=m.usd*USD_INR;
+    const pct=(p.latest.price_inr/converted-1)*100;
+    return {m,p,converted,pct};
+  }).filter(Boolean).sort((a,b)=>b.pct-a.pct);
+  if(!rows.length){el.innerHTML='<p class="meta" style="margin:0">No tracked parts match the markup list right now.</p>';return;}
+  const maxPct=Math.max(...rows.map(r=>Math.abs(r.pct)),1);
+  el.innerHTML='<p class="meta" style="margin-top:0">US launch MSRP converted at a fixed <b>₹'+USD_INR+'/$</b> ('+USD_INR_DATE+', approximate) vs the cheapest tracked India price. The converted figure is <b>not a buyable price</b> — India prices include import duty, GST, distributor and retailer margins, and US street prices move too. This meter only shows how big the India premium is.</p>'+
+    '<div class="markwrap" tabindex="0" role="region" aria-label="India markup table"><table><tr><th>Model</th><th class="num">US MSRP</th><th class="num">Converted*</th><th class="num">Cheapest in India (tracked)</th><th>India premium</th></tr>'+
+    rows.map(r=>'<tr><td>'+esc(r.m.name)+'<br><span class="meta" style="font-weight:600">'+esc(r.p.part)+' · '+esc(r.p.latest.source)+' · '+esc(r.p.latest.day)+'</span></td>'+
+      '<td class="num">$'+r.m.usd.toLocaleString('en-US')+'</td><td class="num">'+fmt(Math.round(r.converted))+'</td>'+
+      '<td class="num"><b>'+fmt(r.p.latest.price_inr)+'</b></td>'+
+      '<td><span class="markpct">'+(r.pct>=0?'+':'')+r.pct.toFixed(0)+'%</span><span class="markupbar" aria-hidden="true"><i style="width:'+Math.max(3,Math.abs(r.pct)/maxPct*100).toFixed(0)+'%"></i></span></td></tr>').join('')+
+    '</table></div><p class="meta" style="margin-top:10px">* Converted at ₹'+USD_INR+'/$ for comparison only — excludes import duty and GST, which is exactly why the premium exists. Cheapest tracked price per model, recorded source and date shown; confirm at the store before paying.</p>';
+}
+
+/* --- UPS / inverter backup --- */
+const UPS_BATTERY_WH={600:84,800:108,1100:144,1500:216,2000:288}; /* typical internal battery per VA class */
+function initUps(){
+  ['upsWatts','upsMode','upsVa','upsAh','upsMonitor'].forEach(id=>{const el=document.getElementById(id);if(el){el.addEventListener('input',renderUps);el.addEventListener('change',renderUps);}});
+  renderUps();
+}
+function fmtMins(mins){
+  if(mins<60)return Math.round(mins)+' min';
+  const h=Math.floor(mins/60), m=Math.round(mins%60);
+  return h+' hr'+(m?' '+m+' min':'');
+}
+function renderUps(){
+  const out=document.getElementById('upsOut'); if(!out)return;
+  const mode=document.getElementById('upsMode').value;
+  document.getElementById('upsVaWrap').hidden=mode!=='ups';
+  document.getElementById('upsAhWrap').hidden=mode!=='inv';
+  let load=+document.getElementById('upsWatts').value||0;
+  if(document.getElementById('upsMonitor').checked)load+=35;
+  if(load<30){out.innerHTML='<p class="notice warn">Enter your PC power draw in watts (a gaming PC is usually 350–650W under load).</p>';return;}
+  let wh, note, overload='';
+  if(mode==='ups'){
+    const va=+document.getElementById('upsVa').value;
+    wh=UPS_BATTERY_WH[va]||84;
+    note=va+'VA UPS, typical internal battery ≈ '+wh+'Wh, power factor 0.6 → max load ≈ '+Math.round(va*0.6)+'W.';
+    if(load>va*0.6)overload='<p class="notice warn">⚠ Your load ('+load+'W) is above this UPS’s safe output (~'+Math.round(va*0.6)+'W at PF 0.6) — it may trip/overload instead of giving backup. Pick a bigger UPS.</p>';
+  }else{
+    const ah=+document.getElementById('upsAh').value;
+    wh=ah*12;
+    note=ah+'Ah × 12V battery ≈ '+wh+'Wh nominal (single-battery 12V system; a 24V system doubles this).';
+  }
+  const lo=wh*0.38/load*60, hi=wh*0.55/load*60; /* inverter efficiency + safe discharge depth */
+  out.innerHTML='<div class="bigresult"><div class="brk">Estimated backup at '+load+'W load</div><div class="brv">≈ '+fmtMins(lo)+' – '+fmtMins(hi)+'</div><p class="meta">'+note+' Range includes inverter losses and safe battery discharge. Save your work early — treat the low end as the plan.</p></div>'+overload;
+}
+
+/* --- Deals poster + build share image (canvas, site identity) --- */
+function posterCanvas(){const c=document.createElement('canvas');c.width=1080;c.height=1350;return c;}
+function wrapText(ctx,text,x,y,maxW,lineH,maxLines){
+  const words=String(text).split(/\s+/);let line='',lines=0;
+  for(const w of words){
+    const test=line?line+' '+w:w;
+    if(ctx.measureText(test).width>maxW&&line){ctx.fillText(line,x,y);y+=lineH;lines++;line=w;if(lines>=maxLines-1)break;}
+    else line=test;
+  }
+  if(line&&lines<maxLines)ctx.fillText(line,x,y);
+  return y;
+}
+function roundRect(ctx,x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();}
+async function drawPosterBase(ctx,title,sub){
+  try{await document.fonts.load('700 72px Fraunces');await document.fonts.load('800 34px Inter');await document.fonts.load('600 30px Inter');}catch(e){}
+  ctx.fillStyle='#faf7f0';ctx.fillRect(0,0,1080,1350);
+  ctx.fillStyle='#96690a';ctx.fillRect(0,0,1080,18);
+  ctx.fillStyle='#96690a';ctx.font='800 30px Inter, sans-serif';ctx.textAlign='left';
+  ctx.fillText('TECH VERDICT INDIA · PC PRICE TRACKER',72,104);
+  ctx.fillStyle='#211a0e';ctx.font='700 74px Fraunces, Georgia, serif';
+  wrapText(ctx,title,72,196,936,84,2);
+  ctx.fillStyle='#5f5a4e';ctx.font='600 32px Inter, sans-serif';
+  ctx.fillText(sub,72,300);
+}
+function posterFooter(ctx){
+  ctx.fillStyle='#211a0e';ctx.font='800 34px Inter, sans-serif';
+  ctx.fillText('No fake prices. Ever.',72,1262);
+  ctx.fillStyle='#5f5a4e';ctx.font='600 28px Inter, sans-serif';
+  ctx.fillText('yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker',72,1308);
+}
+async function makeDealsPoster(){
+  const drops=priceDrops().slice(0,5);
+  const c=posterCanvas(),ctx=c.getContext('2d');
+  const today=new Date().toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Kolkata'});
+  await drawPosterBase(ctx,'Today’s best price drops',today+' · real recorded prices, source + date on site');
+  let y=342;
+  if(!drops.length){
+    ctx.fillStyle='#5f5a4e';ctx.font='600 36px Inter, sans-serif';
+    wrapText(ctx,'No recorded price drops today — honest answer, check back after the next daily update.',72,y+60,936,50,3);
+  }
+  drops.forEach(d=>{
+    ctx.fillStyle='#ffffff';roundRect(ctx,72,y,936,160,28);ctx.fill();
+    ctx.strokeStyle='rgba(60,45,10,.12)';ctx.lineWidth=2;ctx.stroke();
+    ctx.fillStyle='#211a0e';ctx.font='700 36px Inter, sans-serif';
+    wrapText(ctx,d.p.part,108,y+58,600,44,2);
+    ctx.fillStyle='#5f5a4e';ctx.font='600 28px Inter, sans-serif';
+    ctx.fillText(d.cur.source+' · checked '+d.cur.day,108,y+134);
+    ctx.textAlign='right';
+    ctx.fillStyle='#14713c';ctx.font='800 46px Inter, sans-serif';
+    ctx.fillText(fmt(d.cur.price_inr),972,y+66);
+    ctx.fillStyle='#5f5a4e';ctx.font='600 28px Inter, sans-serif';
+    ctx.fillText('was '+fmt(d.prev.price_inr)+'  ▼ '+d.pct.toFixed(1)+'%',972,y+112);
+    ctx.textAlign='left';
+    y+=178;
+  });
+  posterFooter(ctx);
+  return c;
+}
+async function makeBuildPoster(){
+  const cats=['CPU','Motherboard','RAM','GPU','SSD','PSU','Cabinet','Cooler','Monitor'];
+  const parts=cats.map(cat=>{const s=document.getElementById('b-'+cat);return s?PARTS[+s.value]:null;}).filter(Boolean);
+  const total=parts.reduce((sum,p)=>sum+p.latest.price_inr,0);
+  const c=posterCanvas(),ctx=c.getContext('2d');
+  const today=new Date().toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Kolkata'});
+  await drawPosterBase(ctx,'My PC build',today+' · real tracked prices from Indian stores');
+  let y=356;
+  parts.slice(0,9).forEach(p=>{
+    ctx.fillStyle='#96690a';ctx.font='800 24px Inter, sans-serif';
+    ctx.fillText(p.category.toUpperCase(),72,y);
+    ctx.fillStyle='#211a0e';ctx.font='700 33px Inter, sans-serif';
+    wrapText(ctx,p.part,72,y+42,700,40,1);
+    ctx.textAlign='right';ctx.font='800 36px Inter, sans-serif';
+    ctx.fillText(fmt(p.latest.price_inr),1008,y+42);ctx.textAlign='left';
+    ctx.strokeStyle='rgba(60,45,10,.10)';ctx.lineWidth=2;
+    ctx.beginPath();ctx.moveTo(72,y+66);ctx.lineTo(1008,y+66);ctx.stroke();
+    y+=92;
+  });
+  ctx.fillStyle='#211a0e';roundRect(ctx,72,1092,936,104,28);ctx.fill();
+  ctx.fillStyle='#f5d98b';ctx.font='800 34px Inter, sans-serif';ctx.fillText('TOTAL',108,1158);
+  ctx.textAlign='right';ctx.font='800 56px Inter, sans-serif';ctx.fillText(fmt(total),972,1162);ctx.textAlign='left';
+  posterFooter(ctx);
+  return c;
+}
+function downloadCanvas(c,name){
+  c.toBlob(b=>{if(!b)return;const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000);},'image/png');
+}
+async function shareCanvas(c,name,text){
+  try{
+    const blob=await new Promise(r=>c.toBlob(r,'image/png'));
+    const file=new File([blob],name,{type:'image/png'});
+    if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],text});return true;}
+  }catch(e){if(e&&e.name==='AbortError')return true;}
+  downloadCanvas(c,name);
+  window.open('https://wa.me/?text='+encodeURIComponent(text),'_blank');
+  return false;
+}
+async function initPoster(){
+  const img=document.getElementById('posterImg'); if(!img)return;
+  const c=await makeDealsPoster();
+  window._dealsPoster=c;
+  img.src=c.toDataURL('image/png');
+  const n=priceDrops().length;
+  const note=document.getElementById('posterNote');
+  if(note)note.textContent=n?('Top '+Math.min(5,n)+' of '+n+' real recorded drops. Poster updates from live tracked data — download it for X / Instagram / WhatsApp.'):'No recorded drops today, so the poster says exactly that. No fake deals, ever.';
+}
+async function downloadDealsPoster(){const c=window._dealsPoster||await makeDealsPoster();downloadCanvas(c,'tech-verdict-deals.png');}
+async function shareDealsPoster(){const c=window._dealsPoster||await makeDealsPoster();shareCanvas(c,'tech-verdict-deals.png','Today’s PC price drops — Tech Verdict India PC Price Tracker '+location.origin+location.pathname);}
+async function downloadBuildPoster(){downloadCanvas(await makeBuildPoster(),'tech-verdict-my-build.png');}
+async function shareBuildPoster(){shareCanvas(await makeBuildPoster(),'tech-verdict-my-build.png','My PC build — real tracked prices on Tech Verdict India '+location.origin+location.pathname+'#builder-sec');}
+
+/* --- Net upgrade cost --- */
+function cheapestStoreRow(p){
+  const byStore={};[...p.list].sort((a,b)=>a.day<b.day?-1:1).forEach(r=>byStore[r.source.toLowerCase()]=r);
+  const rows=Object.values(byStore).filter(r=>!isCrossCheck(r.source)).sort((a,b)=>a.price_inr-b.price_inr);
+  return rows[0]||p.latest;
+}
+function initNetUpgrade(){
+  const list=document.getElementById('netPartList'); if(!list)return;
+  if(!list.options.length)list.innerHTML=[...PARTS].sort((a,b)=>a.category.localeCompare(b.category)||a.part.localeCompare(b.part)).map(p=>'<option value="'+esc(p.part)+'"></option>').join('');
+  ['netCurrent','netNew','netResale'].forEach(id=>{const el=document.getElementById(id);if(el)el.addEventListener('input',renderNetUpgrade);});
+  renderNetUpgrade();
+}
+function partByName(name){return PARTS.find(p=>p.part===String(name||'').trim())||null;}
+function renderNetUpgrade(){
+  const out=document.getElementById('netOut'); if(!out)return;
+  const cur=partByName(document.getElementById('netCurrent').value);
+  const nw=partByName(document.getElementById('netNew').value);
+  const resaleRaw=document.getElementById('netResale').value;
+  const resale=resaleRaw===''?null:Math.max(0,+resaleRaw||0);
+  if(!cur&&!nw){out.innerHTML='<p class="meta" style="margin-top:16px">Start typing to pick your current part and the part you want. Prices come from tracked records; resale is your own estimate.</p>';return;}
+  let html='';
+  if(cur){
+    const lo=Math.round(cur.latest.price_inr*0.4/100)*100, hi=Math.round(cur.latest.price_inr*0.6/100)*100;
+    html+='<p class="meta" style="margin-top:16px">Your <b>'+esc(cur.part)+'</b> is tracked new at '+fmt(cur.latest.price_inr)+' ('+esc(cur.latest.source)+', '+esc(cur.latest.day)+'). Rough guidance only: recent parts in warranty often resell around 40–60% of the new price ('+fmt(lo)+'–'+fmt(hi)+') — age, condition, bill/warranty and local demand decide the real figure. This is <b>not a market quote</b>.</p>';
+  }
+  if(nw){
+    const row=cheapestStoreRow(nw);
+    html+='<p class="meta" style="margin-top:10px">New part cheapest tracked: <b>'+esc(nw.part)+'</b> at <b>'+fmt(row.price_inr)+'</b> ('+esc(row.source)+', '+esc(row.day)+') '+trustBadge(row.source)+'</p>';
+    if(resale==null){
+      html+='<div class="bigresult"><div class="brk">Net upgrade cost</div><div class="brv">'+fmt(row.price_inr)+' − your resale</div><p class="meta">Enter what you realistically expect for your old part and the net cost appears here.</p></div>';
+    }else{
+      const net=row.price_inr-resale;
+      html+='<div class="bigresult"><div class="brk">Net upgrade cost ('+fmt(row.price_inr)+' − '+fmt(resale)+' resale, your estimate)</div><div class="brv">'+(net<0?'−':'')+fmt(Math.abs(net))+(net<0?' back in your pocket':'')+'</div>'+
+        (net>0?'<p class="meta"><button class="btn" onclick="emiPrefill('+net+')">EMI for this net cost</button></p>':'<p class="meta">Your resale estimate covers the new part — double-check it against real local listings before counting on it.</p>')+'</div>';
+    }
+  }
+  out.innerHTML=html;
+}
+
+/* --- Bijli (electricity) calculator --- */
+/* Editable: approximate residential tariff ₹/unit incl. typical taxes/surcharge,
+   Dec 2026. Slabs, subsidy and fixed charges vary a lot — labelled approximate. */
+const STATE_TARIFFS=[
+ ['Maharashtra',8.0],['Delhi',6.5],['Karnataka',7.5],['Tamil Nadu',6.0],
+ ['Uttar Pradesh',7.0],['Gujarat',6.5],['West Bengal',7.5],['Rajasthan',7.5],
+ ['Madhya Pradesh',7.0],['Telangana',7.5],['Andhra Pradesh',7.0],
+ ['Kerala',7.0],['Punjab',7.0],['Other state (approx.)',7.5]
+];
+function initBijli(){
+  const sel=document.getElementById('bijliState'); if(!sel)return;
+  if(!sel.options.length)sel.innerHTML=STATE_TARIFFS.map((s,i)=>'<option value="'+i+'">'+esc(s[0])+' — ≈ ₹'+s[1].toFixed(2)+'/unit</option>').join('');
+  ['bijliWatts','bijliHours','bijliState','bijliMonitor'].forEach(id=>{const el=document.getElementById(id);if(el){el.addEventListener('input',renderBijli);el.addEventListener('change',renderBijli);}});
+  renderBijli();
+}
+function renderBijli(){
+  const out=document.getElementById('bijliOut'); if(!out)return;
+  let watts=+document.getElementById('bijliWatts').value||0;
+  if(document.getElementById('bijliMonitor').checked)watts+=35;
+  const hours=Math.min(24,Math.max(0,+document.getElementById('bijliHours').value||0));
+  const st=STATE_TARIFFS[+document.getElementById('bijliState').value]||STATE_TARIFFS[0];
+  if(watts<10||!hours){out.innerHTML='<p class="notice warn">Enter PC wattage and hours per day. Gaming load is usually 350–650W; idle/office is far less.</p>';return;}
+  const unitsDay=watts/1000*hours, unitsMonth=unitsDay*30.44;
+  const costMonth=unitsMonth*st[1];
+  out.innerHTML='<div class="bigresult"><div class="brk">Bijli kharcha · '+esc(st[0])+' ≈ ₹'+st[1].toFixed(2)+'/unit (approx., Dec 2026)</div>'+
+    '<div class="brv">≈ '+fmt(Math.round(costMonth))+'/month · '+fmt(Math.round(costMonth*12))+'/year</div>'+
+    '<p class="meta">'+watts+'W × '+hours+' hr/day ≈ '+unitsDay.toFixed(2)+' units/day, '+unitsMonth.toFixed(0)+' units/month. Tariff is an approximate residential average — your slab, subsidy, fixed charge and fuel surcharge will change the real bill. Check your last electricity bill for your exact ₹/unit.</p></div>';
+}
+
 /* Below-fold tools render when their section approaches the viewport
    (or on demand via ensureTool), so first paint is not blocked building
    thousands of <option> nodes nobody has scrolled to yet. */
@@ -2414,6 +2984,12 @@ const TOOLS={
   'budgets-sec':[renderBudgets],
   'week-sec':[renderWeekBuilds],
   'compare-sec':[renderCompare],
+  'ai-sec':[initAi],
+  'ups-sec':[initUps],
+  'trust-sec':[renderStoreTrust],
+  'poster-sec':[initPoster],
+  'net-sec':[initNetUpgrade],
+  'bijli-sec':[initBijli],
   'log-sec':[renderUpdateLog]
 };
 const toolsDone={};
