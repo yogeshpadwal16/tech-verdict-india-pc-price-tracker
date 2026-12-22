@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="apple-touch-icon.png" width="96" alt="Tech Verdict India logo">
+<img src="logo-round.png" width="120" alt="Tech Verdict India logo">
 
 # Tech Verdict India — PC Price Tracker
 
