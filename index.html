@@ -8,7 +8,7 @@
 <link rel="icon" href="logo-round-v2.png">
 <meta name="theme-color" content="#faf7f0">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="apple-touch-icon-v3.png">
+<link rel="apple-touch-icon" href="apple-touch-icon-v4.png">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -1452,7 +1452,7 @@ function notifyDrops(){
     const key=p.part+'|'+p.latest.price_inr;
     if(seen[key]===today)return;
     seen[key]=today;changed=true;
-    try{new Notification('Price drop — Tech Verdict India',{body:p.part+' now '+fmt(p.latest.price_inr)+' at '+p.latest.source,icon:'icon-192-v3.png',tag:key});}catch(e){}
+    try{new Notification('Price drop — Tech Verdict India',{body:p.part+' now '+fmt(p.latest.price_inr)+' at '+p.latest.source,icon:'icon-192-v4.png',tag:key});}catch(e){}
   });
   if(changed)try{localStorage.setItem('tvi-notified',JSON.stringify(seen));}catch(e){}
 }
