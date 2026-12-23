@@ -152,6 +152,20 @@ before you pay. No store pays for its label.
 - New genuine parts are added every day — the catalogue is growing toward
   1,500+ parts, brand by brand, category by category
 
+## Free Open Price API
+
+India's PC prices as free open data — no key, no signup. Every price has its
+store and date. Use it in your own project:
+
+```js
+const { parts } = await (await fetch(
+  'https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/api/categories/gpu.json'
+)).json();
+```
+
+Endpoints: all parts, cheapest-only, per-category, price drops, plus a CSV
+dataset. Full docs: [API.md](API.md).
+
 ## Run it locally
 
 No build step, no dependencies, no framework. Clone and serve the folder:
