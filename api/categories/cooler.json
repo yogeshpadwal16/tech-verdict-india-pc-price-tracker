@@ -13,15 +13,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/adata-xpg-levante-ii-240-liquid-cpu-cooler-blk/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 19999,
    "highest_recorded_inr": 19999,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 19999,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://computechstore.in/product/adata-xpg-levante-ii-240-liquid-cpu-cooler-blk/",
      "stock": "in stock"
     }
@@ -37,15 +37,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/rog-ryujin-iii-360-extreme-with-argb-fans",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 31990,
    "highest_recorded_inr": 32545,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 31990,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://bitkart.com/products/rog-ryujin-iii-360-extreme-with-argb-fans",
      "stock": "in stock"
     }
@@ -61,15 +61,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/asus-rog-ryujin-iii-360-argb-extreme-white-360mm-cpu-liquid-cooler-rog-ryujin-iii-360-argb-extreme-white/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 34390,
    "highest_recorded_inr": 34390,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 34390,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://www.primeabgb.com/online-price-reviews-india/asus-rog-ryujin-iii-360-argb-extreme-white-360mm-cpu-liquid-cooler-rog-ryujin-iii-360-argb-extreme-white/",
      "stock": "in stock"
     }
@@ -109,15 +109,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/axp-90-x47-full-copper-low-profile-cpu-air-cooler",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 7990,
    "highest_recorded_inr": 7990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 7990,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://bitkart.com/products/axp-90-x47-full-copper-low-profile-cpu-air-cooler",
      "stock": "in stock"
     }
@@ -133,15 +133,15 @@
    "cheapest_store": "PCStudio",
    "cheapest_url": "https://www.pcstudio.in/product/ant-esports-ice-infinite-360-v2-argb-cpu-liquid-cooler/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 5150,
    "highest_recorded_inr": 5150,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "PCStudio",
      "price_inr": 5150,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://www.pcstudio.in/product/ant-esports-ice-infinite-360-v2-argb-cpu-liquid-cooler/",
      "stock": "in stock"
     }
@@ -161,15 +161,15 @@
    "cheapest_store": "Avika Retails",
    "cheapest_url": "https://avikaretails.in/product/ant-esports-ice-c400-cpu-argb-air-cooler/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 1199,
    "highest_recorded_inr": 1199,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "Avika Retails",
      "price_inr": 1199,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://avikaretails.in/product/ant-esports-ice-c400-cpu-argb-air-cooler/",
      "stock": "in stock"
     }
@@ -185,15 +185,15 @@
    "cheapest_store": "Avika Retails",
    "cheapest_url": "https://avikaretails.in/product/ant-esports-ice-c612-digital-cpu-air-cooler/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 2499,
    "highest_recorded_inr": 2499,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "Avika Retails",
      "price_inr": 2499,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://avikaretails.in/product/ant-esports-ice-c612-digital-cpu-air-cooler/",
      "stock": "in stock"
     }
@@ -233,15 +233,15 @@
    "cheapest_store": "Comzone",
    "cheapest_url": "https://comzone.in/product/ant-esports-ice-c621-argb-120mm-dual-tower-cpu-air-cooler/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 2600,
    "highest_recorded_inr": 2600,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Comzone",
      "price_inr": 2600,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://comzone.in/product/ant-esports-ice-c621-argb-120mm-dual-tower-cpu-air-cooler/",
      "stock": "in stock"
     }
@@ -257,15 +257,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/ant-esports-ice-glow-240mm-white-liquid-cooler",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 6600,
    "highest_recorded_inr": 6600,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 6600,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://mdcomputers.in/product/ant-esports-ice-glow-240mm-white-liquid-cooler",
      "stock": "in stock"
     }
@@ -281,15 +281,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/ant-esports-ice-glow-360mm-white-liquid-cooler",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 8270,
    "highest_recorded_inr": 8270,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 8270,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://mdcomputers.in/product/ant-esports-ice-glow-360mm-white-liquid-cooler",
      "stock": "in stock"
     }
@@ -305,15 +305,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/ant-esports-icestorm-240mm-argb-liquid-cooler",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 4400,
    "highest_recorded_inr": 4400,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 4400,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://mdcomputers.in/product/ant-esports-icestorm-240mm-argb-liquid-cooler",
      "stock": "in stock"
     }
@@ -353,15 +353,15 @@
    "cheapest_store": "The IT Gear",
    "cheapest_url": "https://theitgear.com/cooling-system/arctic-freezer-36-argb-120-mm-cpu-air-cooler-black",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 4309,
    "highest_recorded_inr": 4309,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "The IT Gear",
      "price_inr": 4309,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://theitgear.com/cooling-system/arctic-freezer-36-argb-120-mm-cpu-air-cooler-black",
      "stock": "in stock"
     }
@@ -377,15 +377,15 @@
    "cheapest_store": "The IT Gear",
    "cheapest_url": "https://theitgear.com/cooling-system/arctic-freezer-36-co-black",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 3674,
    "highest_recorded_inr": 3674,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "The IT Gear",
      "price_inr": 3674,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://theitgear.com/cooling-system/arctic-freezer-36-co-black",
      "stock": "in stock"
     }
@@ -406,15 +406,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/arctic-liquid-freezer-iii-240-argb-cpu-liquid-cooler-black-acfre00142a/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 8723,
    "highest_recorded_inr": 8723,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 8723,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://www.primeabgb.com/online-price-reviews-india/arctic-liquid-freezer-iii-240-argb-cpu-liquid-cooler-black-acfre00142a/",
      "stock": "in stock"
     }
@@ -454,15 +454,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product&product_id=25673",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 9324,
    "highest_recorded_inr": 9324,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 9324,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://mdcomputers.in/product&product_id=25673",
      "stock": "in stock"
     }
@@ -526,15 +526,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/arctic-liquid-freezer-iii-360-pro-argb-black-cpu-cooler-bitkart",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 11990,
    "highest_recorded_inr": 11990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 11990,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://bitkart.com/products/arctic-liquid-freezer-iii-360-pro-argb-black-cpu-cooler-bitkart",
      "stock": "in stock"
     }
@@ -550,15 +550,15 @@
    "cheapest_store": "Comzone",
    "cheapest_url": "https://comzone.in/product/coco-sports-freeze-240-white-argb-240mm-cpu-liquid-cooler/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 3249,
    "highest_recorded_inr": 3249,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Comzone",
      "price_inr": 3249,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://comzone.in/product/coco-sports-freeze-240-white-argb-240mm-cpu-liquid-cooler/",
      "stock": "in stock"
     }
@@ -576,15 +576,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/hyper-212-3dhp-black",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 2725,
    "highest_recorded_inr": 3290,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 3290,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://bitkart.com/products/hyper-212-3dhp-black",
      "stock": "in stock"
     }
@@ -624,15 +624,15 @@
    "cheapest_store": "Supreme IT Mall",
    "cheapest_url": "https://supremeitmall.com/product/cooler-master-hyper-212-flow-argb-120mm-cpu-air-cooler/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 1990,
    "highest_recorded_inr": 1990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Supreme IT Mall",
      "price_inr": 1990,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://supremeitmall.com/product/cooler-master-hyper-212-flow-argb-120mm-cpu-air-cooler/",
      "stock": "in stock"
     }
@@ -648,15 +648,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/cooler-master-hyper-212-halo-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 3199,
    "highest_recorded_inr": 3199,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 3199,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://computechstore.in/product/cooler-master-hyper-212-halo-black/",
      "stock": "in stock"
     }
@@ -700,15 +700,15 @@
    "cheapest_store": "The IT Gear",
    "cheapest_url": "https://theitgear.com/cooling-system/cooler-master-hyper-212-spectrum-v3",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 1899,
    "highest_recorded_inr": 1899,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "The IT Gear",
      "price_inr": 1899,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://theitgear.com/cooling-system/cooler-master-hyper-212-spectrum-v3",
      "stock": "in stock"
     }
@@ -772,15 +772,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product&product_id=20151",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 6240,
    "highest_recorded_inr": 6240,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 6240,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://mdcomputers.in/product&product_id=20151",
      "stock": "in stock"
     }
@@ -892,15 +892,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/corsair-nautilus-360-rs-argb-black-cpu-liquid-cooler-bitkart",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 8990,
    "highest_recorded_inr": 8990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 8990,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://bitkart.com/products/corsair-nautilus-360-rs-argb-black-cpu-liquid-cooler-bitkart",
      "stock": "in stock"
     }
@@ -940,15 +940,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/corsair-icue-h100i-elite-capellix-white/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 11499,
    "highest_recorded_inr": 11499,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 11499,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://computechstore.in/product/corsair-icue-h100i-elite-capellix-white/",
      "stock": "in stock"
     }
@@ -1012,15 +1012,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/icue-link-titan-360-rx-lcd-aio-cpu-cooler-white",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 19990,
    "highest_recorded_inr": 19990,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 19990,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://bitkart.com/products/icue-link-titan-360-rx-lcd-aio-cpu-cooler-white",
      "stock": "in stock"
     }
@@ -1036,15 +1036,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/ag400-digital-bk-argb-120mm",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 3250,
    "highest_recorded_inr": 3990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 3990,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://bitkart.com/products/ag400-digital-bk-argb-120mm",
      "stock": "in stock"
     }
@@ -1060,15 +1060,15 @@
    "cheapest_store": "PCStudio",
    "cheapest_url": "https://www.pcstudio.in/product/deepcool-ag400-g2-plus-cpu-air-cooler/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 2790,
    "highest_recorded_inr": 2790,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "PCStudio",
      "price_inr": 2790,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://www.pcstudio.in/product/deepcool-ag400-g2-plus-cpu-air-cooler/",
      "stock": "in stock"
     }
@@ -1132,15 +1132,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/deepcool_ag400_wh_argb_single_tower_120mm_cpu_cooler_r-ag400-whanmc-g-2",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 2000,
    "highest_recorded_inr": 2000,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 2000,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://www.theitdepot.com/deepcool_ag400_wh_argb_single_tower_120mm_cpu_cooler_r-ag400-whanmc-g-2",
      "stock": "in stock"
     }
@@ -1228,15 +1228,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/deepcool-ak400-digital-pro-white-120mm-cpu-air-cooler/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 3950,
    "highest_recorded_inr": 3950,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 3950,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://sclgaming.in/product/deepcool-ak400-digital-pro-white-120mm-cpu-air-cooler/",
      "stock": "in stock"
     }
@@ -1252,15 +1252,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/deepcool-ak400-digital-wh-120mm-cpu-air-cooler-r-ak400-whadmn-g/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 3940,
    "highest_recorded_inr": 3940,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 3940,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://sclgaming.in/product/deepcool-ak400-digital-wh-120mm-cpu-air-cooler-r-ak400-whadmn-g/",
      "stock": "in stock"
     }
@@ -1276,15 +1276,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/deepcool-ak400-g2-digital-nyx-120mm-cpu-air-cooler/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 3950,
    "highest_recorded_inr": 3950,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 3950,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://sclgaming.in/product/deepcool-ak400-g2-digital-nyx-120mm-cpu-air-cooler/",
      "stock": "in stock"
     }
@@ -1368,21 +1368,21 @@
    "brand": "DeepCool",
    "specs": "Dual tower, 6x6mm heat pipes, 2x120mm FDB PWM fans, 260W, 160mm height, model R-AK620-BKNNMT-G",
    "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cooling/CPUAirCoolers/AK620/Gallery/800X800/01.jpg?auto=format,compress&q=90",
-   "cheapest_inr": 5550,
+   "cheapest_inr": 5300,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/deepcool-ak-series-cpu-air-cooler-r-ak620-bknnmt-g",
-   "stock": "out of stock",
-   "last_checked": "2026-12-22",
-   "lowest_recorded_inr": 5550,
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 5300,
    "highest_recorded_inr": 5550,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 5550,
-     "day": "2026-12-22",
+     "price_inr": 5300,
+     "day": "2026-12-23",
      "url": "https://mdcomputers.in/product/deepcool-ak-series-cpu-air-cooler-r-ak620-bknnmt-g",
-     "stock": "out of stock"
+     "stock": "in stock"
     }
    ]
   },
@@ -1492,15 +1492,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/deepcool-ak700-vc-wh-cpu-120mm-air-cooler/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 6650,
    "highest_recorded_inr": 6650,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 6650,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://sclgaming.in/product/deepcool-ak700-vc-wh-cpu-120mm-air-cooler/",
      "stock": "in stock"
     }
@@ -1564,15 +1564,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/deepcool-assassin-vc-elite-wh-120mm-cpu-air-cooler-white-r-asn4-whnvnn-gjd/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 10500,
    "highest_recorded_inr": 10850,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 10850,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://sclgaming.in/product/deepcool-assassin-vc-elite-wh-120mm-cpu-air-cooler-white-r-asn4-whnvnn-gjd/",
      "stock": "in stock"
     }
@@ -1615,15 +1615,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/deepcool-ld-240mm-liquid-cooler-r-ld240-whdmmn-g-1",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 5999,
    "highest_recorded_inr": 5999,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 5999,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://mdcomputers.in/product/deepcool-ld-240mm-liquid-cooler-r-ld240-whdmmn-g-1",
      "stock": "in stock"
     }
@@ -1663,15 +1663,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/deepcool-ld360-wh-cpu-liquid-cooler-white-r-ld360-whdmmn-g-1/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 8209,
    "highest_recorded_inr": 8209,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 8209,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://greenapplecompunet.com/product/deepcool-ld360-wh-cpu-liquid-cooler-white-r-ld360-whdmmn-g-1/",
      "stock": "in stock"
     }
@@ -1689,15 +1689,15 @@
    "cheapest_store": "Comzone",
    "cheapest_url": "https://comzone.in/product/deepcool-le240-v2-argb-240mm-cpu-liquid-cooler/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 5208,
    "highest_recorded_inr": 5450,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Comzone",
      "price_inr": 5450,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://comzone.in/product/deepcool-le240-v2-argb-240mm-cpu-liquid-cooler/",
      "stock": "in stock"
     }
@@ -1813,15 +1813,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/deepcool-spartacus-420mm-liquid-cooler-r-spt420-bkdsmp-g-1",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 19600,
    "highest_recorded_inr": 19600,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 19600,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://mdcomputers.in/product/deepcool-spartacus-420mm-liquid-cooler-r-spt420-bkdsmp-g-1",
      "stock": "in stock"
     }
@@ -1837,15 +1837,15 @@
    "cheapest_store": "The IT Gear",
    "cheapest_url": "https://theitgear.com/cooling-system/gamdias-boreas-m2-51d-argb-black-cpu-air-cooler",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 3699,
    "highest_recorded_inr": 3699,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "The IT Gear",
      "price_inr": 3699,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://theitgear.com/cooling-system/gamdias-boreas-m2-51d-argb-black-cpu-air-cooler",
      "stock": "in stock"
     }
@@ -1885,15 +1885,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/gamdias-chione-p3-240u-argb-240mm-cpu-liquid-cooler/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 10435,
    "highest_recorded_inr": 10435,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 10435,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://sclgaming.in/product/gamdias-chione-p3-240u-argb-240mm-cpu-liquid-cooler/",
      "stock": "in stock"
     }
@@ -1909,15 +1909,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/gamdias-chione-p3-360u-argb-360mm-cpu-liquid-cooler-chione-p3-360u/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 12600,
    "highest_recorded_inr": 12600,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 12600,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://sclgaming.in/product/gamdias-chione-p3-360u-argb-360mm-cpu-liquid-cooler-chione-p3-360u/",
      "stock": "in stock"
     }
@@ -1933,15 +1933,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/gigabyte-aorus-waterforce-x-ii-360-ice-argb-360mm-cpu-liquid-cooler-white/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 21858,
    "highest_recorded_inr": 21858,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 21858,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://sclgaming.in/product/gigabyte-aorus-waterforce-x-ii-360-ice-argb-360mm-cpu-liquid-cooler-white/",
      "stock": "in stock"
     }
@@ -2005,15 +2005,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/la240-s-argb-sync-aio-liquid-cooler-with-lcd",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 7990,
    "highest_recorded_inr": 7990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 7990,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://bitkart.com/products/la240-s-argb-sync-aio-liquid-cooler-with-lcd",
      "stock": "in stock"
     }
@@ -2053,15 +2053,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/lt360-vision-argb-with-4-5-lcd-white",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 14990,
    "highest_recorded_inr": 14990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 14990,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://bitkart.com/products/lt360-vision-argb-with-4-5-lcd-white",
      "stock": "in stock"
     }
@@ -2077,15 +2077,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/lian-li-ga-ii-lite-rgb-240mm-cpu-liquid-cooler/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 7089,
    "highest_recorded_inr": 7089,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 7089,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://greenapplecompunet.com/product/lian-li-ga-ii-lite-rgb-240mm-cpu-liquid-cooler/",
      "stock": "in stock"
     }
@@ -2101,15 +2101,15 @@
    "cheapest_store": "EliteHubs",
    "cheapest_url": "https://elitehubs.com/products/copy-of-lian-li-galahad-ii-lcd-argb-280mm-cpu-liquid-cooler-black",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 19735,
    "highest_recorded_inr": 19735,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "EliteHubs",
      "price_inr": 19735,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://elitehubs.com/products/copy-of-lian-li-galahad-ii-lcd-argb-280mm-cpu-liquid-cooler-black",
      "stock": "in stock"
     }
@@ -2173,15 +2173,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lian-li-hydroshift-ii-lcd-c-360tl-flex-cpu-cooler-ghs2lcd36tfb",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 20210,
    "highest_recorded_inr": 20210,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 20210,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://mdcomputers.in/product/lian-li-hydroshift-ii-lcd-c-360tl-flex-cpu-cooler-ghs2lcd36tfb",
      "stock": "in stock"
     }
@@ -2225,15 +2225,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lian-li-hydroshift-ii-lcd-s-360cl-liquid-cooler-ghs2lcds36cb",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 16700,
    "highest_recorded_inr": 16700,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 16700,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://mdcomputers.in/product/lian-li-hydroshift-ii-lcd-s-360cl-liquid-cooler-ghs2lcds36cb",
      "stock": "in stock"
     }
@@ -2249,15 +2249,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lian-li-hydroshift-ii-lcd-s-360-tl-flex-cpu-cooler-ghs2lcds36tfb",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 20630,
    "highest_recorded_inr": 20630,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 20630,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://mdcomputers.in/product/lian-li-hydroshift-ii-lcd-s-360-tl-flex-cpu-cooler-ghs2lcds36tfb",
      "stock": "in stock"
     }
@@ -2273,15 +2273,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/lian-li-hydroshift-ii-lcd-s-360-tl-rgb-black-cpu-liquid-cooler/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 20999,
    "highest_recorded_inr": 20999,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 20999,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://computechstore.in/product/lian-li-hydroshift-ii-lcd-s-360-tl-rgb-black-cpu-liquid-cooler/",
      "stock": "in stock"
     }
@@ -2297,15 +2297,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/arctic-liquid-freezer-iii-pro-280-aio-liquid-cpu-cooler-black",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 9199,
    "highest_recorded_inr": 9199,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 9199,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://shop.clarioncomputers.in/product/arctic-liquid-freezer-iii-pro-280-aio-liquid-cpu-cooler-black",
      "stock": "in stock"
     }
@@ -2321,15 +2321,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/msi-mag-corefrozr-aa13-white-120mm-cpu-air-cooler",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 2200,
    "highest_recorded_inr": 2200,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 2200,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://shop.clarioncomputers.in/product/msi-mag-corefrozr-aa13-white-120mm-cpu-air-cooler",
      "stock": "in stock"
     }
@@ -2345,15 +2345,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/mag-coreliquid-a13-240-argb-cpu-liquid-cooler-white",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 6490,
    "highest_recorded_inr": 6490,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 6490,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://bitkart.com/products/mag-coreliquid-a13-240-argb-cpu-liquid-cooler-white",
      "stock": "in stock"
     }
@@ -2369,15 +2369,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/mag-coreliquid-a15-360-argb-cpu-liquid-cooler-black",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 9990,
    "highest_recorded_inr": 9990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 9990,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://bitkart.com/products/mag-coreliquid-a15-360-argb-cpu-liquid-cooler-black",
      "stock": "in stock"
     }
@@ -2417,15 +2417,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/msi-mag-coreliquid-240r-v2-white/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 7780,
    "highest_recorded_inr": 7780,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 7780,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://computechstore.in/product/msi-mag-coreliquid-240r-v2-white/",
      "stock": "in stock"
     }
@@ -2446,15 +2446,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/msi-mag-coreliquid-360mm-liquid-cooler-a13-360",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 7100,
    "highest_recorded_inr": 7100,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 7100,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://mdcomputers.in/product/msi-mag-coreliquid-360mm-liquid-cooler-a13-360",
      "stock": "in stock"
     }
@@ -2470,15 +2470,15 @@
    "cheapest_store": "EliteHubs",
    "cheapest_url": "https://elitehubs.com/products/msi-mag-coreliquid-a13-argb-240mm-cpu-liquid-cooler-black",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 5595,
    "highest_recorded_inr": 5595,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "EliteHubs",
      "price_inr": 5595,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://elitehubs.com/products/msi-mag-coreliquid-a13-argb-240mm-cpu-liquid-cooler-black",
      "stock": "in stock"
     }
@@ -2494,15 +2494,15 @@
    "cheapest_store": "EliteHubs",
    "cheapest_url": "https://elitehubs.com/collections/all/products/montech-metal-dt24-premium-120mm-argb-dual-tower-cpu-air-cooler-black",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 6000,
    "highest_recorded_inr": 7710,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "EliteHubs",
      "price_inr": 6000,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://elitehubs.com/collections/all/products/montech-metal-dt24-premium-120mm-argb-dual-tower-cpu-air-cooler-black",
      "stock": "in stock"
     }
@@ -2566,15 +2566,15 @@
    "cheapest_store": "PCStudio",
    "cheapest_url": "https://www.pcstudio.in/product/nzxt-kraken-360-360mm-aio-liquid-cooler-matte-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 13300,
    "highest_recorded_inr": 13300,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "PCStudio",
      "price_inr": 13300,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://www.pcstudio.in/product/nzxt-kraken-360-360mm-aio-liquid-cooler-matte-black/",
      "stock": "in stock"
     }
@@ -2590,15 +2590,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/nzxt-kraken-core-240-240mm-rgb-cpu-liquid-cooler/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 7599,
    "highest_recorded_inr": 7599,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 7599,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://computechstore.in/product/nzxt-kraken-core-240-240mm-rgb-cpu-liquid-cooler/",
      "stock": "in stock"
     }
@@ -2614,19 +2614,19 @@
     "Type": "Liquid Cooler"
    },
    "image": "https://nzxt.com/images/width=2000,format=auto/a56e8d22a1f79ca3d762126057bb2bd3668021087436c10ff857f8c109f04887",
-   "cheapest_inr": 29540,
+   "cheapest_inr": 29690,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/nzxt-kraken-elite-420-rgb-cpu-liquid-cooler/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 29540,
-   "highest_recorded_inr": 29540,
-   "records": 4,
+   "highest_recorded_inr": 29690,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 29540,
-     "day": "2026-12-22",
+     "price_inr": 29690,
+     "day": "2026-12-23",
      "url": "https://modxcomputers.com/product/nzxt-kraken-elite-420-rgb-cpu-liquid-cooler/",
      "stock": "in stock"
     }
@@ -2642,15 +2642,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/noctua-nh-d12l-cpu-air-cooler",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 9480,
    "highest_recorded_inr": 9480,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 9480,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://mdcomputers.in/product/noctua-nh-d12l-cpu-air-cooler",
      "stock": "in stock"
     }
@@ -2666,15 +2666,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/noctua-nh-d15-140mm-cpu-air-cooler-nh-d15/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 9470,
    "highest_recorded_inr": 9470,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 9470,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://sclgaming.in/product/noctua-nh-d15-140mm-cpu-air-cooler-nh-d15/",
      "stock": "in stock"
     }
@@ -2690,15 +2690,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/noctua-nh-d15-chromax-black-cpu-air-cooler",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 10999,
    "highest_recorded_inr": 10999,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 10999,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://mdcomputers.in/product/noctua-nh-d15-chromax-black-cpu-air-cooler",
      "stock": "in stock"
     }
@@ -2714,15 +2714,15 @@
    "cheapest_store": "SMC International",
    "cheapest_url": "https://smcinternational.in/cpu-coolers/cooler-type-air-coolers/noctua-nh-d15-g2-cpu-cooler",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 15399,
    "highest_recorded_inr": 15950,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "SMC International",
      "price_inr": 15399,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://smcinternational.in/cpu-coolers/cooler-type-air-coolers/noctua-nh-d15-g2-cpu-cooler",
      "stock": "in stock"
     }
@@ -2738,15 +2738,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/noctua-nh-d15s-single-fan-140mm-dual-tower-cpu-air-cooler-brown/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 9050,
    "highest_recorded_inr": 9050,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 9050,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://sclgaming.in/product/noctua-nh-d15s-single-fan-140mm-dual-tower-cpu-air-cooler-brown/",
      "stock": "in stock"
     }
@@ -2762,15 +2762,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/noctua-nh-l12s-120mm-cpu-air-cooler-nh-l12s/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 6600,
    "highest_recorded_inr": 6600,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 6600,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://sclgaming.in/product/noctua-nh-l12s-120mm-cpu-air-cooler-nh-l12s/",
      "stock": "in stock"
     }
@@ -2786,15 +2786,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/noctua-nh-l9a-am5-cpu-air-cooler",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 5100,
    "highest_recorded_inr": 5100,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 5100,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://mdcomputers.in/product/noctua-nh-l9a-am5-cpu-air-cooler",
      "stock": "in stock"
     }
@@ -2810,15 +2810,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/noctua-nh-l9i-17xx-92mm-cpu-air-cooler-for-intel-lga1700-brown-nh-l9i-17xx/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 5050,
    "highest_recorded_inr": 5050,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 5050,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://sclgaming.in/product/noctua-nh-l9i-17xx-92mm-cpu-air-cooler-for-intel-lga1700-brown-nh-l9i-17xx/",
      "stock": "in stock"
     }
@@ -2882,15 +2882,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/noctua-nh-u12a-cpu-air-cooler/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 10799,
    "highest_recorded_inr": 10799,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 10799,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://computechstore.in/product/noctua-nh-u12a-cpu-air-cooler/",
      "stock": "in stock"
     }
@@ -2906,15 +2906,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/noctua-nh-u12s-120mm-cpu-air-cooler-nh-u12s/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 6640,
    "highest_recorded_inr": 6640,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 6640,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://sclgaming.in/product/noctua-nh-u12s-120mm-cpu-air-cooler-nh-u12s/",
      "stock": "in stock"
     }
@@ -2954,15 +2954,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/noctua-nh-u14s-dx-4189-140mm-cpu-air-cooler-for-intel-xeon-lga4189-brown-nh-u14s-dx-4189/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 10850,
    "highest_recorded_inr": 10850,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 10850,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://sclgaming.in/product/noctua-nh-u14s-dx-4189-140mm-cpu-air-cooler-for-intel-xeon-lga4189-brown-nh-u14s-dx-4189/",
      "stock": "in stock"
     }
@@ -3026,15 +3026,15 @@
    "cheapest_store": "EliteHubs",
    "cheapest_url": "https://elitehubs.com/products/noctua-nh-u9s-92mm-sso2-u-premium-cpu-cooler",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 7348,
    "highest_recorded_inr": 7495,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "EliteHubs",
      "price_inr": 7348,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://elitehubs.com/products/noctua-nh-u9s-92mm-sso2-u-premium-cpu-cooler",
      "stock": "in stock"
     }
@@ -3050,15 +3050,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/noctua-nh-u9s-chromax-black-cpu-air-cooler",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 7350,
    "highest_recorded_inr": 7350,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 7350,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://mdcomputers.in/product/noctua-nh-u9s-chromax-black-cpu-air-cooler",
      "stock": "in stock"
     }
@@ -3074,15 +3074,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/thermalright-peerless-assassin-120-se-white-argb-cpu-air-cooler/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 4480,
    "highest_recorded_inr": 4480,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 4480,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://sclgaming.in/product/thermalright-peerless-assassin-120-se-white-argb-cpu-air-cooler/",
      "stock": "in stock"
     }
@@ -3098,15 +3098,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/thermaltake-la240-argb-240mm-aio-liquid-cpu-cooler",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 5190,
    "highest_recorded_inr": 5190,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 5190,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://shop.clarioncomputers.in/product/thermaltake-la240-argb-240mm-aio-liquid-cpu-cooler",
      "stock": "in stock"
     }
@@ -3122,15 +3122,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/thermaltake-la360-argb-sync-cpu-liquid-cooler/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 6750,
    "highest_recorded_inr": 6750,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 6750,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://sclgaming.in/product/thermaltake-la360-argb-sync-cpu-liquid-cooler/",
      "stock": "in stock"
     }
@@ -3146,15 +3146,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/thermaltake-lb360-s-argb-360mm-white-cpu-liquid-cooler-with-lcd-display/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 8450,
    "highest_recorded_inr": 8450,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 8450,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://sclgaming.in/product/thermaltake-lb360-s-argb-360mm-white-cpu-liquid-cooler-with-lcd-display/",
      "stock": "in stock"
     }
@@ -3170,15 +3170,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/thermaltake-st360-ultra-argb-7-lcd-screen-360mm-cpu-liquid-cooler-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 16999,
    "highest_recorded_inr": 16999,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 16999,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://computechstore.in/product/thermaltake-st360-ultra-argb-7-lcd-screen-360mm-cpu-liquid-cooler-black/",
      "stock": "in stock"
     }
@@ -3194,15 +3194,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/thermaltake-st360-ultra-argb-7-lcd-screen-360mm-cpu-liquid-cooler-white/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 17499,
    "highest_recorded_inr": 17499,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 17499,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://computechstore.in/product/thermaltake-st360-ultra-argb-7-lcd-screen-360mm-cpu-liquid-cooler-white/",
      "stock": "in stock"
     }
@@ -3218,15 +3218,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/thermaltake-th240-v2-argb-sync-snow-edition-cpu-liquid-cooler-cl-w364-pl12sw-a/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 5990,
    "highest_recorded_inr": 5990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 5990,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://sclgaming.in/product/thermaltake-th240-v2-argb-sync-snow-edition-cpu-liquid-cooler-cl-w364-pl12sw-a/",
      "stock": "in stock"
     }
@@ -3266,15 +3266,15 @@
    "cheapest_store": "KRG Kart",
    "cheapest_url": "https://krgkart.com/product/zebronics-zeb-aio360vw-argb-liquid-cpu-cooler-white/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 6499,
    "highest_recorded_inr": 6499,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "KRG Kart",
      "price_inr": 6499,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://krgkart.com/product/zebronics-zeb-aio360vw-argb-liquid-cpu-cooler-white/",
      "stock": "in stock"
     }
@@ -3290,15 +3290,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/bequiet-dark-rock-6-135mm-cpu-air-cooler",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 10550,
    "highest_recorded_inr": 10550,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 10550,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://mdcomputers.in/product/bequiet-dark-rock-6-135mm-cpu-air-cooler",
      "stock": "in stock"
     }
@@ -3329,10 +3329,10 @@
    ]
   }
  ],
- "records": 3509,
+ "records": 4192,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 195,
+  "checked_today": 878,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "Cooler"
