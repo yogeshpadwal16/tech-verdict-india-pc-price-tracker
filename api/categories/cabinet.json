@@ -1,0 +1,3281 @@
+{
+ "name": "Tech Verdict India Open PC Price API",
+ "license": "MIT",
+ "generated": "2026-12-23",
+ "parts": [
+  {
+   "part": "205 Mini Air ARGB White",
+   "category": "Cabinet",
+   "brand": "Ant Esports",
+   "specs": "Micro-ATX mini-tower, 4x120mm ARGB fans pre-installed (6-fan capacity), tempered glass",
+   "image": "https://antesports.com/cdn/shop/files/02_W_4717f303-a1c8-4519-aef4-9fc290be37eb_1200x.png?v=1789717238",
+   "cheapest_inr": 3667,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/ant-esports-205-mini-air-argb-matx-mini-tower-cabinet-white",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 3667,
+   "highest_recorded_inr": 3667,
+   "records": 3,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 3667,
+     "day": "2026-12-22",
+     "url": "https://elitehubs.com/products/ant-esports-205-mini-air-argb-matx-mini-tower-cabinet-white",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "3200D RS ARGB",
+   "category": "Cabinet",
+   "brand": "Corsair",
+   "specs": "ATX mid-tower, 3x120mm RS120 ARGB front fans",
+   "image": "https://assets.corsair.com/image/upload/c_limit,f_auto,q_85,w_1600,h_1600/products/Cases/3200D/Gallery/3200D-RS-ARGB-Smoke/3200D_RS_ARGB_Smoke_Artboard01_AA.webp",
+   "cheapest_inr": 6350,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/corsair-3200d-rs-argb-mid-tower-cabinet-cc-9011344-ww",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 6350,
+   "highest_recorded_inr": 7899,
+   "records": 4,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 6350,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/corsair-3200d-rs-argb-mid-tower-cabinet-cc-9011344-ww",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "690 Air ARGB White",
+   "category": "Cabinet",
+   "brand": "Ant Esports",
+   "specs": "E-ATX mid-tower, mesh front, tempered glass, 3x120mm ARGB front fans, GPU up to 390mm",
+   "image": "https://www.antesportsglobal.com/wp-content/uploads/2023/04/690AirListingWH_4-1.jpg",
+   "cheapest_inr": 7699,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/collections/cabinets/products/ant-esports-690-air-e-atx-mid-tower-argb-gaming-cabinet-white",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 7699,
+   "highest_recorded_inr": 7699,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 7699,
+     "day": "2026-12-22",
+     "url": "https://bitkart.com/collections/cabinets/products/ant-esports-690-air-e-atx-mid-tower-argb-gaming-cabinet-white",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ASUS Prime AP201 MicroATX Black Cabinet",
+   "category": "Cabinet",
+   "brand": "ASUS",
+   "specs": "33L MicroATX, black, quasi-filter mesh panels, tool-free side panels, 360mm radiator, GPU up to 338mm, standard ATX PSU, up to 6 fans",
+   "image": "https://dlcdnwebimgs.asus.com/files/media/e4438114-3b1a-475b-86fd-18521d62b2e7/v1/img/ASUS-Prime-AP201.png",
+   "cheapest_inr": 6076,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/asus-prime-ap201-microatx-black-cabinet/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 6076,
+   "highest_recorded_inr": 6076,
+   "records": 3,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 6076,
+     "day": "2026-12-22",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/asus-prime-ap201-microatx-black-cabinet/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ASUS Prime AP202 ARGB MATX Mid Tower Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "ASUS",
+   "specs": {
+    "Form factor": "M-ATX Mid Tower"
+   },
+   "image": "https://dlcdnwebimgs.asus.com/gain/8e428e2c-d8b6-4ba1-923b-56d2202193ae/",
+   "cheapest_inr": 6000,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/asus-prime-ap202-argb-matx-mid-tower-cabinet-black",
+   "stock": "",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 6000,
+   "highest_recorded_inr": 6000,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 6000,
+     "day": "2026-12-19",
+     "url": "https://elitehubs.com/products/asus-prime-ap202-argb-matx-mid-tower-cabinet-black",
+     "stock": ""
+    }
+   ]
+  },
+  {
+   "part": "ASUS TUF Gaming GT502 Black Cabinet",
+   "category": "Cabinet",
+   "brand": "ASUS",
+   "specs": "ATX dual-chamber mid tower, TG front+side, vertical GPU mount included, GPU up to 400mm, cooler up to 163mm, 360mm top radiator, USB-C",
+   "image": "https://dlcdnwebimgs.asus.com/files/media/e270be6d-cac0-4030-879e-31d017433803/v1/img/color/GT502-black.png",
+   "cheapest_inr": 12369,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/asus-tuf-gaming-gt502-atx-mid-tower-cabinet-black/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 12369,
+   "highest_recorded_inr": 12369,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 12369,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/asus-tuf-gaming-gt502-atx-mid-tower-cabinet-black/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports 200 Air Mini Mesh White M-ATX Cabinet",
+   "category": "Cabinet",
+   "brand": "Ant Esports",
+   "specs": "M-ATX/Mini-ITX White, tempered glass, max GPU 340mm, max cooler 190mm, 240mm radiator support",
+   "image": "https://primeabgb.com/wp-content/uploads/2026/11/Ant-Esports-200-Air-Mini-Mesh-White-M-ATX-Cabinet.jpg",
+   "cheapest_inr": 3172,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/ant-esports-200-air-mini-mesh-white-m-atx-cabinet/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 3172,
+   "highest_recorded_inr": 3172,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 3172,
+     "day": "2026-12-22",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/ant-esports-200-air-mini-mesh-white-m-atx-cabinet/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports 205 Mini 6F ARGB (Black)",
+   "category": "Cabinet",
+   "brand": "Ant Esports",
+   "specs": {
+    "fans": "6 ARGB",
+    "color": "Black"
+   },
+   "image": "https://img.modxcomputers.com/modx/1753705187055-205-Mini-6F-Black.png",
+   "cheapest_inr": 3390,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?orderby=name",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 3390,
+   "highest_recorded_inr": 3390,
+   "records": 3,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 3390,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?orderby=name",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports 250 Air ARGB (ATX) Mid Tower Cabinet (White)",
+   "category": "Cabinet",
+   "brand": "Ant Esports",
+   "specs": "ATX/M-ATX/ITX White, 3x120mm ARGB front fans, GPU max 350mm, cooler max 160mm, 360mm front radiator support",
+   "image": "https://www.antesportsglobal.com/wp-content/uploads/2023/04/250Air_2_34098c04-206d-4ceb-83b0-59ddc4857aa1-1.jpg",
+   "cheapest_inr": 3650,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/ant-esports-250-air-argb-atx-mid-tower-cabinet-white/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 3650,
+   "highest_recorded_inr": 3650,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 3650,
+     "day": "2026-12-22",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/ant-esports-250-air-argb-atx-mid-tower-cabinet-white/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports 400 Air Mini ARGB, 3 ARGB Fans, M-ATX Mini Tower Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "Ant Esports",
+   "specs": {
+    "form_factor": "M-ATX Mini Tower",
+    "fans": "3 ARGB",
+    "color": "Black"
+   },
+   "image": "https://img.modxcomputers.com/modx-images/1795614110096-01_5fa2f85a-5f22-48dd-8bb5-5ef2eff9c604_1200x.webp",
+   "cheapest_inr": 2490,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?orderby=name",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 2490,
+   "highest_recorded_inr": 2490,
+   "records": 3,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 2490,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?orderby=name",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports 411 Air 4F, 4 ARGB Fans, ATX Mid Tower Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "Ant Esports",
+   "specs": {
+    "form_factor": "ATX Mid Tower",
+    "fans": "4 ARGB",
+    "color": "Black"
+   },
+   "image": "https://img.modxcomputers.com/modx-images/1795611162180-ant_esports_cabinet_transparent_1200x.webp",
+   "cheapest_inr": 5590,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?orderby=name",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 5590,
+   "highest_recorded_inr": 5590,
+   "records": 3,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 5590,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?orderby=name",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports 411 Air ARGB (Black) Cabinet",
+   "category": "Cabinet",
+   "brand": "Ant Esports",
+   "specs": {
+    "Motherboard support": "E-ATX, ATX, Micro-ATX, ITX",
+    "Pre-installed fans": "4x 120mm ARGB",
+    "Radiator support": "Front/Top up to 360mm"
+   },
+   "image": "https://img.modxcomputers.com/modx/1753702770510-Ant-Esports-411-Air-ARGB-Black.webp",
+   "cheapest_inr": 4718,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product/ant-esports-411-air-argb-black/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 4718,
+   "highest_recorded_inr": 4718,
+   "records": 4,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 4718,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product/ant-esports-411-air-argb-black/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports 511 Air 5F ARGB E-ATX Mid Tower Case",
+   "category": "Cabinet",
+   "brand": "Ant Esports",
+   "specs": {
+    "Form factor": "E-ATX Mid Tower",
+    "Motherboard support": "E-ATX, ATX, M-ATX, M-ITX",
+    "Pre-installed fans": "5",
+    "Radiator support": "360mm"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0710/6943/3933/files/1_00e52c64-aa0a-4327-bb6d-81796212cfc1.webp?v=1787759637",
+   "cheapest_inr": 4631,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/ant-esports-511-air-5f-argb-eatx-mid-tower-cabinet-black",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 4631,
+   "highest_recorded_inr": 4636,
+   "records": 4,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 4631,
+     "day": "2026-12-22",
+     "url": "https://elitehubs.com/products/ant-esports-511-air-5f-argb-eatx-mid-tower-cabinet-black",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports 611 Air ARGB ATX Mid Tower Cabinet (White)",
+   "category": "Cabinet",
+   "brand": "Ant Esports",
+   "specs": "Mid tower, ATX/mATX/ITX, 4x120mm ARGB fans pre-installed, 360mm radiator front/top, GPU up to 390mm, CPU cooler up to 190mm, 2x USB 3.0",
+   "image": "https://www.pcstudio.in/wp-content/uploads/2025/01/Ant-Esports-611-Air-Argb-Mid-Tower-Gaming-Cabinet-White-1-1.webp",
+   "cheapest_inr": 4649,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/ant-esports-611-air-argb-atx-mid-tower-cabinet-white/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 4649,
+   "highest_recorded_inr": 4649,
+   "records": 2,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 4649,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/ant-esports-611-air-argb-atx-mid-tower-cabinet-white/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports AQUA 360 4F, 4 ARGB Fans, E-ATX Mid-Tower Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "Ant Esports",
+   "specs": {
+    "form_factor": "E-ATX Mid-Tower",
+    "fans": "4 ARGB",
+    "color": "Black"
+   },
+   "image": "https://img.modxcomputers.com/modx-images/1790594796493-01_d5de6609-2672-4369-b718-19dc32f06886_1200x.webp",
+   "cheapest_inr": 4990,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?orderby=name",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 4990,
+   "highest_recorded_inr": 4990,
+   "records": 3,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 4990,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?orderby=name",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports Box C Air V2, 1 ARGB Fan, M-ATX Mini Tower Portable Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "Ant Esports",
+   "specs": {
+    "form_factor": "M-ATX Mini Tower",
+    "fans": "1 ARGB",
+    "color": "Black"
+   },
+   "image": "https://img.modxcomputers.com/modx/1772625846402-Box-C-Air-V2-0-2.jpg",
+   "cheapest_inr": 3990,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?orderby=name",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 3990,
+   "highest_recorded_inr": 3990,
+   "records": 3,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 3990,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?orderby=name",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports Crystal ARC ARGB (Black) Cabinet",
+   "category": "Cabinet",
+   "brand": "Ant Esports",
+   "specs": {
+    "fans": "ARGB",
+    "color": "Black"
+   },
+   "image": "https://img.modxcomputers.com/modx/1753701968022-Crystal-ARC-01.jpg",
+   "cheapest_inr": 7490,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?orderby=name",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 7490,
+   "highest_recorded_inr": 7490,
+   "records": 3,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 7490,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?orderby=name",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports Crystal ARC Pro ARGB, 5 ARGB Fans, ATX Mid Tower Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "Ant Esports",
+   "specs": {
+    "form_factor": "ATX Mid Tower",
+    "fans": "5 ARGB",
+    "color": "Black"
+   },
+   "image": "https://img.modxcomputers.com/modx/1772198051157-ant-esports-crystal-arc-pro-blk-image-main.webp",
+   "cheapest_inr": 9490,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?orderby=name",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 9490,
+   "highest_recorded_inr": 9490,
+   "records": 3,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 9490,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?orderby=name",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports Crystal X6 Mini Cabinet",
+   "category": "Cabinet",
+   "brand": "Ant Esports",
+   "specs": "Micro-ATX mini-tower, tempered glass, 6 ARGB fans pre-installed",
+   "image": "https://antesports.com/cdn/shop/files/1_5df6f2c3-e8bc-4f73-80e4-cd8fbeaecf45_1200x.png?v=1785823267",
+   "cheapest_inr": 4192,
+   "cheapest_store": "Amazon India (GamingNation checked)",
+   "cheapest_url": "",
+   "stock": "",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 4192,
+   "highest_recorded_inr": 4192,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Amazon India (GamingNation checked)",
+     "price_inr": 4192,
+     "day": "2026-12-19",
+     "url": "",
+     "stock": ""
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports Crystal X7 ARGB (Black)",
+   "category": "Cabinet",
+   "brand": "Ant Esports",
+   "specs": "Mid-tower ATX/Micro-ATX/Mini-ITX, tempered glass, 7x120mm ARGB fans, GPU up to 420mm, cooler up to 160mm, 360mm top radiator, USB-C",
+   "image": "https://antesports.com/cdn/shop/files/1B_a2996bd7-6833-4699-92fc-704f26940369.png?v=1785834091&width=1200",
+   "cheapest_inr": 5200,
+   "cheapest_store": "KRG Kart",
+   "cheapest_url": "https://krgkart.com/product/ant-esports-crystal-x7-argb-tempered-glass-mid-tower-atx-pc-cabinet-black/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 5200,
+   "highest_recorded_inr": 5200,
+   "records": 2,
+   "stores": [
+    {
+     "store": "KRG Kart",
+     "price_inr": 5200,
+     "day": "2026-12-22",
+     "url": "https://krgkart.com/product/ant-esports-crystal-x7-argb-tempered-glass-mid-tower-atx-pc-cabinet-black/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports Cypher G5 ARGB ATX Mid Tower Case (White)",
+   "category": "Cabinet",
+   "brand": "Ant Esports",
+   "specs": "ATX/M-ATX/M-ITX open-frame mid-tower, white, dual tempered glass, 5x ARGB fans pre-installed, GPU up to 330mm, 240mm top radiator support",
+   "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/ant-esports/cabinet/cypher-g5/cypher-g5-21-800x800.JPG",
+   "cheapest_inr": 9600,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/ant-esports-cypher-g5-mid-tower-gaming-cabinet-white/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 9600,
+   "highest_recorded_inr": 9700,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 9600,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/ant-esports-cypher-g5-mid-tower-gaming-cabinet-white/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports Cypher K9 ARGB ATX Mid Tower Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "Ant Esports",
+   "specs": "ATX/M-ATX/M-ITX open-frame mid-tower, black, 4x 120mm ARGB ring fans pre-installed, GPU up to 450mm, up to 480mm radiator support, wall-mount capable",
+   "image": "",
+   "cheapest_inr": 11835,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/ant-esports-cypher-k9-argb-atx-mid-tower-cabinet-black",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 11835,
+   "highest_recorded_inr": 11835,
+   "records": 4,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 11835,
+     "day": "2026-12-22",
+     "url": "https://elitehubs.com/products/ant-esports-cypher-k9-argb-atx-mid-tower-cabinet-black",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports Dynamic GT ARGB Cabinet",
+   "category": "Cabinet",
+   "brand": "Ant Esports",
+   "specs": {
+    "Colour": "Black",
+    "Lighting": "ARGB"
+   },
+   "image": "https://www.antesportsglobal.com/wp-content/uploads/2023/04/DynamicGT3.jpg",
+   "cheapest_inr": 5408,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product/ant-esports-dynamic-gt-argb-e-atx-mid-tower-cabinet-black/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 5408,
+   "highest_recorded_inr": 5408,
+   "records": 4,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 5408,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product/ant-esports-dynamic-gt-argb-e-atx-mid-tower-cabinet-black/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports Elite 1000 PS M-ATX Mini Tower Cabinet",
+   "category": "Cabinet",
+   "brand": "Ant Esports",
+   "specs": "Mini tower, up to mATX, up to 5x120mm fans, top magnetic dust filter, 240mm radiator front/top, GPU up to 345mm, CPU cooler up to 160mm",
+   "image": "https://www.antesportsglobal.com/wp-content/uploads/2023/04/ELITE1000_9.png",
+   "cheapest_inr": 2850,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/ant-esports-elite-1000-ps-m-atx-mini-tower-cabinet/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 2850,
+   "highest_recorded_inr": 2850,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 2850,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/ant-esports-elite-1000-ps-m-atx-mini-tower-cabinet/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports Elite 1100 Mid Tower Cabinet",
+   "category": "Cabinet",
+   "brand": "Ant Esports",
+   "specs": "ATX mid-tower, ATX/Micro-ATX/Mini-ITX, mesh front, 4x 120mm rainbow fans pre-installed",
+   "image": "https://elitehubs.com/cdn/shop/files/Ant-Esports-Elite-1100-Gaming-Cabinet_result.png?v=1711189651",
+   "cheapest_inr": 2850,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/ant-esports-elite-1100-mid-tower-cabinet",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 2578,
+   "highest_recorded_inr": 2850,
+   "records": 4,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 2850,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/ant-esports-elite-1100-mid-tower-cabinet",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports ICE-100 Air Mini Mesh White Cabinet",
+   "category": "Cabinet",
+   "brand": "Ant Esports",
+   "specs": "M-ATX/Mini-ITX mini tower, mesh front, tempered glass, 2x 120mm front fans, GPU up to 340mm, cooler up to 160mm, 240mm radiator",
+   "image": "https://www.ezpzsolutions.in/wp-content/uploads/2024/09/Ant-Esports-100-Air-Mini-1-min.jpg",
+   "cheapest_inr": 2590,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/ant-esports-ice-100-air-mini-mesh-m-atx-mini-tower-cabinet-white/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 2590,
+   "highest_recorded_inr": 2590,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 2590,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/ant-esports-ice-100-air-mini-mesh-m-atx-mini-tower-cabinet-white/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports ICE-150TG Mesh ATX Mid Tower Case",
+   "category": "Cabinet",
+   "brand": "Ant Esports",
+   "specs": {
+    "form_factor": "ATX Mid Tower"
+   },
+   "image": "https://m.media-amazon.com/images/I/917M3S0xO7L.SS700.jpg",
+   "cheapest_inr": 3280,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/ant-esports-ice-150tg-mid-tower-cabinet",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 3280,
+   "highest_recorded_inr": 3280,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 3280,
+     "day": "2026-12-19",
+     "url": "https://mdcomputers.in/product/ant-esports-ice-150tg-mid-tower-cabinet",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports ICE-170TG ATX Mid Tower Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "Ant Esports",
+   "specs": "Mid tower ATX, front glass panel, 4 fans pre-installed, 360mm front radiator, CPU cooler up to 175mm, 2x SSD/HDD",
+   "image": "https://gamesncomps.com/wp-content/uploads/2023/11/3-20-1.jpg",
+   "cheapest_inr": 3900,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/ant-esports-ice-170tg-atx-mid-tower-cabinet-black/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 3900,
+   "highest_recorded_inr": 3900,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 3900,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/ant-esports-ice-170tg-atx-mid-tower-cabinet-black/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports ICE-300 Mesh V2 Cabinet",
+   "category": "Cabinet",
+   "brand": "Ant Esports",
+   "specs": "ATX mid-tower, ATX/Micro-ATX/Mini-ITX, mesh front, 4x 120mm fans pre-installed",
+   "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/ice-300-mesh-v2-image-main-600x600_result.webp?v=1706520429",
+   "cheapest_inr": 3405,
+   "cheapest_store": "Amazon India (GamingNation checked)",
+   "cheapest_url": "",
+   "stock": "",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 3405,
+   "highest_recorded_inr": 3405,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Amazon India (GamingNation checked)",
+     "price_inr": 3405,
+     "day": "2026-12-19",
+     "url": "",
+     "stock": ""
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports ICE-311GT RGB (ATX) Mid Tower Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "Ant Esports",
+   "specs": {
+    "form_factor": "ATX Mid Tower",
+    "color": "Black"
+   },
+   "image": "https://itgadgetsonline.com/wp-content/uploads/2024/07/Ant-Esports-Chassis-ICE-311GT-5.webp",
+   "cheapest_inr": 4050,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/ant-esports-ice-311gt-rgb-atx-mid-tower-cabinet-black/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 3950,
+   "highest_recorded_inr": 4050,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 4050,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/ant-esports-ice-311gt-rgb-atx-mid-tower-cabinet-black/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports ICE-410TG ARGB White E-ATX Mid Tower Case",
+   "category": "Cabinet",
+   "brand": "Ant Esports",
+   "specs": {
+    "form_factor": "E-ATX Mid Tower",
+    "fans": "ARGB",
+    "color": "White"
+   },
+   "image": "https://gamesncomps.com/wp-content/uploads/2023/11/5-3-1.jpg",
+   "cheapest_inr": 4602,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/ant-esports-ice-410tg-white-mid-tower-cabinet",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 4602,
+   "highest_recorded_inr": 4602,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 4602,
+     "day": "2026-12-19",
+     "url": "https://mdcomputers.in/product/ant-esports-ice-410tg-white-mid-tower-cabinet",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports Si25 ATX Mid Tower Case",
+   "category": "Cabinet",
+   "brand": "Ant Esports",
+   "specs": {
+    "form_factor": "ATX Mid Tower",
+    "color": "Black"
+   },
+   "image": "https://m.media-amazon.com/images/I/71Aa9i2of4L.jpg",
+   "cheapest_inr": 2150,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/ant-esports-si25-mid-tower-cabinet/cabinet/case-under-inr-3500?sort=p.sort_order&order=ASC",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 2150,
+   "highest_recorded_inr": 2150,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 2150,
+     "day": "2026-12-19",
+     "url": "https://mdcomputers.in/product/ant-esports-si25-mid-tower-cabinet/cabinet/case-under-inr-3500?sort=p.sort_order&order=ASC",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports Titan Core 360 (Black)",
+   "category": "Cabinet",
+   "brand": "Ant Esports",
+   "specs": "Mid-tower E-ATX/ATX/Micro-ATX/Mini-ITX, mesh front, tempered glass, 4 ARGB fans, GPU up to 410mm, cooler up to 175mm, USB-C",
+   "image": "https://antesports.com/cdn/shop/files/7_99afca96-ad6b-4023-9ed0-3da79308b9f9.png?v=1789031227&width=1200",
+   "cheapest_inr": 5025,
+   "cheapest_store": "Rehan Computers",
+   "cheapest_url": "https://rehancomputers.in/product/ant-esports-titan-core-360-cabinet/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 5025,
+   "highest_recorded_inr": 5025,
+   "records": 2,
+   "stores": [
+    {
+     "store": "Rehan Computers",
+     "price_inr": 5025,
+     "day": "2026-12-22",
+     "url": "https://rehancomputers.in/product/ant-esports-titan-core-360-cabinet/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Antec CX800 ARGB with 3 Fans ATX Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "Antec",
+   "specs": {
+    "form_factor": "ATX",
+    "fans": "3 ARGB",
+    "color": "Black"
+   },
+   "image": "https://img.modxcomputers.com/modx/1753705231377-cx800-argb-bk-image-main0.jpg",
+   "cheapest_inr": 5490,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=tag_antec",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 5490,
+   "highest_recorded_inr": 5490,
+   "records": 3,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 5490,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=tag_antec",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Antec ST5M ARGB with 4 Fans M-ATX Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "Antec",
+   "specs": {
+    "form_factor": "M-ATX",
+    "fans": "4 ARGB",
+    "color": "Black"
+   },
+   "image": "https://img.modxcomputers.com/modx/1767175614024-Antec_ST5M_BF_render-1R-scaled.jpg",
+   "cheapest_inr": 2819,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/antec-st5m-argb-micro-atx-mini-tower-gaming-cabinet-black/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 2819,
+   "highest_recorded_inr": 2990,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 2819,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/antec-st5m-argb-micro-atx-mini-tower-gaming-cabinet-black/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Antec Torque EATX Mid Tower Cabinet (White)",
+   "category": "Cabinet",
+   "brand": "Antec",
+   "specs": "E-ATX/ATX/Micro-ATX/ITX open-frame mid-tower, white aluminium, 4mm tempered glass both sides, GPU up to 450mm, 360mm radiator support",
+   "image": "https://c1.neweggimages.com/productimage/nb1280/11-129-248-V89.jpg",
+   "cheapest_inr": 34999,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/antec-torque-white-e-atx-mid-tower-cabinet",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 34999,
+   "highest_recorded_inr": 34999,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 34999,
+     "day": "2026-12-19",
+     "url": "https://elitehubs.com/products/antec-torque-white-e-atx-mid-tower-cabinet",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "C3 ARGB White",
+   "category": "Cabinet",
+   "brand": "Antec",
+   "specs": "ATX mid-tower, 270-degree panoramic tempered glass, 4x ARGB PWM fans, 360mm radiator support",
+   "image": "https://infinitetech.co.za/wp-content/uploads/2026/05/C3-ARGB-W_hr_09.jpg",
+   "cheapest_inr": 8490,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/c-3-white-with-4-argb-fans",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 8490,
+   "highest_recorded_inr": 8490,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 8490,
+     "day": "2026-12-22",
+     "url": "https://bitkart.com/products/c-3-white-with-4-argb-fans",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "CG330 3F Black",
+   "category": "Cabinet",
+   "brand": "DeepCool",
+   "specs": "Micro-ATX dual-chamber panoramic, pillarless tempered glass, 3x ARGB fans (2 reverse-blade side + 1 rear)",
+   "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cases/CG330_3F/Gallery/756X996/01.png?auto=format,compress",
+   "cheapest_inr": 4799,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/deepcool-cg330-3f-micro-atx-dual-chamber-gaming-cabinet-black-with-3-argb-fans",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 4799,
+   "highest_recorded_inr": 4799,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 4799,
+     "day": "2026-12-22",
+     "url": "https://bitkart.com/products/deepcool-cg330-3f-micro-atx-dual-chamber-gaming-cabinet-black-with-3-argb-fans",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "CH370 WH White",
+   "category": "Cabinet",
+   "brand": "DeepCool",
+   "specs": "Micro-ATX mini-tower, 1x120mm rear fan, tempered glass, 360mm front radiator support, GPU up to 378mm",
+   "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cases/CH370_WH/Gallery/800X800/01.jpg",
+   "cheapest_inr": 4699,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/deepcool-ch370-wh-micro-atx-gaming-cabinet-white",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 4699,
+   "highest_recorded_inr": 4699,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 4699,
+     "day": "2026-12-22",
+     "url": "https://bitkart.com/products/deepcool-ch370-wh-micro-atx-gaming-cabinet-white",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Cooler Master Elite 350 ARGB (Black)",
+   "category": "Cabinet",
+   "brand": "Cooler Master",
+   "specs": "Mini-tower, Micro-ATX/Mini-ITX, tempered glass, 4x120mm ARGB fans, GPU up to 317mm, cooler up to 163mm, USB-C front I/O",
+   "image": "https://a.storyblok.com/f/281110/2400x2400/5c906070b7/elite-350-black-01.png/m/1920x0/smart",
+   "cheapest_inr": 4680,
+   "cheapest_store": "ITGadgetsOnline",
+   "cheapest_url": "https://itgadgetsonline.com/product/cooler-master-elite-350-black-argb/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 4680,
+   "highest_recorded_inr": 4680,
+   "records": 4,
+   "stores": [
+    {
+     "store": "ITGadgetsOnline",
+     "price_inr": 4680,
+     "day": "2026-12-22",
+     "url": "https://itgadgetsonline.com/product/cooler-master-elite-350-black-argb/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Cooler Master HAF 500 White E-ATX Mid Tower Case",
+   "category": "Cabinet",
+   "brand": "Cooler Master",
+   "specs": {
+    "Form factor": "E-ATX Mid Tower",
+    "Pre-installed fans": "Dual 200mm ARGB",
+    "Radiator support": "Dual 360mm (top and front)"
+   },
+   "image": "https://www.coolermaster.com/on/demandware.static/-/Sites-cooler-master-main/default/dw8fcc03e9/Assets/haf-500/large/haf500-gallery-12.png",
+   "cheapest_inr": 10900,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/cooler-master-haf-mid-tower-cabinet-h500-wgnn-s00",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 10900,
+   "highest_recorded_inr": 10900,
+   "records": 4,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 10900,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/cooler-master-haf-mid-tower-cabinet-h500-wgnn-s00",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Cooler Master HAF II 500 E-ATX Full Tower Workstation Case",
+   "category": "Cabinet",
+   "brand": "Cooler Master",
+   "specs": {
+    "form_factor": "E-ATX Full Tower",
+    "fans": "2x220mm front, 1x180mm rear"
+   },
+   "image": "https://www.hardwareluxx.ru/images/cdn02/uploads/2026/Oct/strong_media_u6/cooler_master_haf_ii_500_00_680px.jpg",
+   "cheapest_inr": 17600,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/cooler-master-hafII-500-full-tower-cabinet-h500g2-kgnn-s00",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 17600,
+   "highest_recorded_inr": 17600,
+   "records": 4,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 17600,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/cooler-master-hafII-500-full-tower-cabinet-h500g2-kgnn-s00",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Cooler Master MasterBox 520 Mesh ARGB White Mid Tower Cabinet",
+   "category": "Cabinet",
+   "brand": "Cooler Master",
+   "specs": {
+    "form_factor": "Mid Tower",
+    "fans": "ARGB",
+    "color": "White"
+   },
+   "image": "https://www.coolermaster.com/on/demandware.static/-/Sites-cooler-master-main/default/dwec91d9ec/Assets/masterbox-520-mesh/large/mb520-mesh-white-gallery-4.png",
+   "cheapest_inr": 7400,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/cooler-master-masterbox-520-mesh-argb-white-mid-tower-cabinet-with-tempered-glass-side-panel-mb520-wgnn-s00/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 7400,
+   "highest_recorded_inr": 7400,
+   "records": 3,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 7400,
+     "day": "2026-12-22",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/cooler-master-masterbox-520-mesh-argb-white-mid-tower-cabinet-with-tempered-glass-side-panel-mb520-wgnn-s00/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Cooler Master MasterBox 600 ARGB E-ATX White Cabinet",
+   "category": "Cabinet",
+   "brand": "Cooler Master",
+   "specs": "E-ATX/ATX/M-ATX/ITX mid tower, white, 420mm radiator + 410mm GPU space, 3x 140mm SickleFlow ARGB + 1x 120mm CF120 ARGB pre-installed, MB600-WGNN-S00",
+   "image": "https://www.coolermaster.com/on/demandware.static/-/Sites-cooler-master-main/default/dwdf4f0f32/Assets/masterbox-600/large/mb600-white-gallery-01.png",
+   "cheapest_inr": 8200,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/cooler-master-masterbox-600-argb-e-atx-mid-tower-cabinet-white-mb600-wgnn-s00/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 8200,
+   "highest_recorded_inr": 8200,
+   "records": 3,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 8200,
+     "day": "2026-12-22",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/cooler-master-masterbox-600-argb-e-atx-mid-tower-cabinet-white-mb600-wgnn-s00/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Cooler Master MasterBox TD500 Mesh V2 White Cabinet",
+   "category": "Cabinet",
+   "brand": "Cooler Master",
+   "specs": "ATX mid tower (E-ATX up to 12x10.7in), polygonal mesh front, 3x 120mm ARGB fans, TG side, USB-C, GPU up to 410mm, 360mm radiator",
+   "image": "https://www.coolermaster.com/on/demandware.static/-/Sites-cooler-master-main/default/dw03b7a00a/Assets/masterbox-td500-mesh-v2/large/td500-mesh-v2-white-gallery-1-0110.png",
+   "cheapest_inr": 8250,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/cooler-master-masterbox-td500-mesh-v2-mid-tower-atx-cabinet-white-td500v2-wgnn-s00/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 8250,
+   "highest_recorded_inr": 8250,
+   "records": 4,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 8250,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/cooler-master-masterbox-td500-mesh-v2-mid-tower-atx-cabinet-white-td500v2-wgnn-s00/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Corsair 3000D Airflow SI Edition White Cabinet",
+   "category": "Cabinet",
+   "brand": "Corsair",
+   "specs": "ATX mid tower, perforated steel front, TG side, no fans included, up to 8x 120mm fans, GPU up to 360mm, 360mm radiator",
+   "image": "https://m.media-amazon.com/images/I/81adwAaq0-L._SL1500_.jpg",
+   "cheapest_inr": 4999,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/corsair-3000d-airflow-si-edition-atx-mid-tower-cabinet-white/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 4999,
+   "highest_recorded_inr": 4999,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 4999,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/corsair-3000d-airflow-si-edition-atx-mid-tower-cabinet-white/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Corsair 3500X RS-R ARGB White E-ATX Cabinet",
+   "category": "Cabinet",
+   "brand": "Corsair",
+   "specs": "E-ATX mid tower, white, wraparound glass, 3x RS120-R ARGB fans pre-installed, 360mm radiator, reverse-connector motherboard support, CC-9011323-WW",
+   "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Cases/3500x/gallery/CC-9011323-WW/CC-9011323-WW_01.png",
+   "cheapest_inr": 9300,
+   "cheapest_store": "PCStudio",
+   "cheapest_url": "https://www.pcstudio.in/product/corsair-3500x-rs-r-argb-white-e-atx-mid-tower-cabinet/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 9300,
+   "highest_recorded_inr": 9300,
+   "records": 4,
+   "stores": [
+    {
+     "store": "PCStudio",
+     "price_inr": 9300,
+     "day": "2026-12-22",
+     "url": "https://www.pcstudio.in/product/corsair-3500x-rs-r-argb-white-e-atx-mid-tower-cabinet/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Corsair 4000D Airflow ATX Mid Tower Case (Black)",
+   "category": "Cabinet",
+   "brand": "Corsair",
+   "specs": "Mid-tower ATX Black, tempered glass, 2x120mm AirGuide fans, GPU max 360mm, cooler max 170mm, 360mm radiator support",
+   "image": "https://assets.corsair.com/image/upload/c_pad,q_85,h_1100,w_1100,f_auto/products/Cases/base-4000d-airflow-config/Gallery/4000D_AF_BLACK_42.webp",
+   "cheapest_inr": 6760,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/corsair-4000d-airflow-mid-tower-cabinet-cc-9011200-ww",
+   "stock": "out of stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 6760,
+   "highest_recorded_inr": 6760,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 6760,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/corsair-4000d-airflow-mid-tower-cabinet-cc-9011200-ww",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Corsair 7000D Airflow ATX Full Tower Case",
+   "category": "Cabinet",
+   "brand": "Corsair",
+   "specs": "Full-tower ATX, black, 3x 140mm AirGuide fans included, tempered glass side panel, GPU up to 450mm, radiator support up to 480mm",
+   "image": "https://plecom.imgix.net/iil-261827-646796.jpg?w=600&h=600",
+   "cheapest_inr": 24500,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/cabinet/full-tower-cabinet/corsair-7000d-airflow-full-tower-cabinet-cc-9011218-ww?sort=p.price",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 24500,
+   "highest_recorded_inr": 24500,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 24500,
+     "day": "2026-12-19",
+     "url": "https://mdcomputers.in/product/cabinet/full-tower-cabinet/corsair-7000d-airflow-full-tower-cabinet-cc-9011218-ww?sort=p.price",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Corsair Carbide Series Spec-01 LED Mid-Tower Gaming Case (Red)",
+   "category": "Cabinet",
+   "brand": "Corsair",
+   "specs": "ATX/Micro-ATX/Mini-ITX mid-tower, red LED 120mm front fan included, side panel window, GPU up to 420mm, CPU cooler up to 150mm",
+   "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/corsair/cabinet/cc-9011050-ww/cc-9011050-ww-1-350x350.jpg",
+   "cheapest_inr": 2965,
+   "cheapest_store": "Vedant Computers",
+   "cheapest_url": "https://www.vedantcomputers.com/corsair-carbide-series-spec-01-led-mid-tower-gaming-case-red-cc-9011050-ww",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 2965,
+   "highest_recorded_inr": 2965,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Vedant Computers",
+     "price_inr": 2965,
+     "day": "2026-12-19",
+     "url": "https://www.vedantcomputers.com/corsair-carbide-series-spec-01-led-mid-tower-gaming-case-red-cc-9011050-ww",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Corsair Frame 4000D RS ARGB (Black) Cabinet",
+   "category": "Cabinet",
+   "brand": "Corsair",
+   "specs": {
+    "fans": "ARGB",
+    "color": "Black"
+   },
+   "image": "https://img.modxcomputers.com/modx/1753701532493-CC-9011296-WW_01-Photoroom.png",
+   "cheapest_inr": 7699,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/corsair-frame-4000d-rs-argb-modular-mid-tower-atx-cabinet-with-3x-rs120-argb-fans-black/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 7699,
+   "highest_recorded_inr": 8990,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 7699,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/corsair-frame-4000d-rs-argb-modular-mid-tower-atx-cabinet-with-3x-rs120-argb-fans-black/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Corsair Frame 4000D RS ARGB (White) Cabinet",
+   "category": "Cabinet",
+   "brand": "Corsair",
+   "specs": {
+    "fans": "ARGB",
+    "color": "White"
+   },
+   "image": "https://img.modxcomputers.com/modx/1753701532970-cc-9011297-ww-image-main0.jpg",
+   "cheapest_inr": 8990,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=corsair_deepcool",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 8990,
+   "highest_recorded_inr": 8990,
+   "records": 2,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 8990,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=corsair_deepcool",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Corsair Obsidian Series 750D Airflow Edition Full Tower ATX Case (Black)",
+   "category": "Cabinet",
+   "brand": "Corsair",
+   "specs": "Full-tower, E-ATX/ATX/Micro-ATX/XL-ATX/Mini-ITX, black steel/brushed aluminium, 3x AF140L fans included, GPU up to 450mm, top 360mm radiator support",
+   "image": "https://assets.corsair.com/image/upload/c_limit,f_auto,q_85,w_1600,h_1600/products/Cases/CC-9011078-WW/Gallery/750D_AF_001.webp",
+   "cheapest_inr": 13190,
+   "cheapest_store": "Vedant Computers",
+   "cheapest_url": "https://www.vedantcomputers.com/corsair-obsidian-series-750d-airflow-edition-full-tower-atx-case-black-cc-9011078-ww",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 13190,
+   "highest_recorded_inr": 13190,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Vedant Computers",
+     "price_inr": 13190,
+     "day": "2026-12-19",
+     "url": "https://www.vedantcomputers.com/corsair-obsidian-series-750d-airflow-edition-full-tower-atx-case-black-cc-9011078-ww",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Cougar CFV235 Mesh Vision ARGB CEB Mid Tower Case",
+   "category": "Cabinet",
+   "brand": "Cougar",
+   "specs": {
+    "form_factor": "CEB Mid Tower",
+    "fans": "ARGB"
+   },
+   "image": "https://img.terabyteshop.com.br/produto/m/gabinete-gamer-cougar-cfv235-mesh-vision-mid-tower-vidro-temperado-atx-sem-fonte-tela-lcd-ips-com-6-fans-argb-preto-382da400007_262857.jpg",
+   "cheapest_inr": 17400,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/cougar-cfv235-mesh-vision-mid-tower-cabinet-cgr-2da4b-mv",
+   "stock": "",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 17400,
+   "highest_recorded_inr": 17400,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 17400,
+     "day": "2026-12-19",
+     "url": "https://mdcomputers.in/product/cougar-cfv235-mesh-vision-mid-tower-cabinet-cgr-2da4b-mv",
+     "stock": ""
+    }
+   ]
+  },
+  {
+   "part": "Cougar OmnyX ARGB ATX Mid Tower Case",
+   "category": "Cabinet",
+   "brand": "Cougar",
+   "specs": {
+    "form_factor": "ATX Mid Tower",
+    "fans": "4 x 160mm ARGB PWM",
+    "color": "Black",
+    "gpu_clearance": "380mm"
+   },
+   "image": "https://cdn.insales-shop.ru/r/AUG_0cnekkQ/rs:fit:1000:0:1/q:100/plain/images/products/1/7897/3265642201/275265.@webp",
+   "cheapest_inr": 12880,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/cougar-omnyx-mid-tower-cabinet-cgr-2wa3b-rgb",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 12880,
+   "highest_recorded_inr": 12880,
+   "records": 4,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 12880,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/cougar-omnyx-mid-tower-cabinet-cgr-2wa3b-rgb",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Cougar OmnyX ARGB White ATX Mid Tower Case",
+   "category": "Cabinet",
+   "brand": "Cougar",
+   "specs": {
+    "form_factor": "ATX Mid Tower",
+    "fans": "4 x 160mm ARGB PWM",
+    "color": "White",
+    "gpu_clearance": "380mm"
+   },
+   "image": "https://rockpc.bg/wp-content/uploads/2026/11/asbis-50283-52579b3121.png",
+   "cheapest_inr": 13150,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/cougar-omnyx-wh-mid-tower-cabinet-cgr-2wa3w-rgb",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 13150,
+   "highest_recorded_inr": 13150,
+   "records": 4,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 13150,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/cougar-omnyx-wh-mid-tower-cabinet-cgr-2wa3w-rgb",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool CC310, 1 Fan, M-ATX Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "DeepCool",
+   "specs": {
+    "form_factor": "M-ATX",
+    "fans": "1",
+    "color": "Black"
+   },
+   "image": "https://img.modxcomputers.com/modx-images/1790663627679-01.avif",
+   "cheapest_inr": 2790,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=corsair_deepcool",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 2790,
+   "highest_recorded_inr": 2790,
+   "records": 2,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 2790,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=corsair_deepcool",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool CC350 4F, 4 ARGB Fans, M-ATX Mid-Tower Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "DeepCool",
+   "specs": {
+    "form_factor": "M-ATX Mid-Tower",
+    "fans": "4 ARGB",
+    "color": "Black"
+   },
+   "image": "https://img.modxcomputers.com/modx-images/1795437753724-1.avif",
+   "cheapest_inr": 3490,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=corsair_deepcool",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 3490,
+   "highest_recorded_inr": 3490,
+   "records": 2,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 3490,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=corsair_deepcool",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool CC360 ARGB, 3 ARGB Fans, M-ATX Mid-Tower Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "DeepCool",
+   "specs": {
+    "form_factor": "M-ATX Mid-Tower",
+    "fans": "3 ARGB",
+    "color": "Black"
+   },
+   "image": "https://img.modxcomputers.com/modx-images/1795438168566-1.avif",
+   "cheapest_inr": 3790,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=corsair_deepcool",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 3790,
+   "highest_recorded_inr": 3790,
+   "records": 2,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 3790,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=corsair_deepcool",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool CC550 4F, 4 ARGB Fans, ATX Mid-Tower Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "DeepCool",
+   "specs": {
+    "form_factor": "ATX Mid-Tower",
+    "fans": "4 ARGB",
+    "color": "Black"
+   },
+   "image": "https://img.modxcomputers.com/modx-images/1795436346691-1.avif",
+   "cheapest_inr": 3990,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=corsair_deepcool",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 3990,
+   "highest_recorded_inr": 3990,
+   "records": 2,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 3990,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=corsair_deepcool",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool CG530 4F ARGB (Black) Cabinet",
+   "category": "Cabinet",
+   "brand": "DeepCool",
+   "specs": {
+    "fans": "4 ARGB",
+    "color": "Black"
+   },
+   "image": "https://img.modxcomputers.com/modx/1753702076129-DeepCool-CG530-4F-ARGB-Black.webp",
+   "cheapest_inr": 6490,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=corsair_deepcool",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 6490,
+   "highest_recorded_inr": 6490,
+   "records": 2,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 6490,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=corsair_deepcool",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool CG530 4F White ARGB ATX Mid Tower Case",
+   "category": "Cabinet",
+   "brand": "DeepCool",
+   "specs": {
+    "Form factor": "ATX Mid Tower, Dual Chamber",
+    "Motherboard support": "ATX, M-ATX, M-ITX",
+    "Pre-installed fans": "4x 120mm PWM ARGB",
+    "Radiator support": "Top up to 360mm"
+   },
+   "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cases/CG530_WH_4F/Overview/01.png?fm=webp&q=60",
+   "cheapest_inr": 5950,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/deepcool-cg-series-4f-mid-tower-cabinet-r-cg530-whada4-g-1",
+   "stock": "",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 5950,
+   "highest_recorded_inr": 5950,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 5950,
+     "day": "2026-12-19",
+     "url": "https://mdcomputers.in/product/deepcool-cg-series-4f-mid-tower-cabinet-r-cg530-whada4-g-1",
+     "stock": ""
+    }
+   ]
+  },
+  {
+   "part": "DeepCool CG580 4F WH ARGB Cabinet (White)",
+   "category": "Cabinet",
+   "brand": "DeepCool",
+   "specs": {
+    "fans": "4 ARGB",
+    "color": "White"
+   },
+   "image": "https://img.modxcomputers.com/modx/1753702075989-DeepCool-CG580-4F-ARGB-White.webp",
+   "cheapest_inr": 8990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/cg580-4f-argb-atx-mid-tower-cabinet-white",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 7990,
+   "highest_recorded_inr": 8990,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 8990,
+     "day": "2026-12-22",
+     "url": "https://bitkart.com/products/cg580-4f-argb-atx-mid-tower-cabinet-white",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool CG580 MESH 2F, 2 ARGB Fans, ATX Mid-Tower Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "DeepCool",
+   "specs": {
+    "form_factor": "ATX Mid-Tower",
+    "fans": "2 ARGB",
+    "color": "Black"
+   },
+   "image": "https://img.modxcomputers.com/modx-images/1795438440444-1.avif",
+   "cheapest_inr": 7690,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=corsair_deepcool",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 7690,
+   "highest_recorded_inr": 7690,
+   "records": 2,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 7690,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=corsair_deepcool",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool CG590 MESH 2F, 2 ARGB Fans, ATX Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "DeepCool",
+   "specs": {
+    "form_factor": "ATX",
+    "fans": "2 ARGB",
+    "color": "Black"
+   },
+   "image": "https://img.modxcomputers.com/modx-images/1790662318089-01.avif",
+   "cheapest_inr": 7749,
+   "cheapest_store": "Aashirwad Computers",
+   "cheapest_url": "https://aashirwadcomputers.in/product/deepcool-cg590-mesh-2f-cabinet/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 7749,
+   "highest_recorded_inr": 7990,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Aashirwad Computers",
+     "price_inr": 7749,
+     "day": "2026-12-22",
+     "url": "https://aashirwadcomputers.in/product/deepcool-cg590-mesh-2f-cabinet/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool CH160 Plus M-ATX Mini Tower Case",
+   "category": "Cabinet",
+   "brand": "DeepCool",
+   "specs": "Mini-tower Black, M-ATX/Mini-ITX, mesh, GPU max 342mm, cooler max 164mm, 240mm top radiator, model R-CH160-BKNGM0-G",
+   "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cases/CH160_PLUS/Overview/01.png?fm=webp&q=60",
+   "cheapest_inr": 5415,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/deepcool-ch160-plus-mini-tower-cabinet-r-ch160-bkngm0-g",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 5415,
+   "highest_recorded_inr": 5415,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 5415,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/deepcool-ch160-plus-mini-tower-cabinet-r-ch160-bkngm0-g",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool CH160 Plus White M-ATX Mini Tower Case",
+   "category": "Cabinet",
+   "brand": "DeepCool",
+   "specs": "Mini-tower White, M-ATX/Mini-ITX, mesh, GPU max 342mm, cooler max 164mm, 240mm top radiator, model R-CH160-WHNGM0-G",
+   "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cases/CH160_PLUS_WH/Overview/01.png?fm=webp&q=60",
+   "cheapest_inr": 5625,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/deepcool-ch160-plus-white-mini-tower-cabinet-r-ch160-whngm0-g",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 5625,
+   "highest_recorded_inr": 5625,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 5625,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/deepcool-ch160-plus-white-mini-tower-cabinet-r-ch160-whngm0-g",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool CH260 Micro-ATX Mini Tower White Cabinet",
+   "category": "Cabinet",
+   "brand": "DeepCool",
+   "specs": "Micro-ATX/Mini-ITX mini tower, white, full steel mesh, tempered glass, 438x225x312.5mm, top 360mm radiator, USB-C Gen2, R-CH260-WHNGM0-G-1",
+   "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cases/CH260_WH/Overview/01.png?fm=webp&q=60",
+   "cheapest_inr": 6600,
+   "cheapest_store": "PCStudio",
+   "cheapest_url": "https://www.pcstudio.in/product/deepcool-ch260-m-atx-mini-tower-cabinet-white/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 6500,
+   "highest_recorded_inr": 6600,
+   "records": 4,
+   "stores": [
+    {
+     "store": "PCStudio",
+     "price_inr": 6600,
+     "day": "2026-12-22",
+     "url": "https://www.pcstudio.in/product/deepcool-ch260-m-atx-mini-tower-cabinet-white/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool CH560 Digital Mesh ARGB (E-ATX) Mid Tower Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "DeepCool",
+   "specs": {
+    "form_factor": "E-ATX Mid Tower",
+    "fans": "ARGB",
+    "color": "Black"
+   },
+   "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/r-ch560-bkape4d-g-1-image-1-600x600-1.webp",
+   "cheapest_inr": 9160,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/deepcool-ch-digital-mid-tower-cabinet-r-ch560-bkape4d-g-1",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 9160,
+   "highest_recorded_inr": 9160,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 9160,
+     "day": "2026-12-19",
+     "url": "https://mdcomputers.in/product/deepcool-ch-digital-mid-tower-cabinet-r-ch560-bkape4d-g-1",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool CH560 Mesh ARGB Black Cabinet",
+   "category": "Cabinet",
+   "brand": "DeepCool",
+   "specs": "E-ATX mid tower, mesh front, hybrid TG side, 3x 140mm ARGB front + 120mm ARGB rear fans, GPU up to 380mm, cooler up to 175mm, 360mm radiator",
+   "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cases/CH560/Overview/01_01.png?auto=format,compress",
+   "cheapest_inr": 8225,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/deepcool-ch560-mesh-argb-e-atx-black/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 8225,
+   "highest_recorded_inr": 8225,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 8225,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/deepcool-ch560-mesh-argb-e-atx-black/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Fractal Design Define 7 Compact White Mid Tower Cabinet",
+   "category": "Cabinet",
+   "brand": "Fractal Design",
+   "specs": {
+    "form_factor": "Mid Tower",
+    "color": "White"
+   },
+   "image": "https://www.igoods.co.in/wp-content/uploads/2021/08/61jsre6OLNL._SL1500_.jpg",
+   "cheapest_inr": 14490,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/fractal-design-define-7-compact-white-mid-tower-cabinet-fd-c-def7c-05/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 14490,
+   "highest_recorded_inr": 14490,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 14490,
+     "day": "2026-12-19",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/fractal-design-define-7-compact-white-mid-tower-cabinet-fd-c-def7c-05/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Fractal Design North Chalk White TG Clear",
+   "category": "Cabinet",
+   "brand": "Fractal Design",
+   "specs": {
+    "Form factor": "ATX Mid Tower"
+   },
+   "image": "https://assets.fractal-design.com/images/uxzbxy2o/production/773740fe83428d98790375f8d542810a68bae1e5-2560x2560.jpg?w=2560&q=75&auto=format",
+   "cheapest_inr": 19990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/collections/cabinets/products/fractal-design-north-chalk-white-tg-clear",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 19990,
+   "highest_recorded_inr": 19990,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 19990,
+     "day": "2026-12-22",
+     "url": "https://bitkart.com/collections/cabinets/products/fractal-design-north-chalk-white-tg-clear",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Fractal Design North XL Chalk White TG Clear Cabinet",
+   "category": "Cabinet",
+   "brand": "Fractal Design",
+   "specs": "E-ATX full tower, oak wood front, clear TG side, 3x 140mm Aspect PWM fans, GPU up to 413mm, cooler up to 185mm, 420mm front radiator, USB-C 20Gbps",
+   "image": "https://assets.fractal-design.com/images/uxzbxy2o/production/3d4a1a4413118d9482eb48e56791856bc0aece3a-2560x2560.jpg?w=2560&q=75&auto=format",
+   "cheapest_inr": 24890,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/fractal-design-north-xl-chalk-white-tg-clear-cabinet-white",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 24890,
+   "highest_recorded_inr": 24890,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 24890,
+     "day": "2026-12-22",
+     "url": "https://shop.clarioncomputers.in/product/fractal-design-north-xl-chalk-white-tg-clear-cabinet-white",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Fractal Design Pop 2 Vision White RGB",
+   "category": "Cabinet",
+   "brand": "Fractal",
+   "specs": "FD-C-POV2A-03, dual-chamber panoramic glass, E-ATX up to 280mm/ATX/mATX/ITX, 4x Aspect 12X Reverse RGB 120mm fans, GPU up to 412mm, cooler up to 172mm, top radiator up to 360mm, PSU up to 190mm, 434x297x441mm",
+   "image": "https://assets.fractal-design.com/images/uxzbxy2o/production/c30bc6e4d472257d2c608bf6cd0b5814715d0f58-2560x2560.jpg?w=1080&q=75&auto=format",
+   "cheapest_inr": 13990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/fractal-design-pop-2-vision-with-4-argb-fans-white",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 13990,
+   "highest_recorded_inr": 13990,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 13990,
+     "day": "2026-12-22",
+     "url": "https://bitkart.com/products/fractal-design-pop-2-vision-with-4-argb-fans-white",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gamdias Talos E3 Mesh ARGB ATX Mid Tower Cabinet (White)",
+   "category": "Cabinet",
+   "brand": "Gamdias",
+   "specs": {
+    "Form factor": "ATX Mid Tower",
+    "Motherboard support": "ATX, Micro-ATX, Mini-ITX",
+    "Pre-installed fans": "3x 120mm ARGB",
+    "Radiator support": "Front up to 360mm, Top 240mm"
+   },
+   "image": "https://www.gamdias.com/img/case/TALOS_E3_MESH_WH/TALOS_E3_MESH_WH_Exh1.webp",
+   "cheapest_inr": 3300,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/gamdias-talos-e3-mesh-argb-atx-tg-mid-tower-cabinet-white",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 3300,
+   "highest_recorded_inr": 3300,
+   "records": 4,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 3300,
+     "day": "2026-12-22",
+     "url": "https://elitehubs.com/products/gamdias-talos-e3-mesh-argb-atx-tg-mid-tower-cabinet-white",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "H7 Flow RGB (2024) Black",
+   "category": "Cabinet",
+   "brand": "NZXT",
+   "specs": "ATX mid-tower (E-ATX/Micro-ATX/Mini-ITX), F360 RGB Core front fan, up to 10 fans, tempered glass",
+   "image": "https://nzxt.com/images/width=2000,format=auto/6983d35fc44448101b06847a6332cd6ae0251b5d8e6f28661ea181f68379a86a",
+   "cheapest_inr": 14740,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/nzxt-h7-flow-rgb-2024-black/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 14740,
+   "highest_recorded_inr": 14740,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 14740,
+     "day": "2026-12-22",
+     "url": "https://computechstore.in/product/nzxt-h7-flow-rgb-2024-black/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "HYTE Y40 ATX White Cabinet",
+   "category": "Cabinet",
+   "brand": "HYTE",
+   "specs": "ATX mid tower, white, 2-piece panoramic glass, vertical GPU support up to 4 slots, CS-HYTE-Y40-WW",
+   "image": "https://hyte.com/_next/image?url=https%3A%2F%2Fcontent.ibuypower.com%2FHYTE%2FY40%2Fimage_8-3x.png&w=3840&q=75",
+   "cheapest_inr": 12999,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/hyte-y40-atx-mid-tower-cabinet-white-cs-hyte-y40-ww/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 12999,
+   "highest_recorded_inr": 12999,
+   "records": 4,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 12999,
+     "day": "2026-12-22",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/hyte-y40-atx-mid-tower-cabinet-white-cs-hyte-y40-ww/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "HYTE Y50 RGB ATX Premium Case (Pitch Black)",
+   "category": "Cabinet",
+   "brand": "HYTE",
+   "specs": {
+    "form_factor": "ATX",
+    "color": "Pitch Black"
+   },
+   "image": "https://img.modxcomputers.com/modx-images/1791006391645-de52bd2c45063ad85b1dee35edcb9367e895b88f-4000x4000.avif",
+   "cheapest_inr": 13499,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/hyte-y50-argb-mid-tower-gaming-cabinet-pitch-black",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 13499,
+   "highest_recorded_inr": 14490,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 13499,
+     "day": "2026-12-22",
+     "url": "https://shop.clarioncomputers.in/product/hyte-y50-argb-mid-tower-gaming-cabinet-pitch-black",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "HYTE Y50 RGB ATX Premium Case (Snow White)",
+   "category": "Cabinet",
+   "brand": "HYTE",
+   "specs": {
+    "form_factor": "ATX",
+    "color": "Snow White"
+   },
+   "image": "https://img.modxcomputers.com/modx-images/1790863954967-download.avif",
+   "cheapest_inr": 14990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/collections/cabinets/products/hyte-y50-e-atx-mid-tower-cabinet-white-with-4-argb-fans",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 14490,
+   "highest_recorded_inr": 14990,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 14990,
+     "day": "2026-12-22",
+     "url": "https://bitkart.com/collections/cabinets/products/hyte-y50-e-atx-mid-tower-cabinet-white-with-4-argb-fans",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "HYTE Y70 Matcha Milk E-ATX Mid Tower Cabinet",
+   "category": "Cabinet",
+   "brand": "HYTE",
+   "specs": "70.7L dual-chamber mid-tower, panoramic tempered glass, E-ATX/ATX/mATX/ITX support, 4-slot vertical GPU up to 422mm, included PCIe 4.0 x16 riser, up to 10 fans, 360mm top and side radiator support, USB-C front I/O",
+   "image": "https://cdn11.bigcommerce.com/s-k28u1tc9ki/product_images/attribute_rule_images/273_source_1753202844.jpg",
+   "cheapest_inr": 20949,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/hyte-y70-e-atx-mid-tower-case-matcha-milk-cs-hyte-y70-mm/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 20949,
+   "highest_recorded_inr": 20999,
+   "records": 4,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 20949,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/hyte-y70-e-atx-mid-tower-case-matcha-milk-cs-hyte-y70-mm/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "HYTE Y70 Touch Infinite E-ATX Mid Tower Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "HYTE",
+   "specs": "E-ATX/ATX/mATX/ITX dual-chamber mid-tower, black, 14.5-inch 2.5K 60Hz touchscreen, PCIe 4.0 riser included, GPU up to 422mm, 360mm radiator support",
+   "image": "https://www.sv-comp.com/image/cache/catalog/HYTE/Y70%20BLACK/11-900x900.jpg",
+   "cheapest_inr": 42699,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/hyte-y70-touch-infinite-mid-tower-cabinet",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 38000,
+   "highest_recorded_inr": 42699,
+   "records": 4,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 42699,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/hyte-y70-touch-infinite-mid-tower-cabinet",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ICE-4000 RGB Black",
+   "category": "Cabinet",
+   "brand": "Ant Esports",
+   "specs": "ATX mid-tower, geometric mesh front, tempered glass, 3x120mm ARGB fans, GPU up to 330mm",
+   "image": "https://www.antesportsglobal.com/wp-content/uploads/2023/04/ICE-4000Black_2.jpg",
+   "cheapest_inr": 5999,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/ant-esports-ice-4000-rgb-mid-tower-atx-gaming-cabinet-black",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 5999,
+   "highest_recorded_inr": 5999,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 5999,
+     "day": "2026-12-22",
+     "url": "https://bitkart.com/products/ant-esports-ice-4000-rgb-mid-tower-atx-gaming-cabinet-black",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lian Li Lancool 207 Cabinet - White",
+   "category": "Cabinet",
+   "brand": "Lian Li",
+   "specs": "White, ATX/M-ATX/Mini-ITX, 2x140mm ARGB front + 2x120mm PWM fans, mesh panels, GPU max 375mm, cooler max 180mm, model LAN207RW",
+   "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/lian-li/cabinet/g99-lan207rw-in/g99-lan207rw-in-4-800x800.jpg",
+   "cheapest_inr": 8630,
+   "cheapest_store": "Vedant Computers",
+   "cheapest_url": "https://www.vedantcomputers.com/lian-li-lancool-207-g99-lan207rw-in",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 8630,
+   "highest_recorded_inr": 8630,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Vedant Computers",
+     "price_inr": 8630,
+     "day": "2026-12-22",
+     "url": "https://www.vedantcomputers.com/lian-li-lancool-207-g99-lan207rw-in",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lian Li Lancool 216 RGB E-ATX Black",
+   "category": "Cabinet",
+   "brand": "Lian Li",
+   "specs": "G99-LAN216RX-IN, mesh front/top, 2x160mm ARGB front + 1x140mm rear fans, E-ATX (under 280mm)/ATX/mATX/ITX, GPU up to 392mm, cooler up to 180.5mm, 360mm radiator front/top, USB-C",
+   "image": "https://lian-li.com/wp-content/uploads/2022/11/216_1031-035.png",
+   "cheapest_inr": 9700,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/lian-li-lancool-216-rgb-e-atx-mid-tower-cabinet-with-tempered-glass-side-panel-black-g99-lan216rx-in/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 9700,
+   "highest_recorded_inr": 9700,
+   "records": 4,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 9700,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/lian-li-lancool-216-rgb-e-atx-mid-tower-cabinet-with-tempered-glass-side-panel-black-g99-lan216rx-in/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lian Li Lancool 217 INF ARGB E-ATX Mid Tower Cabinet",
+   "category": "Cabinet",
+   "brand": "Lian Li",
+   "specs": {
+    "form_factor": "E-ATX Mid Tower",
+    "fans": "ARGB"
+   },
+   "image": "https://img.yenieera22.com/cdn/1000/1-e24bdc.png",
+   "cheapest_inr": 13020,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/lian-li-lancool-217-inf-argb-e-atx-mid-tower-cabinet-g99-lan217infx-in/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 13020,
+   "highest_recorded_inr": 13020,
+   "records": 4,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 13020,
+     "day": "2026-12-22",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/lian-li-lancool-217-inf-argb-e-atx-mid-tower-cabinet-g99-lan217infx-in/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lian Li O11 Dynamic EVO RGB E-ATX Black Cabinet",
+   "category": "Cabinet",
+   "brand": "Lian Li",
+   "specs": "E-ATX/ATX/M-ATX mid tower, black, front+side tempered glass, two L-shaped ARGB strips, up to 420mm top radiator, G99-O11DERGBX-IN",
+   "image": "https://lian-li.com/wp-content/uploads/2023/12/O11D-EVO-RBG_09.webp",
+   "cheapest_inr": 18600,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/lian-li-o11-dynamic-evo-rgb-e-atx-mid-tower-cabinet-black-g99-o11dergbx-in/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 18600,
+   "highest_recorded_inr": 18600,
+   "records": 3,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 18600,
+     "day": "2026-12-22",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/lian-li-o11-dynamic-evo-rgb-e-atx-mid-tower-cabinet-black-g99-o11dergbx-in/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lian Li O11 Dynamic Mini V2 Flow Black Cabinet",
+   "category": "Cabinet",
+   "brand": "Lian Li",
+   "specs": "ATX/M-ATX/Mini-ITX + back-connect, pillar-less TG front+side, 5 reverse-blade PWM fans, GPU up to 400mm, cooler up to 160mm, 360mm top radiator",
+   "image": "https://lian-li.com/wp-content/uploads/2025/07/o11mini_v2_00.webp",
+   "cheapest_inr": 10100,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/lian-li-o11-dynamic-mini-v2-flow-mid-tower-cabinet",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 10100,
+   "highest_recorded_inr": 10100,
+   "records": 4,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 10100,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/lian-li-o11-dynamic-mini-v2-flow-mid-tower-cabinet",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lian Li O11 Dynamic Mini V2 Flow White ATX Mid Tower Case",
+   "category": "Cabinet",
+   "brand": "Lian Li",
+   "specs": "ATX/M-ATX/Mini-ITX + ATX back-connect, white pillar-less tempered glass, 5 reverse-blade PWM fans, GPU up to 400mm, top 360mm radiator support",
+   "image": "https://www.caseking.de/on/demandware.static/-/Sites-master-catalog-caseking/default/dwd6605b4b/images/data/product/GELI/GELI-980/GELI-980_bb3d9734018f89654dd925fad3d1bfa77475b795.jpg",
+   "cheapest_inr": 10200,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/lian-li-o11-dynamic-mini-v2-flow-white-mid-tower-cabinet",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 10200,
+   "highest_recorded_inr": 10200,
+   "records": 4,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 10200,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/lian-li-o11-dynamic-mini-v2-flow-white-mid-tower-cabinet",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lian Li O11 Vision-M M-ATX Mini Tower Case",
+   "category": "Cabinet",
+   "brand": "Lian Li",
+   "specs": {
+    "Form factor": "M-ATX Mini Tower, Dual Chamber",
+    "GPU length": "Up to 410mm",
+    "Motherboard support": "M-ATX, Mini-ITX",
+    "Radiator support": "Top up to 360mm"
+   },
+   "image": "https://lian-li.com/wp-content/uploads/2026/05/o11vm-2.jpg",
+   "cheapest_inr": 7500,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/lian-li-o11-vision-m-mini-tower-cabinet-g99-o11vmx-in",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 7500,
+   "highest_recorded_inr": 7500,
+   "records": 4,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 7500,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/lian-li-o11-vision-m-mini-tower-cabinet-g99-o11vmx-in",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lian Li Vector V150 INF ARGB M-ATX Mini Tower Case",
+   "category": "Cabinet",
+   "brand": "Lian Li",
+   "specs": {
+    "form_factor": "M-ATX Mini Tower",
+    "fans": "ARGB"
+   },
+   "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw48cbe390/images/data/product/GELI/GELI-994/GELI-994_979d71095195d36e9dd2a326ee42b9cfd41b2687.jpg?sw=672",
+   "cheapest_inr": 8300,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/lian-li-vector-v150-inf-mini-tower-cabinet-g99-v150infx-in",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 8300,
+   "highest_recorded_inr": 8300,
+   "records": 4,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 8300,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/lian-li-vector-v150-inf-mini-tower-cabinet-g99-v150infx-in",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "MSI MAG FORGE 340R Airflow, 4 ARGB Fans, ATX Mid Tower Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "MSI",
+   "specs": {
+    "form_factor": "ATX Mid Tower",
+    "fans": "4 ARGB",
+    "color": "Black"
+   },
+   "image": "https://img.modxcomputers.com/modx/1784801821322-Frame-110-(34).png",
+   "cheapest_inr": 5490,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 5490,
+   "highest_recorded_inr": 5490,
+   "records": 3,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 5490,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "MSI MAG Forge 120A Airflow Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "MSI",
+   "specs": {
+    "color": "Black"
+   },
+   "image": "https://img.modxcomputers.com/modx/1753705133032-MSI-MAG-Forge-120A-Airflow-Black.webp",
+   "cheapest_inr": 4290,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 4290,
+   "highest_recorded_inr": 4290,
+   "records": 3,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 4290,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "MSI MAG Forge 130A Airflow (Black)",
+   "category": "Cabinet",
+   "brand": "MSI",
+   "specs": {
+    "color": "Black"
+   },
+   "image": "https://img.modxcomputers.com/modx/1753705230764-Frame-5-62.png",
+   "cheapest_inr": 3990,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 3990,
+   "highest_recorded_inr": 3990,
+   "records": 3,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 3990,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "MSI MAG Forge 320R Airflow ATX Cabinet",
+   "category": "Cabinet",
+   "brand": "MSI",
+   "specs": "ATX mid tower, tempered glass side, built-in ARGB fans + control board, up to 11 fans, 360mm AIO, magnetic top dust filter, MAG-FORGE-320R-AIRFLOW",
+   "image": "https://my-store.msi.com/cdn/shop/files/MAGFORGE320RAIRFLOW_1.png?crop=center&height=1200&v=1706068932&width=1200",
+   "cheapest_inr": 5456,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/msi-mag-forge-320r-airflow-atx-mid-tower-cabinet-mag-forge-320r-airflow/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 5456,
+   "highest_recorded_inr": 5456,
+   "records": 4,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 5456,
+     "day": "2026-12-22",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/msi-mag-forge-320r-airflow-atx-mid-tower-cabinet-mag-forge-320r-airflow/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "MSI MAG PANO 100R PZ ARGB (Black) Cabinet",
+   "category": "Cabinet",
+   "brand": "MSI",
+   "specs": {
+    "Form factor": "ATX"
+   },
+   "image": "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/Case/2025/M100RPZ/M100RPZ-7-1024x1024.png",
+   "cheapest_inr": 12401,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product/msi-mag-pano-100r-pz-argb-black/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 12401,
+   "highest_recorded_inr": 12401,
+   "records": 4,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 12401,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product/msi-mag-pano-100r-pz-argb-black/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "MSI MAG PANO 130R PZ, 4 ARGB Fans, ATX Mid-Tower Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "MSI",
+   "specs": {
+    "form_factor": "ATX Mid-Tower",
+    "fans": "4 ARGB",
+    "color": "Black"
+   },
+   "image": "https://img.modxcomputers.com/modx/1784626417760-Frame-110-(32).png",
+   "cheapest_inr": 7490,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 7490,
+   "highest_recorded_inr": 7490,
+   "records": 3,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 7490,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "MSI MAG Vampiric 300R, ATX Mid-Tower Cabinet (Midnight Green)",
+   "category": "Cabinet",
+   "brand": "MSI",
+   "specs": {
+    "form_factor": "ATX Mid-Tower",
+    "color": "Midnight Green"
+   },
+   "image": "https://img.modxcomputers.com/modx/1784372607007-Frame-110-(27).png",
+   "cheapest_inr": 5990,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 5990,
+   "highest_recorded_inr": 5990,
+   "records": 3,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 5990,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "MSI PAG PANO M110A (Black) Cabinet",
+   "category": "Cabinet",
+   "brand": "MSI",
+   "specs": {
+    "color": "Black"
+   },
+   "image": "https://img.modxcomputers.com/modx/1753701529921-Frame-5-82.png",
+   "cheapest_inr": 3490,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 3490,
+   "highest_recorded_inr": 3490,
+   "records": 3,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 3490,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "MSI PAG SHIELD M500A, 4 Auto RGB Fans, M-ATX Mini-Tower Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "MSI",
+   "specs": {
+    "form_factor": "M-ATX Mini-Tower",
+    "fans": "4 Auto RGB",
+    "color": "Black"
+   },
+   "image": "https://img.modxcomputers.com/modx/1778763011321-pag-shield-m500a-image-main.webp",
+   "cheapest_inr": 3590,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 3590,
+   "highest_recorded_inr": 3590,
+   "records": 3,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 3590,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "MSI PRO FORGE M051A, 4 Auto-RGB Fans, M-ATX Mini-Tower Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "MSI",
+   "specs": {
+    "form_factor": "M-ATX Mini-Tower",
+    "fans": "4 Auto-RGB",
+    "color": "Black"
+   },
+   "image": "https://img.modxcomputers.com/modx/1783321497337-msi-pro-forge-m051a-rgb-black-case-01.webp",
+   "cheapest_inr": 3690,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 3690,
+   "highest_recorded_inr": 3690,
+   "records": 3,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 3690,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "MSI PRO FORGE M051R, 4 ARGB Fans, M-ATX Mini-Tower Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "MSI",
+   "specs": {
+    "form_factor": "M-ATX Mini-Tower",
+    "fans": "4 ARGB",
+    "color": "Black"
+   },
+   "image": "https://img.modxcomputers.com/modx/1783155984414-msi-pro-forge-m051r-argb-black-case-01.webp",
+   "cheapest_inr": 3990,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 3990,
+   "highest_recorded_inr": 3990,
+   "records": 3,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 3990,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Montech King 95 Pro ARGB White ATX Mid Tower Case",
+   "category": "Cabinet",
+   "brand": "Montech",
+   "specs": "ATX/Micro-ATX/Mini-ITX dual-chamber mid-tower, white curved tempered glass, 6 ARGB PWM fans + hub, GPU up to 420mm, top 360mm radiator support",
+   "image": "https://img.terabyteshop.com.br/produto/g/gabinete-gamer-montech-king-95-pro-argb-mid-tower-vidro-temperado-atx-white-sem-fonte-com-6-fans_185246.jpg",
+   "cheapest_inr": 20200,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/montech-king-95-pro-argb-white-mid-tower-cabinet",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 20200,
+   "highest_recorded_inr": 20200,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 20200,
+     "day": "2026-12-19",
+     "url": "https://mdcomputers.in/product/montech-king-95-pro-argb-white-mid-tower-cabinet",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Montech Sky Two ARGB White ATX Mid Tower Case",
+   "category": "Cabinet",
+   "brand": "Montech",
+   "specs": "ATX/Micro-ATX/Mini-ITX mid-tower, white, 4x ARGB PWM fans pre-installed, GPU up to 400mm, CPU cooler up to 168mm, top 360mm radiator support",
+   "image": "https://img.terabyteshop.com.br/produto/g/gabinete-gamer-montech-sky-two-argb-mid-tower-vidro-temperado-atx-white-sem-fonte-com-4-fans_156826.jpg",
+   "cheapest_inr": 10000,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/montech-sky-two-argb-white-mid-tower-cabinet",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 10000,
+   "highest_recorded_inr": 10000,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 10000,
+     "day": "2026-12-19",
+     "url": "https://mdcomputers.in/product/montech-sky-two-argb-white-mid-tower-cabinet",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "NZXT H3 Flow Cabinet (White)",
+   "category": "Cabinet",
+   "brand": "NZXT",
+   "specs": {
+    "color": "White"
+   },
+   "image": "https://img.modxcomputers.com/modx/1753705230080-Etail_H3Flow_WH_Carousel_Hero_EN.png",
+   "cheapest_inr": 5490,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 5490,
+   "highest_recorded_inr": 5490,
+   "records": 3,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 5490,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "NZXT H5 Flow 2024 Edition (White) Cabinet",
+   "category": "Cabinet",
+   "brand": "NZXT",
+   "specs": {
+    "color": "White",
+    "edition": "2024"
+   },
+   "image": "https://img.modxcomputers.com/modx/1753702092790-NZXT-H5-Flow-2024-Edition-White.jpg",
+   "cheapest_inr": 7990,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 7990,
+   "highest_recorded_inr": 7990,
+   "records": 3,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 7990,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=msi_nzxt",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "NZXT H5 Flow RGB 2024 Edition Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "NZXT",
+   "specs": {
+    "color": "Black",
+    "edition": "2024 RGB"
+   },
+   "image": "https://img.modxcomputers.com/modx/1753702092658-NZXT-H5-Flow-RGB-2024-Edition-Black.jpg",
+   "cheapest_inr": 9490,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=hyte_nzxt",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 9490,
+   "highest_recorded_inr": 9490,
+   "records": 3,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 9490,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=hyte_nzxt",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "NZXT H5 Flow RGB White Cabinet",
+   "category": "Cabinet",
+   "brand": "NZXT",
+   "specs": "ATX mid tower, perforated front, 2x F140 RGB Core + 2x F120Q fans, angled GPU fan, 280mm front / 240mm top radiator",
+   "image": "https://nzxt.com/images/width=2000,format=auto/6590dd6adf51bc0ee6887a6b87cea1e38166a281ed881c90c3b93d1d8ccb15e0",
+   "cheapest_inr": 10200,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/nzxt-h5-flow-rgb-atx-mid-tower-cabinet-white/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 10200,
+   "highest_recorded_inr": 10200,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 10200,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/nzxt-h5-flow-rgb-atx-mid-tower-cabinet-white/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "NZXT H6 Flow Compact Dual-Chamber White Cabinet",
+   "category": "Cabinet",
+   "brand": "NZXT",
+   "specs": "Compact dual-chamber mid tower, white, wraparound panoramic glass, GPU-cooling airflow design, CC-H61FW-01",
+   "image": "https://nzxt.com/images/width=2000,format=auto/85c50b9eef3575208a83cc77f8a59e56a978cd415734fdc3dbb855b2b74894fe",
+   "cheapest_inr": 10540,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/nzxt-h6-flow-compact-dual-chamber-mid-tower-airflow-case-white-cc-h61fw-01/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 10540,
+   "highest_recorded_inr": 10540,
+   "records": 3,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 10540,
+     "day": "2026-12-22",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/nzxt-h6-flow-compact-dual-chamber-mid-tower-airflow-case-white-cc-h61fw-01/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "NZXT H7 Flow RGB (2024) ATX Mid Tower Airflow Cabinet (White)",
+   "category": "Cabinet",
+   "brand": "NZXT",
+   "specs": "E-ATX/ATX/M-ATX/M-ITX mid-tower, white mesh airflow panels, F360 RGB Core fan pre-installed, up to 10 fans, 420mm front / 360mm top radiator support",
+   "image": "https://uploads.allstars.com.sg/eshop-media/pphotos-stock/nzxt-h7-flow-rgb-white-1.jpg",
+   "cheapest_inr": 12999,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/nzxt-h7-flow-rgb-2024-white/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 12999,
+   "highest_recorded_inr": 12999,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 12999,
+     "day": "2026-12-22",
+     "url": "https://computechstore.in/product/nzxt-h7-flow-rgb-2024-white/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "NZXT H9 Flow (2025 Edition) (White)",
+   "category": "Cabinet",
+   "brand": "NZXT",
+   "specs": {
+    "color": "White",
+    "edition": "2025"
+   },
+   "image": "https://img.modxcomputers.com/modx/1758108320149-cm-h92fw-01-1-1100x1100.jpg",
+   "cheapest_inr": 14790,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=hyte_nzxt",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 14790,
+   "highest_recorded_inr": 14790,
+   "records": 3,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 14790,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=hyte_nzxt",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Phanteks Evolv Shift XT ITX Mini Tower Cabinet (Satin Black)",
+   "category": "Cabinet",
+   "brand": "Phanteks",
+   "specs": "Mini-ITX SFF extendable chassis, satin black aluminium, PCIe 4.0 riser included, GPU up to 324mm triple-slot, 240mm top radiator support in extended mode",
+   "image": "https://acf.geeknetic.es/cpi/imgp/products/19656/19656-phanteks-evolv-shift-xt-d-rgb-mini-itx-usb-c-31-negra-1734978495.png",
+   "cheapest_inr": 16349,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/phanteks-evolv-shift-xt-m-itx-cabinet-stain-black",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 16349,
+   "highest_recorded_inr": 16349,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 16349,
+     "day": "2026-12-19",
+     "url": "https://elitehubs.com/products/phanteks-evolv-shift-xt-m-itx-cabinet-stain-black",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Phanteks NV7 D-RGB (E-ATX) Full Tower Cabinet (Matte White)",
+   "category": "Cabinet",
+   "brand": "Phanteks",
+   "specs": "E-ATX full-tower, matte white, tempered glass front/side, up to 12 fans or four radiators, GPU up to 450mm, D-RGB controller + ARGB strips included",
+   "image": "https://c1.neweggimages.com/productimage/nb640/11-854-123-01.jpg",
+   "cheapest_inr": 14899,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/phanteks-nv7-d-rgb-e-atx-matte-white/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 14899,
+   "highest_recorded_inr": 14899,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 14899,
+     "day": "2026-12-19",
+     "url": "https://computechstore.in/product/phanteks-nv7-d-rgb-e-atx-matte-white/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Phanteks XT View D-RGB E-ATX White Cabinet",
+   "category": "Cabinet",
+   "brand": "Phanteks",
+   "specs": "E-ATX mid tower, white, tempered glass, D-RGB, 440x230x500mm, USB-C 3.2 Gen2 + 2x USB 3.0, 7 PCI slots, PH-XT523V1-DWT01",
+   "image": "https://www.pcstudio.in/wp-content/uploads/2025/01/ph-xt523v1-dwt01-image-main-600x600-1-1.webp",
+   "cheapest_inr": 8900,
+   "cheapest_store": "PCStudio",
+   "cheapest_url": "https://www.pcstudio.in/product/phanteks-xt-view-mid-tower-atx-cabinet-white/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 8900,
+   "highest_recorded_inr": 8900,
+   "records": 3,
+   "stores": [
+    {
+     "store": "PCStudio",
+     "price_inr": 8900,
+     "day": "2026-12-22",
+     "url": "https://www.pcstudio.in/product/phanteks-xt-view-mid-tower-atx-cabinet-white/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "TAG Gamerz Aurora-Mesh, 6 ARGB Fans, ATX Mid-Tower Cabinet (White)",
+   "category": "Cabinet",
+   "brand": "TAG",
+   "specs": {
+    "form_factor": "ATX Mid-Tower",
+    "fans": "6 ARGB",
+    "color": "White"
+   },
+   "image": "https://img.modxcomputers.com/modx/1763716262333-81zmD9SBgYL._SX679_.jpg",
+   "cheapest_inr": 5490,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=tag_antec",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 5490,
+   "highest_recorded_inr": 5490,
+   "records": 3,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 5490,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=tag_antec",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "TAG Gamerz Nebula, 4 ARGB Fans, ATX Mid-Tower Cabinet (White)",
+   "category": "Cabinet",
+   "brand": "TAG",
+   "specs": {
+    "form_factor": "ATX Mid-Tower",
+    "fans": "4 ARGB",
+    "color": "White"
+   },
+   "image": "https://img.modxcomputers.com/modx/1783328712601-Frame-110-(20).png",
+   "cheapest_inr": 4490,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=tag_antec",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 4490,
+   "highest_recorded_inr": 4490,
+   "records": 3,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 4490,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=tag_antec",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "TAG Gamerz Orion, 7 ARGB Fans, ATX Mid-Tower Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "TAG",
+   "specs": {
+    "form_factor": "ATX Mid-Tower",
+    "fans": "7 ARGB",
+    "color": "Black"
+   },
+   "image": "https://img.modxcomputers.com/modx/1783329052871-Frame-110-(21).png",
+   "cheapest_inr": 6990,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=tag_antec",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 6990,
+   "highest_recorded_inr": 6990,
+   "records": 3,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 6990,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=tag_antec",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "TAG Gamerz Starlight, 3 ARGB Fans, M-ATX Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "TAG",
+   "specs": {
+    "form_factor": "M-ATX",
+    "fans": "3 ARGB",
+    "color": "Black"
+   },
+   "image": "https://img.modxcomputers.com/modx/1763717505053-81txVnG-G4L._SX522_.jpg",
+   "cheapest_inr": 3790,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=tag_antec",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 3790,
+   "highest_recorded_inr": 3790,
+   "records": 3,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 3790,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=tag_antec",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "TAG Gamerz Stellar Elite, 4 ARGB Fans, ATX Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "TAG",
+   "specs": {
+    "form_factor": "ATX",
+    "fans": "4 ARGB",
+    "color": "Black"
+   },
+   "image": "https://img.modxcomputers.com/modx/1756200831310-81pHkyFv-uL._SX522_.jpg",
+   "cheapest_inr": 3990,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=tag_antec",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 3990,
+   "highest_recorded_inr": 3990,
+   "records": 3,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 3990,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cabinets/?filter_brand=tag_antec",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Thermaltake CTE E600 MX Snow E-ATX Mid Tower Cabinet (White)",
+   "category": "Cabinet",
+   "brand": "Thermaltake",
+   "specs": "E-ATX/ATX/Micro-ATX/Mini-ITX dual-chamber mid-tower, snow white, tempered glass, GPU up to 443.8mm, 420mm radiator support, PCIe 4.0 riser included",
+   "image": "https://www.avxperten.dk/images/product/123811/original/fb4b9440-5c73-481e-bee6-aaa403259eb9.webp",
+   "cheapest_inr": 16195,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/thermaltake-cte-e600-mx-snow-e-atx-mid-tower-cabinet-white",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 16195,
+   "highest_recorded_inr": 16195,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 16195,
+     "day": "2026-12-19",
+     "url": "https://elitehubs.com/products/thermaltake-cte-e600-mx-snow-e-atx-mid-tower-cabinet-white",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Thermaltake The Tower 250 MITX Mini Tower Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "Thermaltake",
+   "specs": "Mini-ITX mini-tower, black, 2x CT120 fans pre-installed, GPU up to 360mm, CPU cooler up to 210mm, 360mm AIO radiator support",
+   "image": "https://jib.co.th/img_master/product/original/2025020414321474153_1.jpg",
+   "cheapest_inr": 10678,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/thermaltake-the-tower-250-mitx-mini-tower-cabinet-black",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 10678,
+   "highest_recorded_inr": 10678,
+   "records": 4,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 10678,
+     "day": "2026-12-22",
+     "url": "https://elitehubs.com/products/thermaltake-the-tower-250-mitx-mini-tower-cabinet-black",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Thermaltake The Tower 500 (E-ATX) Mid Tower Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "Thermaltake",
+   "specs": "E-ATX (up to 12x12 inch)/ATX vertical mid-tower, black, three 4mm tempered glass panels, 2x 120mm fans pre-installed, 360mm AIO radiator support",
+   "image": "https://c.scdn.gr/images/sku_images/062510/62510135/xlarge_20220721155520_2eb9ea62.jpeg",
+   "cheapest_inr": 16398,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/thermaltake-the-tower-500-black/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 16398,
+   "highest_recorded_inr": 16398,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 16398,
+     "day": "2026-12-22",
+     "url": "https://computechstore.in/product/thermaltake-the-tower-500-black/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Thermaltake The Tower 600 ATX Mid Tower Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "Thermaltake",
+   "specs": {
+    "Form factor": "ATX Mid Tower",
+    "Motherboard support": "Mini-ITX, Micro-ATX, ATX",
+    "Pre-installed fans": "2x 140mm CT140",
+    "Radiator support": "Right up to 420mm, Left up to 360mm"
+   },
+   "image": "https://thermaltakeusa.com/cdn/shop/files/The_Tower_600_Hero_Black.png?v=1743541416&width=1500",
+   "cheapest_inr": 11500,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/thermaltake-the-tower-600-atx-mid-tower-cabinet-black",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 11500,
+   "highest_recorded_inr": 11500,
+   "records": 4,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 11500,
+     "day": "2026-12-22",
+     "url": "https://elitehubs.com/products/thermaltake-the-tower-600-atx-mid-tower-cabinet-black",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Thermaltake View 270 SP Edition Snow ARGB White Cabinet",
+   "category": "Cabinet",
+   "brand": "Thermaltake",
+   "specs": "E-ATX mid tower, TG front+side, 3x 120mm ARGB Lite fans, GPU up to 420mm, cooler up to 180mm, 360mm top radiator, USB-C",
+   "image": "https://es.thermaltake.com/media/catalog/product/cache/023a745bb14092c479b288481f91a1bd/v/i/view270_sp_edition_mid_tower_chassis-3-wt.jpg",
+   "cheapest_inr": 7550,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/thermaltake-view-270-sp-edition-snow-argb-e-atx-mid-tower-cabinet-white-ca-1y7-00m6wn-02/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 7550,
+   "highest_recorded_inr": 7550,
+   "records": 3,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 7550,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/thermaltake-view-270-sp-edition-snow-argb-e-atx-mid-tower-cabinet-white-ca-1y7-00m6wn-02/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Zebronics Apex Pro Premium Gaming Cabinet White",
+   "category": "Cabinet",
+   "brand": "Zebronics",
+   "specs": "Mid-tower gaming cabinet, white, ATX/mATX/ITX support, tempered glass panel",
+   "image": "https://zebronics.com/cdn/shop/files/ZEB-Apex_pro_website-pic-1.jpg?v=1755518106&width=2000",
+   "cheapest_inr": 3489,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/zebronics-apex-pro-premium-gaming-cabinet-white/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 3489,
+   "highest_recorded_inr": 3489,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 3489,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/zebronics-apex-pro-premium-gaming-cabinet-white/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Zebronics Cube Cabinet",
+   "category": "Cabinet",
+   "brand": "Zebronics",
+   "specs": "Compact cube, Micro-ATX/Mini-ITX, tempered glass, dual-chamber layout",
+   "image": "https://m.media-amazon.com/images/I/71WD+ACWcAL.jpg_BO30,255,255,255_UF750,750_SR1910,1000,0,C_QL100_.jpg",
+   "cheapest_inr": 3699,
+   "cheapest_store": "Amazon India (GamingNation checked)",
+   "cheapest_url": "",
+   "stock": "",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 3699,
+   "highest_recorded_inr": 3699,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Amazon India (GamingNation checked)",
+     "price_inr": 3699,
+     "day": "2026-12-19",
+     "url": "",
+     "stock": ""
+    }
+   ]
+  },
+  {
+   "part": "Zebronics Robust (White)",
+   "category": "Cabinet",
+   "brand": "Zebronics",
+   "specs": "Micro-ATX/Mini-ITX, wraparound tempered glass, 3x120mm multicolor LED fans, magnetic top dust filter, USB 3.0",
+   "image": "https://zebronics.com/cdn/shop/files/ZEB-Robust-pic2a.jpg?v=1710572812&width=1200",
+   "cheapest_inr": 2939,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/zebronics-robust-white-gaming-cabinet-for-high-performance-builds/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 2939,
+   "highest_recorded_inr": 2939,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 2939,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/zebronics-robust-white-gaming-cabinet-for-high-performance-builds/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Zebronics Zeb-Cronus Premium Gaming Cabinet",
+   "category": "Cabinet",
+   "brand": "Zebronics",
+   "specs": "Mid tower, ATX/mATX/Mini-ITX, tempered glass side panel, RGB lighting, bottom-mount PSU, 360mm radiator support",
+   "image": "http://zebronics.com/cdn/shop/products/Zeb-Cronus-pic1.jpg?v=1628319969&width=2048",
+   "cheapest_inr": 3349,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/zebronics-zeb-cronus-gaming-cabinet-premium-pc-case/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 3349,
+   "highest_recorded_inr": 3349,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 3349,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/zebronics-zeb-cronus-gaming-cabinet-premium-pc-case/",
+     "stock": "in stock"
+    }
+   ]
+  }
+ ],
+ "records": 3427,
+ "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
+ "category": "Cabinet"
+}

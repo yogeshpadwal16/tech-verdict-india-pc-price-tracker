@@ -1,0 +1,3187 @@
+{
+ "name": "Tech Verdict India Open PC Price API",
+ "license": "MIT",
+ "generated": "2026-12-23",
+ "parts": [
+  {
+   "part": "980 1TB",
+   "category": "SSD",
+   "brand": "Samsung",
+   "specs": "1TB, PCIe Gen3 x4 NVMe 1.4, M.2 2280, up to 3500/3000 MB/s",
+   "image": "https://i.pepita.hu/images/product/2075398/ssd-samsung-1tb-980-basic-m2-2280-pcie-3-x4-nvme_120006337_1200x630.jpg",
+   "cheapest_inr": 18550,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/samsung-980-1tb-nvme-ssd-mz-v8v1t0bw",
+   "stock": "",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 18550,
+   "highest_recorded_inr": 18550,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 18550,
+     "day": "2026-12-19",
+     "url": "https://mdcomputers.in/product/samsung-980-1tb-nvme-ssd-mz-v8v1t0bw",
+     "stock": ""
+    }
+   ]
+  },
+  {
+   "part": "990 1TB",
+   "category": "SSD",
+   "brand": "Samsung",
+   "specs": "1TB, PCIe 4.0 x4 NVMe 2.0, M.2 2280, up to 7150/6450 MB/s",
+   "image": "https://www.cosmodata.gr//filesw/super_2024/8619828_Untitled-1_0005_3_1787150479_big1.webp",
+   "cheapest_inr": 20862,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/samsung-990-nvme-1tb-m-2-gen4-ssd-mz-v9v1t0bw/",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 20862,
+   "highest_recorded_inr": 20862,
+   "records": 4,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 20862,
+     "day": "2026-12-23",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/samsung-990-nvme-1tb-m-2-gen4-ssd-mz-v9v1t0bw/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "990 EVO 1TB",
+   "category": "SSD",
+   "brand": "Samsung",
+   "specs": "1TB, PCIe 4.0 x4 / 5.0 x2 NVMe 2.0, M.2 2280, up to 5000/4200 MB/s",
+   "image": "https://www.incehesap.com/resim/urun/202511/690a3ad503a16.webp",
+   "cheapest_inr": 19460,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/samsung-990-evo-1tb-nvme-ssd-mz-v9e1t0bw",
+   "stock": "",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 19460,
+   "highest_recorded_inr": 19460,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 19460,
+     "day": "2026-12-19",
+     "url": "https://mdcomputers.in/product/samsung-990-evo-1tb-nvme-ssd-mz-v9e1t0bw",
+     "stock": ""
+    }
+   ]
+  },
+  {
+   "part": "AARVEX AX950 Pro 128GB M.2 NVMe SSD",
+   "category": "SSD",
+   "brand": "AARVEX",
+   "specs": {
+    "capacity": "128GB",
+    "form_factor": "M.2 2280",
+    "interface": "NVMe",
+    "nand": "3D TLC"
+   },
+   "image": "https://i0.wp.com/gpuheaven.com/wp-content/uploads/2026/06/aarvex-ax950-pro-128gb-nvme-gen3-ssd-2.jpg?resize=1000%2C1000&ssl=1",
+   "cheapest_inr": 2599,
+   "cheapest_store": "KRG Kart",
+   "cheapest_url": "https://krgkart.com/product/aarvex-ax950-pro-series-128gb-m-2-nvm-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 2599,
+   "highest_recorded_inr": 2599,
+   "records": 4,
+   "stores": [
+    {
+     "store": "KRG Kart",
+     "price_inr": 2599,
+     "day": "2026-12-23",
+     "url": "https://krgkart.com/product/aarvex-ax950-pro-series-128gb-m-2-nvm-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AARVEX AX950 Pro 1TB M.2 NVMe SSD",
+   "category": "SSD",
+   "brand": "AARVEX",
+   "specs": {
+    "capacity": "1TB",
+    "form_factor": "M.2 2280",
+    "interface": "NVMe",
+    "nand": "3D TLC"
+   },
+   "image": "https://golchhacomputer.com/uploads/products/6a55ded098395.jpg",
+   "cheapest_inr": 14279,
+   "cheapest_store": "KRG Kart",
+   "cheapest_url": "https://krgkart.com/product/aarvex-ax950-pro-series-1tb-m-2-nvm-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 14279,
+   "highest_recorded_inr": 14279,
+   "records": 2,
+   "stores": [
+    {
+     "store": "KRG Kart",
+     "price_inr": 14279,
+     "day": "2026-12-22",
+     "url": "https://krgkart.com/product/aarvex-ax950-pro-series-1tb-m-2-nvm-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AARVEX AX950 Pro 256GB M.2 NVMe SSD",
+   "category": "SSD",
+   "brand": "AARVEX",
+   "specs": {
+    "capacity": "256GB",
+    "form_factor": "M.2",
+    "interface": "NVMe"
+   },
+   "image": "https://liago.com/cdn/shop/files/1_7d1161c9-91a4-4a85-b88c-b247cdd1cb70_533x.png?v=1764745576",
+   "cheapest_inr": 4229,
+   "cheapest_store": "KRG Kart",
+   "cheapest_url": "https://krgkart.com/product/aarvex-ax950-pro-series-256gb-m-2-nvm-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 4229,
+   "highest_recorded_inr": 4229,
+   "records": 3,
+   "stores": [
+    {
+     "store": "KRG Kart",
+     "price_inr": 4229,
+     "day": "2026-12-22",
+     "url": "https://krgkart.com/product/aarvex-ax950-pro-series-256gb-m-2-nvm-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AARVEX AX950 Pro 2TB M.2 NVMe SSD",
+   "category": "SSD",
+   "brand": "AARVEX",
+   "specs": {
+    "capacity": "2TB",
+    "form_factor": "M.2 2280",
+    "interface": "NVMe",
+    "nand": "3D TLC"
+   },
+   "image": "",
+   "cheapest_inr": 23549,
+   "cheapest_store": "KRG Kart",
+   "cheapest_url": "https://krgkart.com/product/aarvex-ax950-pro-series-2tb-m-2-nvm-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 23549,
+   "highest_recorded_inr": 23549,
+   "records": 2,
+   "stores": [
+    {
+     "store": "KRG Kart",
+     "price_inr": 23549,
+     "day": "2026-12-22",
+     "url": "https://krgkart.com/product/aarvex-ax950-pro-series-2tb-m-2-nvm-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AARVEX AX950 Pro 512GB M.2 NVMe SSD",
+   "category": "SSD",
+   "brand": "AARVEX",
+   "specs": {
+    "capacity": "512GB",
+    "form_factor": "M.2 2280",
+    "interface": "NVMe",
+    "nand": "3D TLC"
+   },
+   "image": "https://www.aarvex.com/wp-content/uploads/2025/10/AX950_NVME_PSD_2.png",
+   "cheapest_inr": 7449,
+   "cheapest_store": "KRG Kart",
+   "cheapest_url": "https://krgkart.com/product/aarvex-ax950-pro-series-512gb-m-2-nvm-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 7449,
+   "highest_recorded_inr": 7449,
+   "records": 2,
+   "stores": [
+    {
+     "store": "KRG Kart",
+     "price_inr": 7449,
+     "day": "2026-12-22",
+     "url": "https://krgkart.com/product/aarvex-ax950-pro-series-512gb-m-2-nvm-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AARVEX AX950 Pro 512GB SATA SSD",
+   "category": "SSD",
+   "brand": "AARVEX",
+   "specs": {
+    "capacity": "512GB",
+    "form_factor": "2.5-inch",
+    "interface": "SATA III",
+    "read_write": "550/500 MB/s"
+   },
+   "image": "",
+   "cheapest_inr": 4549,
+   "cheapest_store": "KRG Kart",
+   "cheapest_url": "https://krgkart.com/product/aarvex-ax950-pro-512gb-2-5-inch-internal-sata-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 4549,
+   "highest_recorded_inr": 4549,
+   "records": 4,
+   "stores": [
+    {
+     "store": "KRG Kart",
+     "price_inr": 4549,
+     "day": "2026-12-22",
+     "url": "https://krgkart.com/product/aarvex-ax950-pro-512gb-2-5-inch-internal-sata-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ADATA Legend 800 2TB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "ADATA",
+   "specs": "ALEG-800-2000GCS, M.2 2280 PCIe Gen4 x4 NVMe 1.4, 3D NAND, up to 3500 MB/s read / 2800 MB/s write, 1200TBW, 3-year limited warranty",
+   "image": "https://www.mediaexpert.pl/media/cache/resolve/filemanager_original/images/descriptions/images/76/7633593/storage_app_opisy2_maddog_2072642/9.jpg",
+   "cheapest_inr": 28640,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/adata-legend-800-2000gb-nvme-ssd-aleg-800-2000gcs",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 28640,
+   "highest_recorded_inr": 31899,
+   "records": 5,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 28640,
+     "day": "2026-12-23",
+     "url": "https://mdcomputers.in/product/adata-legend-800-2000gb-nvme-ssd-aleg-800-2000gcs",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ADATA Legend 860 500GB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "ADATA",
+   "specs": "500GB M.2 2280 PCIe Gen4 x4 NVMe, up to 6000MB/s read 5000MB/s write per seller, SLEG-860-500GCS, 5yr warranty",
+   "image": "https://uniqinfotech.in/wp-content/uploads/2026/12/adata-legend-860-ssd-feature-1.jpg",
+   "cheapest_inr": 10890,
+   "cheapest_store": "Uniq InfoTech",
+   "cheapest_url": "https://uniqinfotech.in/adata-legend-860-500gb-m-2-pcie-gen4-nvme-internal-ssd-sleg-860-500gcs/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 10890,
+   "highest_recorded_inr": 10890,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Uniq InfoTech",
+     "price_inr": 10890,
+     "day": "2026-12-22",
+     "url": "https://uniqinfotech.in/adata-legend-860-500gb-m-2-pcie-gen4-nvme-internal-ssd-sleg-860-500gcs/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ADATA Legend 900 1TB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "ADATA",
+   "specs": "1TB, M.2 2280, PCIe Gen4 x4 NVMe 1.4, up to 7000 MB/s read",
+   "image": "https://webapi3.adata.com/storage/product/legend900_2000x2000_1.jpg",
+   "cheapest_inr": 17949,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/adata-legend-900-1tb-pcie-gen4-x4-m-2-2280-nvme-internal-ssd/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 17949,
+   "highest_recorded_inr": 17949,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 17949,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/adata-legend-900-1tb-pcie-gen4-x4-m-2-2280-nvme-internal-ssd/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "ADATA Legend 900 2TB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "ADATA",
+   "specs": "2TB, M.2 2280, PCIe Gen4 x4 NVMe 1.4, up to 7000 MB/s read",
+   "image": "",
+   "cheapest_inr": 33340,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/adata-legend-900-2tb-pcie-gen4-x4-m-2-2280-nvme-internal-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 33340,
+   "highest_recorded_inr": 33340,
+   "records": 2,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 33340,
+     "day": "2026-12-23",
+     "url": "https://greenapplecompunet.com/product/adata-legend-900-2tb-pcie-gen4-x4-m-2-2280-nvme-internal-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ADATA Legend 900 512GB NVMe Gen4",
+   "category": "SSD",
+   "brand": "ADATA",
+   "specs": {
+    "Capacity": "512GB",
+    "Form factor": "M.2",
+    "Interface": "PCIe Gen4 x4 NVMe",
+    "Read speed": "Up to 6,200MB/s",
+    "Write speed": "Up to 2,300MB/s"
+   },
+   "image": "https://www.ezpzsolutions.in/wp-content/uploads/2025/05/sleg-900-512gcs-1.jpg",
+   "cheapest_inr": 11597,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/adata-legend-900-512gb-m-2-nvme-gen4-solid-state-drive-ssd",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 11597,
+   "highest_recorded_inr": 11599,
+   "records": 4,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 11597,
+     "day": "2026-12-22",
+     "url": "https://elitehubs.com/products/adata-legend-900-512gb-m-2-nvme-gen4-solid-state-drive-ssd",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ADATA Legend 900 Pro 1TB M.2 NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "ADATA",
+   "specs": "1TB M.2 2280 PCIe Gen4 x4 NVMe 1.4, up to 7400MB/s read / 6500MB/s write, 3D NAND, SLC caching, HMB",
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/adata-legend-900-pro-1tb-1.jpg",
+   "cheapest_inr": 17490,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/adata-legend-900-pro-1tb-pcie-gen4-x4-m-2-2280-nvme-internal-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 17490,
+   "highest_recorded_inr": 17490,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 17490,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/adata-legend-900-pro-1tb-pcie-gen4-x4-m-2-2280-nvme-internal-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ADATA Legend 960 2TB NVMe Gen4",
+   "category": "SSD",
+   "brand": "ADATA",
+   "specs": {
+    "Capacity": "2TB",
+    "Form factor": "M.2 2280",
+    "Interface": "PCIe Gen4 x4 NVMe",
+    "Read speed": "Up to 7,400MB/s",
+    "TBW": "1,560TB",
+    "Warranty": "5 years",
+    "Write speed": "Up to 6,800MB/s"
+   },
+   "image": "https://gamesncomps.com/wp-content/uploads/2025/01/A4-1-21.jpg",
+   "cheapest_inr": 35999,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/adata-legend-960-2tb-nvme-ssd-aleg-960-2tcs",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 35999,
+   "highest_recorded_inr": 35999,
+   "records": 4,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 35999,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/adata-legend-960-2tb-nvme-ssd-aleg-960-2tcs",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ADATA Legend 960 4TB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "ADATA",
+   "specs": {
+    "capacity": "4TB",
+    "form_factor": "M.2 2280",
+    "interface": "PCIe Gen4 NVMe"
+   },
+   "image": "https://elitehubs.com/cdn/shop/files/aleg-960-4tcs-image-2.jpg?v=1746188201&width=533",
+   "cheapest_inr": 55900,
+   "cheapest_store": "PCStudio",
+   "cheapest_url": "https://www.pcstudio.in/product/adata-legend-960-4tb-m-2-nvme-gen4-internal-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 55900,
+   "highest_recorded_inr": 55900,
+   "records": 3,
+   "stores": [
+    {
+     "store": "PCStudio",
+     "price_inr": 55900,
+     "day": "2026-12-22",
+     "url": "https://www.pcstudio.in/product/adata-legend-960-4tb-m-2-nvme-gen4-internal-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ADATA Legend 960 Max 1TB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "ADATA",
+   "specs": {
+    "capacity": "1TB",
+    "form_factor": "M.2 2280",
+    "interface": "PCIe Gen4 x4 NVMe 1.4",
+    "read_write": "7400/6000 MB/s",
+    "model": "ALEG-960M-1TCS"
+   },
+   "image": "https://i.moyo.ua/img/gallery/7300/17/3555711_main.jpg",
+   "cheapest_inr": 21599,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/adata-legend-960-max-1tb-nvme-ssd-aleg-960m-1tcs",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 21599,
+   "highest_recorded_inr": 21599,
+   "records": 4,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 21599,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/adata-legend-960-max-1tb-nvme-ssd-aleg-960m-1tcs",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ADATA Legend 970 Pro 1TB NVMe Gen5",
+   "category": "SSD",
+   "brand": "ADATA",
+   "specs": "1TB M.2 2280 PCIe Gen5 x4 NVMe 2.0, up to 13000/5800 MB/s read/write, active fan heatsink, DRAM cache, 740TBW, 5yr",
+   "image": "https://www.techcorner.ro/wp-content/uploads/2024/07/LEGEND_970-Pro_PD_2000x2000_3-1-1024x1024.png",
+   "cheapest_inr": 29950,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/adata-legend-970-pro-1tb-nvme-gen5-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 29950,
+   "highest_recorded_inr": 29950,
+   "records": 5,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 29950,
+     "day": "2026-12-23",
+     "url": "https://sclgaming.in/product/adata-legend-970-pro-1tb-nvme-gen5-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ADATA Ultimate SU650 256GB SATA SSD",
+   "category": "SSD",
+   "brand": "ADATA",
+   "specs": {
+    "capacity": "256GB",
+    "form_factor": "2.5-inch 7mm",
+    "interface": "SATA III",
+    "read_write": "520/450 MB/s",
+    "model": "ASU650SS-256GT-R"
+   },
+   "image": "https://maxmart.md/user-content/e554e9a6-25e5-42e6-b24e-ebe21b558430.png",
+   "cheapest_inr": 3690,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/adata-ultimate-su650-256gb-25-sata-internal-ssd",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 3690,
+   "highest_recorded_inr": 4490,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 3690,
+     "day": "2026-12-23",
+     "url": "https://shop.clarioncomputers.in/product/adata-ultimate-su650-256gb-25-sata-internal-ssd",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ADATA Ultimate SU650 512GB SATA III SSD",
+   "category": "SSD",
+   "brand": "ADATA",
+   "specs": "512GB, 2.5-inch 7mm, SATA III 6Gb/s, 3D NAND, up to 520MB/s read / 450MB/s write, 3-year limited warranty",
+   "image": "https://img.telemart.ua/349199-495846-product_popup/adata-ultimate-su650-3d-nand-tlc-asu650ss-512gt-r.jpg",
+   "cheapest_inr": 7390,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/adata-ultimate-su650-512gb-25-sata-internal-ssd",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 7390,
+   "highest_recorded_inr": 7390,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 7390,
+     "day": "2026-12-22",
+     "url": "https://shop.clarioncomputers.in/product/adata-ultimate-su650-512gb-25-sata-internal-ssd",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ADATA Ultimate SU660 512GB M.2 SATA SSD",
+   "category": "SSD",
+   "brand": "ADATA",
+   "specs": {
+    "capacity": "512GB",
+    "form_factor": "M.2 2280",
+    "interface": "SATA",
+    "model": "ASU660NS38-512GT-C"
+   },
+   "image": "",
+   "cheapest_inr": 7505,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/buy-online-price-india/ssd/page/2/?orderby=_removed_&view=grid-view",
+   "stock": "",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 7505,
+   "highest_recorded_inr": 7505,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 7505,
+     "day": "2026-12-19",
+     "url": "https://www.primeabgb.com/buy-online-price-india/ssd/page/2/?orderby=_removed_&view=grid-view",
+     "stock": ""
+    }
+   ]
+  },
+  {
+   "part": "ADATA Ultimate SU800 512GB SATA SSD",
+   "category": "SSD",
+   "brand": "ADATA",
+   "specs": {
+    "capacity": "512GB",
+    "form_factor": "2.5-inch",
+    "interface": "SATA 6Gb/s",
+    "nand": "3D TLC",
+    "model": "ASU800SS-512GT-C"
+   },
+   "image": "https://i.ebayimg.com/images/g/rqYAAOSwWNZd8nny/s-l1200.jpg",
+   "cheapest_inr": 9199,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product&product_id=10085",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 9199,
+   "highest_recorded_inr": 9199,
+   "records": 4,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 9199,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product&product_id=10085",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ADATA XPG Gammix S60 1TB NVMe",
+   "category": "SSD",
+   "brand": "ADATA",
+   "specs": {
+    "Capacity": "1TB",
+    "Interface": "M.2 NVMe Gen4",
+    "Sequential Read": "5000MB/s",
+    "Sequential Write": "3200MB/s"
+   },
+   "image": "https://img.modxcomputers.com/modx/1753705091152-Adata-XPG-Gammix-S60-1TB-M.2-NVMe-Gen4.jpg",
+   "cheapest_inr": 15830,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product/adata-xpg-gammix-s60-1tb-m-2-nvme-gen4/",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 15750,
+   "highest_recorded_inr": 15830,
+   "records": 4,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 15830,
+     "day": "2026-12-23",
+     "url": "https://modxcomputers.com/product/adata-xpg-gammix-s60-1tb-m-2-nvme-gen4/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ADATA XPG Gammix S60 2TB M.2 NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "ADATA",
+   "specs": "2TB M.2 2280 PCIe Gen4 NVMe, up to 5000MB/s read, removable aluminium heatsink, PS5 compatible, 450TBW",
+   "image": "https://cdn.mallprix.com/media/cache/gallery/user_4/e5/e5e2ac419344c0fbf95bce00dfe4769f0c667928ecfa79bacd7a6eb548b99876_big.webp",
+   "cheapest_inr": 25750,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/adata-xpg-gammix-s60-2tb-m-2-nvme-gen4-internal-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 25750,
+   "highest_recorded_inr": 25750,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 25750,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/adata-xpg-gammix-s60-2tb-m-2-nvme-gen4-internal-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ADATA XPG Gammix S70 Blade 2TB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "ADATA",
+   "specs": "2TB, M.2 2280, PCIe Gen4 x4 NVMe, up to 7400/6800 MB/s",
+   "image": "https://webapi3.adata.com/storage/product/xpg_gammix_s70_blade_feature_03.jpg",
+   "cheapest_inr": 35999,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/adata-xpg-gammix-s70-blade-2tb/",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 35999,
+   "highest_recorded_inr": 35999,
+   "records": 2,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 35999,
+     "day": "2026-12-23",
+     "url": "https://computechstore.in/product/adata-xpg-gammix-s70-blade-2tb/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Acer Predator GM7 1TB M.2 NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "Acer",
+   "specs": "1TB M.2 2280 PCIe Gen4 x4 NVMe, up to 7400MB/s read / 6300MB/s write, 3D NAND",
+   "image": "https://computechstore.in/media/uploads/wp/2025/06/51a59aaIkRL._AC_SL1500_-1.jpg",
+   "cheapest_inr": 19169,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/acer-predator-gm7-1tb-m-2-nvme-pcie-gen4-internal-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 19169,
+   "highest_recorded_inr": 19169,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 19169,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/acer-predator-gm7-1tb-m-2-nvme-pcie-gen4-internal-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Acer Predator GM7 2TB M.2 NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "Acer",
+   "specs": "2TB M.2 2280 PCIe Gen4 x4 NVMe, up to 7400MB/s read / 6500MB/s write, 3D NAND",
+   "image": "https://computechstore.in/media/uploads/wp/2025/12/acer-Predator-GM7-2TB-M.2-2280-PCIe-Gen-4-x4-NVMe-2.0-SSD-1.jpg",
+   "cheapest_inr": 31879,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/acer-predator-gm7-2tb-m-2-nvme-pcie-gen4-internal-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 31879,
+   "highest_recorded_inr": 31879,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 31879,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/acer-predator-gm7-2tb-m-2-nvme-pcie-gen4-internal-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Acer Predator GM7 512GB M.2 NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "Acer",
+   "specs": "512GB M.2 2280 PCIe Gen4 x4 NVMe, up to 7200MB/s read / 4400MB/s write, 3D NAND",
+   "image": "https://computechstore.in/media/uploads/wp/2024/09/Acer-Predator-GM7-512GB-M.2-NVMe-Gen4-Internal-SSD.webp",
+   "cheapest_inr": 11399,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/acer-predator-gm7-512gb-m-2-nvme-pcie-gen4-internal-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 11399,
+   "highest_recorded_inr": 11399,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 11399,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/acer-predator-gm7-512gb-m-2-nvme-pcie-gen4-internal-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Acer Predator GM9 1TB M.2 NVMe SSD",
+   "category": "SSD",
+   "brand": "Acer",
+   "specs": "1TB M.2 2280 NVMe SSD, up to 14500MB/s sequential read per store listing",
+   "image": "https://computechstore.in/media/uploads/wp/2025/10/Acer-Predator-GM9-1TB-M.2-2280-NVME-SSD-3.jpg",
+   "cheapest_inr": 22729,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/acer-predator-gm9-1tb-m-2-2280-nvme-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 22729,
+   "highest_recorded_inr": 22729,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 22729,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/acer-predator-gm9-1tb-m-2-2280-nvme-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Acer Predator GM9000 4TB M.2 NVMe Gen5 SSD",
+   "category": "SSD",
+   "brand": "Acer",
+   "specs": "4TB M.2 2280 PCIe Gen5 x4 NVMe, up to 14500MB/s sequential read per store listing, 3D NAND",
+   "image": "https://computechstore.in/media/uploads/wp/2025/11/Acer-Predator-GM9000-4TB-SSD-PCIe-Gen5x4-NVMe-M.2-SSD.jpg",
+   "cheapest_inr": 81249,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/acer-predator-gm9000-4tb-ssd-pcie-gen5x4-nvme-m-2-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 81249,
+   "highest_recorded_inr": 81249,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 81249,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/acer-predator-gm9000-4tb-ssd-pcie-gen5x4-nvme-m-2-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Biwin M350 2TB M.2 NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "Biwin",
+   "specs": "2TB M.2 2280 PCIe Gen4x4 NVMe, up to 5200MB/s read / 4800MB/s write, DRAM-less, graphene pad, 800TBW",
+   "image": "https://i0.wp.com/www.biwintech.com/wp-content/uploads/2025/06/1-biwin-m350-m.2-pcie-4.0-ssd.jpg?w=1200&ssl=1",
+   "cheapest_inr": 25379,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/biwin-m350-2tb-pcie-4-0-gen4x4-nvme-m-2-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 25379,
+   "highest_recorded_inr": 25379,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 25379,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/biwin-m350-2tb-pcie-4-0-gen4x4-nvme-m-2-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Crucial BX500 1TB SATA SSD",
+   "category": "SSD",
+   "brand": "Crucial",
+   "specs": "CT1000BX500SSD1, 2.5-inch SATA 6Gb/s, up to 540 MB/s read / 500 MB/s write, 3D NAND, 3-year warranty",
+   "image": "https://cdn.qosx3.space/products/21a4368e-d521e12a-58de-4c29-9ae9-26a35690a340.jpg?w=2000&v=2",
+   "cheapest_inr": 15200,
+   "cheapest_store": "The Value Store",
+   "cheapest_url": "https://thevaluestore.in/products/crucial-bx500-1000gb-ct1000bx500ssd1",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 15200,
+   "highest_recorded_inr": 15200,
+   "records": 3,
+   "stores": [
+    {
+     "store": "The Value Store",
+     "price_inr": 15200,
+     "day": "2026-12-22",
+     "url": "https://thevaluestore.in/products/crucial-bx500-1000gb-ct1000bx500ssd1",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Crucial BX500 240GB SATA SSD",
+   "category": "SSD",
+   "brand": "Crucial",
+   "specs": "240GB 2.5-inch SATA III 6Gb/s SSD, up to 540MB/s read 500MB/s write, CT240BX500SSD1, 3yr warranty",
+   "image": "https://i.ebayimg.com/images/g/9tgAAOSwbmZj-xg-/s-l960.jpg",
+   "cheapest_inr": 5499,
+   "cheapest_store": "Avika Retails",
+   "cheapest_url": "https://avikaretails.in/product/crucial-bx500-240gb-3d-nand-sata-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 5499,
+   "highest_recorded_inr": 5499,
+   "records": 2,
+   "stores": [
+    {
+     "store": "Avika Retails",
+     "price_inr": 5499,
+     "day": "2026-12-22",
+     "url": "https://avikaretails.in/product/crucial-bx500-240gb-3d-nand-sata-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Crucial BX500 2TB SATA SSD",
+   "category": "SSD",
+   "brand": "Crucial",
+   "specs": {
+    "capacity": "2TB",
+    "form_factor": "2.5-inch 7mm",
+    "interface": "SATA 6Gb/s",
+    "read_write": "540/500 MB/s",
+    "model": "CT2000BX500SSD1"
+   },
+   "image": "https://i.ebayimg.com/images/g/rOEAAOSw-yRmAXHf/s-l1600.jpg",
+   "cheapest_inr": 32490,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/crucial-bx500-2tb-3d-nand-sata-ssd",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 32490,
+   "highest_recorded_inr": 32490,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 32490,
+     "day": "2026-12-22",
+     "url": "https://shop.clarioncomputers.in/product/crucial-bx500-2tb-3d-nand-sata-ssd",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Crucial E100 1TB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "Crucial",
+   "specs": {
+    "capacity": "1TB",
+    "form_factor": "M.2 2280",
+    "interface": "PCIe Gen4 NVMe",
+    "model": "CT1000E100SSD8"
+   },
+   "image": "https://acdn-us.mitiendanube.com/stores/005/452/389/products/crucial-1t-e100-9cdb58ffa8efefe4d317873206908530-1024-1024.webp",
+   "cheapest_inr": 14890,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/crucial-e100-1tb-nvme-m2-gen4-pcie-internal-solid-state-drive",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 14890,
+   "highest_recorded_inr": 14890,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 14890,
+     "day": "2026-12-22",
+     "url": "https://shop.clarioncomputers.in/product/crucial-e100-1tb-nvme-m2-gen4-pcie-internal-solid-state-drive",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Crucial E100 2TB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "Crucial",
+   "specs": {
+    "capacity": "2TB",
+    "form_factor": "M.2 2280",
+    "interface": "PCIe Gen4 x4 NVMe",
+    "model": "CT2000E100SSD8"
+   },
+   "image": "https://framerusercontent.com/images/eDVh7CnWkYaQIL861ornkDubCVI.png?width=1024&height=1024",
+   "cheapest_inr": 27799,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/crucial-e100-2tb-nvme-m2-gen4-pcie-internal-solid-state-drive",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 27799,
+   "highest_recorded_inr": 27799,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 27799,
+     "day": "2026-12-22",
+     "url": "https://shop.clarioncomputers.in/product/crucial-e100-2tb-nvme-m2-gen4-pcie-internal-solid-state-drive",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Crucial P3 Plus 1TB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "Crucial",
+   "specs": "1TB, M.2 2280, PCIe Gen4 NVMe, up to 5000/3600 MB/s, 220 TBW, CT1000P3PSSD8",
+   "image": "",
+   "cheapest_inr": 15080,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/crucial-p3-plus-1tb-nvme-ssd-ct1000p3pssd8",
+   "stock": "out of stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 15080,
+   "highest_recorded_inr": 15080,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 15080,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/crucial-p3-plus-1tb-nvme-ssd-ct1000p3pssd8",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Crucial P3 Plus 2TB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "Crucial",
+   "specs": "2TB, M.2 2280, PCIe Gen4 x4 NVMe, up to 5000/4200 MB/s, 440 TBW, CT2000P3PSSD8",
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/crucial-p3-plus-2tb-nvme-ssd-ct2000p3pssd8-1.jpg",
+   "cheapest_inr": 26399,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/crucial-p3-plus-2tb-pcie-4-0-nvme-m-2-2280-internal-ssd-ct2000p3pssd8/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 26399,
+   "highest_recorded_inr": 26399,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 26399,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/crucial-p3-plus-2tb-pcie-4-0-nvme-m-2-2280-internal-ssd-ct2000p3pssd8/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Crucial P310 1TB NVMe",
+   "category": "SSD",
+   "brand": "Crucial",
+   "specs": "",
+   "image": "https://shrirajtechnology.com/wp-content/uploads/2026/12/image_5-Photoroom.png",
+   "cheapest_inr": 15900,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/crucial-p310-1tb-pcie-gen4-nvme-m-2-2280-ssd-with-heatsink/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 15900,
+   "highest_recorded_inr": 18600,
+   "records": 5,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 15900,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/crucial-p310-1tb-pcie-gen4-nvme-m-2-2280-ssd-with-heatsink/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Crucial P310 1TB NVMe Gen4 SSD with Heatsink",
+   "category": "SSD",
+   "brand": "Crucial",
+   "specs": {
+    "capacity": "1TB",
+    "form_factor": "M.2 2280",
+    "interface": "PCIe Gen4 NVMe",
+    "heatsink": "Yes",
+    "model": "CT1000P310SSD5"
+   },
+   "image": "https://5.imimg.com/data5/SELLER/Default/2025/10/553226662/ZS/LH/VZ/137211971/crucial-p310-1tb-nvme-gen4-ssd-with-heatsink-500x500.png",
+   "cheapest_inr": 16599,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/crucial-p310-1tb-nvme-m2-gen4-ssd-with-heatsink",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 16599,
+   "highest_recorded_inr": 16599,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 16599,
+     "day": "2026-12-22",
+     "url": "https://shop.clarioncomputers.in/product/crucial-p310-1tb-nvme-m2-gen4-ssd-with-heatsink",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Crucial P310 2TB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "Crucial",
+   "specs": "2TB, M.2 2280, PCIe Gen4 NVMe, up to 7100/6000 MB/s, 440 TBW, CT2000P310SSD8",
+   "image": "",
+   "cheapest_inr": 29999,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/crucial-p310-2tb-nvme-ssd-ct2000p310ssd8",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 29999,
+   "highest_recorded_inr": 29999,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 29999,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/crucial-p310-2tb-nvme-ssd-ct2000p310ssd8",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Crucial P510 1TB NVMe Gen5 SSD",
+   "category": "SSD",
+   "brand": "Crucial",
+   "specs": "CT1000P510SSD8, M.2 2280 PCIe Gen5 x4 NVMe, Micron 3D NAND, up to 11000 MB/s read / 9500 MB/s write, 600TBW, 5-year limited warranty",
+   "image": "https://www.scan.co.uk/images/shops/crucial/p510-ssd/crucial-p510-ssd.webp",
+   "cheapest_inr": 21499,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/crucial-p510-1tb-gen5-pcie-nvme-m2-internal-ssd",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 21499,
+   "highest_recorded_inr": 21499,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 21499,
+     "day": "2026-12-22",
+     "url": "https://shop.clarioncomputers.in/product/crucial-p510-1tb-gen5-pcie-nvme-m2-internal-ssd",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Crucial T500 4TB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "Crucial",
+   "specs": {
+    "capacity": "4TB",
+    "form_factor": "M.2 2280",
+    "interface": "PCIe Gen4 NVMe",
+    "model": "CT4000T500SSD3"
+   },
+   "image": "https://files.pccasegear.com/images/CT4000T500SSD3-thumb.jpg",
+   "cheapest_inr": 74950,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/crucial-t500-4tb-pcie-gen4-nvme-m-2-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 74950,
+   "highest_recorded_inr": 74950,
+   "records": 4,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 74950,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/crucial-t500-4tb-pcie-gen4-nvme-m-2-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Crucial T705 2TB NVMe Gen5 with Heatsink",
+   "category": "SSD",
+   "brand": "Crucial",
+   "specs": "2TB M.2 2280 PCIe Gen5 NVMe, up to 14500/12700 MB/s read/write, factory heatsink, 1200TBW, 5yr, CT2000T705SSD5",
+   "image": "https://www.pcstudio.in/wp-content/uploads/2025/07/Crucial-T705-2TB-NVMe-Gen5-SSD-With-Heatsink-1.webp",
+   "cheapest_inr": 49900,
+   "cheapest_store": "PCStudio",
+   "cheapest_url": "https://www.pcstudio.in/product/crucial-t705-2tb-nvme-gen5-ssd-with-heatsink/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 49900,
+   "highest_recorded_inr": 49900,
+   "records": 2,
+   "stores": [
+    {
+     "store": "PCStudio",
+     "price_inr": 49900,
+     "day": "2026-12-22",
+     "url": "https://www.pcstudio.in/product/crucial-t705-2tb-nvme-gen5-ssd-with-heatsink/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Crucial T710 1TB NVMe Gen5 SSD with Heatsink",
+   "category": "SSD",
+   "brand": "Crucial",
+   "specs": {
+    "capacity": "1TB",
+    "form_factor": "M.2 2280",
+    "interface": "PCIe Gen5 NVMe",
+    "read_write": "14900/13800 MB/s",
+    "heatsink": "Yes",
+    "model": "CT1000T710SSD5"
+   },
+   "image": "https://img.bobshop.co.za/f_auto,c_fit,w_900,h_900,d_notfound.png/https%3A%2F%2Fshopishop.com%2Fwp-content%2Fuploads%2F2025%2F12%2FCT1000T710SSD5_Crucial-T710-1TB-M.2-NVMe-Gen5-NAND-SSD-with-Heatsink-Black_wr_03a.jpg",
+   "cheapest_inr": 47860,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/buy-online-price-india/ssd/page/2/?orderby=_removed_&view=grid-view",
+   "stock": "in stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 47860,
+   "highest_recorded_inr": 47860,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 47860,
+     "day": "2026-12-19",
+     "url": "https://www.primeabgb.com/buy-online-price-india/ssd/page/2/?orderby=_removed_&view=grid-view",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Dahua C800A 960GB SATA SSD",
+   "category": "SSD",
+   "brand": "Dahua",
+   "specs": {
+    "capacity": "960GB",
+    "form_factor": "2.5-inch",
+    "interface": "SATA III",
+    "nand": "3D NAND",
+    "read_write": "550/490 MB/s"
+   },
+   "image": "https://img.pccomponentes.com/articles/1066/10669747/1747-dahua-technology-c800a-25-960gb-ssd-sata-3.jpg",
+   "cheapest_inr": 9799,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/dahua-c800a-960gb-2-5-inch-sata-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 9799,
+   "highest_recorded_inr": 9799,
+   "records": 3,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 9799,
+     "day": "2026-12-22",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/dahua-c800a-960gb-2-5-inch-sata-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "EVM 128GB NVMe SSD",
+   "category": "SSD",
+   "brand": "EVM",
+   "specs": {
+    "capacity": "128GB",
+    "form_factor": "M.2 2280",
+    "interface": "PCIe Gen3 x4 NVMe",
+    "model": "EVMNV/128GB"
+   },
+   "image": "https://vishalperipherals.com/cdn/shop/files/71HlcauVTgL._SX679.jpg?v=1766140937&width=533",
+   "cheapest_inr": 2885,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/evm-128gb-nvme-ssd-evmnv-128gb/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 2885,
+   "highest_recorded_inr": 2885,
+   "records": 3,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 2885,
+     "day": "2026-12-22",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/evm-128gb-nvme-ssd-evmnv-128gb/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "EVM 512GB M.2 SATA SSD",
+   "category": "SSD",
+   "brand": "EVM",
+   "specs": {
+    "capacity": "512GB",
+    "form_factor": "M.2 2280",
+    "interface": "SATA",
+    "model": "EVMM2/512GB"
+   },
+   "image": "https://5.imimg.com/data5/SELLER/Default/2024/7/432587052/BK/JO/AF/8998664/evm-ssd-m-2-500x500.jpg",
+   "cheapest_inr": 6012,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/evm-512gb-m-2-sata-ssd-evmm2-512gb/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 6012,
+   "highest_recorded_inr": 6012,
+   "records": 4,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 6012,
+     "day": "2026-12-22",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/evm-512gb-m-2-sata-ssd-evmm2-512gb/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "EVM 512GB NVMe M.2 SSD",
+   "category": "SSD",
+   "brand": "EVM",
+   "specs": "512GB NVMe PCIe M.2 2280 internal SSD desktop/laptop",
+   "image": "https://vishalperipherals.com/cdn/shop/files/51SGy2XYNxL._SX679.jpg?v=1762172935&width=533",
+   "cheapest_inr": 7388,
+   "cheapest_store": "Avika Retails",
+   "cheapest_url": "https://avikaretails.in/product/evm-512gb-nvme-m-2-internal-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 7388,
+   "highest_recorded_inr": 7388,
+   "records": 2,
+   "stores": [
+    {
+     "store": "Avika Retails",
+     "price_inr": 7388,
+     "day": "2026-12-22",
+     "url": "https://avikaretails.in/product/evm-512gb-nvme-m-2-internal-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Fury Renegade G5 1TB",
+   "category": "SSD",
+   "brand": "Kingston",
+   "specs": "1TB, PCIe 5.0 x4 NVMe, M.2 2280, up to 14200/11000 MB/s",
+   "image": "https://media.kingston.com/kingston/key-features/ktc-keyfeatures-ssd-sfyr2s-kf1-lg.jpg",
+   "cheapest_inr": 29990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/kingston-fury-renegade-g5-1tb-pcie-5-0-nvme-m-2-internal-ssd-up-to-14-200mb-s-read-sfyr2s-1t0",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 29990,
+   "highest_recorded_inr": 29990,
+   "records": 5,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 29990,
+     "day": "2026-12-23",
+     "url": "https://bitkart.com/products/kingston-fury-renegade-g5-1tb-pcie-5-0-nvme-m-2-internal-ssd-up-to-14-200mb-s-read-sfyr2s-1t0",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte AORUS Gen4 7000E 2TB NVMe SSD",
+   "category": "SSD",
+   "brand": "Gigabyte",
+   "specs": "2TB M.2 2280 PCIe Gen4 x4 NVMe 1.4, up to 7100/6500 MB/s read/write, 3D TLC, HMB, 5yr, AG470E2TB",
+   "image": "https://www.alternate.de/p/1200x630/6/5/GIGABYTE_AORUS_Gen4_7000E_SSD_1TB@@100182856.jpg",
+   "cheapest_inr": 25999,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/gigabyte-aorus-7000e-gen4-2tbssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 25999,
+   "highest_recorded_inr": 25999,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 25999,
+     "day": "2026-12-22",
+     "url": "https://computechstore.in/product/gigabyte-aorus-7000e-gen4-2tbssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte Aorus Gen4 7300 1TB NVMe SSD",
+   "category": "SSD",
+   "brand": "Gigabyte",
+   "specs": "1TB, M.2 2280, PCIe 4.0 x4 NVMe 1.4, up to 7300/6000 MB/s, 3D TLC, DDR4 DRAM, 700 TBW",
+   "image": "https://computechstore.in/media/uploads/wp/2025/06/Gigabyte-Aorus-7300-1TB-M.2-NVMe-Gen4-Internal-SSD-1.jpg",
+   "cheapest_inr": 18499,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/gigabyte-aorus-7300-1tb-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 18499,
+   "highest_recorded_inr": 18499,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 18499,
+     "day": "2026-12-22",
+     "url": "https://computechstore.in/product/gigabyte-aorus-7300-1tb-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte Aorus Gen5 12000 1TB M.2 NVMe Gen5 SSD",
+   "category": "SSD",
+   "brand": "Gigabyte",
+   "specs": "1TB M.2 2280 PCIe 5.0 x4 NVMe 2.0, up to 11700MB/s read / 9500MB/s write, 3D TLC, 2GB LPDDR4 cache, Thermal Guard XTREME heatsink",
+   "image": "https://static.gigabyte.com/StaticFile/Image/Global/a98327573596f65500ff03f634f61879/ProductRemoveBg/35964/webp/1024",
+   "cheapest_inr": 36101,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/gigabyte-aorus-gen5-12000-1tb-internal-ssd-ag512k1tb/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 36101,
+   "highest_recorded_inr": 36101,
+   "records": 4,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 36101,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/gigabyte-aorus-gen5-12000-1tb-internal-ssd-ag512k1tb/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Hikvision E3000 512GB NVMe Gen3 SSD",
+   "category": "SSD",
+   "brand": "Hikvision",
+   "specs": {
+    "capacity": "512GB",
+    "form_factor": "M.2 2280",
+    "interface": "PCIe Gen3 x4 NVMe"
+   },
+   "image": "https://shop.clarioncomputers.in/storage/media/ORLy0bDseRbOUNVLwZ51iHByS1cowM7EBTqw9Sfy.jpg",
+   "cheapest_inr": 7190,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/hikvision-e3000-512gb-gen3-pcie-nvme-m2-internal-ssd",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 7190,
+   "highest_recorded_inr": 7190,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 7190,
+     "day": "2026-12-22",
+     "url": "https://shop.clarioncomputers.in/product/hikvision-e3000-512gb-gen3-pcie-nvme-m2-internal-ssd",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Kingston FURY Renegade 2TB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "Kingston",
+   "specs": {
+    "capacity": "2TB",
+    "form_factor": "M.2 2280",
+    "interface": "PCIe Gen4 NVMe",
+    "model": "SFYRD/2000G"
+   },
+   "image": "https://c1.neweggimages.com/productimage/nb1280/BTSND2402151F97QM4D.jpg",
+   "cheapest_inr": 59925,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/kingston-fury-renegade-2tb-nvme-m-2-pcie-gen-4-0-internal-ssd-sfyrd-2000g/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 59925,
+   "highest_recorded_inr": 59925,
+   "records": 4,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 59925,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/kingston-fury-renegade-2tb-nvme-m-2-pcie-gen-4-0-internal-ssd-sfyrd-2000g/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Kingston FURY Renegade G5 2TB NVMe Gen5",
+   "category": "SSD",
+   "brand": "Kingston",
+   "specs": "2TB M.2 2280 PCIe Gen5 x4 NVMe, up to 14700/14000 MB/s read/write, SM2508 controller",
+   "image": "https://media.kingston.com/kingston/key-features/ktc-keyfeatures-ssd-sfyr2s-kf1-lg.jpg",
+   "cheapest_inr": 53990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/collections/components/products/kingston-fury-renegade-g5-1tb-pcie-5-0-nvme-m-2-internal-ssd-up-to-14-200mb-s-read-sfyr2s-1t0-copy",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 53990,
+   "highest_recorded_inr": 53990,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 53990,
+     "day": "2026-12-22",
+     "url": "https://bitkart.com/collections/components/products/kingston-fury-renegade-g5-1tb-pcie-5-0-nvme-m-2-internal-ssd-up-to-14-200mb-s-read-sfyr2s-1t0-copy",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Kingston KC3000 1TB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "Kingston",
+   "specs": "1TB, M.2 2280, PCIe 4.0 NVMe, up to 7000/6000 MB/s, SKC3000S/1024G",
+   "image": "https://computechstore.in/media/uploads/wp/2023/10/skc3000s-1024g-2-1000x1000-1.jpg",
+   "cheapest_inr": 21748,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/kingston-kc3000-1tb/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 21748,
+   "highest_recorded_inr": 21748,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 21748,
+     "day": "2026-12-22",
+     "url": "https://computechstore.in/product/kingston-kc3000-1tb/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Kingston KC3000 2TB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "Kingston",
+   "specs": "2TB, M.2 2280, PCIe 4.0 NVMe, up to 7000/7000 MB/s, SKC3000D/2048G",
+   "image": "https://computechstore.in/media/uploads/wp/2023/10/skc3000d-2048g-image-main-600x60-1.jpg",
+   "cheapest_inr": 47999,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/kingston-kc3000-2tb/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 47999,
+   "highest_recorded_inr": 47999,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 47999,
+     "day": "2026-12-22",
+     "url": "https://computechstore.in/product/kingston-kc3000-2tb/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Kingston NV3 1TB M.2 2230 NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "Kingston",
+   "specs": {
+    "capacity": "1TB",
+    "form_factor": "M.2 2230",
+    "interface": "PCIe Gen4 NVMe",
+    "read_write": "6000/4000 MB/s",
+    "model": "SNV3SM3/1T0"
+   },
+   "image": "https://static.labeb.com/test/images/catalogs/266836/vurwp5xbd3g-w1920.jpg",
+   "cheapest_inr": 22799,
+   "cheapest_store": "KRG Kart",
+   "cheapest_url": "https://krgkart.com/product/kingston-nv3-1tb-gen4-nvme-m-2-2230-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 22799,
+   "highest_recorded_inr": 23399,
+   "records": 4,
+   "stores": [
+    {
+     "store": "KRG Kart",
+     "price_inr": 22799,
+     "day": "2026-12-22",
+     "url": "https://krgkart.com/product/kingston-nv3-1tb-gen4-nvme-m-2-2230-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Kingston NV3 1TB NVMe",
+   "category": "SSD",
+   "brand": "Kingston",
+   "specs": {
+    "Model": "SNV3S/1000G"
+   },
+   "image": "https://img.modxcomputers.com/modx/1753702093219-Kingston-NV3-1TB-M.2-NVMe-Gen4.jpg",
+   "cheapest_inr": 16120,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/kingston-nv3-1tb-gen4x4-m-2-internal-ssd-snv3s-1000g/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 13999,
+   "highest_recorded_inr": 16120,
+   "records": 5,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 16120,
+     "day": "2026-12-22",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/kingston-nv3-1tb-gen4x4-m-2-internal-ssd-snv3s-1000g/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Kingston NV3 2TB M.2 2230 NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "Kingston",
+   "specs": {
+    "capacity": "2TB",
+    "form_factor": "M.2 2230",
+    "interface": "PCIe 4.0 x4 NVMe",
+    "read_write": "6000/5000 MB/s",
+    "model": "SNV3SM3/2T0"
+   },
+   "image": "https://img.terabyteshop.com.br/produto/g/ssd-mini-kingston-nv3-2tb-m2-nvme-2230-pcie-40-leitura-6000mbs-e-gravacao-5000mbs-snv3sm32t0_242983.jpg",
+   "cheapest_inr": 30990,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/kingston-nv3-2tb-m2-2230-pcie-gen4-nvme-ssd",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 30990,
+   "highest_recorded_inr": 30990,
+   "records": 2,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 30990,
+     "day": "2026-12-22",
+     "url": "https://shop.clarioncomputers.in/product/kingston-nv3-2tb-m2-2230-pcie-gen4-nvme-ssd",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Kingston NV3 2TB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "Kingston",
+   "specs": "SNV3S/2000G, M.2 2280 PCIe Gen4 x4 NVMe, 3D NAND, up to 6000 MB/s read / 5000 MB/s write, 640TBW, 5-year limited warranty",
+   "image": "https://reviewcentralme.com/wp-content/uploads/2024/09/Kingston-NV3-SSD-review-1.jpg",
+   "cheapest_inr": 28990,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/kingston-nv3-2tb-gen40-nvme-m2-internal-ssd",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 28990,
+   "highest_recorded_inr": 30990,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 28990,
+     "day": "2026-12-22",
+     "url": "https://shop.clarioncomputers.in/product/kingston-nv3-2tb-gen40-nvme-m2-internal-ssd",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Kingston NV3 500GB NVMe",
+   "category": "SSD",
+   "brand": "Kingston",
+   "specs": {
+    "Capacity": "500GB",
+    "Form factor": "M.2 2280",
+    "Interface": "PCIe 4.0 x4 NVMe",
+    "Read speed": "Up to 5,000MB/s",
+    "TBW": "160TB",
+    "Warranty": "5-year limited",
+    "Write speed": "Up to 3,000MB/s"
+   },
+   "image": "https://storagehub.in/wp-content/uploads/2026/12/Group-1-1-Photoroom-2.png",
+   "cheapest_inr": 10990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/kingston-nv3-500gb-pcie-4-0-nvme-m-2-internal-ssd-up-to-5-000mb-s-read-snv3s-500g",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 10990,
+   "highest_recorded_inr": 10990,
+   "records": 2,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 10990,
+     "day": "2026-12-22",
+     "url": "https://bitkart.com/products/kingston-nv3-500gb-pcie-4-0-nvme-m-2-internal-ssd-up-to-5-000mb-s-read-snv3s-500g",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Kioxia Exceria G3 1TB M.2 NVMe Gen5 SSD",
+   "category": "SSD",
+   "brand": "Kioxia",
+   "specs": "1TB M.2 2280 PCIe Gen5x4 NVMe 2.0c, up to 10000MB/s read / 8900MB/s write, BiCS FLASH QLC, 600TBW, LVC10Z001TG8",
+   "image": "https://sclgaming.in/wp-content/uploads/2026/05/Kioxia-Exceria-G3-SSD-Series-1TB-M2-NVMe-Gen5-Internal-SSD-LVC10Z001TG8-01.webp",
+   "cheapest_inr": 19999,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/kioxia-exceria-g3-ssd-series-1tb-m-2-nvme-gen5-internal-ssd-lvc10z001tg8/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 19999,
+   "highest_recorded_inr": 19999,
+   "records": 3,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 19999,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/kioxia-exceria-g3-ssd-series-1tb-m-2-nvme-gen5-internal-ssd-lvc10z001tg8/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Kioxia Exceria G3 2TB M.2 NVMe Gen5 SSD",
+   "category": "SSD",
+   "brand": "Kioxia",
+   "specs": "2TB M.2 2280 PCIe 5.0 NVMe, up to 10000MB/s sequential read, BiCS FLASH 3D NAND, LVC10Z002TG8",
+   "image": "https://media2.nbb-cdn.de/images/products/Kioxia-Exceria-G3-SSD-Dynamic_e468.jpg",
+   "cheapest_inr": 34950,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/kioxia-exceria-g3-2tb-nvme-ssd-lvc10z002tg8/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 34950,
+   "highest_recorded_inr": 34950,
+   "records": 3,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 34950,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/kioxia-exceria-g3-2tb-nvme-ssd-lvc10z002tg8/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Legend 960 1TB",
+   "category": "SSD",
+   "brand": "ADATA",
+   "specs": "1TB, PCIe Gen4 x4 NVMe, M.2 2280, up to 7400/6000 MB/s",
+   "image": "https://www.mltrade.ru/images/photo/d/u/c/1883508-077068-3.webp",
+   "cheapest_inr": 21999,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/adata-legend-960-1tb-m-2-nvme-gen4-ssd-aleg-960-1tcs/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 21999,
+   "highest_recorded_inr": 21999,
+   "records": 3,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 21999,
+     "day": "2026-12-22",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/adata-legend-960-1tb-m-2-nvme-gen4-ssd-aleg-960-1tcs/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Legend 970 1TB",
+   "category": "SSD",
+   "brand": "ADATA",
+   "specs": "1TB, PCIe Gen5 x4 NVMe 2.0, M.2 2280, up to 9500/8500 MB/s",
+   "image": "https://img.telemart.ua/564412-712792-product_popup/adata-legend-970-3d-nand-1tb-m2-2280-pci-e-sleg-970-1000gci.jpg",
+   "cheapest_inr": 22495,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/adata-legend-970-1tb-m-2-gen5-nvme-internal-solid-state-drive-ssd",
+   "stock": "",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 22495,
+   "highest_recorded_inr": 22495,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 22495,
+     "day": "2026-12-19",
+     "url": "https://elitehubs.com/products/adata-legend-970-1tb-m-2-gen5-nvme-internal-solid-state-drive-ssd",
+     "stock": ""
+    }
+   ]
+  },
+  {
+   "part": "Lexar NF100 250GB SATA SSD",
+   "category": "SSD",
+   "brand": "Lexar",
+   "specs": {
+    "capacity": "250GB",
+    "form_factor": "2.5-inch",
+    "interface": "SATA III",
+    "read": "500 MB/s",
+    "model": "LNF100X250G-RNNNG"
+   },
+   "image": "https://gorilagames.com/img/Public/1019/4394-producto-disco-interno-ssd-lexar-nf100-250gb-.jpg",
+   "cheapest_inr": 4999,
+   "cheapest_store": "FGTech Store",
+   "cheapest_url": "https://fgtechstore.com/product/lexar-nf100-250gb-internal-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 4999,
+   "highest_recorded_inr": 4999,
+   "records": 4,
+   "stores": [
+    {
+     "store": "FGTech Store",
+     "price_inr": 4999,
+     "day": "2026-12-23",
+     "url": "https://fgtechstore.com/product/lexar-nf100-250gb-internal-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lexar NF100 500GB SATA III SSD",
+   "category": "SSD",
+   "brand": "Lexar",
+   "specs": "500GB, 2.5-inch 7mm, SATA III 6Gb/s, up to 500MB/s read, 168TBW",
+   "image": "https://gagadget.com/media/cache/60/01/6001d67008d4031ac7c5bbe97842ae73.png",
+   "cheapest_inr": 6390,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/lexar-nf100-500gb-25-inch-sata-internal-ssd",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 6390,
+   "highest_recorded_inr": 6390,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 6390,
+     "day": "2026-12-22",
+     "url": "https://shop.clarioncomputers.in/product/lexar-nf100-500gb-25-inch-sata-internal-ssd",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lexar NM1090 2TB NVMe Gen5 SSD",
+   "category": "SSD",
+   "brand": "Lexar",
+   "specs": {
+    "capacity": "2TB",
+    "form_factor": "M.2 2280",
+    "interface": "PCIe Gen5 x4 NVMe",
+    "read_write": "14000/13000 MB/s",
+    "model": "LNM109P002T-RNNNG"
+   },
+   "image": "https://www.incehesap.com/resim/urun/202512/6940ff70974767.76016817_keolhqmpjignf.webp",
+   "cheapest_inr": 43499,
+   "cheapest_store": "FGTech Store",
+   "cheapest_url": "https://fgtechstore.com/product/lexar-nm1090-2tb/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 43499,
+   "highest_recorded_inr": 43499,
+   "records": 3,
+   "stores": [
+    {
+     "store": "FGTech Store",
+     "price_inr": 43499,
+     "day": "2026-12-22",
+     "url": "https://fgtechstore.com/product/lexar-nm1090-2tb/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lexar NM610 Pro 1TB M.2 NVMe Gen3 SSD",
+   "category": "SSD",
+   "brand": "Lexar",
+   "specs": "1TB M.2 2280 PCIe Gen3x4 NVMe, up to 3300MB/s read / 2600MB/s write, 240TBW, 3-year warranty",
+   "image": "https://percte.eu/image/cache/catalog/ext4oc/18/669795_4-1595208-800x800.jpg",
+   "cheapest_inr": 16999,
+   "cheapest_store": "FGTech Store",
+   "cheapest_url": "https://fgtechstore.com/product/lexar-nm610-pro-1tb-internal-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 16999,
+   "highest_recorded_inr": 16999,
+   "records": 3,
+   "stores": [
+    {
+     "store": "FGTech Store",
+     "price_inr": 16999,
+     "day": "2026-12-22",
+     "url": "https://fgtechstore.com/product/lexar-nm610-pro-1tb-internal-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lexar NM610 Pro 2TB M.2 NVMe Gen3 SSD",
+   "category": "SSD",
+   "brand": "Lexar",
+   "specs": "2TB M.2 2280 PCIe Gen3x4 NVMe, up to 3300MB/s read / 2600MB/s write, 480TBW, 3-year warranty",
+   "image": "https://nissei.com/media/catalog/product/cache/c68e9bbb2d73eded5f4972f8e568886c/s/s/ssd_m_2_nvme_lexar_nm610_pro_3300_2600_mb_s_2_tb_negro_lnm610p002t_rnnng_144248_0001.jpg",
+   "cheapest_inr": 27999,
+   "cheapest_store": "FGTech Store",
+   "cheapest_url": "https://fgtechstore.com/product/lexar-nm610-pro-2tb-internal-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 27999,
+   "highest_recorded_inr": 27999,
+   "records": 3,
+   "stores": [
+    {
+     "store": "FGTech Store",
+     "price_inr": 27999,
+     "day": "2026-12-22",
+     "url": "https://fgtechstore.com/product/lexar-nm610-pro-2tb-internal-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lexar NM620 2TB NVMe Gen3 SSD",
+   "category": "SSD",
+   "brand": "Lexar",
+   "specs": {
+    "capacity": "2TB",
+    "form_factor": "M.2 2280",
+    "interface": "PCIe Gen3 x4 NVMe",
+    "read_write": "3500/3000 MB/s",
+    "model": "LNM620X002T-RNNNG"
+   },
+   "image": "https://c1.neweggimages.com/productimage/nb640/A4P0D2605211A84BQA8.jpg",
+   "cheapest_inr": 28999,
+   "cheapest_store": "FGTech Store",
+   "cheapest_url": "https://fgtechstore.com/product/lexar-nm620-2tb/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 28999,
+   "highest_recorded_inr": 28999,
+   "records": 3,
+   "stores": [
+    {
+     "store": "FGTech Store",
+     "price_inr": 28999,
+     "day": "2026-12-22",
+     "url": "https://fgtechstore.com/product/lexar-nm620-2tb/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lexar NM620 512GB NVMe Gen3 SSD",
+   "category": "SSD",
+   "brand": "Lexar",
+   "specs": "512GB M.2 2280 PCIe Gen3 x4 NVMe, up to 3500MB/s read 2400MB/s write, LNM620X512G-RNNNG, 5yr warranty",
+   "image": "https://nexuscomputers.lk/wp-content/uploads/2026/06/Lexar-NM620-M.2-Gen3x4-NVMe-512GB-600x600.png",
+   "cheapest_inr": 9499,
+   "cheapest_store": "FGTech Store",
+   "cheapest_url": "https://fgtechstore.com/product/lexar-nm620-512gb/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 9499,
+   "highest_recorded_inr": 9499,
+   "records": 3,
+   "stores": [
+    {
+     "store": "FGTech Store",
+     "price_inr": 9499,
+     "day": "2026-12-22",
+     "url": "https://fgtechstore.com/product/lexar-nm620-512gb/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lexar NM790 1TB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "Lexar",
+   "specs": "1TB M.2 2280 PCIe Gen4 x4 NVMe, up to 7400MB/s read 6500MB/s write, LNM790X001T-RNNNG, 5yr warranty",
+   "image": "https://www-oss.lexar.com/lexar/import/news/file/2023/05/NM790_PR_1500x1000.jpg",
+   "cheapest_inr": 21999,
+   "cheapest_store": "FGTech Store",
+   "cheapest_url": "https://fgtechstore.com/product/lexar-nm790-1tb-pcie-gen4x4-nvme/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 21999,
+   "highest_recorded_inr": 21999,
+   "records": 3,
+   "stores": [
+    {
+     "store": "FGTech Store",
+     "price_inr": 21999,
+     "day": "2026-12-22",
+     "url": "https://fgtechstore.com/product/lexar-nm790-1tb-pcie-gen4x4-nvme/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lexar NM990 1TB NVMe Gen5 SSD",
+   "category": "SSD",
+   "brand": "Lexar",
+   "specs": {
+    "capacity": "1TB",
+    "form_factor": "M.2 2280",
+    "interface": "PCIe Gen5 x4 NVMe",
+    "read_write": "14000/7500 MB/s",
+    "model": "LNM990X001T-RNNNG"
+   },
+   "image": "https://files.pccasegear.com/images/LNM990X001T-RNNNG-add2.jpg",
+   "cheapest_inr": 24999,
+   "cheapest_store": "FGTech Store",
+   "cheapest_url": "https://fgtechstore.com/product/lexar-nm990-1tb/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 24999,
+   "highest_recorded_inr": 24999,
+   "records": 4,
+   "stores": [
+    {
+     "store": "FGTech Store",
+     "price_inr": 24999,
+     "day": "2026-12-22",
+     "url": "https://fgtechstore.com/product/lexar-nm990-1tb/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lexar NQ100 256GB SATA SSD",
+   "category": "SSD",
+   "brand": "Lexar",
+   "specs": {
+    "capacity": "256GB",
+    "form_factor": "2.5-inch",
+    "interface": "SATA III",
+    "read": "550 MB/s",
+    "model": "LNQ100X256G-RNNNG"
+   },
+   "image": "https://www.abcshop-eg.com/web/image/product.image/11247/image_1024/Lexar%C2%AE%20NQ100%20256GB%202.5%E2%80%9D%20SATA%20III%20%286Gb-s%29%20SSD?unique=3ac0d93",
+   "cheapest_inr": 4750,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/buy-online-price-india/ssd/page/2/?orderby=_removed_&view=grid-view",
+   "stock": "in stock",
+   "last_checked": "2026-12-20",
+   "lowest_recorded_inr": 4750,
+   "highest_recorded_inr": 4750,
+   "records": 2,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 4750,
+     "day": "2026-12-20",
+     "url": "https://www.primeabgb.com/buy-online-price-india/ssd/page/2/?orderby=_removed_&view=grid-view",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lexar NQ100 512GB SATA SSD",
+   "category": "SSD",
+   "brand": "Lexar",
+   "specs": {
+    "capacity": "512GB",
+    "form_factor": "2.5-inch",
+    "interface": "SATA III",
+    "read": "550 MB/s",
+    "model": "LNQ100X512G-RNNNG"
+   },
+   "image": "https://resources.lexar.com/download/543/package-images/16215/rb_nq100_512gb_02.png",
+   "cheapest_inr": 8999,
+   "cheapest_store": "FGTech Store",
+   "cheapest_url": "https://fgtechstore.com/product/lexar-nq100-512gb/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 8999,
+   "highest_recorded_inr": 8999,
+   "records": 4,
+   "stores": [
+    {
+     "store": "FGTech Store",
+     "price_inr": 8999,
+     "day": "2026-12-22",
+     "url": "https://fgtechstore.com/product/lexar-nq100-512gb/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lexar NQ780 1TB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "Lexar",
+   "specs": {
+    "capacity": "1TB",
+    "form_factor": "M.2 2280",
+    "interface": "PCIe Gen4 x4 NVMe",
+    "read_write": "6000/2500 MB/s",
+    "model": "LNQ780X001T-RNNNG"
+   },
+   "image": "https://www.games-store.ae/web/image/product.template/13723/image_1920",
+   "cheapest_inr": 19499,
+   "cheapest_store": "FGTech Store",
+   "cheapest_url": "https://fgtechstore.com/product/lexar-nq780-1tb-internal-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 19499,
+   "highest_recorded_inr": 19499,
+   "records": 4,
+   "stores": [
+    {
+     "store": "FGTech Store",
+     "price_inr": 19499,
+     "day": "2026-12-22",
+     "url": "https://fgtechstore.com/product/lexar-nq780-1tb-internal-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lexar NS100 1TB 2.5-inch SATA SSD",
+   "category": "SSD",
+   "brand": "Lexar",
+   "specs": "1TB 2.5-inch SATA III 6Gb/s, up to 550 MB/s read, 3yr warranty, LNS100-1TRB",
+   "image": "https://c1.neweggimages.com/productimage/nb1280/V18MD200827N1YXT.jpg",
+   "cheapest_inr": 17699,
+   "cheapest_store": "FGTech Store",
+   "cheapest_url": "https://fgtechstore.com/product/lexar-ns100-1tb/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 17699,
+   "highest_recorded_inr": 17699,
+   "records": 4,
+   "stores": [
+    {
+     "store": "FGTech Store",
+     "price_inr": 17699,
+     "day": "2026-12-22",
+     "url": "https://fgtechstore.com/product/lexar-ns100-1tb/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lexar NS100 256GB SATA SSD",
+   "category": "SSD",
+   "brand": "Lexar",
+   "specs": {
+    "capacity": "256GB",
+    "form_factor": "2.5-inch",
+    "interface": "SATA III",
+    "read": "550 MB/s",
+    "model": "LNS100-256RB"
+   },
+   "image": "https://c1.neweggimages.com/productimage/nb640/B4UBD250606039CR4B8.jpg",
+   "cheapest_inr": 5299,
+   "cheapest_store": "FGTech Store",
+   "cheapest_url": "https://fgtechstore.com/product/lexar-ns100-256gb/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 5299,
+   "highest_recorded_inr": 5299,
+   "records": 4,
+   "stores": [
+    {
+     "store": "FGTech Store",
+     "price_inr": 5299,
+     "day": "2026-12-22",
+     "url": "https://fgtechstore.com/product/lexar-ns100-256gb/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Samsung 870 EVO 1TB SATA SSD",
+   "category": "SSD",
+   "brand": "Samsung",
+   "specs": "MZ-77E1T0BW, 2.5-inch SATA 6Gb/s, Samsung V-NAND 3bit MLC, 512MB LPDDR4 cache, up to 560 MB/s read / 530 MB/s write, 600TBW, 5-year warranty",
+   "image": "https://cuiii.eu/18083-product_main/dysk-ssd-samsung-870-evo-mz-77e1t0b-1tb-sata.jpg",
+   "cheapest_inr": 31599,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/samsung-870-evo-1tb-ssd-mz-77e1t0bw",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 31599,
+   "highest_recorded_inr": 31599,
+   "records": 4,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 31599,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/samsung-870-evo-1tb-ssd-mz-77e1t0bw",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Samsung 870 EVO 250GB SATA SSD",
+   "category": "SSD",
+   "brand": "Samsung",
+   "specs": {
+    "capacity": "250GB",
+    "form_factor": "2.5-inch",
+    "interface": "SATA III",
+    "model": "MZ-77E250BW"
+   },
+   "image": "https://images.samsung.com/is/image/samsung/p6pim/de/mz-77e250bw/gallery/de-sata-ssd-mz-77e250bw-----evo-sata-iii-----zoll-ssd-------gb--------schwarz-555367209?$1164_776_PNG$",
+   "cheapest_inr": 14770,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/samsung-870-evo-250gb-ssd-mz-77e250bw",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 14770,
+   "highest_recorded_inr": 14770,
+   "records": 4,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 14770,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/samsung-870-evo-250gb-ssd-mz-77e250bw",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Samsung 870 EVO 500GB SATA SSD",
+   "category": "SSD",
+   "brand": "Samsung",
+   "specs": "500GB 2.5-inch SATA III 6Gb/s SSD, up to 560MB/s read, MZ-77E500BW, 300TBW",
+   "image": "https://media.cdn.kaufland.de/product-images/original/fbe747cb8e676e0afaa4c2a3303d27d0.jpg",
+   "cheapest_inr": 19780,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/samsung-870-evo-500gb-ssd-mz-77e500bw",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 19780,
+   "highest_recorded_inr": 19780,
+   "records": 4,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 19780,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/samsung-870-evo-500gb-ssd-mz-77e500bw",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Samsung 9100 PRO 2TB NVMe Gen5 SSD",
+   "category": "SSD",
+   "brand": "Samsung",
+   "specs": {
+    "capacity": "2TB",
+    "form_factor": "M.2 2280",
+    "interface": "PCIe Gen5 NVMe",
+    "model": "MZ-VAP2T0BW"
+   },
+   "image": "https://www.caseking.de/on/demandware.static/-/Sites-master-catalog-caseking/default/dwdcd78e0d/images/data/product/SSSS/SSSS-208/SSSS-208_b7d28a0a622a20bd7eee4c53f540eaa4840f36f1.jpg",
+   "cheapest_inr": 51900,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/samsung-9100-pro-2tb-pcie-gen-5-0-nvme-m-2-internal-ssd-mz-vap2t0bw/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 51900,
+   "highest_recorded_inr": 51900,
+   "records": 4,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 51900,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/samsung-9100-pro-2tb-pcie-gen-5-0-nvme-m-2-internal-ssd-mz-vap2t0bw/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Samsung 9100 PRO 4TB NVMe Gen5 SSD",
+   "category": "SSD",
+   "brand": "Samsung",
+   "specs": "4TB, M.2 2280, PCIe 5.0 x4 NVMe 2.0, up to 14800/13400 MB/s",
+   "image": "https://images.samsung.com/is/image/samsung/p6pim/lt/mz-vap4t0bw/gallery/lt-9100-pro-nvme-m2-ssd-mz-vap4t0bw-551081469?$1164_776_PNG$",
+   "cheapest_inr": 99499,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/samsung-9100-pro-4tb-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 99499,
+   "highest_recorded_inr": 99499,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 99499,
+     "day": "2026-12-22",
+     "url": "https://computechstore.in/product/samsung-9100-pro-4tb-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Samsung 9100 Pro 1TB M.2 NVMe Gen5 SSD",
+   "category": "SSD",
+   "brand": "Samsung",
+   "specs": "1TB M.2 2280 PCIe 5.0 x4 NVMe 2.0, up to 14700MB/s read / 13300MB/s write, V-NAND TLC, 1GB LPDDR4X cache, 600TBW",
+   "image": "https://images.samsung.com/is/image/samsung/p6pim/hu/mz-vap1t0cw/gallery/hu-9100-pro-nvme-m2-ssd-547108-mz-vap1t0cw-546255698?$1164_776_PNG$",
+   "cheapest_inr": 28250,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/samsung-9100-pro-1tb-pcie-gen-5-0-nvme-m-2-internal-ssd-mz-vap1t0bw/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 28250,
+   "highest_recorded_inr": 28250,
+   "records": 4,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 28250,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/samsung-9100-pro-1tb-pcie-gen-5-0-nvme-m-2-internal-ssd-mz-vap1t0bw/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Samsung 990 EVO 2TB NVMe SSD",
+   "category": "SSD",
+   "brand": "Samsung",
+   "specs": {
+    "capacity": "2TB",
+    "form_factor": "M.2 2280",
+    "interface": "PCIe 4.0 x4 / 5.0 x2 NVMe 2.0",
+    "read_write": "5000/4200 MB/s",
+    "model": "MZ-V9E2T0BW"
+   },
+   "image": "https://cdn.multitronic.fi/images/prod/A/7/MZ-V9E2T0BW-3.webp",
+   "cheapest_inr": 37950,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/samsung-990-evo-2tb-m-2-nvme-gen4-internal-ssd-mz-v9e2t0bw/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 37950,
+   "highest_recorded_inr": 37950,
+   "records": 4,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 37950,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/samsung-990-evo-2tb-m-2-nvme-gen4-internal-ssd-mz-v9e2t0bw/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Samsung 990 EVO Plus 1TB NVMe",
+   "category": "SSD",
+   "brand": "Samsung",
+   "specs": {
+    "Model": "MZ-V9S1T0BW"
+   },
+   "image": "https://www.pcstudio.in/wp-content/uploads/2025/02/Samsung-990-Evo-Plus-1TB-M2-NVMe-Gen5-Internal-SSD-1.webp",
+   "cheapest_inr": 22100,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/samsung-990-evo-plus-1tb-nvme-ssd-mz-v9s1t0bw",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 22100,
+   "highest_recorded_inr": 23560,
+   "records": 4,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 22100,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/samsung-990-evo-plus-1tb-nvme-ssd-mz-v9s1t0bw",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Samsung 990 EVO Plus 2TB NVMe SSD",
+   "category": "SSD",
+   "brand": "Samsung",
+   "specs": "2TB, M.2 2280, PCIe 4.0 x4 / 5.0 x2 NVMe 2.0, up to 7250/6300 MB/s, 1200 TBW, MZ-V9S2T0BW",
+   "image": "https://images.samsung.com/is/image/samsung/p6pim/au/mz-v9s2t0bw/gallery/au-990-evo-plus-nvme-m2-ssd-525138-mz-v9s2t0bw-543796393?$624_468_PNG$",
+   "cheapest_inr": 39884,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/samsung-990-evo-plus-2tb-m-2-nvme-gen5-internal-ssd-mz-v9s2t0bw",
+   "stock": "out of stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 39884,
+   "highest_recorded_inr": 39884,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 39884,
+     "day": "2026-12-22",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/samsung-990-evo-plus-2tb-m-2-nvme-gen5-internal-ssd-mz-v9s2t0bw",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Samsung 990 EVO Plus 4TB NVMe SSD",
+   "category": "SSD",
+   "brand": "Samsung",
+   "specs": "4TB, M.2 2280, PCIe 5.0 x2 / 4.0 x4 NVMe, up to 7250/6300 MB/s, MZ-V9S4T0BW",
+   "image": "https://computechstore.in/media/uploads/wp/2025/02/Samsung-990-EVO-Plus-4TB-M.2-NVMe-PCIe-4.0-Internal-SSD1.jpg",
+   "cheapest_inr": 80999,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/samsung-990-evo-plus-4tb-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 80999,
+   "highest_recorded_inr": 80999,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 80999,
+     "day": "2026-12-22",
+     "url": "https://computechstore.in/product/samsung-990-evo-plus-4tb-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Samsung 990 PRO 1TB NVMe",
+   "category": "SSD",
+   "brand": "Samsung",
+   "specs": "1TB, M.2 2280, PCIe Gen4 x4 NVMe, up to 7450/6900 MB/s, 600 TBW",
+   "image": "https://storagehub.in/wp-content/uploads/2026/05/990-PRO-1-TB-MZ-V9P1T0BW.png",
+   "cheapest_inr": 24499,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/samsung-990-pro-1tb-nvme-ssd-mz-v9p1t0bw",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 24499,
+   "highest_recorded_inr": 24499,
+   "records": 4,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 24499,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/samsung-990-pro-1tb-nvme-ssd-mz-v9p1t0bw",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Samsung 990 PRO 2TB NVMe Gen4",
+   "category": "SSD",
+   "brand": "Samsung",
+   "specs": {
+    "Capacity": "2TB",
+    "Form factor": "M.2",
+    "Interface": "PCIe Gen4 NVMe"
+   },
+   "image": "https://img.global.news.samsung.com/global/wp-content/uploads/2022/08/SamsungSSD990PRO_main1.jpg",
+   "cheapest_inr": 49499,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/samsung-990-pro-2tb-nvme-ssd-mz-v9p2t0bw",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 49499,
+   "highest_recorded_inr": 49499,
+   "records": 3,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 49499,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/samsung-990-pro-2tb-nvme-ssd-mz-v9p2t0bw",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Samsung 990 PRO 4TB NVMe Gen4",
+   "category": "SSD",
+   "brand": "Samsung",
+   "specs": "4TB M.2 2280 PCIe Gen4 x4 NVMe 2.0, up to 7450/6900 MB/s read/write, V-NAND TLC, 2400TBW, 5yr, MZ-V9P4T0BW",
+   "image": "https://ascii.jp/img/2023/09/05/3598169/xl/1e778d815695bace.jpg",
+   "cheapest_inr": 85799,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product&product_id=21870",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 85799,
+   "highest_recorded_inr": 85799,
+   "records": 3,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 85799,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product&product_id=21870",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Samsung T7 2TB Portable SSD Blue",
+   "category": "SSD",
+   "brand": "Samsung",
+   "specs": "2TB portable external SSD, USB Type-C, embedded PCIe NVMe up to 1050MB/s read / 1000MB/s write, blue",
+   "image": "https://www.comparison24.com/imgus/r1_abt_com_samsung-2tb-t7-usb-32-blue-portable-ssd-mu-pc2t0ham_0_c7615061a26428d680451352a96eb23b.webp",
+   "cheapest_inr": 46529,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/samsung-t7-2tb-portable-ssd-blue/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 46529,
+   "highest_recorded_inr": 46529,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 46529,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/samsung-t7-2tb-portable-ssd-blue/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Samsung T9 1TB Portable SSD Black",
+   "category": "SSD",
+   "brand": "Samsung",
+   "specs": "1TB portable external SSD, USB 3.2 Gen 2x2, black",
+   "image": "https://image-us.samsung.com/SamsungUS/home/computing/memory-storage/pdp/mupg1t0bam/fb/1Header_PC.jpg?$feature-benefit-bottom-jpg$",
+   "cheapest_inr": 25789,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/samsung-t9-1tb-portable-ssd-usb-3-2-gen-2x2-external-solid-state-drive-black/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 25789,
+   "highest_recorded_inr": 25789,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 25789,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/samsung-t9-1tb-portable-ssd-usb-3-2-gen-2x2-external-solid-state-drive-black/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "SanDisk Optimus 5100 500GB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "SanDisk",
+   "specs": {
+    "capacity": "500GB",
+    "form_factor": "M.2 2280",
+    "interface": "PCIe Gen4 NVMe"
+   },
+   "image": "https://cdn.hstatic.net/products/200000420363/ss.500.sd.51001_cf5caf1311ba4682a7d204939fe18d7b_grande.png",
+   "cheapest_inr": 10799,
+   "cheapest_store": "Gamesncomps",
+   "cheapest_url": "https://gamesncomps.com/product/sandisk-optimus-5100-nvme-500gb-gen4-ssd-storage/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 10799,
+   "highest_recorded_inr": 10799,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Gamesncomps",
+     "price_inr": 10799,
+     "day": "2026-12-22",
+     "url": "https://gamesncomps.com/product/sandisk-optimus-5100-nvme-500gb-gen4-ssd-storage/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Silicon Power Ace A55 2TB SATA SSD",
+   "category": "SSD",
+   "brand": "Silicon Power",
+   "specs": {
+    "capacity": "2TB",
+    "form_factor": "2.5-inch",
+    "interface": "SATA III",
+    "nand": "TLC",
+    "model": "SP002TBSS3A55S25"
+   },
+   "image": "https://roua.ro/490919-thickbox_default/ssd-sp-ace-a55-2tb-25-sata-6gb-s.jpg",
+   "cheapest_inr": 21900,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/ssd-max-sequential-write/up-to-450-mbps/",
+   "stock": "",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 21900,
+   "highest_recorded_inr": 21900,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 21900,
+     "day": "2026-12-19",
+     "url": "https://www.primeabgb.com/ssd-max-sequential-write/up-to-450-mbps/",
+     "stock": ""
+    }
+   ]
+  },
+  {
+   "part": "T500 1TB with Heatsink",
+   "category": "SSD",
+   "brand": "Crucial",
+   "specs": "1TB, PCIe Gen4 x4 NVMe, M.2 2280 with heatsink, up to 7300/6800 MB/s",
+   "image": "https://itnes.pl/637783-large_default/dysk-ssd-1-tb-crucial-t500-heatsink-ct1000t500ssd5-2280-pci-express-nvme-7300-6800-mbps.jpg",
+   "cheapest_inr": 21325,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/crucial-t500-1tb-m-2-nvme-gen4-solid-state-drive-ssd-1",
+   "stock": "",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 21325,
+   "highest_recorded_inr": 21325,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 21325,
+     "day": "2026-12-19",
+     "url": "https://elitehubs.com/products/crucial-t500-1tb-m-2-nvme-gen4-solid-state-drive-ssd-1",
+     "stock": ""
+    }
+   ]
+  },
+  {
+   "part": "TeamGroup MP33 Pro 1TB NVMe SSD",
+   "category": "SSD",
+   "brand": "TeamGroup",
+   "specs": {
+    "capacity": "1TB",
+    "form_factor": "M.2 2280",
+    "interface": "PCIe Gen3 x4 NVMe",
+    "model": "TM8FPD001T0C101"
+   },
+   "image": "https://images.teamgroupinc.com/products/ssd/m2/mp33-pro/1tb_03.jpg",
+   "cheapest_inr": 18231,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/buy-online-price-india/ssd/page/2/?orderby=_removed_&view=grid-view",
+   "stock": "in stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 18231,
+   "highest_recorded_inr": 18231,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 18231,
+     "day": "2026-12-19",
+     "url": "https://www.primeabgb.com/buy-online-price-india/ssd/page/2/?orderby=_removed_&view=grid-view",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Verbatim Vi550 S3 1TB SATA SSD",
+   "category": "SSD",
+   "brand": "Verbatim",
+   "specs": {
+    "capacity": "1TB",
+    "form_factor": "2.5-inch",
+    "interface": "SATA III",
+    "model": "49353"
+   },
+   "image": "https://img-resizer.cyberport.de/cp/images/704x704/PI_792397305",
+   "cheapest_inr": 13500,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/buy-online-price-india/ssd/page/2/?orderby=_removed_&view=grid-view",
+   "stock": "in stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 13500,
+   "highest_recorded_inr": 13500,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 13500,
+     "day": "2026-12-19",
+     "url": "https://www.primeabgb.com/buy-online-price-india/ssd/page/2/?orderby=_removed_&view=grid-view",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Verbatim Vi550 S3 256GB SATA SSD",
+   "category": "SSD",
+   "brand": "Verbatim",
+   "specs": {
+    "capacity": "256GB",
+    "form_factor": "2.5-inch 7mm",
+    "interface": "SATA III",
+    "read": "520 MB/s",
+    "model": "49351"
+   },
+   "image": "https://soloshop.it/web/image/product.product/15657/image_1024/%5B0023942493518%5D%20Verbatim%20SSD%20256GB%20SATA%20III%20VI550%20S3%202.5%22%2049351?unique=88a8034",
+   "cheapest_inr": 5800,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/verbatim-256gb-vi550-s3-sata-ssd-49351/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 5800,
+   "highest_recorded_inr": 5800,
+   "records": 3,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 5800,
+     "day": "2026-12-22",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/verbatim-256gb-vi550-s3-sata-ssd-49351/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Verbatim Vi7000 1TB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "Verbatim",
+   "specs": {
+    "capacity": "1TB",
+    "form_factor": "M.2 2280",
+    "interface": "PCIe Gen4 NVMe",
+    "read_write": "7000/5000 MB/s",
+    "model": "49367"
+   },
+   "image": "https://c1.neweggimages.com/productimage/nb1280/A0ZXD24040515T9LDFA.jpg",
+   "cheapest_inr": 18650,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/buy-online-price-india/ssd/page/2/?orderby=_removed_&view=grid-view",
+   "stock": "in stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 18650,
+   "highest_recorded_inr": 18650,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 18650,
+     "day": "2026-12-19",
+     "url": "https://www.primeabgb.com/buy-online-price-india/ssd/page/2/?orderby=_removed_&view=grid-view",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "WD Black SN7100 1TB NVMe",
+   "category": "SSD",
+   "brand": "WD",
+   "specs": {
+    "Model": "WDS100T4X0E",
+    "Interface": "PCIe Gen4 NVMe"
+   },
+   "image": "https://sgltechno.com/wp-content/uploads/2025/10/wds100t4x0e-image.jpg",
+   "cheapest_inr": 17608,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/wd-black-sn7100-1tb-nvme-gen4-ssd-wds100t4x0e/",
+   "stock": "",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 17608,
+   "highest_recorded_inr": 17750,
+   "records": 2,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 17608,
+     "day": "2026-12-19",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/wd-black-sn7100-1tb-nvme-gen4-ssd-wds100t4x0e/",
+     "stock": ""
+    }
+   ]
+  },
+  {
+   "part": "WD Black SN7100 2TB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "WD",
+   "specs": {
+    "capacity": "2TB",
+    "form_factor": "M.2 2280",
+    "interface": "PCIe Gen4 NVMe",
+    "read_write": "7250/6900 MB/s",
+    "model": "WDS200T4X0E"
+   },
+   "image": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0206/users/18973a6a76fbb63d6d45a036aaa6e29fd502db8f/i-img1200x809-1780797877332pojngr.jpg",
+   "cheapest_inr": 34990,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/wd-black-sn7100-2tb-gen4-pcie-nvme-m2-internal-ssd",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 34990,
+   "highest_recorded_inr": 34990,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 34990,
+     "day": "2026-12-22",
+     "url": "https://shop.clarioncomputers.in/product/wd-black-sn7100-2tb-gen4-pcie-nvme-m2-internal-ssd",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "WD Black SN7100 500GB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "WD",
+   "specs": {
+    "capacity": "500GB",
+    "form_factor": "M.2 2280",
+    "interface": "PCIe Gen4 NVMe",
+    "read_write": "6800/5800 MB/s",
+    "model": "WDS500G4X0E"
+   },
+   "image": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/a48d2c73-78c2-49e5-9312-1fae42d6ccc4.png",
+   "cheapest_inr": 11790,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/wd-black-sn7100-500gb-gen4-pcie-nvme-m2-internal-ssd",
+   "stock": "in stock",
+   "last_checked": "2026-12-20",
+   "lowest_recorded_inr": 11790,
+   "highest_recorded_inr": 11790,
+   "records": 2,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 11790,
+     "day": "2026-12-20",
+     "url": "https://shop.clarioncomputers.in/product/wd-black-sn7100-500gb-gen4-pcie-nvme-m2-internal-ssd",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "WD Black SN8100 1TB NVMe Gen5 SSD",
+   "category": "SSD",
+   "brand": "WD",
+   "specs": {
+    "capacity": "1TB",
+    "form_factor": "M.2 2280",
+    "interface": "PCIe Gen5 NVMe"
+   },
+   "image": "https://osiriss.lv/image/cache/catalog/e_image/productimages/dc7ff27f-0381-4d9e-ab64-66ab7d338c2e-1000x1000.jpeg",
+   "cheapest_inr": 27300,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/All_Storage/Solid_State_Drive_(SSD)/Internal_SSD?product_id=8734",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 27300,
+   "highest_recorded_inr": 27300,
+   "records": 2,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 27300,
+     "day": "2026-12-22",
+     "url": "https://www.theitdepot.com/All_Storage/Solid_State_Drive_(SSD)/Internal_SSD?product_id=8734",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "WD Black SN8100 2TB NVMe Gen5 SSD",
+   "category": "SSD",
+   "brand": "WD",
+   "specs": {
+    "capacity": "2TB",
+    "form_factor": "M.2 2280",
+    "interface": "PCIe Gen5 NVMe",
+    "model": "WDS200T1X0M-00CMT0"
+   },
+   "image": "https://cdn.mos.cms.futurecdn.net/nVraq3ApWzT2TkM9Gopwwd.jpg",
+   "cheapest_inr": 51900,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/wd-black-sn8100-2tb-gen5-pcie-nvme-m-2-internal-ssd-wds200t1x0m-00cmt0/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 51900,
+   "highest_recorded_inr": 51900,
+   "records": 4,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 51900,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/wd-black-sn8100-2tb-gen5-pcie-nvme-m-2-internal-ssd-wds200t1x0m-00cmt0/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "WD Black SN850X 1TB NVMe SSD",
+   "category": "SSD",
+   "brand": "WD",
+   "specs": "M.2 PCIe Gen4 NVMe, up to 7300 MB/s read, Game Mode 2.0",
+   "image": "https://a1techdeals.com/_next/image?url=https%3A%2F%2Fmedia.4rgos.it%2Fi%2FArgos%2F2015945_R_Z001A%3Fw%3D1200%26h%3D1200%26qlt%3D80&w=1080&q=75",
+   "cheapest_inr": 24990,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/western-digital-black-sn850x-1tb-m-2-nvme-gen4-internal-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 24990,
+   "highest_recorded_inr": 24990,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 24990,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/western-digital-black-sn850x-1tb-m-2-nvme-gen4-internal-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "WD Black SN850X 2TB NVMe PCIe Gen4 SSD",
+   "category": "SSD",
+   "brand": "Western Digital",
+   "specs": "2TB M.2 2280, PCIe Gen4 x4 NVMe, TLC 3D NAND, up to 7300MB/s read and 6600MB/s write, up to 1200K/1100K random read/write IOPS, 1200 TBW, 5-year warranty",
+   "image": "https://shop.clarioncomputers.in/storage/media/xCYeFRUamzlTpJmLf6OPI6LmFTWCqhGd98Bk6tdy.webp",
+   "cheapest_inr": 36190,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/wd-black-sn850x-2tb-nvme-m2-pcie-gen40-internal-ssd",
+   "stock": "",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 36190,
+   "highest_recorded_inr": 36190,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 36190,
+     "day": "2026-12-19",
+     "url": "https://shop.clarioncomputers.in/product/wd-black-sn850x-2tb-nvme-m2-pcie-gen40-internal-ssd",
+     "stock": ""
+    }
+   ]
+  },
+  {
+   "part": "WD Black SN850X 4TB NVMe Gen4 with Heatsink",
+   "category": "SSD",
+   "brand": "WD",
+   "specs": "4TB M.2 2280 PCIe Gen4 x4 NVMe, up to 7300/6600 MB/s read/write, factory heatsink, 2400TBW, 5yr, WDS400T2XHE",
+   "image": "https://www.alternate.fr/p/1200x630/3/8/WD_Black_SN850X_NVMe_1_To_SSD@@1862683_2.jpg",
+   "cheapest_inr": 78499,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/wd-black-sn850x-4tb-nvme-ssd-with-heatsink/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 75580,
+   "highest_recorded_inr": 78499,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 78499,
+     "day": "2026-12-22",
+     "url": "https://computechstore.in/product/wd-black-sn850x-4tb-nvme-ssd-with-heatsink/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "WD Black SN850X 8TB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "WD",
+   "specs": "8TB, M.2 2280, PCIe Gen4 NVMe, WDS800T2X0E",
+   "image": "https://www.pcstudio.in/wp-content/uploads/2026/04/Western-Digital-Black-SN850X-8TB-M2-NVMe-Gen4-SSD-2.webp",
+   "cheapest_inr": 168000,
+   "cheapest_store": "PCStudio",
+   "cheapest_url": "https://www.pcstudio.in/product/western-digital-black-sn850x-8tb-m-2-nvme-gen4-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 168000,
+   "highest_recorded_inr": 168000,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PCStudio",
+     "price_inr": 168000,
+     "day": "2026-12-22",
+     "url": "https://www.pcstudio.in/product/western-digital-black-sn850x-8tb-m-2-nvme-gen4-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "WD Blue SA510 1TB 2.5-inch SATA SSD",
+   "category": "SSD",
+   "brand": "WD",
+   "specs": "1TB 2.5-inch 7mm SATA III 6Gb/s, up to 560/520 MB/s read/write, SanDisk TLC, 400TBW, 5yr, WDS100T5B0A-00LMP0",
+   "image": "https://shop.clarioncomputers.in/storage/media/XvG8X3bgdhdiJCOltKJFjT4rxAJWqtbEyE96VQkM.jpg",
+   "cheapest_inr": 17999,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/wd-blue-sa510-1tb-sata-ssd",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 17999,
+   "highest_recorded_inr": 17999,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 17999,
+     "day": "2026-12-22",
+     "url": "https://shop.clarioncomputers.in/product/wd-blue-sa510-1tb-sata-ssd",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "WD Blue SN5100 1TB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "WD",
+   "specs": "M.2 2280 PCIe Gen4 NVMe, SanDisk 3D CBA NAND, up to 7100 MB/s read / 6700 MB/s write, 600TBW, 5-year warranty",
+   "image": "https://www.oficinadanet.com.br/media/post/66162/780/wdblue-sn5100.jpg",
+   "cheapest_inr": 16999,
+   "cheapest_store": "The IT Gear",
+   "cheapest_url": "https://theitgear.com/storage/wd-blue-sn5100-1tb-nvme-gen4-ssd",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 16800,
+   "highest_recorded_inr": 16999,
+   "records": 5,
+   "stores": [
+    {
+     "store": "The IT Gear",
+     "price_inr": 16999,
+     "day": "2026-12-23",
+     "url": "https://theitgear.com/storage/wd-blue-sn5100-1tb-nvme-gen4-ssd",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "WD Green 1TB SATA SSD",
+   "category": "SSD",
+   "brand": "WD",
+   "specs": "WDS100T3G0A, 2.5-inch/7mm SATA III 6Gb/s, up to 545 MB/s read, SLC caching, 3-year limited warranty",
+   "image": "https://avatars.mds.yandex.net/i?id=dbf528188e50b3336bede4a9fe214f8a_l-5896417-images-thumbs&n=13",
+   "cheapest_inr": 16590,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/wd-green-1tb-sata-ssd",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 16590,
+   "highest_recorded_inr": 16590,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 16590,
+     "day": "2026-12-22",
+     "url": "https://shop.clarioncomputers.in/product/wd-green-1tb-sata-ssd",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "WD Green 500GB SATA SSD",
+   "category": "SSD",
+   "brand": "WD",
+   "specs": {
+    "capacity": "500GB",
+    "form_factor": "2.5-inch 7mm",
+    "interface": "SATA III",
+    "read": "545 MB/s",
+    "model": "WDS500G5G0A-00CPT0"
+   },
+   "image": "https://saigongear.vn/upload/product/53642_519_o_cung_ssd_wd_green_500gb_2_5_quot_sata3_wds500g5g0a__1_.jpg",
+   "cheapest_inr": 6850,
+   "cheapest_store": "Comzone",
+   "cheapest_url": "https://comzone.in/product/wd-green-500gb-sata-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 6850,
+   "highest_recorded_inr": 8875,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Comzone",
+     "price_inr": 6850,
+     "day": "2026-12-22",
+     "url": "https://comzone.in/product/wd-green-500gb-sata-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "WD Green SN3000 1TB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "WD",
+   "specs": "M.2 2280 PCIe Gen4 x4 NVMe, up to 5000 MB/s read / 4200 MB/s write, 150TBW, 3-year limited warranty",
+   "image": "https://shop.clarioncomputers.in/storage/media/0L0Sndu5jumEr5qm9gVfu20OpnwTLSHY0rvDwMze.jpg",
+   "cheapest_inr": 15299,
+   "cheapest_store": "The IT Gear",
+   "cheapest_url": "https://theitgear.com/storage/western-digital-1tb-wd-green-sn3000-nvme-internal-ssd",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 15299,
+   "highest_recorded_inr": 15390,
+   "records": 4,
+   "stores": [
+    {
+     "store": "The IT Gear",
+     "price_inr": 15299,
+     "day": "2026-12-22",
+     "url": "https://theitgear.com/storage/western-digital-1tb-wd-green-sn3000-nvme-internal-ssd",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "WD Green SN3000 500GB NVMe Gen4 SSD",
+   "category": "SSD",
+   "brand": "WD",
+   "specs": {
+    "capacity": "500GB",
+    "form_factor": "M.2 2280",
+    "interface": "PCIe Gen4 NVMe",
+    "model": "WDS500G5G0E"
+   },
+   "image": "https://cdn.multitronic.fi/images/prod/0/3/WDS500G4G0E-00CPS0-5.webp",
+   "cheapest_inr": 10700,
+   "cheapest_store": "Comzone",
+   "cheapest_url": "https://comzone.in/product/wd-green-sn3000-nvme-500gb-gen4-ssd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 8799,
+   "highest_recorded_inr": 10700,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Comzone",
+     "price_inr": 10700,
+     "day": "2026-12-22",
+     "url": "https://comzone.in/product/wd-green-sn3000-nvme-500gb-gen4-ssd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "XPG Gammix S70 Blade 1TB NVMe Gen4",
+   "category": "SSD",
+   "brand": "ADATA XPG",
+   "specs": {
+    "Capacity": "1TB",
+    "Form factor": "M.2",
+    "Interface": "PCIe Gen4 NVMe"
+   },
+   "image": "https://tlggaming.b-cdn.net/image/cache/catalog/products/ssd/adata/s70%20blade/s70%20blade%201%20tb%20tlg-600x400h.jpg.webp",
+   "cheapest_inr": 20499,
+   "cheapest_store": "TLG Gaming",
+   "cheapest_url": "https://tlggaming.com/xpg-s70-blade-1tb",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 20499,
+   "highest_recorded_inr": 20499,
+   "records": 4,
+   "stores": [
+    {
+     "store": "TLG Gaming",
+     "price_inr": 20499,
+     "day": "2026-12-22",
+     "url": "https://tlggaming.com/xpg-s70-blade-1tb",
+     "stock": "in stock"
+    }
+   ]
+  }
+ ],
+ "records": 3427,
+ "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
+ "category": "SSD"
+}

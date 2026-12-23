@@ -1,0 +1,3335 @@
+{
+ "name": "Tech Verdict India Open PC Price API",
+ "license": "MIT",
+ "generated": "2026-12-23",
+ "parts": [
+  {
+   "part": "ADATA XPG Levante II 240 ARGB AIO Liquid CPU Cooler (Black)",
+   "category": "Cooler",
+   "brand": "ADATA",
+   "specs": "240mm AIO liquid cooler, black, infinity mirror ARGB pump/fans, dual-chamber pump, up to 300W TDP, Intel LGA1851/1700 + AMD AM5/AM4",
+   "image": "https://webapi3.adata.com/storage/product/levante_ii_240_f_01_1920x800.jpg",
+   "cheapest_inr": 19999,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/adata-xpg-levante-ii-240-liquid-cpu-cooler-blk/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 19999,
+   "highest_recorded_inr": 19999,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 19999,
+     "day": "2026-12-22",
+     "url": "https://computechstore.in/product/adata-xpg-levante-ii-240-liquid-cpu-cooler-blk/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ASUS ROG Ryujin III 360 ARGB Extreme 360mm CPU Liquid Cooler",
+   "category": "Cooler",
+   "brand": "ASUS",
+   "specs": "360mm AIO liquid cooler, Asetek Emma Gen8 V2 pump, 3.5-inch 640x480 LCD, magnetic ARGB fans, Intel LGA1851/1700/1200/115x + AMD AM5/AM4",
+   "image": "https://cdn.salla.sa/YYqeo/b4022bd2-9c02-4607-8bc2-38b76310d09e-1000x864.66666666667-99DT7Z2mYgK5plR4JHe6k4tzQnpJ0blCGPqfV6tB.jpg",
+   "cheapest_inr": 31990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/rog-ryujin-iii-360-extreme-with-argb-fans",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 31990,
+   "highest_recorded_inr": 32545,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 31990,
+     "day": "2026-12-22",
+     "url": "https://bitkart.com/products/rog-ryujin-iii-360-extreme-with-argb-fans",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ASUS ROG Ryujin III 360 ARGB Extreme White CPU Liquid Cooler",
+   "category": "Cooler",
+   "brand": "ASUS",
+   "specs": "AIO liquid, 360mm radiator, ARGB, 3.5-inch LCD, white",
+   "image": "https://www.dateks.lv/images/pic/2400/2400/494/1889.jpg",
+   "cheapest_inr": 34390,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/asus-rog-ryujin-iii-360-argb-extreme-white-360mm-cpu-liquid-cooler-rog-ryujin-iii-360-argb-extreme-white/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 34390,
+   "highest_recorded_inr": 34390,
+   "records": 4,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 34390,
+     "day": "2026-12-22",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/asus-rog-ryujin-iii-360-argb-extreme-white-360mm-cpu-liquid-cooler-rog-ryujin-iii-360-argb-extreme-white/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ASUS ROG Strix LC 360 RGB White Edition Liquid Cooler",
+   "category": "Cooler",
+   "brand": "ASUS",
+   "specs": "360mm white AIO, triple ROG 120mm addressable RGB fans 81 CFM / 5.0 mmH2O, Aura Sync illuminated ROG logo, 4-pin PWM pump control, 38cm tubing, Intel/AMD platforms",
+   "image": "https://dlcdnwebimgs.asus.com/gain/19356A55-3B06-417F-8D99-3C7657703C59",
+   "cheapest_inr": 19550,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/asus-rog-strix-lc-360-rgb-white-edition-liquid-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 19550,
+   "highest_recorded_inr": 19550,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 19550,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/asus-rog-strix-lc-360-rgb-white-edition-liquid-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AXP-90 X47 Full Copper",
+   "category": "Cooler",
+   "brand": "Thermalright",
+   "specs": "Low-profile air cooler, 47mm tall, 92mm PWM fan, 4 heat pipes, full copper heatsink",
+   "image": "https://thermalright.com/wp-content/uploads/2021/07/AXP90-X47-FULL-6.png",
+   "cheapest_inr": 7990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/axp-90-x47-full-copper-low-profile-cpu-air-cooler",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 7990,
+   "highest_recorded_inr": 7990,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 7990,
+     "day": "2026-12-22",
+     "url": "https://bitkart.com/products/axp-90-x47-full-copper-low-profile-cpu-air-cooler",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports ICE Infinite 360 V2 ARGB",
+   "category": "Cooler",
+   "brand": "Ant Esports",
+   "specs": "360mm AIO, ARGB infinity-mirror water block, monoframe ARGB fans, 2750 RPM pump, up to 280W TDP, 420mm tubes, LGA1851/1700, AM5/AM4, 3-year warranty",
+   "image": "https://img.modxcomputers.com/modx/1753702409749-Ant-Esports-ICE-Infinite-360-ARGB-Black.webp",
+   "cheapest_inr": 5150,
+   "cheapest_store": "PCStudio",
+   "cheapest_url": "https://www.pcstudio.in/product/ant-esports-ice-infinite-360-v2-argb-cpu-liquid-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 5150,
+   "highest_recorded_inr": 5150,
+   "records": 3,
+   "stores": [
+    {
+     "store": "PCStudio",
+     "price_inr": 5150,
+     "day": "2026-12-22",
+     "url": "https://www.pcstudio.in/product/ant-esports-ice-infinite-360-v2-argb-cpu-liquid-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports ICE-C400 CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "Ant Esports",
+   "specs": {
+    "Fan": "120mm PWM",
+    "Heat pipes": "4x 6mm copper",
+    "Type": "Single-Tower Air Cooler"
+   },
+   "image": "http://antesports.com/cdn/shop/files/ICE-C400_02_2cbc25c1-92e6-456c-9dc8-ea2a735b942f.png?v=1785822814",
+   "cheapest_inr": 1199,
+   "cheapest_store": "Avika Retails",
+   "cheapest_url": "https://avikaretails.in/product/ant-esports-ice-c400-cpu-argb-air-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 1199,
+   "highest_recorded_inr": 1199,
+   "records": 2,
+   "stores": [
+    {
+     "store": "Avika Retails",
+     "price_inr": 1199,
+     "day": "2026-12-22",
+     "url": "https://avikaretails.in/product/ant-esports-ice-c400-cpu-argb-air-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports ICE-C612 Digital CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "Ant Esports",
+   "specs": "Single tower, 6x6mm heat pipes, 120mm PWM ARGB fan 800-1800RPM, digital temperature display, up to 150W TDP, 157mm tall, Intel LGA1851/1700/1200/115X, AMD AM5/AM4",
+   "image": "https://rukminim2.flixcart.com/image/xif0q/cooler/c/e/j/ice-c612-digital-display-argb-ant-esports-original-imahpnvv8azg8q4r.jpeg",
+   "cheapest_inr": 2499,
+   "cheapest_store": "Avika Retails",
+   "cheapest_url": "https://avikaretails.in/product/ant-esports-ice-c612-digital-cpu-air-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 2499,
+   "highest_recorded_inr": 2499,
+   "records": 2,
+   "stores": [
+    {
+     "store": "Avika Retails",
+     "price_inr": 2499,
+     "day": "2026-12-22",
+     "url": "https://avikaretails.in/product/ant-esports-ice-c612-digital-cpu-air-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports ICE-C612 V2 ARGB 120mm CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "Ant Esports",
+   "specs": "120mm PWM rainbow LED fan 400-1800 RPM, 73.6 CFM, 6x 6mm copper heatpipes, 153mm tall aluminium heatsink, Intel LGA1700/1200/115x, AMD AM5/AM4, 1-year warranty",
+   "image": "https://antesports.com/cdn/shop/files/ICE-C612V2_01_24107bab-3857-4870-9135-1fff68486951.png?v=1785822813&width=1200",
+   "cheapest_inr": 1699,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/ant-esports-ice-c612-v2-argb-120mm-cpu-air-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 1699,
+   "highest_recorded_inr": 1699,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 1699,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/ant-esports-ice-c612-v2-argb-120mm-cpu-air-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports ICE-C621 ARGB 120mm Dual Tower CPU Air Cooler Black",
+   "category": "Cooler",
+   "brand": "Ant Esports",
+   "specs": "Air, 120mm dual tower, ARGB, black",
+   "image": "https://antesports.com/cdn/shop/files/ICE-C621_03_c47fd4aa-c23c-45ad-ab3f-a2fe76d4e54e.png?v=1785822809&width=400",
+   "cheapest_inr": 2600,
+   "cheapest_store": "Comzone",
+   "cheapest_url": "https://comzone.in/product/ant-esports-ice-c621-argb-120mm-dual-tower-cpu-air-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 2600,
+   "highest_recorded_inr": 2600,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Comzone",
+     "price_inr": 2600,
+     "day": "2026-12-22",
+     "url": "https://comzone.in/product/ant-esports-ice-c621-argb-120mm-dual-tower-cpu-air-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports ICE-Glow 240 ARGB CPU Liquid Cooler (White)",
+   "category": "Cooler",
+   "brand": "Ant Esports",
+   "specs": "240mm White AIO, ARGB tubing, 2x120mm PWM fans, radiator 277x120x27mm, LGA1700/1200/115X, AM5/AM4, 3-year warranty",
+   "image": "",
+   "cheapest_inr": 6600,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/ant-esports-ice-glow-240mm-white-liquid-cooler",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 6600,
+   "highest_recorded_inr": 6600,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 6600,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/ant-esports-ice-glow-240mm-white-liquid-cooler",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports ICE-Glow 360 ARGB CPU Liquid Cooler (White)",
+   "category": "Cooler",
+   "brand": "Ant Esports",
+   "specs": "360mm AIO liquid cooler, white, ARGB tubing/pump/fans, 3x 120mm PWM fans, Intel LGA1700/1200/115x/2011/2066 + AMD AM5/AM4",
+   "image": "https://antesports.com/wp-content/uploads/2024/01/ICEGlow-360-Banner-1-scaled.jpg?x63086",
+   "cheapest_inr": 8270,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/ant-esports-ice-glow-360mm-white-liquid-cooler",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 8270,
+   "highest_recorded_inr": 8270,
+   "records": 4,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 8270,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/ant-esports-ice-glow-360mm-white-liquid-cooler",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports ICEStorm-240 ARGB CPU Liquid Cooler with Temperature Display",
+   "category": "Cooler",
+   "brand": "Ant Esports",
+   "specs": "240mm radiator, 120mm ARGB fans, temperature display, LGA1851/1700/115X, AM5/AM4, 3-year warranty",
+   "image": "",
+   "cheapest_inr": 4400,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/ant-esports-icestorm-240mm-argb-liquid-cooler",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 4400,
+   "highest_recorded_inr": 4400,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 4400,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/ant-esports-icestorm-240mm-argb-liquid-cooler",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Antec Luna 360 ARGB 360mm CPU Liquid Cooler Black",
+   "category": "Cooler",
+   "brand": "Antec",
+   "specs": "AIO liquid, 360mm radiator, ARGB, black",
+   "image": "https://asset.watch.impress.co.jp/img/ah/docs/2109/856/a1_s.jpg",
+   "cheapest_inr": 5850,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/antec-luna-360-argb-360mm-cpu-liquid-cooler-black/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 5850,
+   "highest_recorded_inr": 5850,
+   "records": 4,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 5850,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/antec-luna-360-argb-360mm-cpu-liquid-cooler-black/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Arctic Freezer 36 ARGB Black CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "Arctic",
+   "specs": "Push-pull dual 120mm P12 PWM PST A-RGB fans, 4x 6mm copper heatpipes, 159mm tall, Intel LGA1851/1700, AMD AM5/AM4, 6-year warranty",
+   "image": "https://www.arctic.de/media/8f/6d/6c/1707835553/Freezer_36_A-RGB_Black_G01.png",
+   "cheapest_inr": 4309,
+   "cheapest_store": "The IT Gear",
+   "cheapest_url": "https://theitgear.com/cooling-system/arctic-freezer-36-argb-120-mm-cpu-air-cooler-black",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 4309,
+   "highest_recorded_inr": 4309,
+   "records": 4,
+   "stores": [
+    {
+     "store": "The IT Gear",
+     "price_inr": 4309,
+     "day": "2026-12-22",
+     "url": "https://theitgear.com/cooling-system/arctic-freezer-36-argb-120-mm-cpu-air-cooler-black",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Arctic Freezer 36 CO Black",
+   "category": "Cooler",
+   "brand": "Arctic",
+   "specs": "Intel LGA1851/LGA1700, AMD AM5/AM4, 104x126x159mm, 890g, 4x 6mm copper heatpipes, 2x P12 PWM PST CO fans 200-1800 rpm dual ball bearing, MX-6 paste, 6-year warranty",
+   "image": "https://lanbox.com.ua/image/cache/webp/catalog/cpu_cooling/0/com-ua-images-ACFRE00122A-508918-2178852-1000x1000.webp",
+   "cheapest_inr": 3674,
+   "cheapest_store": "The IT Gear",
+   "cheapest_url": "https://theitgear.com/cooling-system/arctic-freezer-36-co-black",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 3674,
+   "highest_recorded_inr": 3674,
+   "records": 4,
+   "stores": [
+    {
+     "store": "The IT Gear",
+     "price_inr": 3674,
+     "day": "2026-12-22",
+     "url": "https://theitgear.com/cooling-system/arctic-freezer-36-co-black",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Arctic Liquid Freezer III 240 ARGB CPU Liquid Cooler Black",
+   "category": "Cooler",
+   "brand": "Arctic",
+   "specs": {
+    "Fans": "2x P12 PWM PST ARGB",
+    "Radiator": "240mm",
+    "Socket support": "Intel 1700, AMD AM5/AM4",
+    "Type": "Liquid Cooler"
+   },
+   "image": "https://www.arctic.de/media/c2/00/c4/1707313322/Liquid_Freezer_III_240_ARGB_Black_G01_2.jpg",
+   "cheapest_inr": 8723,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/arctic-liquid-freezer-iii-240-argb-cpu-liquid-cooler-black-acfre00142a/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 8723,
+   "highest_recorded_inr": 8723,
+   "records": 3,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 8723,
+     "day": "2026-12-22",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/arctic-liquid-freezer-iii-240-argb-cpu-liquid-cooler-black-acfre00142a/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Arctic Liquid Freezer III 240 ARGB CPU Liquid Cooler White",
+   "category": "Cooler",
+   "brand": "Arctic",
+   "specs": "AIO liquid, 240mm radiator, ARGB, white",
+   "image": "https://media.icdn.hu/product/2024-02/969732/3181996_arctic-cooling-liquid-freezer-iii-240-a-rgb-feher.webp",
+   "cheapest_inr": 8984,
+   "cheapest_store": "Mehta Brothers",
+   "cheapest_url": "https://mehtabrothers.in/products/arctic-liquid-freezer-iii-240-a-rgb-white",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 8984,
+   "highest_recorded_inr": 8984,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Mehta Brothers",
+     "price_inr": 8984,
+     "day": "2026-12-19",
+     "url": "https://mehtabrothers.in/products/arctic-liquid-freezer-iii-240-a-rgb-white",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Arctic Liquid Freezer III 280mm ARGB White CPU Liquid Cooler",
+   "category": "Cooler",
+   "brand": "Arctic",
+   "specs": "280mm A-RGB White, 2x140mm fans, VRM fan, LGA1700/1851, AM5/AM4",
+   "image": "https://www.arctic.de/media/75/01/75/1707320691/Liquid_Freezer_III_280_ARGB_White_G06_2.jpg",
+   "cheapest_inr": 9324,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product&product_id=25673",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 9324,
+   "highest_recorded_inr": 9324,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 9324,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product&product_id=25673",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Arctic Liquid Freezer III 360 ARGB CPU Cooler (White)",
+   "category": "Cooler",
+   "brand": "Arctic",
+   "specs": "360mm A-RGB White, model ACFRE00152A, 3xP12 PWM PST A-RGB, 38mm radiator, VRM fan, LGA1700/1851, AM5/AM4, 6-year warranty",
+   "image": "https://www.arctic.de/media/d8/01/85/1741775469/Liquid_Freezer_III_360_White_ARGB_Rainbow_g00.png",
+   "cheapest_inr": 11699,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/arctic-liquid-freezer-iii-360mm-white-liquid-cooler-acfre00152a",
+   "stock": "out of stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 11699,
+   "highest_recorded_inr": 11699,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 11699,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/arctic-liquid-freezer-iii-360mm-white-liquid-cooler-acfre00152a",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Arctic Liquid Freezer III 360 ARGB CPU Liquid Cooler (Black)",
+   "category": "Cooler",
+   "brand": "Arctic",
+   "specs": "360mm A-RGB Black, model ACFRE00144A, 3xP12 PWM PST A-RGB, 38mm radiator, VRM fan, LGA1700, AM5/AM4, 6-year warranty",
+   "image": "https://www.arctic.de/media/65/e5/2b/1707473273/Liquid_Freezer_III_360_ARGB_Black_G02_2.jpg",
+   "cheapest_inr": 11199,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/cpu-cooler/cpu-liquid-cooler/arctic-liquid-freezer-iii-360mm-liquid-cooler-acfre00144a?language=en-gb",
+   "stock": "out of stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 11199,
+   "highest_recorded_inr": 11199,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 11199,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/cpu-cooler/cpu-liquid-cooler/arctic-liquid-freezer-iii-360mm-liquid-cooler-acfre00144a?language=en-gb",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Arctic Liquid Freezer III Pro 360 ARGB Black",
+   "category": "Cooler",
+   "brand": "Arctic",
+   "specs": "360mm AIO, 38mm radiator, 3x P12 Pro A-RGB 120mm fans 600-3000 RPM, PWM pump 800-2800 RPM, VRM fan, LGA1851/1700, AM5/AM4, 6-year warranty",
+   "image": "https://files.pccasegear.com/images/ACFRE00184A-thumbx.jpg",
+   "cheapest_inr": 11990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/arctic-liquid-freezer-iii-360-pro-argb-black-cpu-cooler-bitkart",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 11990,
+   "highest_recorded_inr": 11990,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 11990,
+     "day": "2026-12-22",
+     "url": "https://bitkart.com/products/arctic-liquid-freezer-iii-360-pro-argb-black-cpu-cooler-bitkart",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Coco Sports Freeze 240 White ARGB 240mm CPU Liquid Cooler",
+   "category": "Cooler",
+   "brand": "Coconut",
+   "specs": "AIO liquid, 240mm radiator, ARGB, white",
+   "image": "https://www.coconutlife.in/cdn/shop/files/240_cocosports_30025.png?v=1772386817&width=1296",
+   "cheapest_inr": 3249,
+   "cheapest_store": "Comzone",
+   "cheapest_url": "https://comzone.in/product/coco-sports-freeze-240-white-argb-240mm-cpu-liquid-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 3249,
+   "highest_recorded_inr": 3249,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Comzone",
+     "price_inr": 3249,
+     "day": "2026-12-22",
+     "url": "https://comzone.in/product/coco-sports-freeze-240-white-argb-240mm-cpu-liquid-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Cooler Master Hyper 212 3DHP",
+   "category": "Cooler",
+   "brand": "Cooler Master",
+   "specs": {
+    "Type": "Tower air cooler"
+   },
+   "image": "https://www.coolermaster.com/on/demandware.static/-/Sites-cooler-master-main/default/dwff16c7c2/Assets/hyper-212-3dhp-black/large/01-gallary-01.png",
+   "cheapest_inr": 3290,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/hyper-212-3dhp-black",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 2725,
+   "highest_recorded_inr": 3290,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 3290,
+     "day": "2026-12-22",
+     "url": "https://bitkart.com/products/hyper-212-3dhp-black",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Cooler Master Hyper 212 Black",
+   "category": "Cooler",
+   "brand": "Cooler Master",
+   "specs": "Single-tower air, 120mm fan, 4 direct-contact heat pipes, jet-black finish (RR-S4KK-25SN-R1)",
+   "image": "https://www.coolermaster.com/on/demandware.static/-/Sites-cooler-master-main/default/dwced43242/Assets/hyper-212-black/large/hyper-212-black-01-gallery-05.png",
+   "cheapest_inr": 3500,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/cooler-master-hyper-212-black-120mm-cpu-air-cooler-with-4-direct-contact-heat-pipes/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 3500,
+   "highest_recorded_inr": 3500,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 3500,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/cooler-master-hyper-212-black-120mm-cpu-air-cooler-with-4-direct-contact-heat-pipes/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Cooler Master Hyper 212 Flow ARGB (Black)",
+   "category": "Cooler",
+   "brand": "Cooler Master",
+   "specs": "Single-tower air, 120mm ARGB fan, black",
+   "image": "https://sfcc.coolermaster.com/on/demandware.static/-/Sites-cooler-master-main/default/dwed2ed660/Assets/hyper-212-flow-argb-series/HYPER_212_FLOW_BLK_ARGB_004.png",
+   "cheapest_inr": 1990,
+   "cheapest_store": "Supreme IT Mall",
+   "cheapest_url": "https://supremeitmall.com/product/cooler-master-hyper-212-flow-argb-120mm-cpu-air-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 1990,
+   "highest_recorded_inr": 1990,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Supreme IT Mall",
+     "price_inr": 1990,
+     "day": "2026-12-22",
+     "url": "https://supremeitmall.com/product/cooler-master-hyper-212-flow-argb-120mm-cpu-air-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Cooler Master Hyper 212 Halo ARGB CPU Air Cooler (Black)",
+   "category": "Cooler",
+   "brand": "Cooler Master",
+   "specs": "120mm Halo2 ARGB fan, 4 black heat pipes, 154mm height, AM5/AM4, LGA1700/1200/1151/1150",
+   "image": "https://www.coolermaster.com/on/demandware.static/-/Sites-cooler-master-main/default/dwf61b9e8c/Assets/hyper-212-halo-black/large/hyper-212-halo-black-01-gallery-02.png",
+   "cheapest_inr": 3199,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/cooler-master-hyper-212-halo-black/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 3199,
+   "highest_recorded_inr": 3199,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 3199,
+     "day": "2026-12-22",
+     "url": "https://computechstore.in/product/cooler-master-hyper-212-halo-black/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Cooler Master Hyper 212 Halo ARGB CPU Air Cooler White",
+   "category": "Cooler",
+   "brand": "Cooler Master",
+   "specs": "Air, 120mm single tower, ARGB, white",
+   "image": "https://media.zid.store/thumbs/7cb4b85d-13ec-4065-8df1-57e490d1d071/cdb6988d-957d-4732-ba23-752735e2d6db-thumbnail-770x770.png",
+   "cheapest_inr": 3398,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/cooler-master-hyper-212-halo-argb-air-cooler-white",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 3398,
+   "highest_recorded_inr": 3398,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 3398,
+     "day": "2026-12-19",
+     "url": "https://elitehubs.com/products/cooler-master-hyper-212-halo-argb-air-cooler-white",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Cooler Master Hyper 212 Spectrum V3 Black Air Cooler",
+   "category": "Cooler",
+   "brand": "Cooler Master",
+   "specs": {
+    "Fan": "120mm ARGB PWM",
+    "Heat pipes": "4",
+    "Type": "Air Cooler"
+   },
+   "image": "https://www.coolermaster.com/on/demandware.static/-/Sites-cooler-master-main/default/dwf4ad2576/Assets/hyper-212-spectrum-v3/medium/hyper-212-spectrum-v300-overview-png.png",
+   "cheapest_inr": 1899,
+   "cheapest_store": "The IT Gear",
+   "cheapest_url": "https://theitgear.com/cooling-system/cooler-master-hyper-212-spectrum-v3",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 1899,
+   "highest_recorded_inr": 1899,
+   "records": 4,
+   "stores": [
+    {
+     "store": "The IT Gear",
+     "price_inr": 1899,
+     "day": "2026-12-22",
+     "url": "https://theitgear.com/cooling-system/cooler-master-hyper-212-spectrum-v3",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Cooler Master MasterLiquid 240 Core II ARGB Liquid Cooler (Black)",
+   "category": "Cooler",
+   "brand": "Cooler Master",
+   "specs": "240mm AIO liquid cooler, black, ARGB",
+   "image": "https://img.modxcomputers.com/modx/1756200813853-mlw-d24m-a18pa-r1-image-1.jpg",
+   "cheapest_inr": 6590,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cpu-cooler/aio-liquid-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 6590,
+   "highest_recorded_inr": 6590,
+   "records": 4,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 6590,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cpu-cooler/aio-liquid-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Cooler Master MasterLiquid 240 Core II ARGB Liquid Cooler (White)",
+   "category": "Cooler",
+   "brand": "Cooler Master",
+   "specs": "240mm AIO liquid cooler, white, ARGB",
+   "image": "https://img.modxcomputers.com/modx/1756200813629-mlw-d24m-a18pa-rw-image.jpg",
+   "cheapest_inr": 6690,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cpu-cooler/aio-liquid-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 6690,
+   "highest_recorded_inr": 6690,
+   "records": 4,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 6690,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cpu-cooler/aio-liquid-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Cooler Master MasterLiquid 360L Core ARGB White 360mm CPU Liquid Cooler",
+   "category": "Cooler",
+   "brand": "Cooler Master",
+   "specs": "360mm White, model MLW-D36M-A18PZ-RW, Gen S dual-chamber pump, 3x120mm ARGB fans, LGA1700/1200, AM5/AM4",
+   "image": "",
+   "cheapest_inr": 6240,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product&product_id=20151",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 6240,
+   "highest_recorded_inr": 6240,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 6240,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product&product_id=20151",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Cooler Master MasterLiquid Core 360mm White ARGB CPU Liquid Cooler with 4-inch LCD Display",
+   "category": "Cooler",
+   "brand": "Cooler Master",
+   "specs": "AIO liquid, 360mm radiator, ARGB, 4-inch LCD, white",
+   "image": "https://www.coolermaster.com/on/demandware.static/-/Sites-cooler-master-main/default/dw6da821bc/Assets/masterliquid-core-lcd-360-4-inch/large/masterliquid-core-lcd-4-inch-gallery-2.png",
+   "cheapest_inr": 11600,
+   "cheapest_store": "PCStudio",
+   "cheapest_url": "https://www.pcstudio.in/product/cooler-master-masterliquid-core-360mm-white-argb-cpu-liquid-cooler-with-4-inch-lcd-display/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 11600,
+   "highest_recorded_inr": 12200,
+   "records": 3,
+   "stores": [
+    {
+     "store": "PCStudio",
+     "price_inr": 11600,
+     "day": "2026-12-22",
+     "url": "https://www.pcstudio.in/product/cooler-master-masterliquid-core-360mm-white-argb-cpu-liquid-cooler-with-4-inch-lcd-display/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Cooler Master MasterLiquid Core NEX 360mm ARGB White CPU Liquid Cooler",
+   "category": "Cooler",
+   "brand": "Cooler Master",
+   "specs": "AIO liquid, 360mm radiator, ARGB, white",
+   "image": "https://www.coolermaster.com/on/demandware.static/-/Sites-cooler-master-main/default/dwa63e390c/Assets/masterliquid-core-nex-series/large/01-gallary-02.png",
+   "cheapest_inr": 7250,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/cooler-master-masterliquid-core-nex-360mm-argb-white-cpu-liquid-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 7250,
+   "highest_recorded_inr": 7900,
+   "records": 3,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 7250,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/cooler-master-masterliquid-core-nex-360mm-argb-white-cpu-liquid-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Cooler Master MasterLiquid Core Nex 240 ARGB Liquid CPU Cooler (Black)",
+   "category": "Cooler",
+   "brand": "Cooler Master",
+   "specs": "240mm AIO liquid cooler, black, ARGB",
+   "image": "https://img.modxcomputers.com/modx-images/1793612229621-1.jpg",
+   "cheapest_inr": 6190,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cpu-cooler/aio-liquid-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 6190,
+   "highest_recorded_inr": 6190,
+   "records": 4,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 6190,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cpu-cooler/aio-liquid-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Corsair A115 Twin Tower 140mm CPU Air Cooler Black",
+   "category": "Cooler",
+   "brand": "Corsair",
+   "specs": "Air, 140mm dual tower, black",
+   "image": "https://www.alternate.be/p/1200x630/5/8/Corsair_A115_Twin_Tower_CPU_koeler@@100029985_5.jpg",
+   "cheapest_inr": 7595,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/corsair-a115-twin-tower-140mm-cpu-air-cooler",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 7595,
+   "highest_recorded_inr": 7595,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 7595,
+     "day": "2026-12-19",
+     "url": "https://elitehubs.com/products/corsair-a115-twin-tower-140mm-cpu-air-cooler",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Corsair Nautilus 360 RS ARGB Black",
+   "category": "Cooler",
+   "brand": "Corsair",
+   "specs": "360mm AIO, 3x 120mm RS ARGB PWM fans, model CW-9060093-WW, LGA1851/1700, AM5/AM4",
+   "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Liquid-Cooling/base-nautilus-rs-config/gallery/RS%20ARGB/NAUTILUS_360_RS_ARGB_Black_Artboard01_AA_w6ikgu.webp",
+   "cheapest_inr": 8990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/corsair-nautilus-360-rs-argb-black-cpu-liquid-cooler-bitkart",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 8990,
+   "highest_recorded_inr": 8990,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 8990,
+     "day": "2026-12-22",
+     "url": "https://bitkart.com/products/corsair-nautilus-360-rs-argb-black-cpu-liquid-cooler-bitkart",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Corsair iCUE H100i Elite Capellix CPU Liquid Cooler",
+   "category": "Cooler",
+   "brand": "Corsair",
+   "specs": "240mm Black AIO, 2x120mm ML RGB PWM fans, Commander CORE, model CW-9060046-WW, LGA1700/1200, AM5/AM4",
+   "image": "http://cwsmgmt.corsair.com/media/plk/H100i/iCUE-H100i-ELITE-CAPELLIX_01.jpg",
+   "cheapest_inr": 11199,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/corsair-icue-h100i-elite-240mm-liquid-cooler-cw-9060046-ww/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 11199,
+   "highest_recorded_inr": 11199,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 11199,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/corsair-icue-h100i-elite-240mm-liquid-cooler-cw-9060046-ww/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Corsair iCUE H100i Elite Capellix CPU Liquid Cooler (White)",
+   "category": "Cooler",
+   "brand": "Corsair",
+   "specs": "240mm radiator, 2x120mm ML RGB PWM fans, Commander CORE, AM4/AM5 and Intel sockets",
+   "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Liquid-Cooling/base-elite-capellix-cooler-wht-config/Gallery/H100i_ELITE_CAPELLIX_WHITE_02.webp?width=3840&quality=85&auto=webp&format=pjpg",
+   "cheapest_inr": 11499,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/corsair-icue-h100i-elite-capellix-white/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 11499,
+   "highest_recorded_inr": 11499,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 11499,
+     "day": "2026-12-22",
+     "url": "https://computechstore.in/product/corsair-icue-h100i-elite-capellix-white/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Corsair iCUE H150i Elite Capellix XT 360mm RGB CPU Liquid Cooler White",
+   "category": "Cooler",
+   "brand": "Corsair",
+   "specs": "AIO liquid, 360mm radiator, RGB, white",
+   "image": "https://c1.neweggimages.com/productimage/nb1280/35-181-335-01.png",
+   "cheapest_inr": 17499,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/corsair-icue-h150i-elite-360mm-liquid-cooler-cw-9060073-ww/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 17499,
+   "highest_recorded_inr": 17499,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 17499,
+     "day": "2026-12-19",
+     "url": "https://mdcomputers.in/product/corsair-icue-h150i-elite-360mm-liquid-cooler-cw-9060073-ww/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Corsair iCUE H170i Elite Capellix XT RGB 420mm CPU Liquid Cooler",
+   "category": "Cooler",
+   "brand": "Corsair",
+   "specs": "AIO liquid, 420mm radiator, RGB",
+   "image": "https://www.varle.lt/static/uploads/products/1675/cor/corsair-liquid-cooler-icue-h170i-elite-capellix-bfb29aa7df.png",
+   "cheapest_inr": 19894,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/corsair-icue-h170i-elite-capellix-xt-420mm-rgb-cpu-liquid-cooler",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 19894,
+   "highest_recorded_inr": 19894,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 19894,
+     "day": "2026-12-19",
+     "url": "https://elitehubs.com/products/corsair-icue-h170i-elite-capellix-xt-420mm-rgb-cpu-liquid-cooler",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Corsair iCUE LINK Titan 360 RX LCD White AIO Cooler",
+   "category": "Cooler",
+   "brand": "Corsair",
+   "specs": "360mm AIO, 2.1-inch IPS LCD 480x480 display, iCUE LINK connectivity, RX RGB fans, Intel LGA1851/1700, AMD AM5/AM4",
+   "image": "https://assets.corsair.com/image/upload/f_auto/q_auto/v1741903864/products/Liquid-Cooling/titan-rx-lcd/Gallery/CW-9061026-WW/CW-9061026-WW_01.png",
+   "cheapest_inr": 19990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/icue-link-titan-360-rx-lcd-aio-cpu-cooler-white",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 19990,
+   "highest_recorded_inr": 19990,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 19990,
+     "day": "2026-12-22",
+     "url": "https://bitkart.com/products/icue-link-titan-360-rx-lcd-aio-cpu-cooler-white",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool AG400 Digital BK ARGB CPU Cooler",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "Single-tower air cooler, black, 120mm ARGB fan, 4 heat pipes, digital status display",
+   "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cooling/CPUAirCoolers/AG400_DIGITAL_BK_ARGB/Overview/01.png?fm=webp&q=60",
+   "cheapest_inr": 3990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/ag400-digital-bk-argb-120mm",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 3250,
+   "highest_recorded_inr": 3990,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 3990,
+     "day": "2026-12-22",
+     "url": "https://bitkart.com/products/ag400-digital-bk-argb-120mm",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool AG400 G2 Plus",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "Single-tower air, dual 120mm fans, 4 direct-contact heat pipes, black non-RGB",
+   "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cooling/CPUAirCoolers/AG400_G2_PLUS/Gallery/756X996/01.png?auto=format,compress",
+   "cheapest_inr": 2790,
+   "cheapest_store": "PCStudio",
+   "cheapest_url": "https://www.pcstudio.in/product/deepcool-ag400-g2-plus-cpu-air-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 2790,
+   "highest_recorded_inr": 2790,
+   "records": 3,
+   "stores": [
+    {
+     "store": "PCStudio",
+     "price_inr": 2790,
+     "day": "2026-12-22",
+     "url": "https://www.pcstudio.in/product/deepcool-ag400-g2-plus-cpu-air-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool AG400 G2 WH ARGB",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "Single-tower air, white, 120mm ARGB fan 500-2200 RPM 68.85 CFM, 4x6mm heat pipes, 152mm tall, LGA1851/1700 + AM5/AM4",
+   "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cooling/CPUAirCoolers/AG400_G2_WH_ARGB/Overview/01.png?auto=format,compress&q=90",
+   "cheapest_inr": 1999,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/deepcool-ag400-g2-wh-argb-120mm-single-tower-cpu-air-cooler-white/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 1999,
+   "highest_recorded_inr": 1999,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 1999,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/deepcool-ag400-g2-wh-argb-120mm-single-tower-cpu-air-cooler-white/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool AG400 PLUS CPU Cooler",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "Single-tower air cooler, dual 120mm PWM fans, 4 heat pipes, up to 220W, 150mm tall",
+   "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cooling/CPUAirCoolers/AG400_PLUS/Overview/01.png?auto=format,compress",
+   "cheapest_inr": 2450,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/deepcool_ag400_plus_120mm_cpu_cooler_r-ag400-bknnmd-g",
+   "stock": "",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 2450,
+   "highest_recorded_inr": 2450,
+   "records": 1,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 2450,
+     "day": "2026-12-19",
+     "url": "https://www.theitdepot.com/deepcool_ag400_plus_120mm_cpu_cooler_r-ag400-bknnmd-g",
+     "stock": ""
+    }
+   ]
+  },
+  {
+   "part": "DeepCool AG400 WH ARGB CPU Cooler",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "Single-tower air cooler, white, 120mm ARGB PWM fan, 4 heat pipes, up to 220W, 150mm tall",
+   "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cooling/CPUAirCoolers/AG400_WH_ARGB/Overview/01.png?auto=format,compress&q=90",
+   "cheapest_inr": 2000,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/deepcool_ag400_wh_argb_single_tower_120mm_cpu_cooler_r-ag400-whanmc-g-2",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 2000,
+   "highest_recorded_inr": 2000,
+   "records": 3,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 2000,
+     "day": "2026-12-22",
+     "url": "https://www.theitdepot.com/deepcool_ag400_wh_argb_single_tower_120mm_cpu_cooler_r-ag400-whanmc-g-2",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool AG620 G2 ARGB",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "Dual-tower air, dual 120mm ARGB fans, 6 heat pipes, black",
+   "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cooling/CPUAirCoolers/AG620_G2_ARGB/Overview/01.png?auto=format,compress",
+   "cheapest_inr": 2896,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/deepcool-ag620-g2-argb-dual-tower-cpu-air-cooler-with-dual-120mm-fans-black/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 2890,
+   "highest_recorded_inr": 2896,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 2896,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/deepcool-ag620-g2-argb-dual-tower-cpu-air-cooler-with-dual-120mm-fans-black/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool AG620 G2 WH ARGB",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "Dual-tower air, white, dual 120mm ARGB fans",
+   "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cooling/CPUAirCoolers/AG620_G2_WH_ARGB/Overview/01.png?auto=format%2Ccompress",
+   "cheapest_inr": 3309,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/deepcool-ag620-g2-wh-argb-dual-tower-cpu-air-cooler-with-dual-120mm-fans-white/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 3049,
+   "highest_recorded_inr": 3309,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 3309,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/deepcool-ag620-g2-wh-argb-dual-tower-cpu-air-cooler-with-dual-120mm-fans-white/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool AK400 CPU Cooler",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "Single-tower air cooler, 120mm FDB PWM fan, 4 heat pipes, up to 220W, 155mm tall",
+   "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cooling/CPUAirCoolers/AK400/Overview/05_01.png?fm=webp&q=60",
+   "cheapest_inr": 2399,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/deepcool_ak400_high_performance_cpu_cooler_-_black_r-ak400-bknnmn-g-1",
+   "stock": "",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 2399,
+   "highest_recorded_inr": 2399,
+   "records": 1,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 2399,
+     "day": "2026-12-19",
+     "url": "https://www.theitdepot.com/deepcool_ak400_high_performance_cpu_cooler_-_black_r-ak400-bknnmn-g-1",
+     "stock": ""
+    }
+   ]
+  },
+  {
+   "part": "DeepCool AK400 Digital Pro White 120mm CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "120mm FT12 SE PWM FDB fan, 4 copper heat pipes, multi-data status screen (temp/usage/wattage), ARGB strips, Intel LGA1851/1700/1200/115x, AMD AM5/AM4, 3-year warranty",
+   "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cooling/CPUAirCoolers/AK400_DIGITAL_PRO_WH/Overview/01.png?auto=format,compress",
+   "cheapest_inr": 3950,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/deepcool-ak400-digital-pro-white-120mm-cpu-air-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 3950,
+   "highest_recorded_inr": 3950,
+   "records": 4,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 3950,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/deepcool-ak400-digital-pro-white-120mm-cpu-air-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool AK400 Digital WH 120mm CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "Air, 120mm single tower, digital display, white",
+   "image": "https://bizweb.dktcdn.net/thumb/grande/100/329/122/products/tan-nhiet-khi-deepcool-ak400-digital-wh-r-ak400-whadmn-g-3.jpg?v=1743639027777",
+   "cheapest_inr": 3940,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/deepcool-ak400-digital-wh-120mm-cpu-air-cooler-r-ak400-whadmn-g/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 3940,
+   "highest_recorded_inr": 3940,
+   "records": 4,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 3940,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/deepcool-ak400-digital-wh-120mm-cpu-air-cooler-r-ak400-whadmn-g/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool AK400 G2 Digital NYX 120mm CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "Air, 120mm single tower, digital display",
+   "image": "https://media.pichau.com.br/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/r/-/r-ak400g2-bknnmn-gjd-14554.jpg",
+   "cheapest_inr": 3950,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/deepcool-ak400-g2-digital-nyx-120mm-cpu-air-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 3950,
+   "highest_recorded_inr": 3950,
+   "records": 4,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 3950,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/deepcool-ak400-g2-digital-nyx-120mm-cpu-air-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool AK400 Zero Dark 120mm CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "Air, 120mm single tower, 4 heatpipes, black",
+   "image": "https://m.media-amazon.com/images/I/51jdiNIHOdL.jpg",
+   "cheapest_inr": 3140,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/deepcool-ak400-zero-dark-120mm-cpu-air-cooler-r-ak400-bknnmn-g-2/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 3140,
+   "highest_recorded_inr": 3140,
+   "records": 1,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 3140,
+     "day": "2026-12-19",
+     "url": "https://sclgaming.in/product/deepcool-ak400-zero-dark-120mm-cpu-air-cooler-r-ak400-bknnmn-g-2/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool AK400 Zero Dark Plus 120mm CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "Single tower, 4 heat pipes, 2x120mm FDB fans, up to 220W TDP, all-black, Intel LGA1700/1200/115x, AMD AM5/AM4",
+   "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cooling/CPUAirCoolers/AK400_ZERO_DARK_PLUS/Overview/01.png?fm=webp&q=60",
+   "cheapest_inr": 4049,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/deepcool-ak400-zero-dark-plus-120mm-cpu-air-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 4049,
+   "highest_recorded_inr": 4049,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 4049,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/deepcool-ak400-zero-dark-plus-120mm-cpu-air-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool AK500 120mm CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "Single tower, 5x6mm heat pipes, 120mm FDB fan, 240W dissipation, LGA1700/LGA1200/AM5/AM4, model R-AK500-BKNNMT-G",
+   "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cooling/CPUAirCoolers/AK500/Gallery/800X800/01.jpg?auto=format,compress&q=90",
+   "cheapest_inr": 4071,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/deepcool-ak-series-cpu-air-cooler-r-ak500-bknnmt-g",
+   "stock": "out of stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 4071,
+   "highest_recorded_inr": 4071,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 4071,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/deepcool-ak-series-cpu-air-cooler-r-ak500-bknnmt-g",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool AK620 CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "Dual tower, 6x6mm heat pipes, 2x120mm FDB PWM fans, 260W, 160mm height, model R-AK620-BKNNMT-G",
+   "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cooling/CPUAirCoolers/AK620/Gallery/800X800/01.jpg?auto=format,compress&q=90",
+   "cheapest_inr": 5550,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/deepcool-ak-series-cpu-air-cooler-r-ak620-bknnmt-g",
+   "stock": "out of stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 5550,
+   "highest_recorded_inr": 5550,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 5550,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/deepcool-ak-series-cpu-air-cooler-r-ak620-bknnmt-g",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool AK620 CPU Air Cooler (White)",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "Dual tower White, 6x6mm heat pipes, 2x120mm FDB PWM fans, 260W, 160mm height, LGA1700/1200, AM5/AM4",
+   "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cooling/CPUAirCoolers/AK620_WH/Gallery/800X800/01.jpg",
+   "cheapest_inr": 5710,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/deepcool-ak-series-white-cpu-air-cooler-r-ak620-whnnmt-g-1/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 5710,
+   "highest_recorded_inr": 5710,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 5710,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/deepcool-ak-series-white-cpu-air-cooler-r-ak620-whnnmt-g-1/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool AK620 Digital SE White 120mm Dual Tower CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "Air, 120mm dual tower, digital display, white",
+   "image": "https://interlink-static3.tsbohemia.cz/deepcool-ak620-digital-se-white-big_ies102024163.jpg",
+   "cheapest_inr": 5900,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/deepcool-ak620-digital-se-white-120mm-dual-tower-cpu-air-cooler/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 5900,
+   "highest_recorded_inr": 5900,
+   "records": 1,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 5900,
+     "day": "2026-12-19",
+     "url": "https://sclgaming.in/product/deepcool-ak620-digital-se-white-120mm-dual-tower-cpu-air-cooler/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool AK620 G2 Dual Tower 120mm CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "Dual tower, 6x6mm heat pipes, 120mm PWM fans, 159mm height, LGA1851/1700/1200, AM5/AM4, model R-AK620G2-BKNNMN-GJD",
+   "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cooling/CPUAirCoolers/AK620_G2/Gallery/608X760/02.jpg",
+   "cheapest_inr": 5900,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/deepcool-ak620-g2-cpu-air-cooler-r-ak620g2-bknnmn-gjd",
+   "stock": "out of stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 5900,
+   "highest_recorded_inr": 5900,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 5900,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/deepcool-ak620-g2-cpu-air-cooler-r-ak620g2-bknnmn-gjd",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool AK620 Zero Dark",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "Dual-tower air cooler, 6 copper heat pipes, 2x 120mm FDB fans, 260W heat dissipation, all-black",
+   "image": "https://de.deepcool.com/public/ProductFile/DEEPCOOL/Cooling/CPUAirCoolers/AK620_ZERO_DARK/Gallery/1440X850/03.jpg",
+   "cheapest_inr": 6549,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/deepcool-ak620-zero-dark-120mm-cpu-air-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 6549,
+   "highest_recorded_inr": 6549,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 6549,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/deepcool-ak620-zero-dark-120mm-cpu-air-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool AK700 VC WH 120mm CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "Air, 120mm single tower, vapor chamber, 7 heatpipes, white",
+   "image": "https://www.maxcom.de/p/1200x630/8/2/DeepCool_AK700_VC_WH__CPU_K_hler@@100220328_1.jpg",
+   "cheapest_inr": 6650,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/deepcool-ak700-vc-wh-cpu-120mm-air-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 6650,
+   "highest_recorded_inr": 6650,
+   "records": 4,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 6650,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/deepcool-ak700-vc-wh-cpu-120mm-air-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool Assassin IV Dual Tower CPU Air Cooler (Black)",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "Dual-tower air cooler, black, 7 heatpipes, 120mm + 140mm FDB fans, quiet/performance mode switch, Intel LGA1700/1200/115x/2011/2066 + AMD AM5/AM4",
+   "image": "https://varietyinfotech.com/wp-content/uploads/03-1.jpg",
+   "cheapest_inr": 10499,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/deepcool-assassin-iv-dual-tower-cpu-air-cooler-r-asn4-bknnmt-g/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 10499,
+   "highest_recorded_inr": 10499,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 10499,
+     "day": "2026-12-19",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/deepcool-assassin-iv-dual-tower-cpu-air-cooler-r-asn4-bknnmt-g/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool Assassin IV WH Dual Tower CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "Air, dual tower, 140mm+120mm fans, white",
+   "image": "https://image.citycenter.jo/cache/catalog/002025/22025/ASS332025-1200x1200.jpg",
+   "cheapest_inr": 9520,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/deepcool-assassin-iv-series-white-cpu-air-cooler-r-asn4-whnnmt-g",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 9520,
+   "highest_recorded_inr": 9520,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 9520,
+     "day": "2026-12-19",
+     "url": "https://mdcomputers.in/product/deepcool-assassin-iv-series-white-cpu-air-cooler-r-asn4-whnnmt-g",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool Assassin VC Elite White Dual Tower CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "Air, dual tower, vapor chamber, 140mm+120mm fans, white",
+   "image": "https://www.pbtech.co.nz/fileslib/_20251024124346_595.png",
+   "cheapest_inr": 10850,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/deepcool-assassin-vc-elite-wh-120mm-cpu-air-cooler-white-r-asn4-whnvnn-gjd/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 10500,
+   "highest_recorded_inr": 10850,
+   "records": 4,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 10850,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/deepcool-assassin-vc-elite-wh-120mm-cpu-air-cooler-white-r-asn4-whnvnn-gjd/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool LD240 ARGB with Display Liquid Cooler (Black)",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "240mm AIO liquid cooler, black, ARGB, display on pump, 2x 120mm fans",
+   "image": "https://img.modxcomputers.com/modx/1753705133806-Deepcool-LD240-ARGB-Black.webp",
+   "cheapest_inr": 5900,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product/deepcool-ld240-argb-black/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 5900,
+   "highest_recorded_inr": 5900,
+   "records": 1,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 5900,
+     "day": "2026-12-19",
+     "url": "https://modxcomputers.com/product/deepcool-ld240-argb-black/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool LD240 WH ARGB 240mm CPU Liquid Cooler (White)",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": {
+    "Radiator": "240mm",
+    "Type": "Liquid Cooler"
+   },
+   "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cooling/CPULiquidCoolers/LD240_WH/Overview/01.png?fm=webp&q=60",
+   "cheapest_inr": 5999,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/deepcool-ld-240mm-liquid-cooler-r-ld240-whdmmn-g-1",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 5999,
+   "highest_recorded_inr": 5999,
+   "records": 4,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 5999,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/deepcool-ld-240mm-liquid-cooler-r-ld240-whdmmn-g-1",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool LD360 ARGB 360mm CPU Liquid Cooler Black",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "360mm AIO, multi-line CPU status screen, Gen 5 pump 3400 RPM, 3x FD12 ARGB PWM fans 600-2400 RPM 72.04 CFM, Intel LGA1700/1200/115x, AMD AM5/AM4",
+   "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cooling/CPULiquidCoolers/LD360/Overview/01.png?fm=webp&q=60",
+   "cheapest_inr": 7990,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/deepcool-ld360-argb-cpu-liquid-cooler-black/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 7990,
+   "highest_recorded_inr": 7990,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 7990,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/deepcool-ld360-argb-cpu-liquid-cooler-black/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool LD360 WH ARGB 360mm CPU Liquid Cooler White",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "360mm white AIO, multi-line CPU status screen, Gen 5 pump 3400 RPM, 3x FD12 ARGB WH PWM fans 600-2400 RPM 72.04 CFM, Intel LGA1700/1200/115x, AMD AM5/AM4, 5-year warranty",
+   "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cooling/CPULiquidCoolers/LD360_WH/Overview/01.png?fm=webp&q=60",
+   "cheapest_inr": 8209,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/deepcool-ld360-wh-cpu-liquid-cooler-white-r-ld360-whdmmn-g-1/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 8209,
+   "highest_recorded_inr": 8209,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 8209,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/deepcool-ld360-wh-cpu-liquid-cooler-white-r-ld360-whdmmn-g-1/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool LE240 V2 240mm Liquid Cooler",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": {
+    "Radiator": "240mm"
+   },
+   "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cooling/CPULiquidCoolers/LE240_V2/Overview/01.png?fm=webp&q=60",
+   "cheapest_inr": 5450,
+   "cheapest_store": "Comzone",
+   "cheapest_url": "https://comzone.in/product/deepcool-le240-v2-argb-240mm-cpu-liquid-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 5208,
+   "highest_recorded_inr": 5450,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Comzone",
+     "price_inr": 5450,
+     "day": "2026-12-22",
+     "url": "https://comzone.in/product/deepcool-le240-v2-argb-240mm-cpu-liquid-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool LE240 WH V2 ARGB Liquid Cooler (White)",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "240mm AIO liquid cooler, white, ARGB",
+   "image": "https://img.modxcomputers.com/modx/1753705216358-Frame-9-7.png",
+   "cheapest_inr": 5790,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cpu-cooler/aio-liquid-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 5790,
+   "highest_recorded_inr": 5790,
+   "records": 4,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 5790,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cpu-cooler/aio-liquid-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool LE360 V2 ARGB Liquid Cooler (Black)",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "360mm AIO liquid cooler, black, ARGB",
+   "image": "https://img.modxcomputers.com/modx/1753705216777-Frame-9-5.png",
+   "cheapest_inr": 6890,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cpu-cooler/aio-liquid-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 6890,
+   "highest_recorded_inr": 6890,
+   "records": 4,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 6890,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cpu-cooler/aio-liquid-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool LE360 WH V2 ARGB Liquid Cooler (White)",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "360mm AIO liquid cooler, white, ARGB",
+   "image": "https://img.modxcomputers.com/modx/1753701974889-01.png",
+   "cheapest_inr": 7090,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cpu-cooler/aio-liquid-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 7090,
+   "highest_recorded_inr": 7090,
+   "records": 4,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 7090,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cpu-cooler/aio-liquid-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool LE720 360mm Liquid CPU Cooler",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "360mm AIO, ARGB fans, LGA1700/1200/1151/1150/1155, AM5/AM4, 402x120x27mm radiator, model R-LE720-BKAMMN-G-1",
+   "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/deepcool/cpu-cooler/r-le720-bkammn-g-1/r-le720-bkammn-g-1-1-800x800.JPG",
+   "cheapest_inr": 6620,
+   "cheapest_store": "Vedant Computers",
+   "cheapest_url": "https://www.vedantcomputers.com/deepcool-le720-360mm-liquid-cpu-cooler-r-le720-bkammn-g-1",
+   "stock": "out of stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 6620,
+   "highest_recorded_inr": 6620,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Vedant Computers",
+     "price_inr": 6620,
+     "day": "2026-12-22",
+     "url": "https://www.vedantcomputers.com/deepcool-le720-360mm-liquid-cpu-cooler-r-le720-bkammn-g-1",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "DeepCool Spartacus 420 CPU Liquid Cooler With LCD Display",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": {
+    "Display": "LCD",
+    "Radiator": "420mm",
+    "Type": "Liquid Cooler"
+   },
+   "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cooling/CPULiquidCoolers/SPARTACUS_420/Overview/01.png?fm=webp&q=60",
+   "cheapest_inr": 19600,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/deepcool-spartacus-420mm-liquid-cooler-r-spt420-bkdsmp-g-1",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 19600,
+   "highest_recorded_inr": 19600,
+   "records": 4,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 19600,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/deepcool-spartacus-420mm-liquid-cooler-r-spt420-bkdsmp-g-1",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gamdias Boreas M2-51D ARGB Black CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "Gamdias",
+   "specs": "Digital CPU temperature/RPM display, 5 copper heatpipes, 120mm ARGB PWM fan 80.83 CFM, Intel LGA1851/1700, AMD AM5/AM4",
+   "image": "https://www.gamdias.com/img/cooler/BOREAS_M2-51D_ARGB/BOREAS_M2-51D_ARGB_Exh1.webp",
+   "cheapest_inr": 3699,
+   "cheapest_store": "The IT Gear",
+   "cheapest_url": "https://theitgear.com/cooling-system/gamdias-boreas-m2-51d-argb-black-cpu-air-cooler",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 3699,
+   "highest_recorded_inr": 3699,
+   "records": 4,
+   "stores": [
+    {
+     "store": "The IT Gear",
+     "price_inr": 3699,
+     "day": "2026-12-22",
+     "url": "https://theitgear.com/cooling-system/gamdias-boreas-m2-51d-argb-black-cpu-air-cooler",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gamdias Chione M3 240 Lite ARGB Liquid Cooler White",
+   "category": "Cooler",
+   "brand": "Gamdias",
+   "specs": "240mm white AIO, infinity mirror ARGB pump, 2x 120mm PWM ARGB fans 800-2000 RPM, 10-31 dBA, copper cold plate, aluminium radiator, Teflon tubing, AEOLUS/motherboard RGB sync",
+   "image": "https://images-na.ssl-images-amazon.com/images/I/41ydlLDRhfL.jpg",
+   "cheapest_inr": 5195,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/gamdias-chione-m3-240-lite-cpu-argb-liquid-cooler",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 5195,
+   "highest_recorded_inr": 5195,
+   "records": 3,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 5195,
+     "day": "2026-12-22",
+     "url": "https://elitehubs.com/products/gamdias-chione-m3-240-lite-cpu-argb-liquid-cooler",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gamdias Chione P3-240U ARGB 240mm CPU Liquid Cooler",
+   "category": "Cooler",
+   "brand": "Gamdias",
+   "specs": "AIO liquid, 240mm radiator, ARGB",
+   "image": "https://img.terabyteshop.com.br/produto/g/water-cooler-gamdias-chione-p3-240u-argb-240mm-display-lcd-intel-amd_179040.jpg",
+   "cheapest_inr": 10435,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/gamdias-chione-p3-240u-argb-240mm-cpu-liquid-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 10435,
+   "highest_recorded_inr": 10435,
+   "records": 4,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 10435,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/gamdias-chione-p3-240u-argb-240mm-cpu-liquid-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gamdias Chione P3-360U ARGB 360mm CPU Liquid Cooler",
+   "category": "Cooler",
+   "brand": "Gamdias",
+   "specs": "AIO liquid, 360mm radiator, ARGB",
+   "image": "https://img.terabyteshop.com.br/produto/g/water-cooler-gamdias-chione-p3-360u-argb-360mm-display-lcd-intel-amd_179062.jpg",
+   "cheapest_inr": 12600,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/gamdias-chione-p3-360u-argb-360mm-cpu-liquid-cooler-chione-p3-360u/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 12600,
+   "highest_recorded_inr": 12600,
+   "records": 4,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 12600,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/gamdias-chione-p3-360u-argb-360mm-cpu-liquid-cooler-chione-p3-360u/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte Aorus Waterforce X II 360 ICE ARGB White CPU Liquid Cooler",
+   "category": "Cooler",
+   "brand": "Gigabyte",
+   "specs": "AIO liquid, 360mm radiator, ARGB, LCD, white",
+   "image": "https://m.media-amazon.com/images/I/616e1tQrAKL.jpg",
+   "cheapest_inr": 21858,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/gigabyte-aorus-waterforce-x-ii-360-ice-argb-360mm-cpu-liquid-cooler-white/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 21858,
+   "highest_recorded_inr": 21858,
+   "records": 4,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 21858,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/gigabyte-aorus-waterforce-x-ii-360-ice-argb-360mm-cpu-liquid-cooler-white/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte Eagle 360 Liquid Cooler (Black)",
+   "category": "Cooler",
+   "brand": "Gigabyte",
+   "specs": "360mm AIO liquid cooler, black",
+   "image": "https://img.modxcomputers.com/modx-images/1794042396831-1.webp",
+   "cheapest_inr": 6490,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cpu-cooler/aio-liquid-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 6490,
+   "highest_recorded_inr": 6490,
+   "records": 4,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 6490,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cpu-cooler/aio-liquid-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte Gaming 360 ARGB Liquid Cooler (Black)",
+   "category": "Cooler",
+   "brand": "Gigabyte",
+   "specs": "360mm AIO liquid cooler, black, ARGB",
+   "image": "https://img.modxcomputers.com/modx/1753701869666-GIGABYTE-GAMING-360-05.png",
+   "cheapest_inr": 7090,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cpu-cooler/aio-liquid-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 7090,
+   "highest_recorded_inr": 7090,
+   "records": 4,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 7090,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cpu-cooler/aio-liquid-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "LA240-S ARGB Sync LCD Black",
+   "category": "Cooler",
+   "brand": "Thermaltake",
+   "specs": "240mm AIO liquid cooler, 2x120mm ARGB fans, 2.4-inch segment LCD",
+   "image": "https://www.jib.co.th/img_master/uploads/0_Ter/2025/05/1056000341/100-04.jpg",
+   "cheapest_inr": 7990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/la240-s-argb-sync-aio-liquid-cooler-with-lcd",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 7990,
+   "highest_recorded_inr": 7990,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 7990,
+     "day": "2026-12-22",
+     "url": "https://bitkart.com/products/la240-s-argb-sync-aio-liquid-cooler-with-lcd",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "LB360 Ultra ARGB Black LCD",
+   "category": "Cooler",
+   "brand": "Thermaltake",
+   "specs": "360mm AIO liquid cooler, 3x120mm ARGB fans, LCD display",
+   "image": "https://www.gdm.or.jp/wp-content/uploads/2026/04/06/lb360_ultra_argb_sync_01.jpg",
+   "cheapest_inr": 8750,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/thermaltake-lb360-ultra-360mm-argb-liquid-cooler-black-with-lcd-display",
+   "stock": "",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 8750,
+   "highest_recorded_inr": 8750,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 8750,
+     "day": "2026-12-19",
+     "url": "https://elitehubs.com/products/thermaltake-lb360-ultra-360mm-argb-liquid-cooler-black-with-lcd-display",
+     "stock": ""
+    }
+   ]
+  },
+  {
+   "part": "LT360 VISION WH ARGB White",
+   "category": "Cooler",
+   "brand": "DeepCool",
+   "specs": "360mm AIO liquid cooler, 3x ARGB fans, 4.5-inch IPS LCD display",
+   "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cooling/CPULiquidCoolers/LT360_VISION_WH_ARGB/Overview/01.png?auto=format,compress",
+   "cheapest_inr": 14990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/lt360-vision-argb-with-4-5-lcd-white",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 14990,
+   "highest_recorded_inr": 14990,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 14990,
+     "day": "2026-12-22",
+     "url": "https://bitkart.com/products/lt360-vision-argb-with-4-5-lcd-white",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lian Li GA II Lite RGB 240mm CPU Liquid Cooler",
+   "category": "Cooler",
+   "brand": "Lian Li",
+   "specs": "240mm AIO, pump up to 3800 RPM, 28mm daisy-chain RGB fans up to 2500 RPM, 27mm aluminium radiator, 400mm braided tubing, ARGB pump with infinity mirror rings",
+   "image": "https://hululstore.sa/storage/photos/HULULAPP-item-HLOQz8T4Yl-1-png.png",
+   "cheapest_inr": 7089,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/lian-li-ga-ii-lite-rgb-240mm-cpu-liquid-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 7089,
+   "highest_recorded_inr": 7089,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 7089,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/lian-li-ga-ii-lite-rgb-240mm-cpu-liquid-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lian Li Galahad II LCD ARGB 280mm CPU Liquid Cooler White",
+   "category": "Cooler",
+   "brand": "Lian Li",
+   "specs": "AIO liquid, 280mm radiator, ARGB, LCD, white",
+   "image": "https://img.terabyteshop.com.br/produto/g/water-cooler-lian-li-galahad-ii-lcd-280-aio-argb-280mm-intel-amd-white_190562.png",
+   "cheapest_inr": 19735,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/copy-of-lian-li-galahad-ii-lcd-argb-280mm-cpu-liquid-cooler-black",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 19735,
+   "highest_recorded_inr": 19735,
+   "records": 4,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 19735,
+     "day": "2026-12-22",
+     "url": "https://elitehubs.com/products/copy-of-lian-li-galahad-ii-lcd-argb-280mm-cpu-liquid-cooler-black",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lian Li Galahad II Trinity ARGB 360 White",
+   "category": "Cooler",
+   "brand": "Lian Li",
+   "specs": "360mm AIO, 27mm radiator, daisy-chainable 120mm ARGB PWM fans, interchangeable pump caps, 45-degree tubing connector, 5-year warranty",
+   "image": "https://m.media-amazon.com/images/I/61VHrrjAioL.jpg",
+   "cheapest_inr": 14799,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/lian-li-galahad-ii-trinity-argb-all-in-one-360mm-cpu-liquid-cooler-white/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 14799,
+   "highest_recorded_inr": 14799,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 14799,
+     "day": "2026-12-22",
+     "url": "https://greenapplecompunet.com/product/lian-li-galahad-ii-trinity-argb-all-in-one-360mm-cpu-liquid-cooler-white/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lian Li Galahad II Trinity Performance 360mm CPU Liquid Cooler White",
+   "category": "Cooler",
+   "brand": "Lian Li",
+   "specs": "AIO liquid, 360mm radiator, white",
+   "image": "https://www.eplus.kiev.ua/image/cache/data/product/Kuler/Lian-Li-Galahad-II-Trinity-Performance-360-White-500x500.png",
+   "cheapest_inr": 12638,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/lian-li-galahad-ii-trinity-performance-360mm-cpu-liquid-cooler-white",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 12638,
+   "highest_recorded_inr": 12638,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 12638,
+     "day": "2026-12-19",
+     "url": "https://elitehubs.com/products/lian-li-galahad-ii-trinity-performance-360mm-cpu-liquid-cooler-white",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Lian Li Hydroshift II LCD-C 360TL Flex CPU Liquid Cooler",
+   "category": "Cooler",
+   "brand": "Lian Li",
+   "specs": "AIO liquid, 360mm radiator, 2.1-inch IPS LCD",
+   "image": "",
+   "cheapest_inr": 20210,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/lian-li-hydroshift-ii-lcd-c-360tl-flex-cpu-cooler-ghs2lcd36tfb",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 20210,
+   "highest_recorded_inr": 20210,
+   "records": 4,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 20210,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/lian-li-hydroshift-ii-lcd-c-360tl-flex-cpu-cooler-ghs2lcd36tfb",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lian Li Hydroshift II LCD-C 360TL White CPU Liquid Cooler",
+   "category": "Cooler",
+   "brand": "Lian Li",
+   "specs": "AIO liquid, 360mm radiator, 2.1-inch IPS LCD, white",
+   "image": "https://www.ultrapc.ma/63203-large_default/lian-li-hydroshift-ii-lcd-c-360tl-white.jpg",
+   "cheapest_inr": 19200,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/lian-li-hydroshift-ii-lcd-c-360tl-liquid-cooler-ghs2lcd36tw",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 19200,
+   "highest_recorded_inr": 19200,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 19200,
+     "day": "2026-12-19",
+     "url": "https://mdcomputers.in/product/lian-li-hydroshift-ii-lcd-c-360tl-liquid-cooler-ghs2lcd36tw",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Lian Li Hydroshift II LCD-S 360 CL RGB CPU Liquid Cooler",
+   "category": "Cooler",
+   "brand": "Lian Li",
+   "specs": {
+    "Radiator": "360mm",
+    "Socket support": "Intel LGA1700/LGA1851, AMD AM4/AM5",
+    "Type": "Liquid Cooler"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/g89-ghs2lcds36cb-in-image-main.jpg?v=1769602167",
+   "cheapest_inr": 16700,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/lian-li-hydroshift-ii-lcd-s-360cl-liquid-cooler-ghs2lcds36cb",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 16700,
+   "highest_recorded_inr": 16700,
+   "records": 4,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 16700,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/lian-li-hydroshift-ii-lcd-s-360cl-liquid-cooler-ghs2lcds36cb",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lian Li Hydroshift II LCD-S 360 TL Flex CPU Liquid Cooler",
+   "category": "Cooler",
+   "brand": "Lian Li",
+   "specs": "AIO liquid, 360mm radiator, 3.4-inch IPS LCD",
+   "image": "",
+   "cheapest_inr": 20630,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/lian-li-hydroshift-ii-lcd-s-360-tl-flex-cpu-cooler-ghs2lcds36tfb",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 20630,
+   "highest_recorded_inr": 20630,
+   "records": 4,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 20630,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/lian-li-hydroshift-ii-lcd-s-360-tl-flex-cpu-cooler-ghs2lcds36tfb",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lian Li Hydroshift II LCD-S 360 TL RGB Black CPU Liquid Cooler",
+   "category": "Cooler",
+   "brand": "Lian Li",
+   "specs": "AIO liquid, 360mm radiator, RGB, LCD, black",
+   "image": "https://sklep.hard-pc.pl/galerie/c/chlodzenie-wodne-aio-lian-li_80798_p.webp",
+   "cheapest_inr": 20999,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/lian-li-hydroshift-ii-lcd-s-360-tl-rgb-black-cpu-liquid-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 20999,
+   "highest_recorded_inr": 20999,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 20999,
+     "day": "2026-12-22",
+     "url": "https://computechstore.in/product/lian-li-hydroshift-ii-lcd-s-360-tl-rgb-black-cpu-liquid-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Liquid Freezer III Pro 280 Black",
+   "category": "Cooler",
+   "brand": "Arctic",
+   "specs": "280mm AIO liquid cooler, 38mm-thick radiator, 2x140mm P14 Pro fans, VRM fan",
+   "image": "https://files.pccasegear.com/images/ACFRE00179A-add1.jpg",
+   "cheapest_inr": 9199,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/arctic-liquid-freezer-iii-pro-280-aio-liquid-cpu-cooler-black",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 9199,
+   "highest_recorded_inr": 9199,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 9199,
+     "day": "2026-12-22",
+     "url": "https://shop.clarioncomputers.in/product/arctic-liquid-freezer-iii-pro-280-aio-liquid-cpu-cooler-black",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "MAG CoreFrozr AA13 White",
+   "category": "Cooler",
+   "brand": "MSI",
+   "specs": "Air tower cooler, 1x120mm ARGB fan, 4x6mm heat pipes, 152mm tall",
+   "image": "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/LiquidCooler/2025/AA13WHITE/AA13WHITE-3-1024x1024.png",
+   "cheapest_inr": 2200,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/msi-mag-corefrozr-aa13-white-120mm-cpu-air-cooler",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 2200,
+   "highest_recorded_inr": 2200,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 2200,
+     "day": "2026-12-22",
+     "url": "https://shop.clarioncomputers.in/product/msi-mag-corefrozr-aa13-white-120mm-cpu-air-cooler",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "MAG Coreliquid A13 240 White",
+   "category": "Cooler",
+   "brand": "MSI",
+   "specs": "240mm AIO liquid cooler, 2x120mm ARGB fans",
+   "image": "https://storage-asset.msi.com/global/picture/product/product_17292309029c3dfb44a0fdce9dc5afa096dbe101e0.webp",
+   "cheapest_inr": 6490,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/mag-coreliquid-a13-240-argb-cpu-liquid-cooler-white",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 6490,
+   "highest_recorded_inr": 6490,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 6490,
+     "day": "2026-12-22",
+     "url": "https://bitkart.com/products/mag-coreliquid-a13-240-argb-cpu-liquid-cooler-white",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "MAG Coreliquid A15 360 Black",
+   "category": "Cooler",
+   "brand": "MSI",
+   "specs": "360mm AIO liquid cooler, 3x120mm ARGB fans",
+   "image": "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/LiquidCooler/2025/A150360/A153601-1024x1024.png",
+   "cheapest_inr": 9990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/mag-coreliquid-a15-360-argb-cpu-liquid-cooler-black",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 9990,
+   "highest_recorded_inr": 9990,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 9990,
+     "day": "2026-12-22",
+     "url": "https://bitkart.com/products/mag-coreliquid-a15-360-argb-cpu-liquid-cooler-black",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "MSI MAG CoreLiquid E240 ARGB Liquid Cooler (White)",
+   "category": "Cooler",
+   "brand": "MSI",
+   "specs": "240mm AIO liquid cooler, white, ARGB",
+   "image": "https://img.modxcomputers.com/modx/1753705128985-MSI-MAG-Coreliquid-E240-ARGB-White.webp",
+   "cheapest_inr": 6990,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/cpu-cooler/aio-liquid-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 6990,
+   "highest_recorded_inr": 6990,
+   "records": 4,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 6990,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product-category/pc-components/cpu-cooler/aio-liquid-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "MSI MAG Coreliquid 240R V2 ARGB Liquid Cooler White",
+   "category": "Cooler",
+   "brand": "MSI",
+   "specs": "240mm AIO, radiator-integrated pump 4200 RPM, 2x 120mm ARGB PWM fans 500-2000 RPM 78.73 CFM, 270-degree rotatable blockhead, Intel LGA1700/1200/115x, AMD AM5/AM4",
+   "image": "https://asset.msi.com/resize/image/global/product/product_1641637145fc7a64e276f6b74f01f25ca27613c528.png62405b38c58fe0f07fcef2367d8a9ba1/600.png",
+   "cheapest_inr": 7780,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/msi-mag-coreliquid-240r-v2-white/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 7780,
+   "highest_recorded_inr": 7780,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 7780,
+     "day": "2026-12-22",
+     "url": "https://computechstore.in/product/msi-mag-coreliquid-240r-v2-white/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "MSI MAG Coreliquid A13 360mm ARGB CPU Liquid Cooler",
+   "category": "Cooler",
+   "brand": "MSI",
+   "specs": {
+    "Fan size": "120mm",
+    "Radiator": "360mm",
+    "Socket support": "LGA1851, LGA1700, AM5, AM4",
+    "Type": "Liquid AIO Cooler"
+   },
+   "image": "https://storage-asset.msi.com/global/picture/image/feature/CoreLiquid/mag-coreliquid-a13-360/images/rgb-pd.png",
+   "cheapest_inr": 7100,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/msi-mag-coreliquid-360mm-liquid-cooler-a13-360",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 7100,
+   "highest_recorded_inr": 7100,
+   "records": 4,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 7100,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/msi-mag-coreliquid-360mm-liquid-cooler-a13-360",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "MSI MAG Coreliquid A13 ARGB 240mm CPU Liquid Cooler Black",
+   "category": "Cooler",
+   "brand": "MSI",
+   "specs": "AIO liquid, 240mm radiator, ARGB, black",
+   "image": "https://cdn.cclonline.com/cdn-cgi/image/width=516,format=auto/images/avante/MAG_CORELIQUID_A13_240_1.png",
+   "cheapest_inr": 5595,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/msi-mag-coreliquid-a13-argb-240mm-cpu-liquid-cooler-black",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 5595,
+   "highest_recorded_inr": 5595,
+   "records": 4,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 5595,
+     "day": "2026-12-22",
+     "url": "https://elitehubs.com/products/msi-mag-coreliquid-a13-argb-240mm-cpu-liquid-cooler-black",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Montech Metal DT24 Premium Dual Tower 120mm ARGB CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "Montech",
+   "specs": "Air, 120mm dual tower, ARGB, 270W TDP",
+   "image": "https://cdn.multitronic.fi/images/prod/0/3/METAL%20DT24%20PREMIUM-1.webp",
+   "cheapest_inr": 6000,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/collections/all/products/montech-metal-dt24-premium-120mm-argb-dual-tower-cpu-air-cooler-black",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 6000,
+   "highest_recorded_inr": 7710,
+   "records": 4,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 6000,
+     "day": "2026-12-22",
+     "url": "https://elitehubs.com/collections/all/products/montech-metal-dt24-premium-120mm-argb-dual-tower-cpu-air-cooler-black",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "NZXT Kraken 240 RGB 240mm AIO Liquid Cooler Matte Black RL-KR240-B1",
+   "category": "Cooler",
+   "brand": "NZXT",
+   "specs": "240mm Matte Black, 1.54 inch LCD 240x240, 2xF120 RGB Core fans, LGA1700/1200/115X, AM5/AM4, 6-year warranty",
+   "image": "",
+   "cheapest_inr": 12999,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/nzxt-kraken-240-rgb-240mm-aio-liquid-cooler-matte-black-rl-kr240-b1",
+   "stock": "out of stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 12999,
+   "highest_recorded_inr": 12999,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 12999,
+     "day": "2026-12-22",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/nzxt-kraken-240-rgb-240mm-aio-liquid-cooler-matte-black-rl-kr240-b1",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "NZXT Kraken 240mm AIO Liquid Cooler With LCD Display RL-KN240-B1",
+   "category": "Cooler",
+   "brand": "NZXT",
+   "specs": "240mm, 1.54 inch LCD 240x240, 2xF120P fans, LGA1700/1200/115X, AM5/AM4, 6-year warranty",
+   "image": "",
+   "cheapest_inr": 12299,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/nzxt-kraken-240mm-aio-liquid-cooler-with-lcd-display-rl-kn240-b1",
+   "stock": "out of stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 12299,
+   "highest_recorded_inr": 12299,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 12299,
+     "day": "2026-12-22",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/nzxt-kraken-240mm-aio-liquid-cooler-with-lcd-display-rl-kn240-b1",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "NZXT Kraken 360 Matte Black",
+   "category": "Cooler",
+   "brand": "NZXT",
+   "specs": "360mm AIO, 1.54-inch square LCD 240x240, Asetek pump up to 2800 RPM, 3x F120P PWM fans, 400mm braided tubes, NZXT CAM, 6-year warranty",
+   "image": "https://www.theitdepot.com/image/cache/catalog/products/images/proimages/39850-500-1-550x550.jpg",
+   "cheapest_inr": 13300,
+   "cheapest_store": "PCStudio",
+   "cheapest_url": "https://www.pcstudio.in/product/nzxt-kraken-360-360mm-aio-liquid-cooler-matte-black/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 13300,
+   "highest_recorded_inr": 13300,
+   "records": 3,
+   "stores": [
+    {
+     "store": "PCStudio",
+     "price_inr": 13300,
+     "day": "2026-12-22",
+     "url": "https://www.pcstudio.in/product/nzxt-kraken-360-360mm-aio-liquid-cooler-matte-black/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "NZXT Kraken Core 240 RGB 240mm Liquid Cooler",
+   "category": "Cooler",
+   "brand": "NZXT",
+   "specs": "240mm AIO, 3100 RPM pump, single-frame F240 RGB Core fan 500-2400 RPM 75.05 CFM, 5V ARGB motherboard sync, no LCD, Intel LGA1851/1700/1200/115x, AMD AM5/AM4, 5-year warranty",
+   "image": "https://nzxt.com/images/width=2000,format=auto/f2833b5c1c6c69456903795f3cfd7ba8d100f76e6e9a69a54a5cc9210478f346",
+   "cheapest_inr": 7599,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/nzxt-kraken-core-240-240mm-rgb-cpu-liquid-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 7599,
+   "highest_recorded_inr": 7599,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 7599,
+     "day": "2026-12-22",
+     "url": "https://computechstore.in/product/nzxt-kraken-core-240-240mm-rgb-cpu-liquid-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "NZXT Kraken Elite 420 RGB with IPS LCD Display Liquid Cooler (Black)",
+   "category": "Cooler",
+   "brand": "NZXT",
+   "specs": {
+    "Display": "IPS LCD",
+    "Radiator": "420mm",
+    "Type": "Liquid Cooler"
+   },
+   "image": "https://nzxt.com/images/width=2000,format=auto/a56e8d22a1f79ca3d762126057bb2bd3668021087436c10ff857f8c109f04887",
+   "cheapest_inr": 29540,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product/nzxt-kraken-elite-420-rgb-cpu-liquid-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 29540,
+   "highest_recorded_inr": 29540,
+   "records": 4,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 29540,
+     "day": "2026-12-22",
+     "url": "https://modxcomputers.com/product/nzxt-kraken-elite-420-rgb-cpu-liquid-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Noctua NH-D12L 120mm CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "Noctua",
+   "specs": "Air, 120mm low-height dual tower",
+   "image": "https://hardwaremarket.net/wp-content/uploads/2023/02/nh_d12l_3.webp",
+   "cheapest_inr": 9480,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/noctua-nh-d12l-cpu-air-cooler",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 9480,
+   "highest_recorded_inr": 9480,
+   "records": 4,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 9480,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/noctua-nh-d12l-cpu-air-cooler",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Noctua NH-D15 140mm CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "Noctua",
+   "specs": "Air, 140mm dual tower",
+   "image": "https://cdn.pji.nu/product/standard/800/2604157.jpg",
+   "cheapest_inr": 9470,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/noctua-nh-d15-140mm-cpu-air-cooler-nh-d15/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 9470,
+   "highest_recorded_inr": 9470,
+   "records": 4,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 9470,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/noctua-nh-d15-140mm-cpu-air-cooler-nh-d15/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Noctua NH-D15 Chromax Black CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "Noctua",
+   "specs": "Air, 140mm dual tower, chromax.black",
+   "image": "https://hrcofficial.com/wp-content/uploads/2026/05/NOCTUA-NH-D15-CHROMAX-BLACK.webp",
+   "cheapest_inr": 10999,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/noctua-nh-d15-chromax-black-cpu-air-cooler",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 10999,
+   "highest_recorded_inr": 10999,
+   "records": 4,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 10999,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/noctua-nh-d15-chromax-black-cpu-air-cooler",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Noctua NH-D15 G2 140mm Dual Tower CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "Noctua",
+   "specs": "Dual-tower air cooler, 8 heatpipes, dual NF-A14x25r G2 PWM fans up to 1500 RPM, 24.8 dB(A) max noise, AM5/AM4 and Intel LGA1851/1700/1200/115x support, NT-H2 compound, 6-year warranty",
+   "image": "https://cdn.noctua.at/media/nh_d15_g2_1.jpg",
+   "cheapest_inr": 15399,
+   "cheapest_store": "SMC International",
+   "cheapest_url": "https://smcinternational.in/cpu-coolers/cooler-type-air-coolers/noctua-nh-d15-g2-cpu-cooler",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 15399,
+   "highest_recorded_inr": 15950,
+   "records": 4,
+   "stores": [
+    {
+     "store": "SMC International",
+     "price_inr": 15399,
+     "day": "2026-12-22",
+     "url": "https://smcinternational.in/cpu-coolers/cooler-type-air-coolers/noctua-nh-d15-g2-cpu-cooler",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Noctua NH-D15S 140mm Dual Tower CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "Noctua",
+   "specs": "Air, 140mm dual tower, single fan",
+   "image": "https://www.progressiverobot.co.uk/images/product_images/Noctua/Noctua%20NH-D15S%20Dual%20Radiator%20Intel-AMD%20CPU%20Cooler.jpg",
+   "cheapest_inr": 9050,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/noctua-nh-d15s-single-fan-140mm-dual-tower-cpu-air-cooler-brown/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 9050,
+   "highest_recorded_inr": 9050,
+   "records": 4,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 9050,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/noctua-nh-d15s-single-fan-140mm-dual-tower-cpu-air-cooler-brown/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Noctua NH-L12S 120mm CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "Noctua",
+   "specs": "Air, 120mm low-profile",
+   "image": "https://c1.neweggimages.com/ProductImage/B9R6S2504020B4ZN0DB.jpg",
+   "cheapest_inr": 6600,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/noctua-nh-l12s-120mm-cpu-air-cooler-nh-l12s/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 6600,
+   "highest_recorded_inr": 6600,
+   "records": 4,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 6600,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/noctua-nh-l12s-120mm-cpu-air-cooler-nh-l12s/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Noctua NH-L9a-AM5 92mm CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "Noctua",
+   "specs": "Air, 92mm low-profile, AMD AM5",
+   "image": "https://www.alternate.de/p/1200x630/6/8/Noctua_NH_L9a_AM5__CPU_K_hler@@1896386_30.jpg",
+   "cheapest_inr": 5100,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/noctua-nh-l9a-am5-cpu-air-cooler",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 5100,
+   "highest_recorded_inr": 5100,
+   "records": 4,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 5100,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/noctua-nh-l9a-am5-cpu-air-cooler",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Noctua NH-L9i-17xx 92mm CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "Noctua",
+   "specs": "Air, 92mm low-profile, Intel LGA1700",
+   "image": "https://cdn.noctua.at/media/nh_l9i_17xx_1.jpg",
+   "cheapest_inr": 5050,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/noctua-nh-l9i-17xx-92mm-cpu-air-cooler-for-intel-lga1700-brown-nh-l9i-17xx/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 5050,
+   "highest_recorded_inr": 5050,
+   "records": 4,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 5050,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/noctua-nh-l9i-17xx-92mm-cpu-air-cooler-for-intel-lga1700-brown-nh-l9i-17xx/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Noctua NH-L9x65 SE-AM4 Low-Profile CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "Noctua",
+   "specs": "Low-profile air cooler, 65mm height, NF-A9x14 92mm PWM fan, AMD AM4 mounting only, for ITX/HTPC builds",
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_142416387/fee_786_587_png",
+   "cheapest_inr": 3499,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/noctua-nh-l9x65-se-am4-premium-grade-low-profile-cpu-cooler-amd-am4/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 3499,
+   "highest_recorded_inr": 3499,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 3499,
+     "day": "2026-12-19",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/noctua-nh-l9x65-se-am4-premium-grade-low-profile-cpu-cooler-amd-am4/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Noctua NH-P1 CPU Cooler",
+   "category": "Cooler",
+   "brand": "Noctua",
+   "specs": "Air, passive heatsink",
+   "image": "https://image.alza.cz/Foto/CommodityLegend/legends/CT/CT255r4a3/assets/6ac76082b17fdcec7803d863/orig.jpg?width=1250",
+   "cheapest_inr": 8790,
+   "cheapest_store": "Vedant Computers",
+   "cheapest_url": "https://www.vedantcomputers.com/noctua-nh-p1-cpu-cooler",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 8790,
+   "highest_recorded_inr": 8790,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Vedant Computers",
+     "price_inr": 8790,
+     "day": "2026-12-19",
+     "url": "https://www.vedantcomputers.com/noctua-nh-p1-cpu-cooler",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Noctua NH-U12A",
+   "category": "Cooler",
+   "brand": "Noctua",
+   "specs": "Single-tower 120mm air cooler, 7 heatpipes, dual NF-A12x25 PWM fans, 158mm height, NT-H1 paste, SecuFirm2 mounting, 6-year warranty",
+   "image": "https://cdn.noctua.at/media/noctua_nh_u12a_1.jpg",
+   "cheapest_inr": 10799,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/noctua-nh-u12a-cpu-air-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 10799,
+   "highest_recorded_inr": 10799,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 10799,
+     "day": "2026-12-22",
+     "url": "https://computechstore.in/product/noctua-nh-u12a-cpu-air-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Noctua NH-U12S 120mm CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "Noctua",
+   "specs": "Air, 120mm single tower",
+   "image": "https://tms.co.il/image/catalog/products/NH-U12S/s3ITqNewLo.jpg",
+   "cheapest_inr": 6640,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/noctua-nh-u12s-120mm-cpu-air-cooler-nh-u12s/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 6640,
+   "highest_recorded_inr": 6640,
+   "records": 4,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 6640,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/noctua-nh-u12s-120mm-cpu-air-cooler-nh-u12s/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Noctua NH-U12S TR4-SP3 120mm CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "Noctua",
+   "specs": "120mm single-tower air cooler for AMD TR4/SP3 (Threadripper/EPYC), NF-F12 PWM fan, 5 heatpipes, 158mm height",
+   "image": "https://m.media-amazon.com/images/I/816pcTHtvbL.jpg",
+   "cheapest_inr": 6372,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/noctua-nh-u12s-tr4-sp3-premium-grade-120mm-cpu-cooler-amd-tr4sp3/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 6372,
+   "highest_recorded_inr": 6372,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 6372,
+     "day": "2026-12-19",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/noctua-nh-u12s-tr4-sp3-premium-grade-120mm-cpu-cooler-amd-tr4sp3/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Noctua NH-U14S DX-4189 140mm CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "Noctua",
+   "specs": "Air, 140mm single tower, Intel Xeon LGA4189",
+   "image": "https://elevenpcgaming.it/wp-content/uploads/2026/08/035-157_2g.webp",
+   "cheapest_inr": 10850,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/noctua-nh-u14s-dx-4189-140mm-cpu-air-cooler-for-intel-xeon-lga4189-brown-nh-u14s-dx-4189/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 10850,
+   "highest_recorded_inr": 10850,
+   "records": 4,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 10850,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/noctua-nh-u14s-dx-4189-140mm-cpu-air-cooler-for-intel-xeon-lga4189-brown-nh-u14s-dx-4189/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Noctua NH-U9 TR4-SP3 92mm CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "Noctua",
+   "specs": "Air, 92mm dual fan, AMD TR4/SP3",
+   "image": "https://m.media-amazon.com/images/I/81rj8Pbkn4L.SS700.jpg",
+   "cheapest_inr": 8100,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/noctua-nh-u9-tr4-sp3-cpu-air-cooler?sort=p.sort_order&order=ASC&page=426",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 8100,
+   "highest_recorded_inr": 8100,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 8100,
+     "day": "2026-12-19",
+     "url": "https://mdcomputers.in/product/noctua-nh-u9-tr4-sp3-cpu-air-cooler?sort=p.sort_order&order=ASC&page=426",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Noctua NH-U9DX-i4 92mm CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "Noctua",
+   "specs": "Air, 92mm, Intel LGA2011/2066",
+   "image": "https://static.proline.pl/i/p/927948/noc-nh-u9dxi4_2.jpg",
+   "cheapest_inr": 5400,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/noctua-nh-u9dx-i4-cpu-air-cooler",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 5400,
+   "highest_recorded_inr": 5400,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 5400,
+     "day": "2026-12-19",
+     "url": "https://mdcomputers.in/product/noctua-nh-u9dx-i4-cpu-air-cooler",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Noctua NH-U9S 92mm CPU Air Cooler Black",
+   "category": "Cooler",
+   "brand": "Noctua",
+   "specs": "Air, 92mm single tower, black",
+   "image": "https://www.toppc.ee/images/pic/2400/2400/528/883.jpg",
+   "cheapest_inr": 7348,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/noctua-nh-u9s-92mm-sso2-u-premium-cpu-cooler",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 7348,
+   "highest_recorded_inr": 7495,
+   "records": 4,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 7348,
+     "day": "2026-12-22",
+     "url": "https://elitehubs.com/products/noctua-nh-u9s-92mm-sso2-u-premium-cpu-cooler",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Noctua NH-U9S Chromax Black CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "Noctua",
+   "specs": "Air, 92mm single tower, chromax.black",
+   "image": "https://down-tw.img.susercontent.com/file/f392f7e47d92c762d149166e0b122c69@resize_w1920_nl.webp",
+   "cheapest_inr": 7350,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/noctua-nh-u9s-chromax-black-cpu-air-cooler",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 7350,
+   "highest_recorded_inr": 7350,
+   "records": 4,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 7350,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/noctua-nh-u9s-chromax-black-cpu-air-cooler",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Thermalright Peerless Assassin 120 SE White ARGB Air Cooler",
+   "category": "Cooler",
+   "brand": "Thermalright",
+   "specs": "Dual-tower air cooler, 6x 6mm heat pipes, 2x 120mm TL-C12CW-S PWM ARGB fans 1550 RPM 66.17 CFM 25.6 dBA, 155mm tall, Intel LGA1700/1200/115x, AMD AM5/AM4",
+   "image": "https://www.thermalright.com/wp-content/uploads/2026/08/peerless-assassin-120-se-argb-white-v2-600x600.png",
+   "cheapest_inr": 4480,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/thermalright-peerless-assassin-120-se-white-argb-cpu-air-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 4480,
+   "highest_recorded_inr": 4480,
+   "records": 4,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 4480,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/thermalright-peerless-assassin-120-se-white-argb-cpu-air-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Thermaltake LA240 ARGB 240mm CPU Liquid Cooler",
+   "category": "Cooler",
+   "brand": "Thermaltake",
+   "specs": "AIO liquid, 240mm radiator, ARGB",
+   "image": "https://thermaltake.azureedge.net/pub/media/wysiwyg/key3/img/LA240_ARGB_Sync_AIO_Liquid_Cooler/240/pic_3.png",
+   "cheapest_inr": 5190,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/thermaltake-la240-argb-240mm-aio-liquid-cpu-cooler",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 5190,
+   "highest_recorded_inr": 5190,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 5190,
+     "day": "2026-12-22",
+     "url": "https://shop.clarioncomputers.in/product/thermaltake-la240-argb-240mm-aio-liquid-cpu-cooler",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Thermaltake LA360 ARGB Sync CPU Liquid Cooler",
+   "category": "Cooler",
+   "brand": "Thermaltake",
+   "specs": "AIO liquid, 360mm radiator, ARGB",
+   "image": "https://tech-heaven.hu/img/96566/JT-COO001769/500x500/JT-COO001769.webp?time=1774658885",
+   "cheapest_inr": 6750,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/thermaltake-la360-argb-sync-cpu-liquid-cooler/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 6750,
+   "highest_recorded_inr": 6750,
+   "records": 4,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 6750,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/thermaltake-la360-argb-sync-cpu-liquid-cooler/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Thermaltake LB360-S ARGB 360mm White CPU Liquid Cooler with LCD Display",
+   "category": "Cooler",
+   "brand": "Thermaltake",
+   "specs": "AIO liquid, 360mm radiator, ARGB, LCD, white",
+   "image": "https://cdn.mwave.com.au/images/400/thermaltake_lb360s_360mm_argb_sync_aio_liquid_cpu_cooler_snow_ac96272_43909.jpg",
+   "cheapest_inr": 8450,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/thermaltake-lb360-s-argb-360mm-white-cpu-liquid-cooler-with-lcd-display/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 8450,
+   "highest_recorded_inr": 8450,
+   "records": 4,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 8450,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/thermaltake-lb360-s-argb-360mm-white-cpu-liquid-cooler-with-lcd-display/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Thermaltake ST360 Ultra ARGB 7-inch LCD 360mm CPU Liquid Cooler Black",
+   "category": "Cooler",
+   "brand": "Thermaltake",
+   "specs": "AIO liquid, 360mm radiator, ARGB, 7-inch LCD, black",
+   "image": "https://asset.conrad.com/media10/isa/160267/c1/-/de/003779324PI00/thermaltake-st360-ultra-all-in-one-liquid-cooler-system-pc-wasserkuehlung.jpg",
+   "cheapest_inr": 16999,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/thermaltake-st360-ultra-argb-7-lcd-screen-360mm-cpu-liquid-cooler-black/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 16999,
+   "highest_recorded_inr": 16999,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 16999,
+     "day": "2026-12-22",
+     "url": "https://computechstore.in/product/thermaltake-st360-ultra-argb-7-lcd-screen-360mm-cpu-liquid-cooler-black/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Thermaltake ST360 Ultra ARGB 7-inch LCD 360mm CPU Liquid Cooler White",
+   "category": "Cooler",
+   "brand": "Thermaltake",
+   "specs": "AIO liquid, 360mm radiator, ARGB, 7-inch LCD, white",
+   "image": "https://s1.domo.ro/images/mari/2026/08/27/Carcasa-Thermaltake-ST360-Ultra-alba-display-LCD-IPS-de-7-1884223044.jpg",
+   "cheapest_inr": 17499,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/thermaltake-st360-ultra-argb-7-lcd-screen-360mm-cpu-liquid-cooler-white/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 17499,
+   "highest_recorded_inr": 17499,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 17499,
+     "day": "2026-12-22",
+     "url": "https://computechstore.in/product/thermaltake-st360-ultra-argb-7-lcd-screen-360mm-cpu-liquid-cooler-white/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Thermaltake TH240 V2 ARGB Sync Snow Edition CPU Liquid Cooler",
+   "category": "Cooler",
+   "brand": "Thermaltake",
+   "specs": "AIO liquid, 240mm radiator, ARGB, snow white",
+   "image": "https://www.alternate.nl/p/1200x630/6/0/Thermaltake_TH240_V2_ARGB_Sync_All_In_One_Liquid_Cooler___Snow_Edition_waterkoeling@@100012706.jpg",
+   "cheapest_inr": 5990,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/thermaltake-th240-v2-argb-sync-snow-edition-cpu-liquid-cooler-cl-w364-pl12sw-a/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 5990,
+   "highest_recorded_inr": 5990,
+   "records": 4,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 5990,
+     "day": "2026-12-22",
+     "url": "https://sclgaming.in/product/thermaltake-th240-v2-argb-sync-snow-edition-cpu-liquid-cooler-cl-w364-pl12sw-a/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Thermaltake TH360 V2 Ultra EX ARGB Sync Snow White CPU Liquid Cooler",
+   "category": "Cooler",
+   "brand": "Thermaltake",
+   "specs": "AIO liquid, 360mm radiator, ARGB, LCD, snow white",
+   "image": "https://thermaltake.azureedge.net/pub/media/wysiwyg/key3/img/THV2UltraEXARGBSync_W/pic12ma_360.png",
+   "cheapest_inr": 16148,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/cpu-cooler/thermaltake-th360-v2-ultra-ex-liquid-cooler-cl-w426-pl12sw-a",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 16148,
+   "highest_recorded_inr": 16148,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 16148,
+     "day": "2026-12-19",
+     "url": "https://mdcomputers.in/product/cpu-cooler/thermaltake-th360-v2-ultra-ex-liquid-cooler-cl-w426-pl12sw-a",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Zebronics ZEB-AIO360VW ARGB Liquid CPU Cooler - White",
+   "category": "Cooler",
+   "brand": "Zebronics",
+   "specs": "360mm AIO, 3x120mm ARGB fans 1800 RPM, radiator 395x120x27mm, LGA1700/1200/115X, AM5/AM4",
+   "image": "",
+   "cheapest_inr": 6499,
+   "cheapest_store": "KRG Kart",
+   "cheapest_url": "https://krgkart.com/product/zebronics-zeb-aio360vw-argb-liquid-cpu-cooler-white/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 6499,
+   "highest_recorded_inr": 6499,
+   "records": 1,
+   "stores": [
+    {
+     "store": "KRG Kart",
+     "price_inr": 6499,
+     "day": "2026-12-22",
+     "url": "https://krgkart.com/product/zebronics-zeb-aio360vw-argb-liquid-cpu-cooler-white/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "be quiet! Dark Rock 6 135mm CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "be quiet!",
+   "specs": "Air, 135mm single tower",
+   "image": "https://shop-api.mixel.ch/storage/v1/object/public/product-images/82c0f186-963b-4977-8f1f-bf934d089143/0.webp",
+   "cheapest_inr": 10550,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/bequiet-dark-rock-6-135mm-cpu-air-cooler",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 10550,
+   "highest_recorded_inr": 10550,
+   "records": 4,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 10550,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/bequiet-dark-rock-6-135mm-cpu-air-cooler",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "be quiet! Dark Rock Elite 135mm CPU Air Cooler",
+   "category": "Cooler",
+   "brand": "be quiet!",
+   "specs": "Air, 135mm dual fan",
+   "image": "https://catalog.cdn.bixoto.com/assets/es/B1GERRZZWC/images/16ccbe07d46c/82a19fc0-133065.jpg?class=s700",
+   "cheapest_inr": 14200,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/be-quiet-dark-rock-elite-135mm-dual-fan-pwm-cpu-air-cooler",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 14200,
+   "highest_recorded_inr": 14200,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 14200,
+     "day": "2026-12-19",
+     "url": "https://mdcomputers.in/product/be-quiet-dark-rock-elite-135mm-dual-fan-pwm-cpu-air-cooler",
+     "stock": "out of stock"
+    }
+   ]
+  }
+ ],
+ "records": 3427,
+ "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
+ "category": "Cooler"
+}

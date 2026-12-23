@@ -1,0 +1,2582 @@
+{
+ "name": "Tech Verdict India Open PC Price API",
+ "license": "MIT",
+ "generated": "2026-12-23",
+ "parts": [
+  {
+   "part": "AMD A8-9600",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "4 cores/4 threads, AM4, 3.1/3.4 GHz, Bristol Ridge, Radeon R7, 65W",
+   "image": "https://www.tpstech.in/cdn/shop/products/AMD_A8-9600_Quad_Core_APU_AD9600AGABBOX_From_TPSTech_02.jpg?v=1639998511&width=1100",
+   "cheapest_inr": 5599,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/amd-a8-9600-bristol-ridge-quad-core-3-1-ghz-socket-am4-65w-amd-radeon-r7-graphics-desktop-processor-ad9600agabbox/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 5599,
+   "highest_recorded_inr": 5599,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 5599,
+     "day": "2026-12-19",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/amd-a8-9600-bristol-ridge-quad-core-3-1-ghz-socket-am4-65w-amd-radeon-r7-graphics-desktop-processor-ad9600agabbox/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Athlon 3000G",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "2 cores/4 threads, AM4, 3.5 GHz, Radeon Vega 3, 35W",
+   "image": "https://cdn2-retail-images.kiotviet.vn/tienpcnhatrang/94a95bc2d40742598284cc80d0e08b79.jpg",
+   "cheapest_inr": 3682,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/amd-athlon-3000g-3-5-ghz-dual-core-am4-processor-yd3000c6fhbox/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 3682,
+   "highest_recorded_inr": 3682,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 3682,
+     "day": "2026-12-19",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/amd-athlon-3000g-3-5-ghz-dual-core-am4-processor-yd3000c6fhbox/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 3 3200G with Radeon Vega 8 Graphics",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "4 cores / 4 threads, 3.6 GHz base / 4.0 GHz boost, Socket AM4, Radeon Vega 8 integrated graphics",
+   "image": "https://comzone.in/wp-content/uploads/2024/05/amd_ryzen_3-3200g_1-1.png",
+   "cheapest_inr": 6380,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_3_3200g_with_radeon_vega_8_graphics?limit=75",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 6380,
+   "highest_recorded_inr": 6380,
+   "records": 4,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 6380,
+     "day": "2026-12-23",
+     "url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_3_3200g_with_radeon_vega_8_graphics?limit=75",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 3 4100",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "4 cores/8 threads, AM4, 3.8/4.0 GHz, Zen 2, 65W, no iGPU",
+   "image": "https://www.mapy.com.py/wp-content/uploads/2024/06/371534.jpg",
+   "cheapest_inr": 6300,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-3-4100-desktop-processor-4-cores-8-threads-3-8ghz-100-100000510box/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 6300,
+   "highest_recorded_inr": 6300,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 6300,
+     "day": "2026-12-19",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-3-4100-desktop-processor-4-cores-8-threads-3-8ghz-100-100000510box/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 5 3400G Processor with Radeon RX Vega 11 Graphics",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "4 cores/8 threads, AM4, up to 4.2 GHz boost, 6MB cache (2MB L2 + 4MB L3), 65W TDP, Radeon RX Vega 11 iGPU",
+   "image": "",
+   "cheapest_inr": 8849,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/amd-ryzen-5-3400g-yd3400c5fhbox-desktop-processor",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 8849,
+   "highest_recorded_inr": 8849,
+   "records": 2,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 8849,
+     "day": "2026-12-23",
+     "url": "https://mdcomputers.in/product/amd-ryzen-5-3400g-yd3400c5fhbox-desktop-processor",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 5 3500X",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "6 cores/6 threads, AM4, 3.6/4.1 GHz, Zen 2, 65W, no iGPU",
+   "image": "https://www.gamingcity.com.ar/thumb/000000000001913700010538802-AMD-RYZEN-5-3500X-BULK-VISTA-SUPERIOR_800x800.jpg",
+   "cheapest_inr": 7399,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-5-3500x-6-core-3-6-ghz-4-1-ghz-turbo-socket-am4-desktop-processor-100-100000158cbx/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 7399,
+   "highest_recorded_inr": 7399,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 7399,
+     "day": "2026-12-19",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-5-3500x-6-core-3-6-ghz-4-1-ghz-turbo-socket-am4-desktop-processor-100-100000158cbx/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 5 3600 OEM Processor",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "6 cores/12 threads, AM4, up to 4.2 GHz boost, 35MB cache (3MB L2 + 32MB L3), 65W TDP, no iGPU",
+   "image": "https://gamesncomps.com/wp-content/uploads/2019/08/A1-1-600x600.jpg",
+   "cheapest_inr": 8199,
+   "cheapest_store": "Gamesncomps",
+   "cheapest_url": "https://gamesncomps.com/product/amd-ryzen-5-3600/",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 8199,
+   "highest_recorded_inr": 8199,
+   "records": 2,
+   "stores": [
+    {
+     "store": "Gamesncomps",
+     "price_inr": 8199,
+     "day": "2026-12-23",
+     "url": "https://gamesncomps.com/product/amd-ryzen-5-3600/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 5 4600G",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "6 cores, 12 threads, 3.7-4.2 GHz, Radeon Graphics 7 cores, AM4, DDR4-3200, 11MB cache, 65W",
+   "image": "https://allegro.stati.pl/AllegroIMG/PRODUCENCI/AMD/100-100000147BOX/procesor-box-01.jpg",
+   "cheapest_inr": 16550,
+   "cheapest_store": "Connecting Point",
+   "cheapest_url": "https://connectingpoint.in/product/amd-ryzen-5-4600g-desktop-processor-6-cores-12-threads-am4-radeon-graphics/",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 16550,
+   "highest_recorded_inr": 16550,
+   "records": 5,
+   "stores": [
+    {
+     "store": "Connecting Point",
+     "price_inr": 16550,
+     "day": "2026-12-23",
+     "url": "https://connectingpoint.in/product/amd-ryzen-5-4600g-desktop-processor-6-cores-12-threads-am4-radeon-graphics/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 5 5500",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "6 cores/12 threads, Zen 3, AM4, up to 4.2GHz boost, 16MB L3, 65W, DDR4, no integrated graphics",
+   "image": "https://sgltechno.com/wp-content/uploads/2026/12/AMD-Ryzen-5-5500-Product-Showcase.png",
+   "cheapest_inr": 10540,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-5-5500-desktop-processor/",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 10540,
+   "highest_recorded_inr": 11490,
+   "records": 5,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 10540,
+     "day": "2026-12-23",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-5-5500-desktop-processor/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 5 5500F Processor",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "6 cores/12 threads, AM4, up to 4.4 GHz boost, 19MB cache (3MB L2 + 16MB L3), 65W TDP, no iGPU",
+   "image": "",
+   "cheapest_inr": 10000,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/amd-ryzen-5-5500f-100-100001905box-desktop-processor",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 10000,
+   "highest_recorded_inr": 10000,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 10000,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/amd-ryzen-5-5500f-100-100001905box-desktop-processor",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 5 5500GT Desktop Processor with CPU Cooler",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "6 cores / 12 threads, AM4, up to 4.4 GHz, Radeon Graphics",
+   "image": "https://krgkart.com/wp-content/uploads/2026/12/AMD-Ryzen-5-5500GT-Desktop-Processor-with-CPU-Cooler-Front-300x300.webp",
+   "cheapest_inr": 14650,
+   "cheapest_store": "KRG Kart",
+   "cheapest_url": "https://krgkart.com/product/amd-ryzen-5-5500gt-desktop-processor-with-cpu-cooler-6-cores-12-threads-am4-cpu-socket/",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 14650,
+   "highest_recorded_inr": 14650,
+   "records": 1,
+   "stores": [
+    {
+     "store": "KRG Kart",
+     "price_inr": 14650,
+     "day": "2026-12-23",
+     "url": "https://krgkart.com/product/amd-ryzen-5-5500gt-desktop-processor-with-cpu-cooler-6-cores-12-threads-am4-cpu-socket/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 5 5600",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "6 cores/12 threads, Zen 3, AM4, up to 4.4GHz boost, 32MB L3, 65W, DDR4, no integrated graphics",
+   "image": "https://img.modxcomputers.com/modx/1753704411432-AMD-Ryzen-5-5600.webp",
+   "cheapest_inr": 12980,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/Hardware/Processor?limit=75&",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 12772,
+   "highest_recorded_inr": 13690,
+   "records": 4,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 12980,
+     "day": "2026-12-23",
+     "url": "https://www.theitdepot.com/Hardware/Processor?limit=75&",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 5 5600G",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "6 cores, 12 threads, Zen 3, 3.9 GHz base, up to 4.4 GHz boost, AM4, Radeon graphics (7 CU), 19MB cache, DDR4, 65W",
+   "image": "https://tpucdn.com/cpu-specs/images/chips/2471-package.jpg",
+   "cheapest_inr": 19220,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-5-5600g-desktop-processor-integrated-radeon-graphics-100-100000252box/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 19220,
+   "highest_recorded_inr": 19220,
+   "records": 4,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 19220,
+     "day": "2026-12-22",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-5-5600g-desktop-processor-integrated-radeon-graphics-100-100000252box/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 5 5600GE Tray Processor",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "6 cores / 12 threads, AM4, up to 4.4 GHz, 35W, Radeon Graphics",
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/amd-ryzen-5-5600ge-tray-1.jpg",
+   "cheapest_inr": 20065,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/amd-ryzen-5-5600ge-tray-processor/",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 20065,
+   "highest_recorded_inr": 20065,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 20065,
+     "day": "2026-12-23",
+     "url": "https://greenapplecompunet.com/product/amd-ryzen-5-5600ge-tray-processor/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 5 5600GT Processor with Radeon Graphics",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "6 cores/12 threads, AM4, up to 4.6 GHz boost, 19MB cache (3MB L2 + 16MB L3), 65W TDP, Radeon Graphics iGPU (7 CU)",
+   "image": "",
+   "cheapest_inr": 20800,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/amd-ryzen-5-5600gt-100-100001488box-desktop-processor",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 20800,
+   "highest_recorded_inr": 20800,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 20800,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/amd-ryzen-5-5600gt-100-100001488box-desktop-processor",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 5 5600X",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": {
+    "cores": 6,
+    "threads": 12,
+    "socket": "AM4",
+    "igpu": "None"
+   },
+   "image": "https://sgltechno.com/wp-content/uploads/2026/12/AMD-Ryzen-5-5600X-Packaging-Box-600x400.png",
+   "cheapest_inr": 13699,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/amd-ryzen-5-5600x-processor",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 13699,
+   "highest_recorded_inr": 13699,
+   "records": 5,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 13699,
+     "day": "2026-12-23",
+     "url": "https://shop.clarioncomputers.in/product/amd-ryzen-5-5600x-processor",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 5 7500F",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": {
+    "cores": 6,
+    "threads": 12,
+    "socket": "AM5",
+    "igpu": "None"
+   },
+   "image": "https://www.pcmasters.de/system/photos/19808/full/AMD-Ryzen-5-7500F-Verpackung.jpg",
+   "cheapest_inr": 15990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/amd-ryzen-5-7500f-6core-50ghz-processor-bitkart",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 15990,
+   "highest_recorded_inr": 15990,
+   "records": 5,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 15990,
+     "day": "2026-12-23",
+     "url": "https://bitkart.com/products/amd-ryzen-5-7500f-6core-50ghz-processor-bitkart",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 5 7500X3D Open Box OEM Processor",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "6 cores/12 threads, AM5, up to 4.5 GHz boost, 102MB cache (6MB L2 + 96MB L3), 65W TDP, Radeon Graphics iGPU",
+   "image": "",
+   "cheapest_inr": 24899,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/amd-ryzen-5-7500x3d-oem-desktop-processor-100-000001904",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 24899,
+   "highest_recorded_inr": 24899,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 24899,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/amd-ryzen-5-7500x3d-oem-desktop-processor-100-000001904",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 5 7600",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": {
+    "Cache": "38MB L2+L3",
+    "Cores": "6",
+    "Integrated Graphics": "AMD Radeon Graphics",
+    "Max Boost": "up to 5.1 GHz",
+    "Socket": "AM5",
+    "Threads": "12"
+   },
+   "image": "https://shop.clarioncomputers.in/storage/media/rKUSjVFw8IjnjN8cFCRe5ZpOUeO0axRP3r0HHIu5.webp",
+   "cheapest_inr": 19390,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/amd-ryzen-5-7600-6-core-12-threads-7000-series-desktop-processor",
+   "stock": "",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 19390,
+   "highest_recorded_inr": 19390,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 19390,
+     "day": "2026-12-19",
+     "url": "https://shop.clarioncomputers.in/product/amd-ryzen-5-7600-6-core-12-threads-7000-series-desktop-processor",
+     "stock": ""
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 5 7600X",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "6 cores/12 threads, Zen 4, AM5, up to 5.3GHz boost, 32MB L3, 105W TDP, DDR5, Radeon integrated graphics",
+   "image": "https://img.modxcomputers.com/modx/1753703736346-AMD-Ryzen-5-7600X-Processor-With-Radeon-Graphics.jpg",
+   "cheapest_inr": 17236,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-5-7600x-desktop-processor/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 17236,
+   "highest_recorded_inr": 17236,
+   "records": 4,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 17236,
+     "day": "2026-12-22",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-5-7600x-desktop-processor/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 5 8400F Tray Processor",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "6 cores / 12 threads, AM5, up to 4.7 GHz",
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/amd-ryzen-5-8400f-tray-1.jpg",
+   "cheapest_inr": 11392,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/amd-ryzen-5-8400f-tray-processor/",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 11392,
+   "highest_recorded_inr": 11392,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 11392,
+     "day": "2026-12-23",
+     "url": "https://greenapplecompunet.com/product/amd-ryzen-5-8400f-tray-processor/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 5 8500G",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "6 cores, 12 threads, up to 5.0 GHz, Radeon 740M graphics, AM5, DDR5, 22MB cache, 65W",
+   "image": "https://gorilla.fra1.cdn.digitaloceanspaces.com/uploads/product/main/730143316439-X4K1w9k3t090d1o7s2w2o835D5n9X231.jpg",
+   "cheapest_inr": 14225,
+   "cheapest_store": "Avika Retails",
+   "cheapest_url": "https://avikaretails.in/product/amd-ryzen-5-8500g-processor-6-core-am5/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 14225,
+   "highest_recorded_inr": 14225,
+   "records": 2,
+   "stores": [
+    {
+     "store": "Avika Retails",
+     "price_inr": 14225,
+     "day": "2026-12-22",
+     "url": "https://avikaretails.in/product/amd-ryzen-5-8500g-processor-6-core-am5/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 5 8600G",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "6 cores / 12 threads, 4.3 GHz base, Socket AM5, Radeon 760M integrated graphics, NPU",
+   "image": "https://ovogame.ir/_next/image?url=https%3A%2F%2Fovogame.ir%2Fmedia%2FImages%2FProducts%2F2025%2F10%2Fcpu-amd-ryzen5-8600g-tray-pckosar-2.jpg&w=96&q=75",
+   "cheapest_inr": 20229,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_5_8600g_4.3ghz_processor?limit=75",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 20229,
+   "highest_recorded_inr": 20229,
+   "records": 3,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 20229,
+     "day": "2026-12-22",
+     "url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_5_8600g_4.3ghz_processor?limit=75",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 5 9600X",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "6 cores/12 threads, Zen 5, AM5, up to 5.4GHz boost, 32MB L3, 65W TDP, DDR5, Radeon integrated graphics",
+   "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/100-100001405wof-image-main0-600x600.jpg?v=1723319103",
+   "cheapest_inr": 19299,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/Hardware/Processor?product_id=5896&limit=75",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 19299,
+   "highest_recorded_inr": 19840,
+   "records": 2,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 19299,
+     "day": "2026-12-23",
+     "url": "https://www.theitdepot.com/Hardware/Processor?product_id=5896&limit=75",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 5 PRO 5655G Tray Processor",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "6 cores / 12 threads, AM4, up to 4.4 GHz, Radeon Graphics",
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/amd-ryzen-5-pro-5655g-tray-1.jpg",
+   "cheapest_inr": 19593,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/amd-ryzen-5-pro-5655g-tray-processor/",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 19593,
+   "highest_recorded_inr": 19593,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 19593,
+     "day": "2026-12-23",
+     "url": "https://greenapplecompunet.com/product/amd-ryzen-5-pro-5655g-tray-processor/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 7 5700 Tray Processor",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "8 cores / 16 threads, AM4, up to 4.6 GHz",
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/amd-ryzen-7-5700-tray-1.jpg",
+   "cheapest_inr": 15050,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/amd-ryzen-7-5700-tray-processor/",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 15050,
+   "highest_recorded_inr": 15050,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 15050,
+     "day": "2026-12-23",
+     "url": "https://greenapplecompunet.com/product/amd-ryzen-7-5700-tray-processor/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 7 5700G",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "8 cores, 16 threads, 3.8-4.6 GHz, Radeon Graphics 8 cores, AM4, DDR4-3200, 20MB cache, 65W",
+   "image": "https://unbox.ph/wp-content/uploads/2022/10/AMD-Ryzen-7-5700G.jpg",
+   "cheapest_inr": 22490,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/amd-ryzen-7-5700g-desktop-processor-with-radeon-graphics",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 22490,
+   "highest_recorded_inr": 22490,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 22490,
+     "day": "2026-12-22",
+     "url": "https://shop.clarioncomputers.in/product/amd-ryzen-7-5700g-desktop-processor-with-radeon-graphics",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 7 5700X OEM Processor",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "8 cores/16 threads, AM4, up to 4.6 GHz boost, 36MB cache (4MB L2 + 32MB L3), 65W TDP, no iGPU",
+   "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/amd/cpu/100-000000926/100-000000926_1-800x800.jpg",
+   "cheapest_inr": 16940,
+   "cheapest_store": "Vedant Computers",
+   "cheapest_url": "https://www.vedantcomputers.com/amd-ryzen-7-5700x-oem-100-000000926",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 16940,
+   "highest_recorded_inr": 16940,
+   "records": 2,
+   "stores": [
+    {
+     "store": "Vedant Computers",
+     "price_inr": 16940,
+     "day": "2026-12-23",
+     "url": "https://www.vedantcomputers.com/amd-ryzen-7-5700x-oem-100-000000926",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 7 5800X3D",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "8 cores/16 threads, Zen 3, AM4, up to 4.5GHz boost, 96MB L3 3D V-Cache, 105W, DDR4, no iGPU, 10th Anniversary Edition",
+   "image": "https://i.ebayimg.com/images/g/byQAAeSwYippgiH1/s-l1200.jpg",
+   "cheapest_inr": 36800,
+   "cheapest_store": "Uniq InfoTech",
+   "cheapest_url": "https://uniqinfotech.in/amd-ryzen-7-5800x3d-processor-10th-anniversary-edition-with-carbice-ice-pad/",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 36800,
+   "highest_recorded_inr": 36800,
+   "records": 5,
+   "stores": [
+    {
+     "store": "Uniq InfoTech",
+     "price_inr": 36800,
+     "day": "2026-12-23",
+     "url": "https://uniqinfotech.in/amd-ryzen-7-5800x3d-processor-10th-anniversary-edition-with-carbice-ice-pad/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 7 7700 OEM Processor",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "8 cores / 16 threads, AM5, up to 5.3 GHz",
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/10/amd-ryzen-7-7700-oem-processor-300x300.png",
+   "cheapest_inr": 19180,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/amd-ryzen-7-7700-oem-processor/",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 19180,
+   "highest_recorded_inr": 19180,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 19180,
+     "day": "2026-12-23",
+     "url": "https://greenapplecompunet.com/product/amd-ryzen-7-7700-oem-processor/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 7 7700X Processor with Radeon Graphics",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "8 cores/16 threads, AM5, up to 5.4 GHz boost, 40MB cache (8MB L2 + 32MB L3), 105W TDP, Radeon Graphics iGPU",
+   "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/amd/cpu/100-100000591wof/100-100000591wof_1-800x800.jpg",
+   "cheapest_inr": 25089,
+   "cheapest_store": "Vedant Computers",
+   "cheapest_url": "https://www.vedantcomputers.com/amd-ryzen-7-7700x-processor",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 25089,
+   "highest_recorded_inr": 25089,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Vedant Computers",
+     "price_inr": 25089,
+     "day": "2026-12-22",
+     "url": "https://www.vedantcomputers.com/amd-ryzen-7-7700x-processor",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 7 7700X3D Processor with Radeon Graphics",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "8 cores/16 threads, AM5, up to 4.5 GHz boost, 104MB total cache, 120W TDP, Radeon Graphics iGPU",
+   "image": "",
+   "cheapest_inr": 36400,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/amd-ryzen-7-7700x3d-100-100002235wof-desktop-processor",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 36400,
+   "highest_recorded_inr": 36400,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 36400,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/amd-ryzen-7-7700x3d-100-100002235wof-desktop-processor",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 7 7800X3D",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": {
+    "Model": "100-100000910WOF (retail boxed)"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/100-100000910wof-image-main-600x600_result.webp?v=1705919272",
+   "cheapest_inr": 39680,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-7-7800x3d-gaming-processor-100-100000910wof/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 39190,
+   "highest_recorded_inr": 39680,
+   "records": 5,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 39680,
+     "day": "2026-12-22",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/amd-ryzen-7-7800x3d-gaming-processor-100-100000910wof/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 7 8700F",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "8 cores / 16 threads, 4.1 GHz base, Socket AM5, NPU, no integrated graphics",
+   "image": "https://sinaastore.com/_next/image?url=https%3A%2F%2Fassets.sinaastore.com%2Fproducts%2Fmarvel-for-computers%2Fimg_54cfb258-9610-4450-9de9-839e08025c8b-AMD-Ryzen-7-8700F-Tray-rm1.png&w=1920&q=75",
+   "cheapest_inr": 26480,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_7_8700f_4.1_ghz_processor?limit=75",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 26480,
+   "highest_recorded_inr": 26480,
+   "records": 2,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 26480,
+     "day": "2026-12-22",
+     "url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_7_8700f_4.1_ghz_processor?limit=75",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 7 8700G",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "8 cores / 16 threads, 4.2 GHz base, Socket AM5, Radeon 780M integrated graphics, NPU",
+   "image": "https://img.icdn.hu/_/w480/plain/product/2024-04/980951/3215512_amd-ryzen-7-8700g-420ghz-am5-oem-100-000001236.webp@webp",
+   "cheapest_inr": 30090,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_7_8700g_4.2ghz_processor?limit=75",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 30090,
+   "highest_recorded_inr": 30090,
+   "records": 3,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 30090,
+     "day": "2026-12-22",
+     "url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_7_8700g_4.2ghz_processor?limit=75",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 7 9700X",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "8 cores/16 threads, Zen 5, AM5, up to 5.5GHz boost, 32MB L3, 65W TDP, DDR5, Radeon integrated graphics",
+   "image": "https://uniqinfotech.in/wp-content/uploads/2026/12/amd-ryzen-7-9700x-box.jpg",
+   "cheapest_inr": 28299,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/Hardware/Processor?limit=75&",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 26999,
+   "highest_recorded_inr": 28299,
+   "records": 2,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 28299,
+     "day": "2026-12-23",
+     "url": "https://www.theitdepot.com/Hardware/Processor?limit=75&",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 7 9800X3D",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": {
+    "Cache": "104MB L2+L3",
+    "Cores": "8",
+    "Integrated Graphics": "AMD Radeon Graphics",
+    "Max Boost": "up to 5.2 GHz",
+    "Socket": "AM5",
+    "Threads": "16"
+   },
+   "image": "https://shop.clarioncomputers.in/storage/media/cOT4At75qoty8vqzs4ipQ7mfAmnKbOYztzcMKlQH.jpg.webp",
+   "cheapest_inr": 47290,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/amd-ryzen-7-9800x3d-8-core-16-threads-am5-desktop-processor-with-3d-v-cache",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 47290,
+   "highest_recorded_inr": 47290,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 47290,
+     "day": "2026-12-22",
+     "url": "https://shop.clarioncomputers.in/product/amd-ryzen-7-9800x3d-8-core-16-threads-am5-desktop-processor-with-3d-v-cache",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 7 9850X3D",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "8 cores/16 threads, Zen 5, AM5, 4.7GHz base/up to 5.6GHz boost, 96MB L3 3D V-Cache, 120W, DDR5, Radeon iGPU",
+   "image": "https://www.hwupgrade.it/articoli/7186/amd-ryzen-7-9850x3d-1.jpg",
+   "cheapest_inr": 52990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/collections/processor/products/amd-ryzen-7-9850x3d-with-radeon-graphics-8-core-16-thread-am5-desktop-processor",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 52990,
+   "highest_recorded_inr": 52990,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 52990,
+     "day": "2026-12-22",
+     "url": "https://bitkart.com/collections/processor/products/amd-ryzen-7-9850x3d-with-radeon-graphics-8-core-16-thread-am5-desktop-processor",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 9 7900X",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "12 cores / 24 threads, Zen 4, Socket AM5, DDR5, PCIe 5.0",
+   "image": "https://cdn.thefpsreview.com/wp-content/uploads/2022/09/7900X_fe_1.png",
+   "cheapest_inr": 37350,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_9_7900x_desktop_processor?limit=75",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 37350,
+   "highest_recorded_inr": 37350,
+   "records": 2,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 37350,
+     "day": "2026-12-22",
+     "url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_9_7900x_desktop_processor?limit=75",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 9 7950X",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "16 cores/32 threads, AM5, 4.5/5.7 GHz, Zen 4, Radeon Graphics, 170W",
+   "image": "https://i.pepita.hu/images/product/8523334/amd-am5-ryzen-9-7950x-tray-45ghz-57ghz-boost-16xcore-32xthread-64mb-170w-100-000000514_73199565_1200x630.jpg",
+   "cheapest_inr": 51154,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_9_7950x_desktop_processor",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 51154,
+   "highest_recorded_inr": 51154,
+   "records": 1,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 51154,
+     "day": "2026-12-19",
+     "url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_9_7950x_desktop_processor",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 9 7950X3D",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "16 cores/32 threads, AM5, 4.2/5.7 GHz, Zen 4 3D V-Cache, 120W",
+   "image": "https://www.tomshardware.fr/content/uploads/sites/3/2023/02/image-28-1320x1327.png",
+   "cheapest_inr": 66198,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_9_7950x3d_desktop_processor",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 66198,
+   "highest_recorded_inr": 66198,
+   "records": 3,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 66198,
+     "day": "2026-12-22",
+     "url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_9_7950x3d_desktop_processor",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 9 9900X",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "12 cores / 24 threads, 4.4 GHz base, Zen 5, Socket AM5",
+   "image": "https://kompline.net/image/cache/catalog/import_files/72/72adcb09567d11f0978a9418828324fb_6dc0efb958d511f0978a9418828324fb-780x680.jpg",
+   "cheapest_inr": 42130,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/Hardware/Processor?product_id=5897&limit=75",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 42130,
+   "highest_recorded_inr": 42130,
+   "records": 2,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 42130,
+     "day": "2026-12-22",
+     "url": "https://www.theitdepot.com/Hardware/Processor?product_id=5897&limit=75",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 9 9950X",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "16 cores / 32 threads, Zen 5, AM5, 4.3GHz base up to 5.7GHz boost, 64MB L3 cache, 170W TDP, DDR5-5600, Radeon integrated graphics",
+   "image": "https://img.modxcomputers.com/modx/1753702092273-AMD-Ryzen-9-9950X-Processor-with-Radeon-Graphics.jpg",
+   "cheapest_inr": 59990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/amd-ryzen-9-9950x-16core-57ghz-processor-bitkart",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 59990,
+   "highest_recorded_inr": 59990,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 59990,
+     "day": "2026-12-22",
+     "url": "https://bitkart.com/products/amd-ryzen-9-9950x-16core-57ghz-processor-bitkart",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 9 9950X3D",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "16 cores / 32 threads, up to 5.7 GHz, 144MB total cache with 3D V-Cache, Socket AM5, 170W",
+   "image": "https://www.alktech.co/hubfs/AMD%20Ryzen%209%209950X3D/Featured%20Image.jpg",
+   "cheapest_inr": 72990,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/amd-ryzen-9-9950x3d-16-cores-32-threads-desktop-cpu-with-140mb-3d-v-cache",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 72990,
+   "highest_recorded_inr": 72990,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 72990,
+     "day": "2026-12-22",
+     "url": "https://shop.clarioncomputers.in/product/amd-ryzen-9-9950x3d-16-cores-32-threads-desktop-cpu-with-140mb-3d-v-cache",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen 9 9950X3D2 Processor with Radeon Graphics",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "16 cores/32 threads, AM5, up to 5.6 GHz boost, 208MB total cache, 200W TDP, Radeon Graphics iGPU",
+   "image": "",
+   "cheapest_inr": 97600,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/amd-ryzen-9-9950x3d2-100-100001978wof-desktop-processor",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 97600,
+   "highest_recorded_inr": 97600,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 97600,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/amd-ryzen-9-9950x3d2-100-100001978wof-desktop-processor",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen Threadripper 7970X",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "32 cores/64 threads, sTR5, 4.0/5.3 GHz, Zen 4, 350W, OEM pack",
+   "image": "https://www.lowyat.net/wp-content/uploads/2023/12/AMD-Ryzen-Threadripper-7970X-1.webp",
+   "cheapest_inr": 212015,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_threadripper_7970x_4_ghz_processor_oem_pack",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 212015,
+   "highest_recorded_inr": 212015,
+   "records": 3,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 212015,
+     "day": "2026-12-22",
+     "url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_threadripper_7970x_4_ghz_processor_oem_pack",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen Threadripper 9960X",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "24 cores / 48 threads, sTR5, up to 5.4 GHz",
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/amd-ryzen-threadripper-9960x-1.jpg",
+   "cheapest_inr": 144780,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/amd-ryzen-threadripper-9960x-24-core-str5-workstation-processor/",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 144780,
+   "highest_recorded_inr": 144780,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 144780,
+     "day": "2026-12-23",
+     "url": "https://greenapplecompunet.com/product/amd-ryzen-threadripper-9960x-24-core-str5-workstation-processor/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen Threadripper PRO 5955WX",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "16 cores/32 threads, sWRX8, 4.0/4.5 GHz, Zen 3, 280W, OEM pack",
+   "image": "https://os-pa5us-400287.meinecloud.io/shop-shared/public/media/fb/06/1c/1768010517/AMD%20sWRX80%20Ryzen%20Threadripper%20PRO%205955WX%20WOF%204GHz%20MAX%20Boost%204%205GHz%2016xCore%2064MB%20280W.webp?ts=1768010517",
+   "cheapest_inr": 98500,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_threadripper_pro_5955wx_processor_oem_pack",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 98500,
+   "highest_recorded_inr": 98500,
+   "records": 1,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 98500,
+     "day": "2026-12-19",
+     "url": "https://www.theitdepot.com/Hardware/Processor/amd_ryzen_threadripper_pro_5955wx_processor_oem_pack",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen Threadripper PRO 7965WX",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "24 cores / 48 threads, sTR5, up to 5.3 GHz",
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/amd-ryzen-threadripper-pro-7965wx-1.jpg",
+   "cheapest_inr": 269329,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/amd-ryzen-threadripper-pro-7965wx-24-core-str5-workstation-processor/",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 269329,
+   "highest_recorded_inr": 269329,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 269329,
+     "day": "2026-12-23",
+     "url": "https://greenapplecompunet.com/product/amd-ryzen-threadripper-pro-7965wx-24-core-str5-workstation-processor/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen Threadripper PRO 9955WX",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "16 cores / 32 threads, sTR5, up to 5.4 GHz",
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/amd-ryzen-threadripper-pro-9955wx-1.jpg",
+   "cheapest_inr": 164250,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/amd-ryzen-threadripper-pro-9955wx-16-core-str5-workstation-processor/",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 164250,
+   "highest_recorded_inr": 164250,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 164250,
+     "day": "2026-12-23",
+     "url": "https://greenapplecompunet.com/product/amd-ryzen-threadripper-pro-9955wx-16-core-str5-workstation-processor/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen Threadripper PRO 9965WX",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "24 cores / 48 threads, sTR5, up to 5.4 GHz",
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/amd-ryzen-threadripper-pro-9965wx-1.jpg",
+   "cheapest_inr": 295349,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/amd-ryzen-threadripper-pro-9965wx-24-core-str5-workstation-processor/",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 295349,
+   "highest_recorded_inr": 295349,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 295349,
+     "day": "2026-12-23",
+     "url": "https://greenapplecompunet.com/product/amd-ryzen-threadripper-pro-9965wx-24-core-str5-workstation-processor/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "AMD Ryzen Threadripper PRO 9985WX",
+   "category": "CPU",
+   "brand": "AMD",
+   "specs": "64 cores / 128 threads, sTR5, up to 5.4 GHz",
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/amd-ryzen-threadripper-pro-9985wx-1.jpg",
+   "cheapest_inr": 804990,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/amd-ryzen-threadripper-pro-9985wx-64-core-str5-workstation-processor/",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 804990,
+   "highest_recorded_inr": 804990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 804990,
+     "day": "2026-12-23",
+     "url": "https://greenapplecompunet.com/product/amd-ryzen-threadripper-pro-9985wx-64-core-str5-workstation-processor/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core Ultra 5 225 Processor",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "10 cores/10 threads, LGA1851, up to 4.9 GHz turbo, 20MB Smart Cache, 65W TDP, Intel Graphics iGPU",
+   "image": "",
+   "cheapest_inr": 18900,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/intel-ultra-5-225-bx80768225-desktop-processor",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 18900,
+   "highest_recorded_inr": 18900,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 18900,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/intel-ultra-5-225-bx80768225-desktop-processor",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core Ultra 5 225F",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "10 cores (6P+4E), 10 threads, up to 4.9 GHz, no integrated graphics, LGA1851, DDR5-6400, 20MB cache, 65W",
+   "image": "https://www.ezpzsolutions.in/wp-content/uploads/2026/05/Intel-Core-Ultra-5-225F-1.jpg",
+   "cheapest_inr": 13549,
+   "cheapest_store": "Ezpz Solutions",
+   "cheapest_url": "https://www.ezpzsolutions.in/intel-core-ultra-5-225f/",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 13549,
+   "highest_recorded_inr": 13549,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Ezpz Solutions",
+     "price_inr": 13549,
+     "day": "2026-12-23",
+     "url": "https://www.ezpzsolutions.in/intel-core-ultra-5-225f/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core Ultra 5 245K Processor",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "14 cores (6P+8E)/14 threads, LGA1851, up to 5.2 GHz turbo, 24MB Smart Cache, 125W TDP, Intel Graphics iGPU",
+   "image": "",
+   "cheapest_inr": 21900,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/intel-ultra-5-245k-bx80768245k-desktop-processor",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 21900,
+   "highest_recorded_inr": 21900,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 21900,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/intel-ultra-5-245k-bx80768245k-desktop-processor",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core Ultra 5 245KF",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": {
+    "Cache": "24MB",
+    "Cores": "14",
+    "Integrated Graphics": "None",
+    "Max Turbo": "5.2 GHz",
+    "Socket": "LGA1851",
+    "Threads": "14"
+   },
+   "image": "https://comzone.in/wp-content/uploads/2026/12/ultra-5-245kf-image-main.webp",
+   "cheapest_inr": 20000,
+   "cheapest_store": "Comzone",
+   "cheapest_url": "https://comzone.in/product/intel-core-ultra-5-245kf-processor/",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 20000,
+   "highest_recorded_inr": 20000,
+   "records": 4,
+   "stores": [
+    {
+     "store": "Comzone",
+     "price_inr": 20000,
+     "day": "2026-12-23",
+     "url": "https://comzone.in/product/intel-core-ultra-5-245kf-processor/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core Ultra 5 250K Plus",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "18 cores (6P+12E)/18 threads, Arrow Lake Refresh, LGA1851, up to 5.3GHz boost, 30MB cache, 125W, DDR5, Intel iGPU, unlocked",
+   "image": "https://comzone.in/wp-content/uploads/2026/12/bx80768250k-image-main0.webp",
+   "cheapest_inr": 22400,
+   "cheapest_store": "Comzone",
+   "cheapest_url": "https://comzone.in/product/intel-core-ultra-5-250k-plus-processor/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 22400,
+   "highest_recorded_inr": 22400,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Comzone",
+     "price_inr": 22400,
+     "day": "2026-12-22",
+     "url": "https://comzone.in/product/intel-core-ultra-5-250k-plus-processor/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core Ultra 5 250KF Plus Processor",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "18 cores/18 threads, LGA1851, up to 5.3 GHz turbo, 30MB cache, 125W TDP, no iGPU",
+   "image": "",
+   "cheapest_inr": 21900,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/intel-ultra-5-250kf-plus-bx80768250kf-desktop-processor",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 21900,
+   "highest_recorded_inr": 21900,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 21900,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/intel-ultra-5-250kf-plus-bx80768250kf-desktop-processor",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core Ultra 7 265K",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "20 cores / 20 threads, Socket LGA1851, unlocked, NPU",
+   "image": "https://bizweb.dktcdn.net/100/329/122/products/cpu-intel-core-ultra-7-265k-up-to-5-5ghz-20-cores-20-threads-30mb-tray-new-01.jpg?v=1767840875813",
+   "cheapest_inr": 30499,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/Processor/Intel?product_id=6128",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 30499,
+   "highest_recorded_inr": 30499,
+   "records": 2,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 30499,
+     "day": "2026-12-22",
+     "url": "https://www.theitdepot.com/Processor/Intel?product_id=6128",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core Ultra 7 265KF Processor",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "20 cores (8P+12E)/20 threads, LGA1851, up to 5.5 GHz turbo, 30MB Smart Cache, 125W TDP, no iGPU",
+   "image": "",
+   "cheapest_inr": 28800,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product&product_id=23103",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 28800,
+   "highest_recorded_inr": 28800,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 28800,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product&product_id=23103",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core Ultra 7 270K Plus Processor",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "24 cores/24 threads, LGA1851, up to 5.5 GHz turbo, 36MB cache, 125W TDP, Intel Graphics iGPU",
+   "image": "",
+   "cheapest_inr": 33500,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/intel-ultra-7-270k-plus-bx80768270k-desktop-processor",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 33500,
+   "highest_recorded_inr": 33500,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 33500,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/intel-ultra-7-270k-plus-bx80768270k-desktop-processor",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core Ultra 9 285K Processor",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "24 cores (8P+16E)/24 threads, LGA1851, up to 5.7 GHz turbo, 36MB Smart Cache, 125W TDP, Intel Graphics iGPU",
+   "image": "",
+   "cheapest_inr": 55300,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/intel-ultra-9-285k-bx80768285k-desktop-processor",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 55300,
+   "highest_recorded_inr": 55300,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 55300,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/intel-ultra-9-285k-bx80768285k-desktop-processor",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i3-10100F Desktop Processor",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "4 cores / 8 threads, LGA1200, up to 4.3 GHz",
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/intel-core-i3-10100f-box-1.jpg",
+   "cheapest_inr": 8265,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/intel-core-i3-10100f-desktop-processor-up-to-4-30-ghz-4-cores-8-threads-lga1200/",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 8265,
+   "highest_recorded_inr": 8265,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 8265,
+     "day": "2026-12-23",
+     "url": "https://greenapplecompunet.com/product/intel-core-i3-10100f-desktop-processor-up-to-4-30-ghz-4-cores-8-threads-lga1200/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i3-10105F Processor",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "4 cores/8 threads, LGA1200, up to 4.4 GHz turbo, 6MB Smart Cache, 65W TDP, no iGPU",
+   "image": "",
+   "cheapest_inr": 9100,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/intel-i3-10105f-bx8070110105f-desktop-processor",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 9100,
+   "highest_recorded_inr": 9100,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 9100,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/intel-i3-10105f-bx8070110105f-desktop-processor",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i3-12100",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "4 cores / 8 threads, 3.3 GHz base / 4.3 GHz turbo, Socket LGA1700, PCIe 5.0, DDR4/DDR5",
+   "image": "https://banino.shop/_next/image?url=https%3A%2F%2Fassets.banino.shop%2Fstorefront%2Fioc_sGt1Fm0yHMq5fBvpGTVUNrrhWz6-3jUZpb4UfrmASeM.jpg&w=750&q=75",
+   "cheapest_inr": 14750,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i3-12100_3.3_ghz_processor?limit=75",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 14750,
+   "highest_recorded_inr": 14750,
+   "records": 3,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 14750,
+     "day": "2026-12-22",
+     "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i3-12100_3.3_ghz_processor?limit=75",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i3-12100F",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "4 cores/8 threads, LGA1700, up to 4.3GHz, 12MB cache, no integrated graphics",
+   "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/products/AnyConv.com__intel-12th-gen-i3-12100f-bx8071512100f-image-02-600x600-2-e1643459662226-2.jpg?v=1683974091",
+   "cheapest_inr": 10520,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/intel-core-i3-12100f-desktop-processor-12m-cache-up-to-4-30ghz-bx8071512100f/",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 10520,
+   "highest_recorded_inr": 11190,
+   "records": 3,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 10520,
+     "day": "2026-12-23",
+     "url": "https://sclgaming.in/product/intel-core-i3-12100f-desktop-processor-12m-cache-up-to-4-30ghz-bx8071512100f/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i3-14100",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "4 cores, 8 threads, 3.5-4.7 GHz, UHD Graphics 730, LGA1700, DDR4/DDR5, 12MB cache, 60W",
+   "image": "https://comzone.in/wp-content/uploads/2026/12/i3-14100f-.jpg",
+   "cheapest_inr": 13800,
+   "cheapest_store": "Comzone",
+   "cheapest_url": "https://comzone.in/product/intel-core-i3-14100-processor/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 13800,
+   "highest_recorded_inr": 13800,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Comzone",
+     "price_inr": 13800,
+     "day": "2026-12-22",
+     "url": "https://comzone.in/product/intel-core-i3-14100-processor/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i3-14100F",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "4 cores/8 threads, LGA1700, up to 4.7GHz, 12MB cache, no integrated graphics",
+   "image": "https://img.modxcomputers.com/modx/1753702562448-Intel-Core-I3-14100F.webp",
+   "cheapest_inr": 10595,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/Hardware/Processor?limit=75&",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 10595,
+   "highest_recorded_inr": 10790,
+   "records": 3,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 10595,
+     "day": "2026-12-23",
+     "url": "https://www.theitdepot.com/Hardware/Processor?limit=75&",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i5-10400",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "6 cores / 12 threads, 2.90 GHz base / 4.30 GHz turbo, 12MB cache, Socket LGA1200, UHD Graphics 630, 65W",
+   "image": "https://v-comp.com.ua/img/2021020819070959.jpg",
+   "cheapest_inr": 14790,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i5-10400_2.90_ghz_processor?limit=75",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 14790,
+   "highest_recorded_inr": 14790,
+   "records": 2,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 14790,
+     "day": "2026-12-22",
+     "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i5-10400_2.90_ghz_processor?limit=75",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i5-10400F Processor",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "6 cores/12 threads, LGA1200, up to 4.3 GHz turbo, 12MB Smart Cache, 65W TDP, no iGPU",
+   "image": "",
+   "cheapest_inr": 13250,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/intel-i5-10400f-bx8070110400f-desktop-processor",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 13250,
+   "highest_recorded_inr": 13250,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 13250,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/intel-i5-10400f-bx8070110400f-desktop-processor",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i5-11400 Processor OEM Without Fan",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "6 cores / 12 threads, LGA1200, up to 4.4 GHz, UHD Graphics 730",
+   "image": "",
+   "cheapest_inr": 15100,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/intel-core-i5-11400-processor-oem-without-fan/",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 15100,
+   "highest_recorded_inr": 15100,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 15100,
+     "day": "2026-12-23",
+     "url": "https://greenapplecompunet.com/product/intel-core-i5-11400-processor-oem-without-fan/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i5-12400",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": {
+    "cores": 6,
+    "threads": 12,
+    "socket": "LGA1700",
+    "igpu": "Intel UHD Graphics 730"
+   },
+   "image": "https://forbtech.co.za/wp-content/uploads/2024/06/BX8071512400_ba98-2.png",
+   "cheapest_inr": 19200,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/intel-core-i5-12400-bx8071512400-desktop-processor/processor",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 19200,
+   "highest_recorded_inr": 19200,
+   "records": 3,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 19200,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/intel-core-i5-12400-bx8071512400-desktop-processor/processor",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i5-12400F",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "6 cores/12 threads, LGA1700, up to 4.4GHz, 18MB cache, no integrated graphics",
+   "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/products/AnyConv.com__bx8071512400f-600x600-1-e1644922519869-2.jpg?v=1683974120",
+   "cheapest_inr": 14445,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/Hardware/Processor?limit=75&",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 14260,
+   "highest_recorded_inr": 14490,
+   "records": 3,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 14445,
+     "day": "2026-12-23",
+     "url": "https://www.theitdepot.com/Hardware/Processor?limit=75&",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i5-12600K",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "10 cores (6P+4E)/16 threads, LGA1700, up to 4.9 GHz, UHD Graphics 770, 125W",
+   "image": "https://www.adrenaline.com.br/wp-content/uploads/2021/11/intel_core_i5-12600k_adrenaline_03.jpg?is-pending-load=1",
+   "cheapest_inr": 17079,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i5-12600k-12th-gen-alder-lake-processor",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 17079,
+   "highest_recorded_inr": 17079,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 17079,
+     "day": "2026-12-19",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i5-12600k-12th-gen-alder-lake-processor",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i5-13400 Processor",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "10 cores (6P+4E)/16 threads, LGA1700, up to 4.6 GHz turbo, 20MB Smart Cache, 65W TDP, Intel UHD Graphics 730 iGPU",
+   "image": "",
+   "cheapest_inr": 19700,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/intel-i5-13400-bx8071513400-desktop-processor",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 19700,
+   "highest_recorded_inr": 19700,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 19700,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/intel-i5-13400-bx8071513400-desktop-processor",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i5-13400F",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": {
+    "Cache": "20MB",
+    "Cores": "10",
+    "Integrated Graphics": "None",
+    "Max Turbo": "4.6 GHz",
+    "Socket": "LGA1700",
+    "Threads": "16"
+   },
+   "image": "https://comzone.in/wp-content/uploads/2026/12/bx8071513400f-image-main.jpg",
+   "cheapest_inr": 16600,
+   "cheapest_store": "Comzone",
+   "cheapest_url": "https://comzone.in/product/intel-core-i5-13400f-processor/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 16600,
+   "highest_recorded_inr": 16600,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Comzone",
+     "price_inr": 16600,
+     "day": "2026-12-22",
+     "url": "https://comzone.in/product/intel-core-i5-13400f-processor/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i5-13500",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "14 cores (6P+8E)/20 threads, LGA1700, up to 4.8 GHz, UHD Graphics 770, 65W",
+   "image": "https://defis.ua/image/cache/webp/catalog/2/23/23564-500x500.webp",
+   "cheapest_inr": 22495,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/intel-i5-13500-bx8071513500-desktop-processor",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 22495,
+   "highest_recorded_inr": 22495,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 22495,
+     "day": "2026-12-19",
+     "url": "https://mdcomputers.in/product/intel-i5-13500-bx8071513500-desktop-processor",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i5-13600K",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "14 cores (6P+8E)/20 threads, LGA1700, 3.5/5.1 GHz, UHD Graphics 770, 125W",
+   "image": "https://cdn.visaovip.com/img/prod/processador-intel-core-i5-13600k-socket-lga-1700-26ghz-24mb/35694/640523.jpg",
+   "cheapest_inr": 23950,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/intel-i5-13600k-bx8071513600k-desktop-processor",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 23950,
+   "highest_recorded_inr": 23950,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 23950,
+     "day": "2026-12-19",
+     "url": "https://mdcomputers.in/product/intel-i5-13600k-bx8071513600k-desktop-processor",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i5-13600KF",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "14 cores (6P+8E) / 20 threads, up to 5.10 GHz turbo, 24MB cache, Socket LGA1700, no integrated graphics, 125W",
+   "image": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw86befed2/images/data/product/0e/990a5e/847f5336f00135581d34ce1975bd5f7859d0f6da.jpg?sw=672",
+   "cheapest_inr": 27700,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i5-13600kf_processor?limit=75",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 27700,
+   "highest_recorded_inr": 27700,
+   "records": 3,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 27700,
+     "day": "2026-12-22",
+     "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i5-13600kf_processor?limit=75",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i5-14400",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "10 cores (6P+4E), 16 threads, up to 4.7 GHz, UHD Graphics 730, LGA1700, DDR4/DDR5, 20MB cache, 65W",
+   "image": "https://www.ezpzsolutions.in/wp-content/uploads/2026/06/Intel-Core-i5-14400-1.jpg",
+   "cheapest_inr": 18489,
+   "cheapest_store": "Ezpz Solutions",
+   "cheapest_url": "https://www.ezpzsolutions.in/intel-core-i5-14400-processor/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 18489,
+   "highest_recorded_inr": 18489,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Ezpz Solutions",
+     "price_inr": 18489,
+     "day": "2026-12-22",
+     "url": "https://www.ezpzsolutions.in/intel-core-i5-14400-processor/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i5-14400F",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "10 cores (6P+4E)/16 threads, LGA1700, up to 4.7GHz, 20MB cache, no integrated graphics",
+   "image": "https://img.modxcomputers.com/modx/1753702561834-Intel-Core-I5-14400F.webp",
+   "cheapest_inr": 15410,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/Hardware/Processor?limit=75&",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 15410,
+   "highest_recorded_inr": 15686,
+   "records": 2,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 15410,
+     "day": "2026-12-23",
+     "url": "https://www.theitdepot.com/Hardware/Processor?limit=75&",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i5-14500 Processor",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "14 cores (6P+8E)/20 threads, LGA1700, up to 5.0 GHz turbo, 24MB Smart Cache, 65W TDP, Intel UHD Graphics 770 iGPU",
+   "image": "",
+   "cheapest_inr": 24100,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/intel-i5-14500-bx8071514500-desktop-processor",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 24100,
+   "highest_recorded_inr": 24100,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 24100,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/intel-i5-14500-bx8071514500-desktop-processor",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i5-14600K",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "14 cores / 20 threads, 3.5 GHz base, Socket LGA1700",
+   "image": "https://bizweb.dktcdn.net/100/329/122/products/14600k-tray.jpg?v=1773387310493",
+   "cheapest_inr": 33660,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/Processor/Intel/intel_core_i5_14600k_3.5_ghz_processor?limit=12",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 33660,
+   "highest_recorded_inr": 33660,
+   "records": 2,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 33660,
+     "day": "2026-12-22",
+     "url": "https://www.theitdepot.com/Processor/Intel/intel_core_i5_14600k_3.5_ghz_processor?limit=12",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i7-12700",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "12 cores / 20 threads, 2.1 GHz base, Socket LGA1700, max memory 128GB",
+   "image": "https://www.caseking.de/on/demandware.static/-/Sites-master-catalog-caseking/default/dw4755adc7/images/data/product/HPIT/HPIT-717/HPIT-717_7cedefd09f65622428f16ceba16cc95c1d77199a.jpg",
+   "cheapest_inr": 34999,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i7-12700_2.1ghz_processor?limit=75",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 34999,
+   "highest_recorded_inr": 34999,
+   "records": 3,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 34999,
+     "day": "2026-12-22",
+     "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i7-12700_2.1ghz_processor?limit=75",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i7-12700F",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "12 cores / 20 threads, 2.10 GHz base, Socket LGA1700, no integrated graphics",
+   "image": "https://chip52.ru/image/cache/catalog/products/komplektuyuschie/komplektuyuschie-dlya-pk/protsessoryi/1723065_v01_b-800x800.webp",
+   "cheapest_inr": 31900,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i7-12700f_2.10_ghz_processor?limit=75",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 31900,
+   "highest_recorded_inr": 31900,
+   "records": 2,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 31900,
+     "day": "2026-12-22",
+     "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i7-12700f_2.10_ghz_processor?limit=75",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i7-12700K",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "12 cores (8P+4E)/20 threads, LGA1700, 3.6/5.0 GHz, UHD Graphics 770, 125W",
+   "image": "https://rbtechngames.com/wp-content/uploads/2023/12/rbtech_intel_12700K-510x510.webp",
+   "cheapest_inr": 32000,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/intel-i7-12700k-bx8071512700k-desktop-processor",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 32000,
+   "highest_recorded_inr": 32000,
+   "records": 3,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 32000,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/intel-i7-12700k-bx8071512700k-desktop-processor",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i7-12700KF Processor",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "12 cores (8P+4E)/20 threads, LGA1700, up to 5.0 GHz turbo, 25MB Smart Cache, 125W TDP, no iGPU",
+   "image": "",
+   "cheapest_inr": 31000,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/intel-i7-12700kf-bx8071512700kf-desktop-processor",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 31000,
+   "highest_recorded_inr": 31000,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 31000,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/intel-i7-12700kf-bx8071512700kf-desktop-processor",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i7-13700",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "16 cores (8P+8E)/24 threads, LGA1700, 2.1/5.2 GHz, UHD Graphics 770, 65W",
+   "image": "https://www.idcmayoristas.com/wp-content/uploads/2024/10/Procesador-Intel-Core-I7-13700-Bx8071513700-008244.png",
+   "cheapest_inr": 35100,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/intel-i7-13700-bx8071513700-desktop-processor",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 35100,
+   "highest_recorded_inr": 35100,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 35100,
+     "day": "2026-12-19",
+     "url": "https://mdcomputers.in/product/intel-i7-13700-bx8071513700-desktop-processor",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i7-13700K",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "16 cores (8P+8E)/24 threads, LGA1700, 3.4/5.4 GHz, UHD Graphics 770, 125W",
+   "image": "https://torg-pc.ru/upload/iblock/49d/nrukwr32svmtug2eb4ly8aoyqp74sstf/Core-i7-13700K.webp",
+   "cheapest_inr": 31450,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/intel-i7-13700k-bx8071513700k-desktop-processor",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 31450,
+   "highest_recorded_inr": 31450,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 31450,
+     "day": "2026-12-19",
+     "url": "https://mdcomputers.in/product/intel-i7-13700k-bx8071513700k-desktop-processor",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i7-13700KF",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "16 cores / 24 threads, Socket LGA1700, unlocked, no integrated graphics",
+   "image": "https://atehno.md/files/items/thumb_500x500_atehno-pc-cpu-intel-core-i713700kf-98579020597321.png",
+   "cheapest_inr": 40999,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i7-13700kf_processor?limit=75",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 40999,
+   "highest_recorded_inr": 40999,
+   "records": 2,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 40999,
+     "day": "2026-12-22",
+     "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i7-13700kf_processor?limit=75",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i7-14700",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "20 cores, 2.1 GHz base, Raptor Lake Refresh, Socket LGA1700",
+   "image": "https://els.id/wp-content/uploads/2025/08/Core-i7-14700-Tray-2.png",
+   "cheapest_inr": 50999,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i7_14700_2.1ghz_processor?limit=75",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 50999,
+   "highest_recorded_inr": 50999,
+   "records": 3,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 50999,
+     "day": "2026-12-22",
+     "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i7_14700_2.1ghz_processor?limit=75",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i7-14700F",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": {
+    "Cache": "33MB Intel Smart Cache",
+    "Cores": "20",
+    "Integrated Graphics": "None",
+    "Max Turbo": "5.4 GHz",
+    "Socket": "LGA1700",
+    "Threads": "28"
+   },
+   "image": "https://cdn.qosx3.space/products/e42deb51-95000fd3-6bb2-4fe3-a892-c04145f45323.jpg?w=2000&v=2",
+   "cheapest_inr": 32025,
+   "cheapest_store": "The Value Store",
+   "cheapest_url": "https://thevaluestore.in/products/intel-core-i7-14700f-14th-gen-processor",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 32025,
+   "highest_recorded_inr": 32025,
+   "records": 3,
+   "stores": [
+    {
+     "store": "The Value Store",
+     "price_inr": 32025,
+     "day": "2026-12-22",
+     "url": "https://thevaluestore.in/products/intel-core-i7-14700f-14th-gen-processor",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i7-14700K",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "20 cores / 28 threads, 3.4 GHz base, Socket LGA1700, unlocked",
+   "image": "https://pandabyte.tech/_next/image?url=%2Fimages%2Fcatalog%2Fintel-core-i7-14700k-04.webp&w=3840&q=75",
+   "cheapest_inr": 45150,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i7_14700k_3.4_ghz_processor?limit=75",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 45150,
+   "highest_recorded_inr": 45150,
+   "records": 2,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 45150,
+     "day": "2026-12-22",
+     "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i7_14700k_3.4_ghz_processor?limit=75",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i7-14700KF Processor",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "20 cores (8P+12E)/28 threads, LGA1700, up to 5.6 GHz turbo, 33MB Smart Cache, 125W TDP, no iGPU",
+   "image": "",
+   "cheapest_inr": 38900,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/intel-i7-14700kf-bx8071514700kf-desktop-processor",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 38900,
+   "highest_recorded_inr": 38900,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 38900,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/intel-i7-14700kf-bx8071514700kf-desktop-processor",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i9-10980XE Extreme Edition",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "18 cores / 36 threads, 3.00 GHz base / 4.60 GHz turbo, 24.75MB cache, Socket LGA2066, 165W",
+   "image": "https://files.pccasegear.com/UserFiles/BX8069510980XE-intel-core-i9-10980xe-extreme-edition-product.jpg",
+   "cheapest_inr": 74150,
+   "cheapest_store": "TheITDepot",
+   "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i9-10980xe_extreme_edition_3.00_ghz_processor?limit=75",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 74150,
+   "highest_recorded_inr": 74150,
+   "records": 3,
+   "stores": [
+    {
+     "store": "TheITDepot",
+     "price_inr": 74150,
+     "day": "2026-12-22",
+     "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i9-10980xe_extreme_edition_3.00_ghz_processor?limit=75",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i9-12900K",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "16 cores (8P+8E)/24 threads, LGA1700, 3.2/5.2 GHz, UHD Graphics 770, 125W",
+   "image": "https://www.tradeinn.com/f/13845/138457080_2/intel-cpu-core-i9-12900k-3.2ghz.webp",
+   "cheapest_inr": 44195,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/intel-core-i9-12900k-processor/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 44195,
+   "highest_recorded_inr": 44195,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 44195,
+     "day": "2026-12-19",
+     "url": "https://computechstore.in/product/intel-core-i9-12900k-processor/",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i9-12900KS Processor",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "16 cores / 24 threads, LGA1700, up to 5.5 GHz",
+   "image": "",
+   "cheapest_inr": 33949,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/intel-core-i9-12900ks-processor/",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 33949,
+   "highest_recorded_inr": 33949,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 33949,
+     "day": "2026-12-23",
+     "url": "https://greenapplecompunet.com/product/intel-core-i9-12900ks-processor/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i9-13900K",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "24 cores (8P+16E)/32 threads, LGA1700, 3.0/5.8 GHz, UHD Graphics 770, 125W",
+   "image": "https://pcper.com/wp-content/uploads/2022/10/intel-core-i9-13900k-processor-angle.jpg",
+   "cheapest_inr": 43600,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/intel-i9-13900k-bx8071513900k-desktop-processor",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 43600,
+   "highest_recorded_inr": 43600,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 43600,
+     "day": "2026-12-19",
+     "url": "https://mdcomputers.in/product/intel-i9-13900k-bx8071513900k-desktop-processor",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i9-13900KF",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "24 cores (8P+16E)/32 threads, LGA1700, 3.0/5.8 GHz, 125W, no iGPU",
+   "image": "https://cdn.shopify.com/s/files/1/0552/0883/7292/products/intel-core-i9-13900KF.jpg?v=1678200839",
+   "cheapest_inr": 41900,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/intel-i9-13900kf-bx8071513900kf-desktop-processor",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 41900,
+   "highest_recorded_inr": 41900,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 41900,
+     "day": "2026-12-19",
+     "url": "https://mdcomputers.in/product/intel-i9-13900kf-bx8071513900kf-desktop-processor",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i9-13900KS",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "24 cores (8P+16E)/32 threads, LGA1700, 3.2/6.0 GHz, UHD Graphics 770, 150W",
+   "image": "https://hothardware.com/contentimages/Article/3274/content/16x9_2133x1200_highres-intel-core-i0-13900ks-review.jpg",
+   "cheapest_inr": 51860,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/intel-i9-13900ks-bx8071513900ks-desktop-processor",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 51860,
+   "highest_recorded_inr": 51860,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 51860,
+     "day": "2026-12-19",
+     "url": "https://mdcomputers.in/product/intel-i9-13900ks-bx8071513900ks-desktop-processor",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i9-14900F",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "24 cores (8P+16E)/32 threads, LGA1700, 2.0/5.8 GHz, 65W, no iGPU",
+   "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dw67347d49/images/data/product/HPIT/HPIT-825/HPIT-825_252714bde53723aae10f03eecf543c0c3ea371e5.jpg?sw=672",
+   "cheapest_inr": 46609,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/intel-core-i9-14900f/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 46609,
+   "highest_recorded_inr": 46609,
+   "records": 3,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 46609,
+     "day": "2026-12-22",
+     "url": "https://computechstore.in/product/intel-core-i9-14900f/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i9-14900K",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "24 cores (8P+16E) / 32 threads, LGA 1700, up to 6.0GHz Thermal Velocity Boost, 36MB L3 cache, DDR4-3200/DDR5-5600, Intel UHD Graphics 770, 125W TDP, no cooler included",
+   "image": "https://technomir-dn.ru/images/thumbnails/1467/1200/detailed/35510/8873404_0_1751403619.webp",
+   "cheapest_inr": 46128,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i9-14900k-raptor-lake-refresh-processor-bx8071514900k/",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 46128,
+   "highest_recorded_inr": 46128,
+   "records": 3,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 46128,
+     "day": "2026-12-22",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i9-14900k-raptor-lake-refresh-processor-bx8071514900k/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Core i9-14900KF",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "24 cores (8P+16E), 32 threads, 3.2 GHz P-core base, up to 6.0 GHz turbo, 36MB Smart Cache, LGA1700, DDR4/DDR5, no iGPU, 125W base",
+   "image": "https://italyon.eu/18162-large_default/intel-box-core-i9-prozessor-i9-14900kf-320ghz-36m-raptor-lake-s-refresh.jpg",
+   "cheapest_inr": 45100,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/intel-i9-14900kf-bx8071514900kf-desktop-processor?tracking=tp9iegdVNj0TfXxOaJLHSIRxwVzmeCPjANGR24kEcYcJGKDYhbPK3ay6CXI7XlkE",
+   "stock": "in stock",
+   "last_checked": "2026-12-22",
+   "lowest_recorded_inr": 45100,
+   "highest_recorded_inr": 45100,
+   "records": 3,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 45100,
+     "day": "2026-12-22",
+     "url": "https://mdcomputers.in/product/intel-i9-14900kf-bx8071514900kf-desktop-processor?tracking=tp9iegdVNj0TfXxOaJLHSIRxwVzmeCPjANGR24kEcYcJGKDYhbPK3ay6CXI7XlkE",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Pentium G4560 Desktop Processor",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "2 cores / 4 threads, LGA1151, 3.5 GHz",
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/intel-pentium-g4560-1.jpg",
+   "cheapest_inr": 2660,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/intel-pentium-g4560-desktop-processor-3-50-ghz-2-cores-4-threads-lga1151/",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
+   "lowest_recorded_inr": 2660,
+   "highest_recorded_inr": 2660,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 2660,
+     "day": "2026-12-23",
+     "url": "https://greenapplecompunet.com/product/intel-pentium-g4560-desktop-processor-3-50-ghz-2-cores-4-threads-lga1151/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Intel Pentium Gold G7400",
+   "category": "CPU",
+   "brand": "Intel",
+   "specs": "2 cores/4 threads, LGA1700, 3.7 GHz, UHD Graphics 710, 46W",
+   "image": "https://product.hstatic.net/200000706193/product/cpu_pentium_g7400_-_2_9986818e32004e6eb8d1f31b3b430d62_grande.jpg",
+   "cheapest_inr": 7998,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/intel-pentium-gold-g7400/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-19",
+   "lowest_recorded_inr": 7998,
+   "highest_recorded_inr": 7998,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 7998,
+     "day": "2026-12-19",
+     "url": "https://computechstore.in/product/intel-pentium-gold-g7400/",
+     "stock": "out of stock"
+    }
+   ]
+  }
+ ],
+ "records": 3427,
+ "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
+ "category": "CPU"
+}
