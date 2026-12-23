@@ -598,7 +598,7 @@
   "price_inr": 12517,
   "source": "PrimeABGB",
   "day": "2026-12-19",
-  "image": "https://assets.corsair.com/image/upload/c_limit,w_3840,f_auto,q_auto/v1658877356/products/Memory/CMK32GX4M2A2133C13/Gallery/VENG_LPX_BLK_05.png",
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M2A2666C16/Gallery/VENG_LPX_BLK_02.webp",
   "specs": "16GB (1x16GB), DDR4-3200, CL16, low-profile UDIMM"
  },
  {
@@ -767,7 +767,7 @@
    "Resolution": "2560 x 1440 (QHD)"
   },
   "image": "https://storage-asset.msi.com/tr/picture/image/landingpage/mag275qf-01.jpg",
-  "stock": "out_of_stock"
+  "stock": "out of stock"
  },
  {
   "part": "Intel Core i3-14100F",
@@ -3670,7 +3670,7 @@
   "source": "Comzone",
   "day": "2026-12-19",
   "url": "https://comzone.in/product/gigabyte-a520m-k-v2-ddr4-m-atx-motherboard/",
-  "specs": "AM4 · A520 · Micro-ATX · DDR4 · 1× M.2",
+  "specs": "AM4 \u00b7 A520 \u00b7 Micro-ATX \u00b7 DDR4 \u00b7 1\u00d7 M.2",
   "image": "https://img.modxcomputers.com/modx-images/1793796374436-1.webp"
  },
  {
@@ -3681,7 +3681,7 @@
   "source": "Uniq InfoTech",
   "day": "2026-12-19",
   "url": "https://uniqinfotech.in/msi-pro-a520m-s-micro-atx-motherboard-am4-ddr4/",
-  "specs": "AM4 · A520 · Micro-ATX · 2× DDR4 up to 64GB · 1× M.2 · 1GbE",
+  "specs": "AM4 \u00b7 A520 \u00b7 Micro-ATX \u00b7 2\u00d7 DDR4 up to 64GB \u00b7 1\u00d7 M.2 \u00b7 1GbE",
   "image": "https://storage-asset.msi.com/global/picture/image/feature/mb/A520M/pro-a520m-s/images/identify-base.png"
  },
  {
@@ -3692,7 +3692,7 @@
   "source": "Uniq InfoTech",
   "day": "2026-12-19",
   "url": "https://uniqinfotech.in/msi-pro-h610m-e-ddr4-micro-atx-motherboard-lga1700-ddr4/",
-  "specs": "LGA1700 · H610 · Micro-ATX · 2× DDR4 up to 64GB · 1× M.2 · 1GbE",
+  "specs": "LGA1700 \u00b7 H610 \u00b7 Micro-ATX \u00b7 2\u00d7 DDR4 up to 64GB \u00b7 1\u00d7 M.2 \u00b7 1GbE",
   "image": "https://img.modxcomputers.com/modx/1753702062085-MSI-PRO-H610M-E-DDR4.png"
  },
  {
@@ -3703,7 +3703,7 @@
   "source": "Uniq InfoTech",
   "day": "2026-12-19",
   "url": "https://uniqinfotech.in/msi-pro-h610m-s-ddr4-micro-atx-motherboard-lga1700-ddr4/",
-  "specs": "LGA1700 · H610 · Micro-ATX · 2× DDR4 up to 64GB · 1× M.2 · PCIe 4.0 x16 · 1GbE",
+  "specs": "LGA1700 \u00b7 H610 \u00b7 Micro-ATX \u00b7 2\u00d7 DDR4 up to 64GB \u00b7 1\u00d7 M.2 \u00b7 PCIe 4.0 x16 \u00b7 1GbE",
   "image": "https://img.modxcomputers.com/modx-images/1795519233644-1.jpg"
  },
  {
@@ -3714,7 +3714,7 @@
   "source": "SCL Gaming",
   "day": "2026-12-19",
   "url": "https://sclgaming.in/product/msi-pro-b760m-e-ddr4-lga1700-matx-motherboard-pro-b760m-e-ddr4/",
-  "specs": "LGA1700 · B760 · Micro-ATX · 2× DDR4 up to 64GB · 1× M.2 Gen4 · PCIe 4.0 x16 · 1GbE",
+  "specs": "LGA1700 \u00b7 B760 \u00b7 Micro-ATX \u00b7 2\u00d7 DDR4 up to 64GB \u00b7 1\u00d7 M.2 Gen4 \u00b7 PCIe 4.0 x16 \u00b7 1GbE",
   "image": "https://storage-asset.msi.com/global/picture/image/feature/mb/B760M/PRO-B760M-E-DDR4/images/model.png"
  },
  {
@@ -3725,7 +3725,7 @@
   "source": "ITGadgetsOnline",
   "day": "2026-12-19",
   "url": "https://itgadgetsonline.com/product/msi-mag-a520m-vector-wifi-motherboard-2/",
-  "specs": "AM4 · A520 · Micro-ATX · 2× DDR4 up to 64GB · 1× M.2 Gen3 x4 · Wi-Fi AC + BT 4.2 · 1GbE",
+  "specs": "AM4 \u00b7 A520 \u00b7 Micro-ATX \u00b7 2\u00d7 DDR4 up to 64GB \u00b7 1\u00d7 M.2 Gen3 x4 \u00b7 Wi-Fi AC + BT 4.2 \u00b7 1GbE",
   "image": "https://storage-asset.msi.com/global/picture/image/feature/mb/A520M/A520m-vector-wifi/msi-mag-a520m-vector-wifi-hero-board01.png"
  },
  {
@@ -3736,7 +3736,7 @@
   "source": "Uniq InfoTech",
   "day": "2026-12-19",
   "url": "https://uniqinfotech.in/msi-b550m-pro-vdh-wifi-micro-atx-motherboard-am4-ddr4-wi-fi-5/",
-  "specs": "AM4 · B550 · Micro-ATX · 4× DDR4 up to 128GB · 2× M.2 · PCIe 4.0 x16 · Wi-Fi 5 · 1GbE",
+  "specs": "AM4 \u00b7 B550 \u00b7 Micro-ATX \u00b7 4\u00d7 DDR4 up to 128GB \u00b7 2\u00d7 M.2 \u00b7 PCIe 4.0 x16 \u00b7 Wi-Fi 5 \u00b7 1GbE",
   "image": "https://storage-asset.msi.com/global/picture/product/product_10_20200618152228_5eeb1634e9295.webp"
  },
  {
@@ -3747,7 +3747,7 @@
   "source": "Comzone",
   "day": "2026-12-19",
   "url": "https://comzone.in/product/msi-b760m-bomber-wifi-motherboard-ddr4/",
-  "specs": "LGA1700 · B760 · Micro-ATX · DDR4 · Wi-Fi",
+  "specs": "LGA1700 \u00b7 B760 \u00b7 Micro-ATX \u00b7 DDR4 \u00b7 Wi-Fi",
   "image": "https://img.modxcomputers.com/modx/1753702231451-MSI-B760M-Bomber-WIFI-DDR4.jpg"
  },
  {
@@ -3758,7 +3758,7 @@
   "source": "Avika Retails",
   "day": "2026-12-19",
   "url": "https://avikaretails.in/product/gigabyte-b650m-gaming-x-ax-motherboard/",
-  "specs": "AM5 · B650 · Micro-ATX · DDR5 · Wi-Fi 6E",
+  "specs": "AM5 \u00b7 B650 \u00b7 Micro-ATX \u00b7 DDR5 \u00b7 Wi-Fi 6E",
   "image": "https://img.modxcomputers.com/modx/1753705040786-Gigabyte-B650M-Gaming-X-AX-Wi-Fi.webp"
  },
  {
@@ -3769,7 +3769,7 @@
   "source": "Bitkart",
   "day": "2026-12-19",
   "url": "https://bitkart.com/collections/motherboard/products/b650m-gaming-plus-wifi-ddr5",
-  "specs": "AM5 · B650 · Micro-ATX · 4× DDR5 up to 256GB · 2× M.2 Gen4 · Wi-Fi 6E + BT 5.3 · 2.5GbE",
+  "specs": "AM5 \u00b7 B650 \u00b7 Micro-ATX \u00b7 4\u00d7 DDR5 up to 256GB \u00b7 2\u00d7 M.2 Gen4 \u00b7 Wi-Fi 6E + BT 5.3 \u00b7 2.5GbE",
   "image": "https://storage-asset.msi.com/global/picture/image/feature/mb/B650M/B650m-gaming-plus-wifi/images/msi-b650m-gaming-plus-wifi-kv.png"
  },
  {
@@ -3780,7 +3780,7 @@
   "source": "Aadinath Peripherals",
   "day": "2026-12-19",
   "url": "https://aadinathperipheral.com/product/msi-mag-a500n-h-500w-power-supply/",
-  "specs": "500W · ATX · Non-Modular · Active PFC · 120mm Fan",
+  "specs": "500W \u00b7 ATX \u00b7 Non-Modular \u00b7 Active PFC \u00b7 120mm Fan",
   "image": "https://storage-asset.msi.com/global/picture/product/product_1728895456d393919bb04bd5e66fb71032447fd8eb.webp"
  },
  {
@@ -3791,7 +3791,7 @@
   "source": "Avika Retails",
   "day": "2026-12-19",
   "url": "https://avikaretails.in/product/ant-esports-rb650-non-modular-gaming-psu/",
-  "specs": "650W · 80 Plus Bronze · ATX · Non-Modular · 120mm Fan",
+  "specs": "650W \u00b7 80 Plus Bronze \u00b7 ATX \u00b7 Non-Modular \u00b7 120mm Fan",
   "image": "https://antesports.com/cdn/shop/files/RB650_Listing_05_efa318c5-bc39-4f04-89b8-d9b23958ec2a.jpg?v=1790834975&width=600"
  },
  {
@@ -3802,7 +3802,7 @@
   "source": "Avika Retails",
   "day": "2026-12-19",
   "url": "https://avikaretails.in/product/msi-mag-a550bn-550-w-80-plus-bronze-psu/",
-  "specs": "550W · 80 Plus Bronze · ATX · Non-Modular · DC-to-DC · 120mm Fan",
+  "specs": "550W \u00b7 80 Plus Bronze \u00b7 ATX \u00b7 Non-Modular \u00b7 DC-to-DC \u00b7 120mm Fan",
   "image": "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/PSU/MAG%20A550BN/MAG%20A550BN-1-1024x1024.png"
  },
  {
@@ -3813,7 +3813,7 @@
   "source": "ModxComputers",
   "day": "2026-12-19",
   "url": "https://modxcomputers.com/product/cooler-master-mwe-450-v2-80-plus-bronze/",
-  "specs": "450W · 80 Plus Bronze · ATX · Non-Modular",
+  "specs": "450W \u00b7 80 Plus Bronze \u00b7 ATX \u00b7 Non-Modular",
   "image": "https://www.coolermaster.com/on/demandware.static/-/Sites-cooler-master-main/default/dwc97770ee/Assets/mwe-450-bronze-v2-full-range/large/mwe-450-bronze-v2-full-range-gallery-5-2.png"
  },
  {
@@ -3824,7 +3824,7 @@
   "source": "Green Apple Compunet",
   "day": "2026-12-19",
   "url": "https://greenapplecompunet.com/product/ant-esports-fg650-force-gold-gaming-power-supply/",
-  "specs": "650W · 80 Plus Gold · ATX · Flat Cables · Active PFC · 120mm Fan",
+  "specs": "650W \u00b7 80 Plus Gold \u00b7 ATX \u00b7 Flat Cables \u00b7 Active PFC \u00b7 120mm Fan",
   "image": "https://m.media-amazon.com/images/I/71BgQ88QitL._AC_SL640_.jpg"
  },
  {
@@ -3835,7 +3835,7 @@
   "source": "Comzone",
   "day": "2026-12-19",
   "url": "https://comzone.in/product/msi-mag-a650bn-650-watt-80-plus-bronze-smps/",
-  "specs": "650W · 80 Plus Bronze · ATX · Non-Modular · DC-to-DC · 120mm Fan",
+  "specs": "650W \u00b7 80 Plus Bronze \u00b7 ATX \u00b7 Non-Modular \u00b7 DC-to-DC \u00b7 120mm Fan",
   "image": "https://es-store.msi.com/cdn/shop/files/fuente-alimentacion-msi-mag-a650bn-80-plus-bronze-2.png?v=1777380980&width=1214"
  },
  {
@@ -3846,7 +3846,7 @@
   "source": "Clarion Computers",
   "day": "2026-12-19",
   "url": "https://shop.clarioncomputers.in/product/thermaltake-smart-bx1-750-watt-80-plus-bronze-certified-power-supply",
-  "specs": "750W · 80 Plus Bronze · ATX · Non-Modular · DC-to-DC · 120mm Fan",
+  "specs": "750W \u00b7 80 Plus Bronze \u00b7 ATX \u00b7 Non-Modular \u00b7 DC-to-DC \u00b7 120mm Fan",
   "image": "https://files.cdn-files-a.com/uploads/4642456/2000_6280fcc446d1f.png"
  },
  {
@@ -3857,7 +3857,7 @@
   "source": "Green Apple Compunet",
   "day": "2026-12-19",
   "url": "http://greenapplecompunet.com/product/asus-tuf-gaming-650b-650w-80-plus-bronze-non-modular-atx-power-supply/",
-  "specs": "650W · 80 Plus Bronze · ATX · Non-Modular · Active PFC",
+  "specs": "650W \u00b7 80 Plus Bronze \u00b7 ATX \u00b7 Non-Modular \u00b7 Active PFC",
   "image": "https://www.asus.com/media/global/gallery/rka7ueqbtxxp8cv8_setting_xxx_0_90_end_2000.png"
  },
  {
@@ -3868,7 +3868,7 @@
   "source": "Aadinath Peripherals",
   "day": "2026-12-19",
   "url": "https://aadinathperipheral.com/product/msi-mag-a750gn-pcie5-750w-power/",
-  "specs": "750W · 80 Plus Gold · ATX 3.1 · PCIe 5.1 · Non-Modular · 120mm Fan",
+  "specs": "750W \u00b7 80 Plus Gold \u00b7 ATX 3.1 \u00b7 PCIe 5.1 \u00b7 Non-Modular \u00b7 120mm Fan",
   "image": "https://storage-asset.msi.com/global/picture/product/product_1726809510324cb806b750e9690385bf359f4f2458.webp"
  },
  {
@@ -3879,7 +3879,7 @@
   "source": "Avika Retails",
   "day": "2026-12-19",
   "url": "https://avikaretails.in/product/cooler-master-elite-gold-750w-desktop-smps/",
-  "specs": "750W · 80 Plus Gold · ATX 3.1 · Fully Modular · PCIe 5.1 12V-2x6 · 120mm Fan",
+  "specs": "750W \u00b7 80 Plus Gold \u00b7 ATX 3.1 \u00b7 Fully Modular \u00b7 PCIe 5.1 12V-2x6 \u00b7 120mm Fan",
   "image": "https://www.coolermaster.com/on/demandware.static/-/Sites-cooler-master-main/default/dwdeac77f4/Assets/elite-gold-750/large/elite-gold-750-01-gallary-01.png"
  },
  {
@@ -4287,7 +4287,7 @@
   "day": "2026-12-19",
   "url": "https://comzone.in/product/corsair-vengeance-lpx-32gb-16gbx2-3200mhz-cl16-ddr4-ram/",
   "specs": "CMK32GX4M2E3200C16, 2x16GB DDR4-3200 CL16 1.35V UDIMM, Intel XMP 2.0, aluminium heatspreader, limited lifetime warranty",
-  "image": "https://assets.corsair.com/image/upload/c_limit,w_3840,f_auto,q_auto/v1658877356/products/Memory/CMK32GX4M2A2133C13/Gallery/VENG_LPX_BLK_05.png"
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M2A2666C16/Gallery/VENG_LPX_BLK_02.webp"
  },
  {
   "category": "RAM",
@@ -5157,7 +5157,7 @@
   "source": "Green Apple Compunet",
   "specs": "RTX 4070, 5888 CUDA cores, 2535 MHz boost (2550 MHz 1-Click OC), 12GB GDDR6X 192-bit 21 Gbps 504 GB/s, PCIe 4.0, triple fan, 1x 8-pin",
   "url": "https://greenapplecompunet.com/product/galax-rtx-4070-ex-gamer-12gb-graphics-card/",
-  "stock": "out_of_stock"
+  "stock": "out of stock"
  },
  {
   "brand": "Inno3D",
@@ -6094,7 +6094,7 @@
    "Memory": "8GB GDDR7"
   },
   "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/1000_8_f025e78b-36c4-40d6-b429-bc0c02b478de.webp?v=1744889896",
-  "stock": "out_of_stock"
+  "stock": "out of stock"
  },
  {
   "category": "CPU",
@@ -6990,7 +6990,7 @@
   "specs": {
    "form_factor": "ATX Mid Tower"
   },
-  "stock": "OutOfStock",
+  "stock": "out of stock",
   "image": "https://m.media-amazon.com/images/I/917M3S0xO7L.SS700.jpg"
  },
  {
@@ -7005,7 +7005,7 @@
    "form_factor": "ATX Mid Tower",
    "color": "Black"
   },
-  "stock": "OutOfStock",
+  "stock": "out of stock",
   "image": "https://itgadgetsonline.com/wp-content/uploads/2024/07/Ant-Esports-Chassis-ICE-311GT-5.webp"
  },
  {
@@ -7021,7 +7021,7 @@
    "fans": "ARGB",
    "color": "White"
   },
-  "stock": "OutOfStock",
+  "stock": "out of stock",
   "image": "https://gamesncomps.com/wp-content/uploads/2023/11/5-3-1.jpg"
  },
  {
@@ -7036,7 +7036,7 @@
    "form_factor": "ATX Mid Tower",
    "color": "Black"
   },
-  "stock": "OutOfStock",
+  "stock": "out of stock",
   "image": "https://m.media-amazon.com/images/I/71Aa9i2of4L.jpg"
  },
  {
@@ -7052,7 +7052,7 @@
    "fans": "ARGB",
    "color": "Black"
   },
-  "stock": "OutOfStock",
+  "stock": "out of stock",
   "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/r-ch560-bkape4d-g-1-image-1-600x600-1.webp"
  },
  {
@@ -7082,7 +7082,7 @@
    "form_factor": "Mid Tower",
    "color": "White"
   },
-  "stock": "OutOfStock",
+  "stock": "out of stock",
   "image": "https://www.igoods.co.in/wp-content/uploads/2021/08/61jsre6OLNL._SL1500_.jpg"
  },
  {
@@ -7769,7 +7769,7 @@
   "day": "2026-12-19",
   "url": "https://computechstore.in/product/asus-dual-radeon-rx-6700-xt-12gb/",
   "specs": "RX 6700 XT, 12GB GDDR6",
-  "stock": "out_of_stock",
+  "stock": "out of stock",
   "image": "https://c1.neweggimages.com/ProductImage/14-126-500-13.jpg"
  },
  {
@@ -7825,7 +7825,7 @@
   "day": "2026-12-19",
   "url": "https://computechstore.in/product/powercolor-hellhound-sakura-rx-7800xtoc/",
   "specs": "RX 7800 XT, 16GB GDDR6",
-  "stock": "out_of_stock",
+  "stock": "out of stock",
   "image": "https://files.pccasegear.com/images/RX7800XT-16G-L-OC-SAKURA-thumb.jpg"
  },
  {
@@ -7848,7 +7848,7 @@
   "day": "2026-12-19",
   "url": "https://mdcomputers.in/product/inno3d-rtx5060-twin-x2-oc-v2-graphics-card-n50602-08d7x-195071n",
   "specs": "RTX 5060, 8GB GDDR7, 3840 CUDA cores, SFF",
-  "stock": "out_of_stock",
+  "stock": "out of stock",
   "image": "https://cdn.inet.se/product/688x386/5415931_psl4ki.png"
  },
  {
@@ -7871,7 +7871,7 @@
   "day": "2026-12-19",
   "url": "https://mdcomputers.in/product/asus-prime-graphics-card-rtx5060ti-o8g",
   "specs": "RTX 5060 Ti, 8GB GDDR7, triple fan",
-  "stock": "out_of_stock",
+  "stock": "out of stock",
   "image": "https://www.prevo.lt/images/uploader/as/428x571.g/asus-prime-geforce-rtx-5060-ti-8gb-gddr7-oc-edition-nvidia-8-gb-geforce-rtx-5060-ti-gddr7-hdmi-ports-quantity-1-pci-express-50-2.png?v=1777354298"
  },
  {
@@ -7895,7 +7895,7 @@
   "url": "https://computechstore.in/product/asus-tuf-gaming-rtx-5060-oc-8gb/",
   "specs": "RTX 5060, 8GB GDDR7, 3840 CUDA cores",
   "image": "https://dlcdnwebimgs.asus.com/gain/664fe0cb-ae57-445a-80a5-24143bec1612/w800",
-  "stock": "out_of_stock"
+  "stock": "out of stock"
  },
  {
   "category": "GPU",
@@ -7939,7 +7939,7 @@
   "day": "2026-12-19",
   "url": "https://bitkart.com/collections/components/products/gigabyte-rtx-5060-ti-windforce-max-oc-8gb-gddr7-graphics-card-bitkart",
   "specs": "RTX 5060 Ti, 8GB GDDR7",
-  "stock": "in_stock",
+  "stock": "in stock",
   "image": "https://gomagcdn.ro/domains/shop.one-it.ro/files/product/large/gigabyte-video-card-nvidia-geforce-rtx-5060-ti-windforce-max-oc-8g-8gb-gddr7-pci-e-5-0-3xdp-1xhdmi-205360.png"
  },
  {
@@ -8017,7 +8017,7 @@
   "day": "2026-12-19",
   "url": "https://mdcomputers.in/product/asus-dual-graphics-card-rtx5060ti-16g",
   "specs": "RTX 5060 Ti, 16GB GDDR7, dual fan",
-  "stock": "out_of_stock",
+  "stock": "out of stock",
   "image": "https://img.terabyteshop.com.br/produto/g/placa-de-video-asus-dual-nvidia-geforce-rtx-5060-ti-oc-16gb-gddr7-dlss-ray-tracing-dual-rtx5060ti-o16g_236261.jpg"
  },
  {
@@ -8051,7 +8051,7 @@
   "day": "2026-12-19",
   "url": "https://computechstore.in/product/msi-rtx-5060-ti-16g-ventus-2x-oc-plus/",
   "specs": "RTX 5060 Ti, 16GB GDDR7, dual fan",
-  "stock": "in_stock",
+  "stock": "in stock",
   "image": "https://www.alternate.be/p/1200x630/0/3/MSI_GeForce_RTX_5060_Ti_16G_VENTUS_2X_OC_PLUS_grafische_kaart@@100125330_31.jpg"
  },
  {
@@ -8063,7 +8063,7 @@
   "day": "2026-12-19",
   "url": "https://mdcomputers.in/product/asus-dual-graphics-card-rtx5070-o12g",
   "specs": "RTX 5070, 12GB GDDR7, 6144 CUDA cores, dual fan",
-  "stock": "in_stock",
+  "stock": "in stock",
   "image": "https://www.prevo.lt/images/uploader/as/428x571.g/asus-dual-geforce-rtx-5070-12gb-gddr7-oc-edition-nvidia-12-gb-geforce-rtx-5070-gddr7-hdmi-ports-quantity-1-pci-express-50-memory.png?v=1777417586"
  },
  {
@@ -8075,7 +8075,7 @@
   "day": "2026-12-19",
   "url": "https://bitkart.com/products/gigabyte-rtx-5060-ti-eagle-oc-ice-16gb-gddr7-graphics-card-bitkart",
   "specs": "RTX 5060 Ti, 16GB GDDR7, white",
-  "stock": "in_stock",
+  "stock": "in stock",
   "image": "https://img.terabyteshop.com.br/produto/g/placa-de-video-gigabyte-nvidia-geforce-rtx-5060-ti-eagle-oc-ice-16gb-gddr7-dlss-ray-tracing-gv-n506teagleoc-ice-16gd_237680.jpg"
  },
  {
@@ -8098,7 +8098,7 @@
   "day": "2026-12-19",
   "url": "https://mdcomputers.in/product/asus-prime-graphics-card-rtx5060ti-o16g?tracking=c3f87542b8",
   "specs": "RTX 5060 Ti, 16GB GDDR7, triple fan",
-  "stock": "in_stock",
+  "stock": "in stock",
   "image": "https://gomagcdn.ro/domains2/printerzone.ro/files/product/large/asus-prime-geforce-rtx-5060-ti-16gb-gddr7-oc-edition-802162.jpg"
  },
  {
@@ -8144,7 +8144,7 @@
   "url": "https://computechstore.in/product/powercolor-red-devil-rx-9070-xt/",
   "specs": "RX 9070 XT, 16GB GDDR6, triple fan",
   "image": "https://www.powercolor.com/Upload/images/Fan/RX_9070_XT_Red_Devil_Limited.png",
-  "stock": "in_stock"
+  "stock": "in stock"
  },
  {
   "category": "GPU",
@@ -8254,7 +8254,7 @@
   "day": "2026-12-19",
   "url": "https://www.primeabgb.com/online-price-reviews-india/asus-prime-rtx-5080-evo-oc-16gb-gddr7-graphics-card-prime-rtx5080-o16g-evo/",
   "specs": "RTX 5080, 16GB GDDR7, 10752 CUDA cores, triple fan",
-  "stock": "out_of_stock",
+  "stock": "out of stock",
   "image": "https://p.jarcomputers.com/1000x1000/65/asus-gf-rtx-5080-prime-vcrasus90yv0lx4m0na00_1000x1000.webp"
  },
  {
@@ -8304,7 +8304,7 @@
    "refresh_rate": "240Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://cdn.idealo.com/folder/Product/206167/5/206167598/s1_produktbild_max/lg-ultragear-27g850a-b.jpg"
  },
  {
@@ -8321,7 +8321,7 @@
    "refresh_rate": "75Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://file.hstatic.net/1000238589/file/man_hinh_may_tinh_lg_27qn880-b_27_inch_qhd_ips_75hz_afa6852653f74f72949678bca124503c.jpg"
  },
  {
@@ -8338,7 +8338,7 @@
    "refresh_rate": "360Hz",
    "panel": "QD-OLED"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/monitors/alienware/aw2725df/media-gallery/monitor-alienware-2725df-black-gallery-8.psd?fmt=png-alpha&wid=1200&hei=630"
  },
  {
@@ -8355,7 +8355,7 @@
    "refresh_rate": "240Hz",
    "panel": "QD-OLED"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://static.hungphatlaptop.com/wp-content/uploads/2026/04/Alienware-AW3425DW-QD-OLED-34-inch-WQHD-QD-OLED-240Hz-Curved-Features-05.jpeg"
  },
  {
@@ -8372,7 +8372,7 @@
    "refresh_rate": "240Hz",
    "panel": "QD-OLED"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://buyn.se/cdn/shop/files/Namnlosdesign-2025-01-13T113527.713.jpg?v=1736764567&width=3840"
  },
  {
@@ -8389,7 +8389,7 @@
    "refresh_rate": "240Hz",
    "panel": "QD-OLED"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://i.dell.com/assetlink/img/global/aw2725q-monitor-c-00030lf095-bk-dl16a4i-large.png?hei=1280&wid=1280"
  },
  {
@@ -8406,7 +8406,7 @@
    "refresh_rate": "75Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://www.mstronics.com/images/products/2026/05/1_1779950850.jpg"
  },
  {
@@ -8423,7 +8423,7 @@
    "refresh_rate": "60Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://press.asus.com/assets/w_1024,h_1024/4ba5b726-74bd-4b90-b106-acba6307282e/ProArt%20Display%206K%20PA32QCV_1.png"
  },
  {
@@ -8440,7 +8440,7 @@
    "refresh_rate": "540Hz",
    "panel": "OLED"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://img.yenieera22.com/cdn/1000/1-056d40.png"
  },
  {
@@ -8457,7 +8457,7 @@
    "refresh_rate": "180Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://hanoicomputercdn.com/media/product/81092_man_hinh_gaming_aoc_27g4_2.jpg"
  },
  {
@@ -8474,7 +8474,7 @@
    "refresh_rate": "240Hz",
    "panel": "QD-OLED"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://makeshop-multi-images.akamaized.net/cmjmsistore/itemimages/000000001052_PDnGEBr.png"
  },
  {
@@ -8491,7 +8491,7 @@
    "refresh_rate": "60Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://img.modxcomputers.com/modx/1753705092161-BenQ-GW2283-21.5-Inch-1080p-60Hz-IPS-2.jpg"
  },
  {
@@ -8508,7 +8508,7 @@
    "refresh_rate": "144Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://storage-asset.msi.com/global/picture/product/product_17762198366dcc2ff64dcbf9359dcad1e7ffbc963b.webp"
  },
  {
@@ -8525,7 +8525,7 @@
    "refresh_rate": "165Hz",
    "panel": "OLED"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/monitors/alienware/aw3926qw/media-gallery/monitor-aw3926qw-black-gallery-2.psd?fmt=png-alpha&wid=1200&hei=630"
  },
  {
@@ -8542,7 +8542,7 @@
    "refresh_rate": "480Hz",
    "panel": "OLED"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://img.pccomponentes.com/articles/1087/10874472/1884-monitor-oled-lg-ultragear-27gx790a-b-27-oled-qhd-2560x1440-480hz-003-ms-dp-21-hdr-400-review.jpg"
  },
  {
@@ -8559,7 +8559,7 @@
    "refresh_rate": "240Hz",
    "panel": "QD-OLED"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://storage.googleapis.com/stateless-gstylemag-com/2025/09/f0703ba1-ex271uz-left45.jpg"
  },
  {
@@ -8576,7 +8576,7 @@
    "refresh_rate": "240Hz",
    "panel": "OLED"
   },
-  "stock": "In Stock"
+  "stock": "in stock"
  },
  {
   "category": "Monitor",
@@ -8592,7 +8592,7 @@
    "refresh_rate": "165Hz",
    "panel": "VA"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://s1.cel.ro/images/mari/2023/10/19/Monitor-LED-AOC-Gaming-AGON-AG493UCX2-Curbat-49-inch-DQHD-VA-1-ms-165-Hz-USB-C-HDR-FreeSync-Premium-Pro-G-Sync-Compatible.jpg"
  },
  {
@@ -8609,7 +8609,7 @@
    "refresh_rate": "255Hz",
    "panel": "Fast IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://shop.clarioncomputers.in/storage/media/FYfWeeOWq09yXt1Mb9jZiO8VZ9SEba6oHU8RWEwe.jpg"
  },
  {
@@ -8626,7 +8626,7 @@
    "refresh_rate": "200Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://mygear.io.vn/media/lib/20-03-2025/mnhnhgamingaoc25g42e1.jpg"
  },
  {
@@ -8643,7 +8643,7 @@
    "refresh_rate": "240Hz",
    "panel": "Fast IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://wbpc.vn/wp-content/uploads/2025/08/AOC-24G11ZE.jpg"
  },
  {
@@ -8660,7 +8660,7 @@
    "refresh_rate": "250Hz",
    "panel": "VA"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/Monitor/2024/MAG32C6X/MAG32C6X-1-1024x1024.png"
  },
  {
@@ -8677,7 +8677,7 @@
    "refresh_rate": "240Hz",
    "panel": "QD-OLED"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://www.mynexusinfosys.com/wp-content/uploads/2026/05/MONBEQ93210__2.jpg"
  },
  {
@@ -8694,7 +8694,7 @@
    "refresh_rate": "500Hz",
    "panel": "QD-OLED"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://www.alternate.de/p/1200x630/8/3/BenQ_MOBIUZ_EX271QZ_QD_OLED__Gaming_Monitor@@100206138_1.jpg"
  },
  {
@@ -8711,7 +8711,7 @@
    "refresh_rate": "100Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://acf.geeknetic.es/cpi/imgp/products/24480/24480-lg-32u631a-b-31punto5-pulgadas-led-ips-qhd-100hz-1745946399.png?f=webp"
  },
  {
@@ -8728,7 +8728,7 @@
    "refresh_rate": "100Hz",
    "panel": "TN"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://lh3.googleusercontent.com/VKbnM5fp8e730LprsyKx8Z11Y-HFAr76pDFNvy8YtqiQJxgqkJQME2WxbYeohY_nSUMgAbVPKi_HdI8msFYBbnW2ieauLg"
  },
  {
@@ -8745,7 +8745,7 @@
    "refresh_rate": "144Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://doc.smarty.cz/pic/d_d1c4ced17032474288b935e81bf3d324-600-600.jpg"
  },
  {
@@ -8762,7 +8762,7 @@
    "refresh_rate": "120Hz",
    "panel": "VA"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://img.pchome.com.tw/cs/items/DSABTEA900JE4G6/l000002_1779951274.jpg"
  },
  {
@@ -8779,7 +8779,7 @@
    "refresh_rate": "200Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://shop.clarioncomputers.in/storage/media/moUcYR87Spb4rsmVjbSGfVYAxYAoOb4hrusEnuTN.jpg"
  },
  {
@@ -8796,7 +8796,7 @@
    "refresh_rate": "200Hz",
    "panel": "VA"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://yourshoppy.com/wp-content/uploads/2026/07/Acer-Nitro-ED340CUR-X0-3.webp"
  },
  {
@@ -8813,7 +8813,7 @@
    "refresh_rate": "100Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://m.media-amazon.com/images/I/71ppstgDBiL.jpg_BO30,255,255,255_UF900,850_SR1910,1000,0,C_QL100_.jpg"
  },
  {
@@ -8830,7 +8830,7 @@
    "refresh_rate": "180Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://d2j6dbq0eux0bg.cloudfront.net/images/40373910/products/750293638/4928395387.jpg"
  },
  {
@@ -8847,7 +8847,7 @@
    "refresh_rate": "200Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://smartbd.com/wp-content/uploads/2025/12/Acer-VG270-X1-Nitro-Gaming-Monitor-1.jpg"
  },
  {
@@ -8864,7 +8864,7 @@
    "refresh_rate": "60Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "http://ecommerce.datablitz.com.ph/cdn/shop/files/0195553951517.jpg?v=1693812049"
  },
  {
@@ -8881,7 +8881,7 @@
    "refresh_rate": "144Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://down-sg.img.susercontent.com/file/sg-11134207-7rdw2-m1ca5901j1xzb8"
  },
  {
@@ -8898,7 +8898,7 @@
    "refresh_rate": "60Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/g/6944d34bb85b65145d98e17b/27fm501-480x480.jpg"
  },
  {
@@ -8915,7 +8915,7 @@
    "refresh_rate": "200Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/monitors/s-series/se2425hg/dt-se2425hg-pdp-hotspots.psd?fmt=png-alpha&wid=1080&hei=810"
  },
  {
@@ -8932,7 +8932,7 @@
    "refresh_rate": "144Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://storage-asset.msi.com/global/picture/product/product_1756453557e935b9ee210276ce168319f0bdf0f354.webp"
  },
  {
@@ -8949,7 +8949,7 @@
    "refresh_rate": "100Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://www.pchouse.com.bd/image/cache/catalog/MSI/PRO-MP253-500x500.jpg"
  },
  {
@@ -8966,7 +8966,7 @@
    "refresh_rate": "100Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://media-cdn.bnn.in.th/422647/MSI-MONITOR-PRO-MP273QW-E2-IPS-2K-100Hz-SPK-White-1.jpg"
  },
  {
@@ -8983,7 +8983,7 @@
    "refresh_rate": "60Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://www.jib.co.th/img_master/product/original/20261102165835_0000085564_477_1.jpg"
  },
  {
@@ -9000,7 +9000,7 @@
    "refresh_rate": "144Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://editionsani.com/wp-content/uploads/2026/09/msi-pro-mp273-e14a-27-inch-full-hd-144hz-ips-monitor-galerie-02.webp"
  },
  {
@@ -9017,7 +9017,7 @@
    "refresh_rate": "60Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://media.reshift.nl/catalog/325C70832ABF1F0B3C185A9AAA166AFD1D6B2740"
  },
  {
@@ -9034,7 +9034,7 @@
    "refresh_rate": "144Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_179087919/fee_786_587_png"
  },
  {
@@ -9051,7 +9051,7 @@
    "refresh_rate": "60Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://static.komputronik.pl/product-picture/11/MONRD320UA-1.jpg"
  },
  {
@@ -9068,7 +9068,7 @@
    "refresh_rate": "165Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://media.gadgetbytenepal.com/2026/02/BenQ-MOBIUZ-EX271U-Monitor-Front-View.png"
  },
  {
@@ -9085,7 +9085,7 @@
    "refresh_rate": "100Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://ak-asset.jarir.com/akeneo-prod/asset/0/e/2/9/0e2972a3cb6e45a66619feb29601517fa01a4bac_663021.jpg"
  },
  {
@@ -9102,7 +9102,7 @@
    "refresh_rate": "144Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://shop.clarioncomputers.in/storage/media/E9ym8tq9eZkahtDIinNQZNz3wSYfr6W3sIhNh8gA.webp"
  },
  {
@@ -9119,7 +9119,7 @@
    "refresh_rate": "144Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://media.s-bol.com/KqnOr7lyMw5x/j2NVQ6B/550x421.jpg"
  },
  {
@@ -9136,7 +9136,7 @@
    "refresh_rate": "100Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://www.khancomputers.com.bd/media/2026/08/benq-gw2291-side-angle.webp"
  },
  {
@@ -9153,7 +9153,7 @@
    "refresh_rate": "60Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwc952a9b2/images/data/product/14/84e049/a96af85594b1fc46f28d7f076af144b5000a9ed9.jpg?sw=672"
  },
  {
@@ -9170,7 +9170,7 @@
    "refresh_rate": "60Hz",
    "panel": "IPS"
   },
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://shop.clarioncomputers.in/storage/media/i7LhGSG2X8IN1CIe1Auz1potnOkorImP7Lkmqdbq.jpg"
  },
  {
@@ -9182,7 +9182,7 @@
   "day": "2026-12-19",
   "url": "https://theitdepot.com/Hardware/Motherboard?limit=75",
   "specs": "LGA1700 / Z790 / DDR5 / Mini-ITX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://imagedelivery.net/g48cOmePXkt3VrLWURlstg/6772666b-65fd-4444-cb9e-236029769100/public"
  },
  {
@@ -9194,7 +9194,7 @@
   "day": "2026-12-19",
   "url": "https://theitdepot.com/Hardware/Motherboard?limit=75",
   "specs": "LGA1700 / B760 / DDR5 / Micro-ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://dlcdnwebimgs.asus.com/gain/d23ea259-30ac-4ebd-9340-89b978dd4744/w800"
  },
  {
@@ -9206,7 +9206,7 @@
   "day": "2026-12-19",
   "url": "https://theitdepot.com/Hardware/Motherboard?limit=75",
   "specs": "AM4 / B550 / DDR4 / Micro-ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://www.acadia-info.com/2419534-large_default/asus-prime-b550m-a-wifi-ii.jpg"
  },
  {
@@ -9218,7 +9218,7 @@
   "day": "2026-12-19",
   "url": "https://theitdepot.com/Hardware/Motherboard?limit=75",
   "specs": "AM5 / B650 / DDR5 / Micro-ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://ryutechpcstore.com/wp-content/uploads/2025/03/ASUS-PRIME-B650M-A-WIFI-II-2.webp"
  },
  {
@@ -9230,7 +9230,7 @@
   "day": "2026-12-19",
   "url": "https://theitdepot.com/Hardware/Motherboard?limit=75",
   "specs": "LGA1700 / H610 / DDR5 / Micro-ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://starcomp.in/wp-content/uploads/2025/03/PRIME-H610M-CS-5.webp"
  },
  {
@@ -9242,7 +9242,7 @@
   "day": "2026-12-19",
   "url": "https://theitdepot.com/Hardware/Motherboard?limit=75",
   "specs": "LGA1700 / H610 / DDR4 / Micro-ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://dlcdnwebimgs.asus.com/gain/b5ee3a2c-3d7a-43ae-b77d-843c720ed91d/w800"
  },
  {
@@ -9254,7 +9254,7 @@
   "day": "2026-12-19",
   "url": "https://theitdepot.com/Hardware/Motherboard?limit=75",
   "specs": "LGA1700 / H610 / DDR5 / Micro-ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://www.deltapage.com/web/image/product.image/3777/image_1024/Asus%20PRIME%20H610M-E%20D5%20DDR5%20Board%20-%20View%202?unique=65f5f8e"
  },
  {
@@ -9266,7 +9266,7 @@
   "day": "2026-12-19",
   "url": "https://theitdepot.com/Hardware/Motherboard?limit=75",
   "specs": "LGA1700 / H610 / DDR4 / Micro-ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://dlcdnwebimgs.asus.com/files/media/58dcabe5-0bbc-422d-8c5d-998873ffcaa9/img/core/fan/fan.png"
  },
  {
@@ -9278,7 +9278,7 @@
   "day": "2026-12-19",
   "url": "https://theitdepot.com/Hardware/Motherboard?limit=75",
   "specs": "AM5 / X670 / DDR5 / ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://www.eit.com.bd/storage/images/kpQ7104889826_5277618001%20(1).jpg"
  },
  {
@@ -9290,7 +9290,7 @@
   "day": "2026-12-19",
   "url": "https://theitdepot.com/Hardware/Motherboard?limit=75",
   "specs": "AM5 / B650 / DDR5 / Micro-ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://cdn.knv.rs/2025/01/26/815bdc3bf5e3b3456ef398990dd43d20.jpg"
  },
  {
@@ -9302,7 +9302,7 @@
   "day": "2026-12-19",
   "url": "https://theitdepot.com/Hardware/Motherboard?limit=75",
   "specs": "LGA1700 / H610 / DDR4 / Micro-ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://dlcdnwebimgs.asus.com/gain/032a3146-4cc5-46bd-8518-596c290ce697/w800/fwebp"
  },
  {
@@ -9314,7 +9314,7 @@
   "day": "2026-12-19",
   "url": "https://theitdepot.com/Hardware/Motherboard?limit=75",
   "specs": "AM5 / X670E / DDR5 / ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://dlcdnwebimgs.asus.com/files/media/73E14570-F89F-4CAB-A4AA-5F75C37F5A1E/v1/img/kv/ROG-Strix-X670E-A-Gaming.png"
  },
  {
@@ -9326,7 +9326,7 @@
   "day": "2026-12-19",
   "url": "https://theitdepot.com/Hardware/Motherboard?limit=75",
   "specs": "AM5 / A620 / DDR5 / Micro-ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://www.avxperten.sk/images/product/115679/800x800/2.jpg"
  },
  {
@@ -9338,7 +9338,7 @@
   "day": "2026-12-19",
   "url": "https://theitdepot.com/Hardware/Motherboard?limit=75",
   "specs": "AM5 / A620 / DDR5 / Micro-ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://www.awd-it.co.uk/media/wysiwyg/798-7F3-FFF_4.png"
  },
  {
@@ -9350,7 +9350,7 @@
   "day": "2026-12-19",
   "url": "https://theitdepot.com/Hardware/Motherboard?limit=75",
   "specs": "AM5 / B650 / DDR5 / ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://static.komputronik.pl/product-picture/11/PLTUFGAMB650PL-1.jpg"
  },
  {
@@ -9362,7 +9362,7 @@
   "day": "2026-12-19",
   "url": "https://theitdepot.com/Hardware/Motherboard?limit=75",
   "specs": "AM5 / B650 / DDR5 / ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://rpc.lt/wp-content/uploads/kosatec/kosatec-129800-8.webp"
  },
  {
@@ -9374,7 +9374,7 @@
   "day": "2026-12-19",
   "url": "https://theitdepot.com/Hardware/Motherboard?limit=75",
   "specs": "AM5 / B650 / DDR5 / Micro-ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://img-artline.ams3.cdn.digitaloceanspaces.com/images/products/25402/gallery/266164/gallery_1717665967530539_0.webp"
  },
  {
@@ -9386,7 +9386,7 @@
   "day": "2026-12-19",
   "url": "https://theitdepot.com/Hardware/Motherboard?limit=75",
   "specs": "AM5 / B650 / DDR5 / Micro-ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://dlcdnwebimgs.asus.com/files/media/887b3ca1-93e0-4a35-9771-c4c8153e55cc/V1/img/kv-main.png"
  },
  {
@@ -9398,7 +9398,7 @@
   "day": "2026-12-19",
   "url": "https://theitdepot.com/Hardware/Motherboard?limit=75",
   "specs": "AM5 / X670E / DDR5 / ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://files.pccasegear.com/UserFiles/TUF-GAMING-X670E-PLUS-asus-tuf-gaming-x670e-plus-ddr5-motherboard-product4.jpg"
  },
  {
@@ -9410,7 +9410,7 @@
   "day": "2026-12-19",
   "url": "https://theitdepot.com/Hardware/Motherboard?limit=75",
   "specs": "AM5 / X670E / DDR5 / ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://press.asus.com/assets/w_2400,h_2400/76fbdb0a-cc9b-44fb-bb1c-45b3c24118a2/2-TUF-GAMING-X670E-PLUS-WIFI-3D-1.png"
  },
  {
@@ -9422,7 +9422,7 @@
   "day": "2026-12-19",
   "url": "https://theitdepot.com/Hardware/Motherboard?limit=75",
   "specs": "AM4 / B550 / DDR4 / Micro-ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://media.ipcstore.net/img/21230174_2.jpg"
  },
  {
@@ -9434,7 +9434,7 @@
   "day": "2026-12-19",
   "url": "https://theitdepot.com/Hardware/Motherboard?limit=75",
   "specs": "LGA1700 / B760 / DDR5 / Micro-ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://assets.kogan.com/images/technopoint/THN-MBG-B760MAORUSPROAX/2-e1b3b3138b-mbg-b760maorusproax.jpg?auto=webp&bg-color=fff&canvas=753%2C502&fit=bounds&height=502&quality=90&width=753"
  },
  {
@@ -9446,7 +9446,7 @@
   "day": "2026-12-19",
   "url": "https://www.theitdepot.com/Hardware/Motherboard?limit=50&page=3",
   "specs": "LGA1700 / Z790 / DDR5 / Micro-ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://kolshzin.com/wp-content/uploads/2024/04/Z790M-AORUS-ELITE-AX-02.png"
  },
  {
@@ -9458,7 +9458,7 @@
   "day": "2026-12-19",
   "url": "https://www.theitdepot.com/Hardware/Motherboard?limit=50&page=3",
   "specs": "AM5 / B650 / DDR5 / ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://www.singular.com.cy/images/ab__webp/detailed/372/MSI_B650_GAMING_PLUS_WIFI_Motherboard_ATX_Socket_AM5_7E26001R-896383_jpg.webp"
  },
  {
@@ -9470,7 +9470,7 @@
   "day": "2026-12-19",
   "url": "https://www.theitdepot.com/Hardware/Motherboard?limit=50&page=3",
   "specs": "AM5 / B650 / DDR5 / Micro-ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/1200/1200/productimage/784956289/784956289_4_MC/57331dc7d95747f38b3013b3808b84f1.jpg"
  },
  {
@@ -9482,7 +9482,7 @@
   "day": "2026-12-19",
   "url": "https://www.theitdepot.com/Hardware/Motherboard?limit=50&page=3",
   "specs": "LGA1700 / B760 / DDR5 / Micro-ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://www.lanbay.ru/_next/image?url=https%3A%2F%2Flanbay.ru%2Fstatic%2F3logic%2F1793147538578-253465-3.jpg&w=828&q=75"
  },
  {
@@ -9494,7 +9494,7 @@
   "day": "2026-12-19",
   "url": "https://www.theitdepot.com/Hardware/Motherboard?limit=50&page=3",
   "specs": "LGA1700 / B760 / DDR5 / Micro-ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://p.jarcomputers.com/1000x1000/98/msi-b760m-project-zero-911-mbimsi9117e14004_2_1000x1000.webp"
  },
  {
@@ -9506,7 +9506,7 @@
   "day": "2026-12-19",
   "url": "https://www.theitdepot.com/Hardware/Motherboard?limit=50&page=3",
   "specs": "AM5 / B650 / DDR5 / Micro-ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://www.ezpzsolutions.in/wp-content/uploads/2022/10/MSI-MAG-B650M-Mortar-Wifi-4.jpg"
  },
  {
@@ -9518,7 +9518,7 @@
   "day": "2026-12-19",
   "url": "https://www.theitdepot.com/Hardware/Motherboard?limit=50&page=3",
   "specs": "LGA1700 / B760 / DDR5 / ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://umbxaeekjwjdwkxadjvs.supabase.co/storage/v1/object/public/product-images/_v/960/cc770321-05c4-407d-8fcf-ee1ee2e076cf/gallery-1789553308701-ckrv66ls.webp#o=webp"
  },
  {
@@ -9530,7 +9530,7 @@
   "day": "2026-12-19",
   "url": "https://www.theitdepot.com/Hardware/Motherboard?limit=50&page=3",
   "specs": "LGA1700 / B760 / DDR5 / Micro-ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://storage-asset.msi.com/global/picture/product/product_16727370415ad2c8c33a36a2606fb726e9bd07d9b0.webp"
  },
  {
@@ -9542,7 +9542,7 @@
   "day": "2026-12-19",
   "url": "https://www.theitdepot.com/Hardware/Motherboard?limit=50&page=3",
   "specs": "LGA1700 / B760 / DDR5 / Micro-ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://storage-asset.msi.com/global/picture/image/feature/mb/B760M/mag-b760m-mortar-wifi/msi-b760m-mortar-wifi-motherboard.png"
  },
  {
@@ -9554,7 +9554,7 @@
   "day": "2026-12-19",
   "url": "https://www.theitdepot.com/Hardware/Motherboard?limit=50&page=3",
   "specs": "LGA1700 / B760 / DDR5 / Micro-ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://shop.clarioncomputers.in/storage/media/02MWePXkRZaSfFaMIrVkVVp9cX0ksQ5XSUBQ2nWD.webp"
  },
  {
@@ -9566,7 +9566,7 @@
   "day": "2026-12-19",
   "url": "https://www.theitdepot.com/Hardware/Motherboard?limit=50&page=3",
   "specs": "AM5 / X670E / DDR5 / ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://img.bobshop.co.za/f_auto,q_auto:eco,c_fit,w_800,h_800,d_notfound.png/https%3A%2F%2Fwww.cliqtosave.com%2Fmedia%2Fcatalog%2Fproduct%2Fm%2Fa%2Fmagx670etomahawkwifi_wr_02.jpeg"
  },
  {
@@ -9578,7 +9578,7 @@
   "day": "2026-12-19",
   "url": "https://www.theitdepot.com/Hardware/Motherboard?limit=50&page=3",
   "specs": "LGA1700 / Z790 / DDR4 / ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://pcc.tech-america.com/dd2/img/item/A-1500x1500/8742085.jpg"
  },
  {
@@ -9590,7 +9590,7 @@
   "day": "2026-12-19",
   "url": "https://www.theitdepot.com/Hardware/Motherboard?limit=50&page=3",
   "specs": "AM5 / B650 / DDR5 / ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://static01.galaxus.com/productimages/2/9/4/2/2/7/9/5/9/8/4/8/8/6/4/6/0/3/9/019b2e74-3223-7b4b-8b0c-72857a64381f_720.jpeg"
  },
  {
@@ -9602,7 +9602,7 @@
   "day": "2026-12-19",
   "url": "https://www.theitdepot.com/Hardware/Motherboard?limit=50&page=3",
   "specs": "AM5 / B650 / DDR5 / ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://c1.neweggimages.com/productimage/nb1280/ADFRD25081513FZO2C7.jpg"
  },
  {
@@ -9614,7 +9614,7 @@
   "day": "2026-12-19",
   "url": "https://www.theitdepot.com/Hardware/Motherboard?limit=50&page=3",
   "specs": "AM5 / B650 / DDR5 / Mini-ITX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://emercadohub.com/assets/products/44fb910a-24c7-547c-96cb-4b97a4d792cf/4.jpg"
  },
  {
@@ -9626,7 +9626,7 @@
   "day": "2026-12-19",
   "url": "https://www.theitdepot.com/Hardware/Motherboard?limit=50&page=3",
   "specs": "AM5 / B650 / DDR5 / ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://storage-asset.msi.com/global/picture/product/product_1664781998a2d5322825fd21fcbd7062e1ddea470c.webp"
  },
  {
@@ -9638,7 +9638,7 @@
   "day": "2026-12-19",
   "url": "https://www.theitdepot.com/Hardware/Motherboard?limit=50&page=3",
   "specs": "AM5 / B650 / DDR5 / ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://media.reshift.nl/catalog/FB3CEF0139D0572D99733C51FBB4AD904D3B10F0"
  },
  {
@@ -9650,7 +9650,7 @@
   "day": "2026-12-19",
   "url": "https://www.theitdepot.com/Hardware/Motherboard?limit=50&page=3",
   "specs": "AM5 / B650 / DDR5 / Micro-ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://www.komptech24.pl/images/jf976/28000-29000/Plyta-MSI-PRO-B650M-B-AMD-B650DDR5SATA3M-2USB3-0PCIe4-0AM5mAT_%5B28482%5D_1200.jpg"
  },
  {
@@ -9662,7 +9662,7 @@
   "day": "2026-12-19",
   "url": "https://www.theitdepot.com/Hardware/Motherboard?limit=50&page=3",
   "specs": "LGA1700 / B760 / DDR5 / ATX",
-  "stock": "In stock",
+  "stock": "in stock",
   "image": "https://storage-asset.msi.com/global/picture/product/product_16733441632598438b89c536cce8d069114790b8e3.webp"
  },
  {
@@ -10103,7 +10103,7 @@
    "rating": "80 Plus Gold",
    "modular": "Fully Modular"
   },
-  "stock": "OutOfStock",
+  "stock": "out of stock",
   "image": "https://static.proline.pl/i/p/949858/seasonic-prime-g-850w_0.jpg"
  },
  {
@@ -10119,7 +10119,7 @@
    "rating": "80 Plus Gold",
    "modular": "Fully Modular"
   },
-  "stock": "OutOfStock",
+  "stock": "out of stock",
   "image": "https://meee.com.tw/5QuIxho.jpg"
  },
  {
@@ -10135,7 +10135,7 @@
    "rating": "80 Plus Gold",
    "modular": "Fully Modular"
   },
-  "stock": "OutOfStock",
+  "stock": "out of stock",
   "image": "https://product.hstatic.net/1000333506/product/30048_rog_strix_650g_09_69ff3ec885c941958f1932533070016c_1024x1024.png"
  },
  {
@@ -10151,7 +10151,7 @@
    "rating": "80 Plus Gold",
    "modular": "Fully Modular"
   },
-  "stock": "OutOfStock",
+  "stock": "out of stock",
   "image": "https://neocomputer.md/image/cache/catalog/products/ai-products/99874/img99874_1-1200x600.jpg"
  },
  {
@@ -10167,7 +10167,7 @@
    "rating": "80 Plus Gold",
    "modular": "Fully Modular"
   },
-  "stock": "OutOfStock",
+  "stock": "out of stock",
   "image": "https://cdn.thefpsreview.com/wp-content/uploads/2023/08/antec-1300w-neoeco-gold-m-atx-3-0-pcie5-0-angled-feature-image-1024x576.jpg.webp"
  },
  {
@@ -10199,7 +10199,7 @@
    "rating": "80 Plus Gold",
    "modular": "Non-Modular"
   },
-  "stock": "OutOfStock",
+  "stock": "out of stock",
   "image": "https://www.primeabgb.com/wp-content/uploads/2026/10/DeepCool-Gamer-Storm-PN750D-750W-Gold-ATX-3.1-SMPS-R-PN750D-FC0B-JGIN-V2.jpg"
  },
  {
@@ -10446,7 +10446,7 @@
    "rating": "80 Plus Gold",
    "modular": "Fully Modular"
   },
-  "stock": "OutOfStock",
+  "stock": "out of stock",
   "image": "https://wo.ua/upload/resize_cache/iblock/4ac/790_790_1/jjepqqkobc1tbhmzzkyuxhszyr92v09r.jpg"
  },
  {
@@ -10525,7 +10525,7 @@
    "rating": "80 Plus Gold",
    "modular": "Fully Modular"
   },
-  "stock": "OutOfStock",
+  "stock": "out of stock",
   "image": "https://product.hstatic.net/200000420363/product/1675323727_9cd144ca1cdb19ef2c34_2d02ccdbef4a4f61a7fb4c93c5444b06_master.jpg"
  },
  {
@@ -10619,7 +10619,7 @@
   "day": "2026-12-19",
   "url": "https://mdcomputers.in/product/teamgroup-ram-expert-ddr5-32gb-ctced532g6000hc38gdc01?page=490",
   "specs": "32GB (2x16GB) DDR5 6000MHz CL38",
-  "stock": "OutOfStock",
+  "stock": "out of stock",
   "image": "https://files.pccasegear.com/images/CTCED532G6000HC38GDC01-thumb.jpg"
  },
  {
@@ -10679,7 +10679,7 @@
   "day": "2026-12-19",
   "url": "https://mdcomputers.in/product/acer-predator-ram-vesta-ii-32gb-bl-9bwwr-379/ram/desktop-ram?limit=20",
   "specs": "32GB (2x16GB) DDR5 6000MHz CL32",
-  "stock": "OutOfStock",
+  "stock": "out of stock",
   "image": "https://images.rappi.pe/products/1744066671609_1744066656425_1744066656363.jpg"
  },
  {
@@ -10715,7 +10715,7 @@
   "day": "2026-12-19",
   "url": "https://sclgaming.in/product/acer-predator-vesta-ii-rgb-64gb-32gbx2-ddr5-6000mhz-desktop-ram-silver-bl-9bwwr-371/",
   "specs": "64GB (2x32GB) DDR5 6000MHz CL30",
-  "stock": "OutOfStock",
+  "stock": "out of stock",
   "image": "https://28bit.ru/wa-data/public/shop/products/65/91/29165/images/96938/96938.970.webp"
  },
  {
@@ -10786,7 +10786,7 @@
   "day": "2026-12-19",
   "url": "https://sclgaming.in/product/g-skill-desktop-ram-trident-z5-rgb-series-64gb-32gbx2-ddr5-6000mhz-matte-black-f5-6000j3636f32gx2-tz5rk/",
   "specs": "64GB (2x32GB) DDR5 6000MHz CL36",
-  "stock": "OutOfStock",
+  "stock": "out of stock",
   "image": "https://m.media-amazon.com/images/I/61UwHpj3J4L._AC_US1400_.jpg"
  },
  {
@@ -10810,7 +10810,7 @@
   "day": "2026-12-19",
   "url": "https://mdcomputers.in/product/teamgroup-ram-t-force-delta-rgb-tf3d432g3200hc16fdc01?sort=p.sort_order&order=ASC&page=495",
   "specs": "32GB (2x16GB) DDR4 3200MHz CL16",
-  "stock": "OutOfStock",
+  "stock": "out of stock",
   "image": "https://files.pccasegear.com/images/1788406641-TF3D432G3200HC16FDC01-thb.jpg"
  },
  {
@@ -10822,7 +10822,7 @@
   "day": "2026-12-19",
   "url": "https://mdcomputers.in/product/acer-predator-ram-vesta-32gb-bl-9bwwr-297",
   "specs": "32GB (2x16GB) DDR4 3200MHz CL16",
-  "stock": "OutOfStock",
+  "stock": "out of stock",
   "image": "https://grupodecme.com/cdn/shop/files/3c42a818-d8b2-4698-8b33-43b26c716476_700x700.jpg?v=1760116048"
  },
  {
@@ -10834,7 +10834,7 @@
   "day": "2026-12-19",
   "url": "https://mdcomputers.in/product/thermaltake-ram-toughram-rgb-32gb-ddr4-r022d416gx2-3600c18a",
   "specs": "32GB (2x16GB) DDR4 3600MHz CL18",
-  "stock": "OutOfStock",
+  "stock": "out of stock",
   "image": "https://acf.geeknetic.es/cpi/imgp/products/13623/13623-thermaltake-toughram-white-rgb-ddr4-3600-pc4-28800-2x16gb-32gb-cl18-1725589080.png"
  },
  {
@@ -10846,7 +10846,7 @@
   "day": "2026-12-19",
   "url": "https://modxcomputers.com/product/hp-v10-16gb-8gbx2-rgb-ddr4-cl14-3200mhz-ram-/",
   "specs": "16GB (2x8GB) DDR4 3200MHz CL14",
-  "stock": "OutOfStock",
+  "stock": "out of stock",
   "image": "https://m.media-amazon.com/images/I/71IIlil-6WL._SL1500_.jpg"
  },
  {
@@ -10858,7 +10858,7 @@
   "day": "2026-12-19",
   "url": "https://sclgaming.in/product/teamgroup-t-force-delta-rgb-16gb-8gbx2-ddr4-3200mhz-ram-white-tf4d416g3200hc16cdc01/",
   "specs": "16GB (2x8GB) DDR4 3200MHz CL16",
-  "stock": "OutOfStock",
+  "stock": "out of stock",
   "image": "https://m.media-amazon.com/images/I/41tN3ylu6VS._SL500_.jpg"
  },
  {
@@ -10870,7 +10870,7 @@
   "day": "2026-12-19",
   "url": "https://sclgaming.in/product/adata-xpg-spectrix-d60g-rgb-16gb-8gbx2-ddr4-3600mhz-desktop-ram-ax4u36008g18i-dt60/",
   "specs": "16GB (2x8GB) DDR4 3600MHz CL18",
-  "stock": "OutOfStock",
+  "stock": "out of stock",
   "image": "https://files.pccasegear.com/UserFiles/AX4U360038G18A-DT60-adata-xpg-spectrix-d60g-rgb-16gb-2x8gb-3600mhz-cl18-ddr4-grey-product.jpg"
  },
  {
@@ -10882,7 +10882,7 @@
   "day": "2026-12-19",
   "url": "https://sclgaming.in/product/thermaltake-toughram-rgb-16gb-8gbx2-ddr4-3600mhz-desktop-ram-white-r022d408gx2-3600c18a/",
   "specs": "16GB (2x8GB) DDR4 3600MHz CL18",
-  "stock": "OutOfStock",
+  "stock": "out of stock",
   "image": "https://files.pccasegear.com/images/1574029648-R022D408GX2-3600C18A-thb.jpg"
  },
  {
@@ -10894,7 +10894,7 @@
   "day": "2026-12-19",
   "url": "https://mdcomputers.in/product/g-skill-ram-trident-z5-neo-32gb-ddr5-f5-6000j3636f16gx2-tz5nrw/ram/desktop-ram",
   "specs": "32GB (2x16GB) DDR5 6000MHz CL36",
-  "stock": "OutOfStock",
+  "stock": "out of stock",
   "image": "https://cdn.mwave.com.au/images/400/gskill_trident_z5_neo_rgb_32gb_2x_16gb_ddr5_6000mhz_amd_intel_ready_memory_white_ac85113_35050.jpg"
  },
  {
@@ -10906,7 +10906,7 @@
   "day": "2026-12-19",
   "url": "https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-32gb-ddr5-ax5u6400c3216g-dtlabrbk/ram/desktop-ram",
   "specs": "32GB (2x16GB) DDR5 6400MHz CL32",
-  "stock": "OutOfStock",
+  "stock": "out of stock",
   "image": "https://img.telemart.ua/640020-789658-product_popup/adata-ddr5-32gb-2x16gb-6400mhz-xpg-lancer-blade-rgb-black-ax5u6400c3216g-dtlabrbk.jpg"
  },
  {
@@ -10918,7 +10918,7 @@
   "day": "2026-12-19",
   "url": "https://mdcomputers.in/product/adata-ram-xpg-lancer-48gb-ddr5-ax5u7200c3424g-dclarrog/ram/desktop-ram",
   "specs": "48GB (2x24GB) DDR5 7200MHz CL34",
-  "stock": "OutOfStock",
+  "stock": "out of stock",
   "image": "https://gamesncomps.com/wp-content/uploads/2024/09/7.jpg"
  },
  {
@@ -10930,7 +10930,7 @@
   "day": "2026-12-19",
   "url": "https://mdcomputers.in/product/acer-predator-ram-pallas-ii-64gb-bl-9bwwr-437/ram/desktop-ram",
   "specs": "64GB (2x32GB) DDR5 6000MHz CL30",
-  "stock": "OutOfStock",
+  "stock": "out of stock",
   "image": "https://images.pcel.com/600/Hardware-Memorias-DDR-Acer-BL-9BWWR-374-488914-EMxQm2wy0AZ4oJh7.jpg"
  },
  {
@@ -10942,7 +10942,7 @@
   "day": "2026-12-19",
   "url": "https://mdcomputers.in/product/corsair-ram-vengeance-64gb-ddr5-cmk64gx5m2b5200z40/ram/desktop-ram",
   "specs": "64GB (2x32GB) DDR5 5200MHz CL40",
-  "stock": "OutOfStock",
+  "stock": "out of stock",
   "image": "https://img.telemart.ua/516765-663350-product_popup/corsair-ddr5-64gb-2x32gb-5200mhz-vengeance-black-cmk64gx5m2b5200z40.png"
  },
  {
@@ -10954,7 +10954,7 @@
   "day": "2026-12-19",
   "url": "https://mdcomputers.in/product/ram/desktop-ram/teamgroup-ram-t-force-delta-rgb-ff3d564g5600hc36bdc01",
   "specs": "64GB (2x32GB) DDR5 5600MHz CL36",
-  "stock": "OutOfStock",
+  "stock": "out of stock",
   "image": "https://starcomp.in/wp-content/uploads/2025/02/0602202567a449c11994b.jpeg"
  },
  {
@@ -10990,7 +10990,7 @@
   "url": "https://mdcomputers.in/product/corsair-ram-dominator-titanium-rgb-cmp64gx5m2b6000z30/ram/desktop-ram",
   "specs": "64GB (2x32GB) DDR5 6000MHz CL30",
   "image": "https://mdcomputers.in/image/catalog/memory/corsair/cmp64gx5m2b6000z30/corsair-cmp64gx5m2b6000z30-dominator-titanium-rgb-_02.jpg",
-  "stock": "OutOfStock"
+  "stock": "out of stock"
  },
  {
   "category": "SSD",
@@ -11775,7 +11775,7 @@
   "day": "2026-12-19",
   "url": "https://mdcomputers.in/product/montech-sky-two-argb-white-mid-tower-cabinet",
   "specs": "ATX/Micro-ATX/Mini-ITX mid-tower, white, 4x ARGB PWM fans pre-installed, GPU up to 400mm, CPU cooler up to 168mm, top 360mm radiator support",
-  "stock": "Out of Stock",
+  "stock": "out of stock",
   "image": "https://img.terabyteshop.com.br/produto/g/gabinete-gamer-montech-sky-two-argb-mid-tower-vidro-temperado-atx-white-sem-fonte-com-4-fans_156826.jpg"
  },
  {
@@ -11787,7 +11787,7 @@
   "day": "2026-12-19",
   "url": "https://mdcomputers.in/product/montech-king-95-pro-argb-white-mid-tower-cabinet",
   "specs": "ATX/Micro-ATX/Mini-ITX dual-chamber mid-tower, white curved tempered glass, 6 ARGB PWM fans + hub, GPU up to 420mm, top 360mm radiator support",
-  "stock": "Out of Stock",
+  "stock": "out of stock",
   "image": "https://img.terabyteshop.com.br/produto/g/gabinete-gamer-montech-king-95-pro-argb-mid-tower-vidro-temperado-atx-white-sem-fonte-com-6-fans_185246.jpg"
  },
  {
@@ -11799,7 +11799,7 @@
   "day": "2026-12-19",
   "url": "https://mdcomputers.in/product/cabinet/full-tower-cabinet/corsair-7000d-airflow-full-tower-cabinet-cc-9011218-ww?sort=p.price",
   "specs": "Full-tower ATX, black, 3x 140mm AirGuide fans included, tempered glass side panel, GPU up to 450mm, radiator support up to 480mm",
-  "stock": "Out of Stock",
+  "stock": "out of stock",
   "image": "https://plecom.imgix.net/iil-261827-646796.jpg?w=600&h=600"
  },
  {
@@ -11811,7 +11811,7 @@
   "day": "2026-12-19",
   "url": "https://mdcomputers.in/product/ant-esports-cypher-g5-white-mid-tower-cabinet/",
   "specs": "ATX/M-ATX/M-ITX open-frame mid-tower, white, dual tempered glass, 5x ARGB fans pre-installed, GPU up to 330mm, 240mm top radiator support",
-  "stock": "Out of Stock",
+  "stock": "out of stock",
   "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/ant-esports/cabinet/cypher-g5/cypher-g5-21-800x800.JPG"
  },
  {
@@ -11823,7 +11823,7 @@
   "day": "2026-12-19",
   "url": "https://mdcomputers.in/product/lian-li-o11-dynamic-mini-v2-flow-white-mid-tower-cabinet",
   "specs": "ATX/M-ATX/Mini-ITX + ATX back-connect, white pillar-less tempered glass, 5 reverse-blade PWM fans, GPU up to 400mm, top 360mm radiator support",
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://www.caseking.de/on/demandware.static/-/Sites-master-catalog-caseking/default/dwd6605b4b/images/data/product/GELI/GELI-980/GELI-980_bb3d9734018f89654dd925fad3d1bfa77475b795.jpg"
  },
  {
@@ -11835,7 +11835,7 @@
   "day": "2026-12-19",
   "url": "https://elitehubs.com/collections/pc-cabinet/products/hyte-y70-touch-infinite-e-atx-mid-tower-cabinet-black",
   "specs": "E-ATX/ATX/mATX/ITX dual-chamber mid-tower, black, 14.5-inch 2.5K 60Hz touchscreen, PCIe 4.0 riser included, GPU up to 422mm, 360mm radiator support",
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://www.sv-comp.com/image/cache/catalog/HYTE/Y70%20BLACK/11-900x900.jpg"
  },
  {
@@ -11847,7 +11847,7 @@
   "day": "2026-12-19",
   "url": "https://elitehubs.com/products/thermaltake-the-tower-250-mitx-mini-tower-cabinet-black",
   "specs": "Mini-ITX mini-tower, black, 2x CT120 fans pre-installed, GPU up to 360mm, CPU cooler up to 210mm, 360mm AIO radiator support",
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://jib.co.th/img_master/product/original/2025020414321474153_1.jpg"
  },
  {
@@ -11859,7 +11859,7 @@
   "day": "2026-12-19",
   "url": "https://elitehubs.com/products/thermaltake-cte-e600-mx-snow-e-atx-mid-tower-cabinet-white",
   "specs": "E-ATX/ATX/Micro-ATX/Mini-ITX dual-chamber mid-tower, snow white, tempered glass, GPU up to 443.8mm, 420mm radiator support, PCIe 4.0 riser included",
-  "stock": "Out of Stock",
+  "stock": "out of stock",
   "image": "https://www.avxperten.dk/images/product/123811/original/fb4b9440-5c73-481e-bee6-aaa403259eb9.webp"
  },
  {
@@ -11871,7 +11871,7 @@
   "day": "2026-12-19",
   "url": "https://elitehubs.com/products/antec-torque-white-e-atx-mid-tower-cabinet",
   "specs": "E-ATX/ATX/Micro-ATX/ITX open-frame mid-tower, white aluminium, 4mm tempered glass both sides, GPU up to 450mm, 360mm radiator support",
-  "stock": "Out of Stock",
+  "stock": "out of stock",
   "image": "https://c1.neweggimages.com/productimage/nb1280/11-129-248-V89.jpg"
  },
  {
@@ -11883,7 +11883,7 @@
   "day": "2026-12-19",
   "url": "https://elitehubs.com/products/ant-esports-cypher-k9-argb-atx-mid-tower-cabinet-black",
   "specs": "ATX/M-ATX/M-ITX open-frame mid-tower, black, 4x 120mm ARGB ring fans pre-installed, GPU up to 450mm, up to 480mm radiator support, wall-mount capable",
-  "stock": "In Stock"
+  "stock": "in stock"
  },
  {
   "category": "Cabinet",
@@ -11894,7 +11894,7 @@
   "day": "2026-12-19",
   "url": "https://elitehubs.com/products/phanteks-evolv-shift-xt-m-itx-cabinet-stain-black",
   "specs": "Mini-ITX SFF extendable chassis, satin black aluminium, PCIe 4.0 riser included, GPU up to 324mm triple-slot, 240mm top radiator support in extended mode",
-  "stock": "Out of Stock",
+  "stock": "out of stock",
   "image": "https://acf.geeknetic.es/cpi/imgp/products/19656/19656-phanteks-evolv-shift-xt-d-rgb-mini-itx-usb-c-31-negra-1734978495.png"
  },
  {
@@ -11906,7 +11906,7 @@
   "day": "2026-12-19",
   "url": "https://www.vedantcomputers.com/corsair-obsidian-series-750d-airflow-edition-full-tower-atx-case-black-cc-9011078-ww",
   "specs": "Full-tower, E-ATX/ATX/Micro-ATX/XL-ATX/Mini-ITX, black steel/brushed aluminium, 3x AF140L fans included, GPU up to 450mm, top 360mm radiator support",
-  "stock": "Out of Stock",
+  "stock": "out of stock",
   "image": "https://assets.corsair.com/image/upload/c_limit,f_auto,q_85,w_1600,h_1600/products/Cases/CC-9011078-WW/Gallery/750D_AF_001.webp"
  },
  {
@@ -11918,7 +11918,7 @@
   "day": "2026-12-19",
   "url": "https://www.vedantcomputers.com/corsair-carbide-series-spec-01-led-mid-tower-gaming-case-red-cc-9011050-ww",
   "specs": "ATX/Micro-ATX/Mini-ITX mid-tower, red LED 120mm front fan included, side panel window, GPU up to 420mm, CPU cooler up to 150mm",
-  "stock": "Out of Stock",
+  "stock": "out of stock",
   "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/corsair/cabinet/cc-9011050-ww/cc-9011050-ww-1-350x350.jpg"
  },
  {
@@ -11930,7 +11930,7 @@
   "day": "2026-12-19",
   "url": "https://computechstore.in/product/nzxt-h7-flow-rgb-2024-white/",
   "specs": "E-ATX/ATX/M-ATX/M-ITX mid-tower, white mesh airflow panels, F360 RGB Core fan pre-installed, up to 10 fans, 420mm front / 360mm top radiator support",
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://uploads.allstars.com.sg/eshop-media/pphotos-stock/nzxt-h7-flow-rgb-white-1.jpg"
  },
  {
@@ -11942,7 +11942,7 @@
   "day": "2026-12-19",
   "url": "https://computechstore.in/product/thermaltake-the-tower-500-black/",
   "specs": "E-ATX (up to 12x12 inch)/ATX vertical mid-tower, black, three 4mm tempered glass panels, 2x 120mm fans pre-installed, 360mm AIO radiator support",
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://c.scdn.gr/images/sku_images/062510/62510135/xlarge_20220721155520_2eb9ea62.jpeg"
  },
  {
@@ -11954,7 +11954,7 @@
   "day": "2026-12-19",
   "url": "https://computechstore.in/product/phanteks-nv7-d-rgb-e-atx-matte-white/",
   "specs": "E-ATX full-tower, matte white, tempered glass front/side, up to 12 fans or four radiators, GPU up to 450mm, D-RGB controller + ARGB strips included",
-  "stock": "Out of Stock",
+  "stock": "out of stock",
   "image": "https://c1.neweggimages.com/productimage/nb640/11-854-123-01.jpg"
  },
  {
@@ -11967,7 +11967,7 @@
   "url": "https://mdcomputers.in/product/ant-esports-ice-glow-360mm-white-liquid-cooler",
   "specs": "360mm AIO liquid cooler, white, ARGB tubing/pump/fans, 3x 120mm PWM fans, Intel LGA1700/1200/115x/2011/2066 + AMD AM5/AM4",
   "image": "https://antesports.com/wp-content/uploads/2024/01/ICEGlow-360-Banner-1-scaled.jpg?x63086",
-  "stock": "In Stock"
+  "stock": "in stock"
  },
  {
   "category": "Cooler",
@@ -11978,7 +11978,7 @@
   "day": "2026-12-19",
   "url": "https://www.primeabgb.com/online-price-reviews-india/asus-rog-ryujin-iii-360-argb-extreme-360mm-cpu-liquid-cooler-rog-ryujin-iii-360-argb-extreme/",
   "specs": "360mm AIO liquid cooler, Asetek Emma Gen8 V2 pump, 3.5-inch 640x480 LCD, magnetic ARGB fans, Intel LGA1851/1700/1200/115x + AMD AM5/AM4",
-  "stock": "In Stock",
+  "stock": "in stock",
   "image": "https://cdn.salla.sa/YYqeo/b4022bd2-9c02-4607-8bc2-38b76310d09e-1000x864.66666666667-99DT7Z2mYgK5plR4JHe6k4tzQnpJ0blCGPqfV6tB.jpg"
  },
  {
@@ -11990,7 +11990,7 @@
   "day": "2026-12-19",
   "url": "https://www.primeabgb.com/online-price-reviews-india/noctua-nh-u12s-tr4-sp3-premium-grade-120mm-cpu-cooler-amd-tr4sp3/",
   "specs": "120mm single-tower air cooler for AMD TR4/SP3 (Threadripper/EPYC), NF-F12 PWM fan, 5 heatpipes, 158mm height",
-  "stock": "Out of Stock",
+  "stock": "out of stock",
   "image": "https://m.media-amazon.com/images/I/816pcTHtvbL.jpg"
  },
  {
@@ -12002,7 +12002,7 @@
   "day": "2026-12-19",
   "url": "https://www.primeabgb.com/online-price-reviews-india/deepcool-assassin-iv-dual-tower-cpu-air-cooler-r-asn4-bknnmt-g/",
   "specs": "Dual-tower air cooler, black, 7 heatpipes, 120mm + 140mm FDB fans, quiet/performance mode switch, Intel LGA1700/1200/115x/2011/2066 + AMD AM5/AM4",
-  "stock": "Out of Stock",
+  "stock": "out of stock",
   "image": "https://varietyinfotech.com/wp-content/uploads/03-1.jpg"
  },
  {
@@ -12014,7 +12014,7 @@
   "day": "2026-12-19",
   "url": "https://www.primeabgb.com/online-price-reviews-india/noctua-nh-l9x65-se-am4-premium-grade-low-profile-cpu-cooler-amd-am4/",
   "specs": "Low-profile air cooler, 65mm height, NF-A9x14 92mm PWM fan, AMD AM4 mounting only, for ITX/HTPC builds",
-  "stock": "Out of Stock",
+  "stock": "out of stock",
   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_142416387/fee_786_587_png"
  },
  {
@@ -12049,7 +12049,7 @@
   "url": "https://computechstore.in/product/adata-xpg-levante-ii-240-liquid-cpu-cooler-blk/",
   "specs": "240mm AIO liquid cooler, black, infinity mirror ARGB pump/fans, dual-chamber pump, up to 300W TDP, Intel LGA1851/1700 + AMD AM5/AM4",
   "image": "https://webapi3.adata.com/storage/product/levante_ii_240_f_01_1920x800.jpg",
-  "stock": "In Stock"
+  "stock": "in stock"
  },
  {
   "category": "Cooler",
@@ -12061,7 +12061,7 @@
   "url": "https://modxcomputers.com/product/deepcool-ld240-argb-black/",
   "specs": "240mm AIO liquid cooler, black, ARGB, display on pump, 2x 120mm fans",
   "image": "https://img.modxcomputers.com/modx/1753705133806-Deepcool-LD240-ARGB-Black.webp",
-  "stock": "Out of Stock"
+  "stock": "out of stock"
  },
  {
   "category": "Cooler",
@@ -15049,7 +15049,7 @@
   "day": "2026-12-20",
   "url": "https://comzone.in/product/corsair-vengeance-lpx-32gb-16gbx2-3200mhz-cl16-ddr4-ram/",
   "specs": "CMK32GX4M2E3200C16, 2x16GB DDR4-3200 CL16 1.35V UDIMM, Intel XMP 2.0, aluminium heatspreader, limited lifetime warranty",
-  "image": "https://assets.corsair.com/image/upload/c_limit,w_3840,f_auto,q_auto/v1658877356/products/Memory/CMK32GX4M2A2133C13/Gallery/VENG_LPX_BLK_05.png",
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M2A2666C16/Gallery/VENG_LPX_BLK_02.webp",
   "stock": "in stock"
  },
  {
@@ -16533,7 +16533,7 @@
   "source": "Comzone",
   "day": "2026-12-20",
   "url": "https://comzone.in/product/gigabyte-a520m-k-v2-ddr4-m-atx-motherboard/",
-  "specs": "AM4 · A520 · Micro-ATX · DDR4 · 1× M.2",
+  "specs": "AM4 \u00b7 A520 \u00b7 Micro-ATX \u00b7 DDR4 \u00b7 1\u00d7 M.2",
   "image": "https://img.modxcomputers.com/modx-images/1793796374436-1.webp",
   "stock": "in stock"
  },
@@ -16623,7 +16623,7 @@
   "source": "ModxComputers",
   "day": "2026-12-20",
   "url": "https://modxcomputers.com/product-category/pc-components/motherboard/amd-motherboard/?filter_memory-type=ddr5",
-  "specs": "AM5 · B650 · Micro-ATX · DDR5 · Wi-Fi 6E",
+  "specs": "AM5 \u00b7 B650 \u00b7 Micro-ATX \u00b7 DDR5 \u00b7 Wi-Fi 6E",
   "image": "https://img.modxcomputers.com/modx/1753705040786-Gigabyte-B650M-Gaming-X-AX-Wi-Fi.webp",
   "stock": "in stock"
  },
@@ -16743,7 +16743,7 @@
   "source": "Comzone",
   "day": "2026-12-20",
   "url": "https://comzone.in/product/msi-b760m-bomber-wifi-motherboard-ddr4/",
-  "specs": "LGA1700 · B760 · Micro-ATX · DDR4 · Wi-Fi",
+  "specs": "LGA1700 \u00b7 B760 \u00b7 Micro-ATX \u00b7 DDR4 \u00b7 Wi-Fi",
   "image": "https://img.modxcomputers.com/modx/1753702231451-MSI-B760M-Bomber-WIFI-DDR4.jpg",
   "stock": "in stock"
  },
@@ -16875,7 +16875,7 @@
   "source": "Comzone",
   "day": "2026-12-20",
   "url": "https://comzone.in/product/msi-pro-a520m-s-m-atx-ddr4-motherboard/",
-  "specs": "AM4 · A520 · Micro-ATX · 2× DDR4 up to 64GB · 1× M.2 · 1GbE",
+  "specs": "AM4 \u00b7 A520 \u00b7 Micro-ATX \u00b7 2\u00d7 DDR4 up to 64GB \u00b7 1\u00d7 M.2 \u00b7 1GbE",
   "image": "https://storage-asset.msi.com/global/picture/image/feature/mb/A520M/pro-a520m-s/images/identify-base.png",
   "stock": "in stock"
  },
@@ -16911,7 +16911,7 @@
   "source": "Aadinath Peripherals",
   "day": "2026-12-20",
   "url": "http://aadinathperipheral.com/product/msi-pro-b760m-e-ddr4-motherboard/",
-  "specs": "LGA1700 · B760 · Micro-ATX · 2× DDR4 up to 64GB · 1× M.2 Gen4 · PCIe 4.0 x16 · 1GbE",
+  "specs": "LGA1700 \u00b7 B760 \u00b7 Micro-ATX \u00b7 2\u00d7 DDR4 up to 64GB \u00b7 1\u00d7 M.2 Gen4 \u00b7 PCIe 4.0 x16 \u00b7 1GbE",
   "image": "https://storage-asset.msi.com/global/picture/image/feature/mb/B760M/PRO-B760M-E-DDR4/images/model.png",
   "stock": "in stock"
  },
@@ -16983,7 +16983,7 @@
   "source": "Uniq InfoTech",
   "day": "2026-12-20",
   "url": "https://uniqinfotech.in/msi-pro-h610m-e-ddr4-micro-atx-motherboard-lga1700-ddr4/",
-  "specs": "LGA1700 · H610 · Micro-ATX · 2× DDR4 up to 64GB · 1× M.2 · 1GbE",
+  "specs": "LGA1700 \u00b7 H610 \u00b7 Micro-ATX \u00b7 2\u00d7 DDR4 up to 64GB \u00b7 1\u00d7 M.2 \u00b7 1GbE",
   "image": "https://img.modxcomputers.com/modx/1753702062085-MSI-PRO-H610M-E-DDR4.png",
   "stock": "in stock"
  },
@@ -17007,7 +17007,7 @@
   "source": "Uniq InfoTech",
   "day": "2026-12-20",
   "url": "https://uniqinfotech.in/msi-pro-h610m-s-ddr4-micro-atx-motherboard-lga1700-ddr4/",
-  "specs": "LGA1700 · H610 · Micro-ATX · 2× DDR4 up to 64GB · 1× M.2 · PCIe 4.0 x16 · 1GbE",
+  "specs": "LGA1700 \u00b7 H610 \u00b7 Micro-ATX \u00b7 2\u00d7 DDR4 up to 64GB \u00b7 1\u00d7 M.2 \u00b7 PCIe 4.0 x16 \u00b7 1GbE",
   "image": "https://img.modxcomputers.com/modx-images/1795519233644-1.jpg",
   "stock": "in stock"
  },
@@ -17067,7 +17067,7 @@
   "source": "Green Apple Compunet",
   "day": "2026-12-20",
   "url": "http://greenapplecompunet.com/product/asus-tuf-gaming-650b-650w-80-plus-bronze-non-modular-atx-power-supply/",
-  "specs": "650W · 80 Plus Bronze · ATX · Non-Modular · Active PFC",
+  "specs": "650W \u00b7 80 Plus Bronze \u00b7 ATX \u00b7 Non-Modular \u00b7 Active PFC",
   "image": "https://www.asus.com/media/global/gallery/rka7ueqbtxxp8cv8_setting_xxx_0_90_end_2000.png",
   "stock": "in stock"
  },
@@ -17111,7 +17111,7 @@
   "source": "Green Apple Compunet",
   "day": "2026-12-20",
   "url": "https://greenapplecompunet.com/product/ant-esports-fg650-force-gold-gaming-power-supply/",
-  "specs": "650W · 80 Plus Gold · ATX · Flat Cables · Active PFC · 120mm Fan",
+  "specs": "650W \u00b7 80 Plus Gold \u00b7 ATX \u00b7 Flat Cables \u00b7 Active PFC \u00b7 120mm Fan",
   "image": "https://m.media-amazon.com/images/I/71BgQ88QitL._AC_SL640_.jpg",
   "stock": "in stock"
  },
@@ -17206,7 +17206,7 @@
   "source": "ModxComputers",
   "day": "2026-12-20",
   "url": "https://modxcomputers.com/product/cooler-master-mwe-450-v2-80-plus-bronze/",
-  "specs": "450W · 80 Plus Bronze · ATX · Non-Modular",
+  "specs": "450W \u00b7 80 Plus Bronze \u00b7 ATX \u00b7 Non-Modular",
   "image": "https://www.coolermaster.com/on/demandware.static/-/Sites-cooler-master-main/default/dwc97770ee/Assets/mwe-450-bronze-v2-full-range/large/mwe-450-bronze-v2-full-range-gallery-5-2.png",
   "stock": "in stock"
  },
@@ -17734,7 +17734,7 @@
   "source": "Aadinath Peripherals",
   "day": "2026-12-20",
   "url": "https://aadinathperipheral.com/product/msi-mag-a500n-h-500w-power-supply/",
-  "specs": "500W · ATX · Non-Modular · Active PFC · 120mm Fan",
+  "specs": "500W \u00b7 ATX \u00b7 Non-Modular \u00b7 Active PFC \u00b7 120mm Fan",
   "image": "https://storage-asset.msi.com/global/picture/product/product_1728895456d393919bb04bd5e66fb71032447fd8eb.webp",
   "stock": "in stock"
  },
@@ -17746,7 +17746,7 @@
   "source": "Clarion Computers",
   "day": "2026-12-20",
   "url": "https://shop.clarioncomputers.in/product/msi-mag-a550bn-550watt-80-plus-bronze-desktop-power-supply",
-  "specs": "550W · 80 Plus Bronze · ATX · Non-Modular · DC-to-DC · 120mm Fan",
+  "specs": "550W \u00b7 80 Plus Bronze \u00b7 ATX \u00b7 Non-Modular \u00b7 DC-to-DC \u00b7 120mm Fan",
   "image": "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/PSU/MAG%20A550BN/MAG%20A550BN-1-1024x1024.png",
   "stock": "in stock"
  },
@@ -17758,7 +17758,7 @@
   "source": "Comzone",
   "day": "2026-12-20",
   "url": "https://comzone.in/product/msi-mag-a650bn-650-watt-80-plus-bronze-smps/",
-  "specs": "650W · 80 Plus Bronze · ATX · Non-Modular · DC-to-DC · 120mm Fan",
+  "specs": "650W \u00b7 80 Plus Bronze \u00b7 ATX \u00b7 Non-Modular \u00b7 DC-to-DC \u00b7 120mm Fan",
   "image": "https://es-store.msi.com/cdn/shop/files/fuente-alimentacion-msi-mag-a650bn-80-plus-bronze-2.png?v=1777380980&width=1214",
   "stock": "in stock"
  },
@@ -17787,7 +17787,7 @@
   "source": "Aadinath Peripherals",
   "day": "2026-12-20",
   "url": "https://aadinathperipheral.com/product/msi-mag-a750gn-pcie5-750w-power/",
-  "specs": "750W · 80 Plus Gold · ATX 3.1 · PCIe 5.1 · Non-Modular · 120mm Fan",
+  "specs": "750W \u00b7 80 Plus Gold \u00b7 ATX 3.1 \u00b7 PCIe 5.1 \u00b7 Non-Modular \u00b7 120mm Fan",
   "image": "https://storage-asset.msi.com/global/picture/product/product_1726809510324cb806b750e9690385bf359f4f2458.webp",
   "stock": "in stock"
  },
@@ -18136,7 +18136,7 @@
   "source": "Clarion Computers",
   "day": "2026-12-20",
   "url": "https://shop.clarioncomputers.in/product/thermaltake-smart-bx1-750-watt-80-plus-bronze-certified-power-supply",
-  "specs": "750W · 80 Plus Bronze · ATX · Non-Modular · DC-to-DC · 120mm Fan",
+  "specs": "750W \u00b7 80 Plus Bronze \u00b7 ATX \u00b7 Non-Modular \u00b7 DC-to-DC \u00b7 120mm Fan",
   "image": "https://files.cdn-files-a.com/uploads/4642456/2000_6280fcc446d1f.png",
   "stock": "in stock"
  },
@@ -26773,7 +26773,7 @@
   "source": "Comzone",
   "day": "2026-12-21",
   "url": "https://comzone.in/product/gigabyte-a520m-k-v2-ddr4-m-atx-motherboard/",
-  "specs": "AM4 · A520 · Micro-ATX · DDR4 · 1× M.2",
+  "specs": "AM4 \u00b7 A520 \u00b7 Micro-ATX \u00b7 DDR4 \u00b7 1\u00d7 M.2",
   "image": "https://img.modxcomputers.com/modx-images/1793796374436-1.webp",
   "stock": "in stock"
  },
@@ -26863,7 +26863,7 @@
   "source": "ModxComputers",
   "day": "2026-12-21",
   "url": "https://modxcomputers.com/product-category/pc-components/motherboard/amd-motherboard/?filter_memory-type=ddr5",
-  "specs": "AM5 · B650 · Micro-ATX · DDR5 · Wi-Fi 6E",
+  "specs": "AM5 \u00b7 B650 \u00b7 Micro-ATX \u00b7 DDR5 \u00b7 Wi-Fi 6E",
   "image": "https://img.modxcomputers.com/modx/1753705040786-Gigabyte-B650M-Gaming-X-AX-Wi-Fi.webp",
   "stock": "in stock"
  },
@@ -26971,7 +26971,7 @@
   "source": "Comzone",
   "day": "2026-12-21",
   "url": "https://comzone.in/product/msi-b760m-bomber-wifi-motherboard-ddr4/",
-  "specs": "LGA1700 · B760 · Micro-ATX · DDR4 · Wi-Fi",
+  "specs": "LGA1700 \u00b7 B760 \u00b7 Micro-ATX \u00b7 DDR4 \u00b7 Wi-Fi",
   "image": "https://img.modxcomputers.com/modx/1753702231451-MSI-B760M-Bomber-WIFI-DDR4.jpg",
   "stock": "in stock"
  },
@@ -27043,7 +27043,7 @@
   "source": "Comzone",
   "day": "2026-12-21",
   "url": "https://comzone.in/product/msi-pro-a520m-s-m-atx-ddr4-motherboard/",
-  "specs": "AM4 · A520 · Micro-ATX · 2× DDR4 up to 64GB · 1× M.2 · 1GbE",
+  "specs": "AM4 \u00b7 A520 \u00b7 Micro-ATX \u00b7 2\u00d7 DDR4 up to 64GB \u00b7 1\u00d7 M.2 \u00b7 1GbE",
   "image": "https://storage-asset.msi.com/global/picture/image/feature/mb/A520M/pro-a520m-s/images/identify-base.png",
   "stock": "in stock"
  },
@@ -27079,7 +27079,7 @@
   "source": "Aadinath Peripherals",
   "day": "2026-12-21",
   "url": "http://aadinathperipheral.com/product/msi-pro-b760m-e-ddr4-motherboard/",
-  "specs": "LGA1700 · B760 · Micro-ATX · 2× DDR4 up to 64GB · 1× M.2 Gen4 · PCIe 4.0 x16 · 1GbE",
+  "specs": "LGA1700 \u00b7 B760 \u00b7 Micro-ATX \u00b7 2\u00d7 DDR4 up to 64GB \u00b7 1\u00d7 M.2 Gen4 \u00b7 PCIe 4.0 x16 \u00b7 1GbE",
   "image": "https://storage-asset.msi.com/global/picture/image/feature/mb/B760M/PRO-B760M-E-DDR4/images/model.png",
   "stock": "in stock"
  },
@@ -27151,7 +27151,7 @@
   "source": "Uniq InfoTech",
   "day": "2026-12-21",
   "url": "https://uniqinfotech.in/msi-pro-h610m-e-ddr4-micro-atx-motherboard-lga1700-ddr4/",
-  "specs": "LGA1700 · H610 · Micro-ATX · 2× DDR4 up to 64GB · 1× M.2 · 1GbE",
+  "specs": "LGA1700 \u00b7 H610 \u00b7 Micro-ATX \u00b7 2\u00d7 DDR4 up to 64GB \u00b7 1\u00d7 M.2 \u00b7 1GbE",
   "image": "https://img.modxcomputers.com/modx/1753702062085-MSI-PRO-H610M-E-DDR4.png",
   "stock": "in stock"
  },
@@ -27175,7 +27175,7 @@
   "source": "Uniq InfoTech",
   "day": "2026-12-21",
   "url": "https://uniqinfotech.in/msi-pro-h610m-s-ddr4-micro-atx-motherboard-lga1700-ddr4/",
-  "specs": "LGA1700 · H610 · Micro-ATX · 2× DDR4 up to 64GB · 1× M.2 · PCIe 4.0 x16 · 1GbE",
+  "specs": "LGA1700 \u00b7 H610 \u00b7 Micro-ATX \u00b7 2\u00d7 DDR4 up to 64GB \u00b7 1\u00d7 M.2 \u00b7 PCIe 4.0 x16 \u00b7 1GbE",
   "image": "https://img.modxcomputers.com/modx-images/1795519233644-1.jpg",
   "stock": "in stock"
  },
@@ -27342,7 +27342,7 @@
   "source": "Bitkart",
   "day": "2026-12-21",
   "url": "https://bitkart.com/collections/motherboard/products/b650m-gaming-plus-wifi-ddr5",
-  "specs": "AM5 · B650 · Micro-ATX · 4× DDR5 up to 256GB · 2× M.2 Gen4 · Wi-Fi 6E + BT 5.3 · 2.5GbE",
+  "specs": "AM5 \u00b7 B650 \u00b7 Micro-ATX \u00b7 4\u00d7 DDR5 up to 256GB \u00b7 2\u00d7 M.2 Gen4 \u00b7 Wi-Fi 6E + BT 5.3 \u00b7 2.5GbE",
   "image": "https://storage-asset.msi.com/global/picture/image/feature/mb/B650M/B650m-gaming-plus-wifi/images/msi-b650m-gaming-plus-wifi-kv.png",
   "stock": "in stock"
  },
@@ -27378,7 +27378,7 @@
   "source": "ITGadgetsOnline",
   "day": "2026-12-21",
   "url": "https://itgadgetsonline.com/product/msi-mag-a520m-vector-wifi-motherboard-2/",
-  "specs": "AM4 · A520 · Micro-ATX · 2× DDR4 up to 64GB · 1× M.2 Gen3 x4 · Wi-Fi AC + BT 4.2 · 1GbE",
+  "specs": "AM4 \u00b7 A520 \u00b7 Micro-ATX \u00b7 2\u00d7 DDR4 up to 64GB \u00b7 1\u00d7 M.2 Gen3 x4 \u00b7 Wi-Fi AC + BT 4.2 \u00b7 1GbE",
   "image": "https://storage-asset.msi.com/global/picture/image/feature/mb/A520M/A520m-vector-wifi/msi-mag-a520m-vector-wifi-hero-board01.png",
   "stock": "in stock"
  },
@@ -27549,7 +27549,7 @@
   "source": "Aadinath Peripherals",
   "day": "2026-12-21",
   "url": "https://aadinathperipheral.com/product/msi-mag-a500n-h-500w-power-supply/",
-  "specs": "500W · ATX · Non-Modular · Active PFC · 120mm Fan",
+  "specs": "500W \u00b7 ATX \u00b7 Non-Modular \u00b7 Active PFC \u00b7 120mm Fan",
   "image": "https://storage-asset.msi.com/global/picture/product/product_1728895456d393919bb04bd5e66fb71032447fd8eb.webp",
   "stock": "in stock"
  },
@@ -27561,7 +27561,7 @@
   "source": "Clarion Computers",
   "day": "2026-12-21",
   "url": "https://shop.clarioncomputers.in/product/msi-mag-a550bn-550watt-80-plus-bronze-desktop-power-supply",
-  "specs": "550W · 80 Plus Bronze · ATX · Non-Modular · DC-to-DC · 120mm Fan",
+  "specs": "550W \u00b7 80 Plus Bronze \u00b7 ATX \u00b7 Non-Modular \u00b7 DC-to-DC \u00b7 120mm Fan",
   "image": "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/PSU/MAG%20A550BN/MAG%20A550BN-1-1024x1024.png",
   "stock": "in stock"
  },
@@ -27573,7 +27573,7 @@
   "source": "Comzone",
   "day": "2026-12-21",
   "url": "https://comzone.in/product/msi-mag-a650bn-650-watt-80-plus-bronze-smps/",
-  "specs": "650W · 80 Plus Bronze · ATX · Non-Modular · DC-to-DC · 120mm Fan",
+  "specs": "650W \u00b7 80 Plus Bronze \u00b7 ATX \u00b7 Non-Modular \u00b7 DC-to-DC \u00b7 120mm Fan",
   "image": "https://es-store.msi.com/cdn/shop/files/fuente-alimentacion-msi-mag-a650bn-80-plus-bronze-2.png?v=1777380980&width=1214",
   "stock": "in stock"
  },
@@ -27602,7 +27602,7 @@
   "source": "Aadinath Peripherals",
   "day": "2026-12-21",
   "url": "https://aadinathperipheral.com/product/msi-mag-a750gn-pcie5-750w-power/",
-  "specs": "750W · 80 Plus Gold · ATX 3.1 · PCIe 5.1 · Non-Modular · 120mm Fan",
+  "specs": "750W \u00b7 80 Plus Gold \u00b7 ATX 3.1 \u00b7 PCIe 5.1 \u00b7 Non-Modular \u00b7 120mm Fan",
   "image": "https://storage-asset.msi.com/global/picture/product/product_1726809510324cb806b750e9690385bf359f4f2458.webp",
   "stock": "in stock"
  },
@@ -27923,7 +27923,7 @@
   "source": "Clarion Computers",
   "day": "2026-12-21",
   "url": "https://shop.clarioncomputers.in/product/thermaltake-smart-bx1-750-watt-80-plus-bronze-certified-power-supply",
-  "specs": "750W · 80 Plus Bronze · ATX · Non-Modular · DC-to-DC · 120mm Fan",
+  "specs": "750W \u00b7 80 Plus Bronze \u00b7 ATX \u00b7 Non-Modular \u00b7 DC-to-DC \u00b7 120mm Fan",
   "image": "https://files.cdn-files-a.com/uploads/4642456/2000_6280fcc446d1f.png",
   "stock": "in stock"
  },
@@ -28244,7 +28244,7 @@
   "source": "Green Apple Compunet",
   "day": "2026-12-21",
   "url": "http://greenapplecompunet.com/product/asus-tuf-gaming-650b-650w-80-plus-bronze-non-modular-atx-power-supply/",
-  "specs": "650W · 80 Plus Bronze · ATX · Non-Modular · Active PFC",
+  "specs": "650W \u00b7 80 Plus Bronze \u00b7 ATX \u00b7 Non-Modular \u00b7 Active PFC",
   "image": "https://www.asus.com/media/global/gallery/rka7ueqbtxxp8cv8_setting_xxx_0_90_end_2000.png",
   "stock": "in stock"
  },
@@ -28288,7 +28288,7 @@
   "source": "Green Apple Compunet",
   "day": "2026-12-21",
   "url": "https://greenapplecompunet.com/product/ant-esports-fg650-force-gold-gaming-power-supply/",
-  "specs": "650W · 80 Plus Gold · ATX · Flat Cables · Active PFC · 120mm Fan",
+  "specs": "650W \u00b7 80 Plus Gold \u00b7 ATX \u00b7 Flat Cables \u00b7 Active PFC \u00b7 120mm Fan",
   "image": "https://m.media-amazon.com/images/I/71BgQ88QitL._AC_SL640_.jpg",
   "stock": "in stock"
  },
@@ -28371,7 +28371,7 @@
   "source": "ModxComputers",
   "day": "2026-12-21",
   "url": "https://modxcomputers.com/product/cooler-master-mwe-450-v2-80-plus-bronze/",
-  "specs": "450W · 80 Plus Bronze · ATX · Non-Modular",
+  "specs": "450W \u00b7 80 Plus Bronze \u00b7 ATX \u00b7 Non-Modular",
   "image": "https://www.coolermaster.com/on/demandware.static/-/Sites-cooler-master-main/default/dwc97770ee/Assets/mwe-450-bronze-v2-full-range/large/mwe-450-bronze-v2-full-range-gallery-5-2.png",
   "stock": "in stock"
  },
@@ -29432,7 +29432,7 @@
   "day": "2026-12-21",
   "url": "https://comzone.in/product/corsair-vengeance-lpx-32gb-16gbx2-3200mhz-cl16-ddr4-ram/",
   "specs": "CMK32GX4M2E3200C16, 2x16GB DDR4-3200 CL16 1.35V UDIMM, Intel XMP 2.0, aluminium heatspreader, limited lifetime warranty",
-  "image": "https://assets.corsair.com/image/upload/c_limit,w_3840,f_auto,q_auto/v1658877356/products/Memory/CMK32GX4M2A2133C13/Gallery/VENG_LPX_BLK_05.png",
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M2A2666C16/Gallery/VENG_LPX_BLK_02.webp",
   "stock": "in stock"
  },
  {
@@ -31083,7 +31083,7 @@
   "source": "Comzone",
   "day": "2026-12-22",
   "url": "https://comzone.in/product/gigabyte-a520m-k-v2-ddr4-m-atx-motherboard/",
-  "specs": "AM4 · A520 · Micro-ATX · DDR4 · 1× M.2",
+  "specs": "AM4 \u00b7 A520 \u00b7 Micro-ATX \u00b7 DDR4 \u00b7 1\u00d7 M.2",
   "image": "https://img.modxcomputers.com/modx-images/1793796374436-1.webp",
   "stock": "in stock"
  },
@@ -31095,7 +31095,7 @@
   "source": "Comzone",
   "day": "2026-12-22",
   "url": "https://comzone.in/product/msi-pro-a520m-s-m-atx-ddr4-motherboard/",
-  "specs": "AM4 · A520 · Micro-ATX · 2× DDR4 up to 64GB · 1× M.2 · 1GbE",
+  "specs": "AM4 \u00b7 A520 \u00b7 Micro-ATX \u00b7 2\u00d7 DDR4 up to 64GB \u00b7 1\u00d7 M.2 \u00b7 1GbE",
   "image": "https://storage-asset.msi.com/global/picture/image/feature/mb/A520M/pro-a520m-s/images/identify-base.png",
   "stock": "in stock"
  },
@@ -31107,7 +31107,7 @@
   "source": "Comzone",
   "day": "2026-12-22",
   "url": "https://comzone.in/product/msi-b760m-bomber-wifi-motherboard-ddr4/",
-  "specs": "LGA1700 · B760 · Micro-ATX · DDR4 · Wi-Fi",
+  "specs": "LGA1700 \u00b7 B760 \u00b7 Micro-ATX \u00b7 DDR4 \u00b7 Wi-Fi",
   "image": "https://img.modxcomputers.com/modx/1753702231451-MSI-B760M-Bomber-WIFI-DDR4.jpg",
   "stock": "in stock"
  },
@@ -31119,7 +31119,7 @@
   "source": "Comzone",
   "day": "2026-12-22",
   "url": "https://comzone.in/product/msi-mag-a650bn-650-watt-80-plus-bronze-smps/",
-  "specs": "650W · 80 Plus Bronze · ATX · Non-Modular · DC-to-DC · 120mm Fan",
+  "specs": "650W \u00b7 80 Plus Bronze \u00b7 ATX \u00b7 Non-Modular \u00b7 DC-to-DC \u00b7 120mm Fan",
   "image": "https://es-store.msi.com/cdn/shop/files/fuente-alimentacion-msi-mag-a650bn-80-plus-bronze-2.png?v=1777380980&width=1214",
   "stock": "in stock"
  },
@@ -31132,7 +31132,7 @@
   "day": "2026-12-22",
   "url": "https://comzone.in/product/corsair-vengeance-lpx-32gb-16gbx2-3200mhz-cl16-ddr4-ram/",
   "specs": "CMK32GX4M2E3200C16, 2x16GB DDR4-3200 CL16 1.35V UDIMM, Intel XMP 2.0, aluminium heatspreader, limited lifetime warranty",
-  "image": "https://assets.corsair.com/image/upload/c_limit,w_3840,f_auto,q_auto/v1658877356/products/Memory/CMK32GX4M2A2133C13/Gallery/VENG_LPX_BLK_05.png",
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M2A2666C16/Gallery/VENG_LPX_BLK_02.webp",
   "stock": "in stock"
  },
  {
@@ -32157,7 +32157,7 @@
   "source": "Clarion Computers",
   "day": "2026-12-22",
   "url": "https://shop.clarioncomputers.in/product/msi-mag-a550bn-550watt-80-plus-bronze-desktop-power-supply",
-  "specs": "550W · 80 Plus Bronze · ATX · Non-Modular · DC-to-DC · 120mm Fan",
+  "specs": "550W \u00b7 80 Plus Bronze \u00b7 ATX \u00b7 Non-Modular \u00b7 DC-to-DC \u00b7 120mm Fan",
   "image": "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/PSU/MAG%20A550BN/MAG%20A550BN-1-1024x1024.png",
   "stock": "in stock"
  },
@@ -32169,7 +32169,7 @@
   "source": "Clarion Computers",
   "day": "2026-12-22",
   "url": "https://shop.clarioncomputers.in/product/thermaltake-smart-bx1-750-watt-80-plus-bronze-certified-power-supply",
-  "specs": "750W · 80 Plus Bronze · ATX · Non-Modular · DC-to-DC · 120mm Fan",
+  "specs": "750W \u00b7 80 Plus Bronze \u00b7 ATX \u00b7 Non-Modular \u00b7 DC-to-DC \u00b7 120mm Fan",
   "image": "https://files.cdn-files-a.com/uploads/4642456/2000_6280fcc446d1f.png",
   "stock": "in stock"
  },
@@ -33986,7 +33986,7 @@
   "source": "Green Apple Compunet",
   "day": "2026-12-22",
   "url": "https://greenapplecompunet.com/product/ant-esports-fg650-force-gold-gaming-power-supply/",
-  "specs": "650W · 80 Plus Gold · ATX · Flat Cables · Active PFC · 120mm Fan",
+  "specs": "650W \u00b7 80 Plus Gold \u00b7 ATX \u00b7 Flat Cables \u00b7 Active PFC \u00b7 120mm Fan",
   "image": "https://m.media-amazon.com/images/I/71BgQ88QitL._AC_SL640_.jpg",
   "stock": "in stock"
  },
@@ -33998,7 +33998,7 @@
   "source": "Green Apple Compunet",
   "day": "2026-12-22",
   "url": "http://greenapplecompunet.com/product/asus-tuf-gaming-650b-650w-80-plus-bronze-non-modular-atx-power-supply/",
-  "specs": "650W · 80 Plus Bronze · ATX · Non-Modular · Active PFC",
+  "specs": "650W \u00b7 80 Plus Bronze \u00b7 ATX \u00b7 Non-Modular \u00b7 Active PFC",
   "image": "https://www.asus.com/media/global/gallery/rka7ueqbtxxp8cv8_setting_xxx_0_90_end_2000.png",
   "stock": "in stock"
  },
@@ -34981,7 +34981,7 @@
   "source": "Uniq InfoTech",
   "day": "2026-12-22",
   "url": "https://uniqinfotech.in/msi-pro-h610m-e-ddr4-micro-atx-motherboard-lga1700-ddr4/",
-  "specs": "LGA1700 · H610 · Micro-ATX · 2× DDR4 up to 64GB · 1× M.2 · 1GbE",
+  "specs": "LGA1700 \u00b7 H610 \u00b7 Micro-ATX \u00b7 2\u00d7 DDR4 up to 64GB \u00b7 1\u00d7 M.2 \u00b7 1GbE",
   "image": "https://img.modxcomputers.com/modx/1753702062085-MSI-PRO-H610M-E-DDR4.png",
   "stock": "in stock"
  },
@@ -34993,7 +34993,7 @@
   "source": "Uniq InfoTech",
   "day": "2026-12-22",
   "url": "https://uniqinfotech.in/msi-pro-h610m-s-ddr4-micro-atx-motherboard-lga1700-ddr4/",
-  "specs": "LGA1700 · H610 · Micro-ATX · 2× DDR4 up to 64GB · 1× M.2 · PCIe 4.0 x16 · 1GbE",
+  "specs": "LGA1700 \u00b7 H610 \u00b7 Micro-ATX \u00b7 2\u00d7 DDR4 up to 64GB \u00b7 1\u00d7 M.2 \u00b7 PCIe 4.0 x16 \u00b7 1GbE",
   "image": "https://img.modxcomputers.com/modx-images/1795519233644-1.jpg",
   "stock": "in stock"
  },
@@ -35005,7 +35005,7 @@
   "source": "Uniq InfoTech",
   "day": "2026-12-22",
   "url": "https://uniqinfotech.in/msi-b550m-pro-vdh-wifi-micro-atx-motherboard-am4-ddr4-wi-fi-5/",
-  "specs": "AM4 · B550 · Micro-ATX · 4× DDR4 up to 128GB · 2× M.2 · PCIe 4.0 x16 · Wi-Fi 5 · 1GbE",
+  "specs": "AM4 \u00b7 B550 \u00b7 Micro-ATX \u00b7 4\u00d7 DDR4 up to 128GB \u00b7 2\u00d7 M.2 \u00b7 PCIe 4.0 x16 \u00b7 Wi-Fi 5 \u00b7 1GbE",
   "image": "https://storage-asset.msi.com/global/picture/product/product_10_20200618152228_5eeb1634e9295.webp",
   "stock": "in stock"
  },
@@ -35128,7 +35128,7 @@
   "source": "ITGadgetsOnline",
   "day": "2026-12-22",
   "url": "https://itgadgetsonline.com/product/msi-mag-a520m-vector-wifi-motherboard-2/",
-  "specs": "AM4 · A520 · Micro-ATX · 2× DDR4 up to 64GB · 1× M.2 Gen3 x4 · Wi-Fi AC + BT 4.2 · 1GbE",
+  "specs": "AM4 \u00b7 A520 \u00b7 Micro-ATX \u00b7 2\u00d7 DDR4 up to 64GB \u00b7 1\u00d7 M.2 Gen3 x4 \u00b7 Wi-Fi AC + BT 4.2 \u00b7 1GbE",
   "image": "https://storage-asset.msi.com/global/picture/image/feature/mb/A520M/A520m-vector-wifi/msi-mag-a520m-vector-wifi-hero-board01.png",
   "stock": "in stock"
  },
@@ -35601,7 +35601,7 @@
   "source": "Bitkart",
   "day": "2026-12-22",
   "url": "https://bitkart.com/collections/motherboard/products/b650m-gaming-plus-wifi-ddr5",
-  "specs": "AM5 · B650 · Micro-ATX · 4× DDR5 up to 256GB · 2× M.2 Gen4 · Wi-Fi 6E + BT 5.3 · 2.5GbE",
+  "specs": "AM5 \u00b7 B650 \u00b7 Micro-ATX \u00b7 4\u00d7 DDR5 up to 256GB \u00b7 2\u00d7 M.2 Gen4 \u00b7 Wi-Fi 6E + BT 5.3 \u00b7 2.5GbE",
   "image": "https://storage-asset.msi.com/global/picture/image/feature/mb/B650M/B650m-gaming-plus-wifi/images/msi-b650m-gaming-plus-wifi-kv.png",
   "stock": "in stock"
  },
@@ -36007,7 +36007,7 @@
   "source": "Aadinath Peripherals",
   "day": "2026-12-22",
   "url": "http://aadinathperipheral.com/product/msi-pro-b760m-e-ddr4-motherboard/",
-  "specs": "LGA1700 · B760 · Micro-ATX · 2× DDR4 up to 64GB · 1× M.2 Gen4 · PCIe 4.0 x16 · 1GbE",
+  "specs": "LGA1700 \u00b7 B760 \u00b7 Micro-ATX \u00b7 2\u00d7 DDR4 up to 64GB \u00b7 1\u00d7 M.2 Gen4 \u00b7 PCIe 4.0 x16 \u00b7 1GbE",
   "image": "https://storage-asset.msi.com/global/picture/image/feature/mb/B760M/PRO-B760M-E-DDR4/images/model.png",
   "stock": "in stock"
  },
@@ -36019,7 +36019,7 @@
   "source": "Aadinath Peripherals",
   "day": "2026-12-22",
   "url": "https://aadinathperipheral.com/product/msi-mag-a500n-h-500w-power-supply/",
-  "specs": "500W · ATX · Non-Modular · Active PFC · 120mm Fan",
+  "specs": "500W \u00b7 ATX \u00b7 Non-Modular \u00b7 Active PFC \u00b7 120mm Fan",
   "image": "https://storage-asset.msi.com/global/picture/product/product_1728895456d393919bb04bd5e66fb71032447fd8eb.webp",
   "stock": "in stock"
  },
@@ -36031,7 +36031,7 @@
   "source": "Aadinath Peripherals",
   "day": "2026-12-22",
   "url": "https://aadinathperipheral.com/product/msi-mag-a750gn-pcie5-750w-power/",
-  "specs": "750W · 80 Plus Gold · ATX 3.1 · PCIe 5.1 · Non-Modular · 120mm Fan",
+  "specs": "750W \u00b7 80 Plus Gold \u00b7 ATX 3.1 \u00b7 PCIe 5.1 \u00b7 Non-Modular \u00b7 120mm Fan",
   "image": "https://storage-asset.msi.com/global/picture/product/product_1726809510324cb806b750e9690385bf359f4f2458.webp",
   "stock": "in stock"
  },
@@ -37468,7 +37468,7 @@
   "source": "Avika Retails",
   "day": "2026-12-22",
   "url": "https://avikaretails.in/product/ant-esports-rb650-non-modular-gaming-psu/",
-  "specs": "650W · 80 Plus Bronze · ATX · Non-Modular · 120mm Fan",
+  "specs": "650W \u00b7 80 Plus Bronze \u00b7 ATX \u00b7 Non-Modular \u00b7 120mm Fan",
   "image": "https://antesports.com/cdn/shop/files/RB650_Listing_05_efa318c5-bc39-4f04-89b8-d9b23958ec2a.jpg?v=1790834975&width=600",
   "stock": "in stock"
  },
@@ -37516,7 +37516,7 @@
   "source": "Avika Retails",
   "day": "2026-12-22",
   "url": "https://avikaretails.in/product/cooler-master-elite-gold-750w-desktop-smps/",
-  "specs": "750W · 80 Plus Gold · ATX 3.1 · Fully Modular · PCIe 5.1 12V-2x6 · 120mm Fan",
+  "specs": "750W \u00b7 80 Plus Gold \u00b7 ATX 3.1 \u00b7 Fully Modular \u00b7 PCIe 5.1 12V-2x6 \u00b7 120mm Fan",
   "image": "https://www.coolermaster.com/on/demandware.static/-/Sites-cooler-master-main/default/dwdeac77f4/Assets/elite-gold-750/large/elite-gold-750-01-gallary-01.png",
   "stock": "in stock"
  },
@@ -40022,7 +40022,7 @@
   "source": "ModxComputers",
   "day": "2026-12-22",
   "url": "https://modxcomputers.com/product-category/pc-components/motherboard/amd-motherboard/?filter_memory-type=ddr5",
-  "specs": "AM5 · B650 · Micro-ATX · DDR5 · Wi-Fi 6E",
+  "specs": "AM5 \u00b7 B650 \u00b7 Micro-ATX \u00b7 DDR5 \u00b7 Wi-Fi 6E",
   "image": "https://img.modxcomputers.com/modx/1753705040786-Gigabyte-B650M-Gaming-X-AX-Wi-Fi.webp",
   "stock": "in stock"
  },
@@ -43154,5 +43154,572 @@
   "specs": "ATX/M-ATX/ITX White, 3x120mm ARGB front fans, GPU max 350mm, cooler max 160mm, 360mm front radiator support",
   "stock": "out of stock",
   "image": "https://www.antesportsglobal.com/wp-content/uploads/2023/04/250Air_2_34098c04-206d-4ceb-83b0-59ddc4857aa1-1.jpg"
+ },
+ {
+  "category": "RAM",
+  "brand": "G.Skill",
+  "part": "G.Skill Ripjaws S5 16GB DDR5-6000 CL36",
+  "price_inr": 26720,
+  "source": "ModxComputers",
+  "day": "2026-12-23",
+  "url": "https://modxcomputers.com/product/g-skill-ripjaws-s5-16gb-16gbx1-ddr5-6000mhz-black/",
+  "stock": "in stock",
+  "specs": "16GB (1x16GB), DDR5-6000, CL36, low-profile UDIMM",
+  "image": "https://www.ezpzsolutions.in/wp-content/uploads/2026/10/f5-6000j3636f16gx1-rs5k-main.jpg"
+ },
+ {
+  "category": "RAM",
+  "brand": "Corsair",
+  "part": "Corsair Vengeance 16GB DDR5-6000",
+  "price_inr": 27999,
+  "source": "MDComputers",
+  "day": "2026-12-23",
+  "url": "https://mdcomputers.in/product/corsair-ram-vengeance-16gb-cmk16gx5m1e6000z36",
+  "stock": "in stock",
+  "specs": {
+   "Model": "CMK16GX5M1E6000Z36",
+   "CAS latency": "CL36"
+  },
+  "image": "https://assets.corsair.com/image/upload/f_auto,q_auto/akamai/pdp/vengeance-ddr5/images/vengeance_ddr5_feat.png"
+ },
+ {
+  "category": "RAM",
+  "brand": "G.Skill",
+  "part": "G.Skill Flare X5 16GB DDR5-6000 CL36",
+  "price_inr": 26720,
+  "source": "ModxComputers",
+  "day": "2026-12-23",
+  "url": "https://modxcomputers.com/product/gskill-flare-x5-16gb-16gbx1-ddr5-6000mhz-ram/",
+  "stock": "in stock",
+  "specs": {
+   "Capacity": "16GB (16GBx1)",
+   "Latency": "CL36",
+   "Memory type": "DDR5",
+   "Speed": "6000MHz"
+  },
+  "image": "https://www.gskill.com/img/pr/2022.08.30-gskill-announces-trident-z5-neo-flare-x5-series/06-flare-x5-2.jpg"
+ },
+ {
+  "category": "RAM",
+  "brand": "G.Skill",
+  "part": "G.Skill Ripjaws V 8GB DDR4-3200 CL16",
+  "price_inr": 6920,
+  "source": "ModxComputers",
+  "day": "2026-12-23",
+  "url": "https://modxcomputers.com/product/g-skill-ripjaws-v-8gb-8gbx1-ddr4-3200mhz/",
+  "stock": "in stock",
+  "specs": {
+   "Capacity": "8GB (8GBx1)",
+   "Latency": "CL16",
+   "Memory type": "DDR4",
+   "Speed": "3200MHz"
+  },
+  "image": "https://www.gskill.com/_upload/htmlEdit/02-ripjawsv-blazing-fast-transfer-speed.jpg"
+ },
+ {
+  "category": "RAM",
+  "brand": "Kingston",
+  "part": "Kingston Fury Beast 16GB DDR5-5200",
+  "price_inr": 25235,
+  "source": "ModxComputers",
+  "day": "2026-12-23",
+  "url": "https://modxcomputers.com/product/kingston-fury-beast-16gb-16gbx1-ddr5-5200mhz-black/",
+  "stock": "in stock",
+  "specs": "16GB (1x16GB), DDR5-5200, CL40, UDIMM",
+  "image": "https://media.kingston.com/kingston/key-features/ktc-keyfeatures-memory-beast-ddr5-7-lg.jpg"
+ },
+ {
+  "category": "RAM",
+  "brand": "TeamGroup",
+  "part": "T-Force Delta RGB 32GB (2x16GB) DDR5-6000 CL30 White",
+  "price_inr": 66320,
+  "source": "ModxComputers",
+  "day": "2026-12-23",
+  "url": "https://modxcomputers.com/product/teamgroup-delta-rgb-ddr5-white-32gb-16gb-x-2-6000mhz-ram/",
+  "stock": "in stock",
+  "specs": "32GB (2x16GB), DDR5-6000, CL30, RGB UDIMM",
+  "image": "https://images.teamgroupinc.com/products/memory/u-dimm/ddr5/delta-rgb/white/01.jpg"
+ },
+ {
+  "category": "RAM",
+  "brand": "Corsair",
+  "part": "Corsair Vengeance 48GB (2x24GB) DDR5-5200 CL38 Black",
+  "price_inr": 61370,
+  "source": "ModxComputers",
+  "day": "2026-12-23",
+  "url": "https://modxcomputers.com/product/corsair-vengeance-48gb-2x24gb-ddr5-dram-4800mhz-cl38-memory-kit-black/",
+  "stock": "in stock",
+  "specs": "48GB (2x24GB) DDR5, 5200MHz, CL38, non-RGB, black, SKU CMK48GX5M2B5200C38",
+  "image": "https://img.modxcomputers.com/modx/1784208212610-VENGEANCE_DDR5_BLK_01_2up-Photoroom.png"
+ },
+ {
+  "category": "RAM",
+  "brand": "Corsair",
+  "part": "Corsair Vengeance 8GB DDR5-5200 CL40",
+  "price_inr": 13454,
+  "source": "ModxComputers",
+  "day": "2026-12-23",
+  "url": "https://modxcomputers.com/product/corsair-vengeance-8gb-1x8gb-ddr5-5200mhz-cl40-memory-ram-black/",
+  "stock": "in stock",
+  "specs": "8GB (1x8GB) DDR5-5200 CL40 UDIMM desktop RAM",
+  "image": "https://assets.corsair.com/image/upload/f_auto,q_auto/akamai/pdp/vengeance-ddr5/images/vengeance_ddr5_feat.png"
+ },
+ {
+  "category": "RAM",
+  "brand": "Corsair",
+  "part": "Corsair Vengeance RGB 8GB DDR5-5200 CL40",
+  "price_inr": 14345,
+  "source": "ModxComputers",
+  "day": "2026-12-23",
+  "url": "https://modxcomputers.com/product/corsair-vengeance-rgb-8gb-8gb-x-1-5200mhz-cl40-ddr5-ram/",
+  "stock": "in stock",
+  "specs": {
+   "Capacity": "8GB (8GBx1)",
+   "Latency": "CL40",
+   "Memory type": "DDR5",
+   "RGB": "Yes",
+   "Speed": "5200MHz"
+  },
+  "image": "https://assets.corsair.com/image/upload/f_auto,q_auto/v1/akamai/pdp/dram/vengeance-rgb-ddr5/rgb-amd/vengeance_ddr5_amd_feat.png"
+ },
+ {
+  "category": "SSD",
+  "brand": "ADATA",
+  "part": "ADATA XPG Gammix S60 1TB NVMe",
+  "price_inr": 15830,
+  "source": "ModxComputers",
+  "day": "2026-12-23",
+  "url": "https://modxcomputers.com/product/adata-xpg-gammix-s60-1tb-m-2-nvme-gen4/",
+  "stock": "in stock",
+  "specs": {
+   "Capacity": "1TB",
+   "Interface": "M.2 NVMe Gen4",
+   "Sequential Read": "5000MB/s",
+   "Sequential Write": "3200MB/s"
+  },
+  "image": "https://img.modxcomputers.com/modx/1753705091152-Adata-XPG-Gammix-S60-1TB-M.2-NVMe-Gen4.jpg"
+ },
+ {
+  "category": "CPU",
+  "brand": "AMD",
+  "part": "AMD Ryzen 5 5600",
+  "price_inr": 12980,
+  "source": "TheITDepot",
+  "day": "2026-12-23",
+  "url": "https://www.theitdepot.com/Hardware/Processor?limit=75&",
+  "stock": "in stock",
+  "specs": "6 cores/12 threads, Zen 3, AM4, up to 4.4GHz boost, 32MB L3, 65W, DDR4, no integrated graphics",
+  "image": "https://img.modxcomputers.com/modx/1753704411432-AMD-Ryzen-5-5600.webp"
+ },
+ {
+  "category": "CPU",
+  "brand": "AMD",
+  "part": "AMD Ryzen 5 9600X",
+  "price_inr": 19299,
+  "source": "TheITDepot",
+  "day": "2026-12-23",
+  "url": "https://www.theitdepot.com/Hardware/Processor?product_id=5896&limit=75",
+  "stock": "in stock",
+  "specs": "6 cores/12 threads, Zen 5, AM5, up to 5.4GHz boost, 32MB L3, 65W TDP, DDR5, Radeon integrated graphics",
+  "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/100-100001405wof-image-main0-600x600.jpg?v=1723319103"
+ },
+ {
+  "category": "CPU",
+  "brand": "AMD",
+  "part": "AMD Ryzen 7 9700X",
+  "price_inr": 28299,
+  "source": "TheITDepot",
+  "day": "2026-12-23",
+  "url": "https://www.theitdepot.com/Hardware/Processor?limit=75&",
+  "stock": "in stock",
+  "specs": "8 cores/16 threads, Zen 5, AM5, up to 5.5GHz boost, 32MB L3, 65W TDP, DDR5, Radeon integrated graphics",
+  "image": "https://uniqinfotech.in/wp-content/uploads/2026/12/amd-ryzen-7-9700x-box.jpg"
+ },
+ {
+  "category": "CPU",
+  "brand": "Intel",
+  "part": "Intel Core i3-12100F",
+  "price_inr": 10520,
+  "source": "SCL Gaming",
+  "day": "2026-12-23",
+  "url": "https://sclgaming.in/product/intel-core-i3-12100f-desktop-processor-12m-cache-up-to-4-30ghz-bx8071512100f/",
+  "stock": "in stock",
+  "specs": "4 cores/8 threads, LGA1700, up to 4.3GHz, 12MB cache, no integrated graphics",
+  "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/products/AnyConv.com__intel-12th-gen-i3-12100f-bx8071512100f-image-02-600x600-2-e1643459662226-2.jpg?v=1683974091"
+ },
+ {
+  "category": "CPU",
+  "brand": "Intel",
+  "part": "Intel Core i3-14100F",
+  "price_inr": 10595,
+  "source": "TheITDepot",
+  "day": "2026-12-23",
+  "url": "https://www.theitdepot.com/Hardware/Processor?limit=75&",
+  "stock": "in stock",
+  "specs": "4 cores/8 threads, LGA1700, up to 4.7GHz, 12MB cache, no integrated graphics",
+  "image": "https://img.modxcomputers.com/modx/1753702562448-Intel-Core-I3-14100F.webp"
+ },
+ {
+  "category": "CPU",
+  "brand": "Intel",
+  "part": "Intel Core i5-12400F",
+  "price_inr": 14445,
+  "source": "TheITDepot",
+  "day": "2026-12-23",
+  "url": "https://www.theitdepot.com/Hardware/Processor?limit=75&",
+  "stock": "in stock",
+  "specs": "6 cores/12 threads, LGA1700, up to 4.4GHz, 18MB cache, no integrated graphics",
+  "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/products/AnyConv.com__bx8071512400f-600x600-1-e1644922519869-2.jpg?v=1683974120"
+ },
+ {
+  "category": "CPU",
+  "brand": "Intel",
+  "part": "Intel Core i5-14400F",
+  "price_inr": 15410,
+  "source": "TheITDepot",
+  "day": "2026-12-23",
+  "url": "https://www.theitdepot.com/Hardware/Processor?limit=75&",
+  "stock": "in stock",
+  "specs": "10 cores (6P+4E)/16 threads, LGA1700, up to 4.7GHz, 20MB cache, no integrated graphics",
+  "image": "https://img.modxcomputers.com/modx/1753702561834-Intel-Core-I5-14400F.webp"
+ },
+ {
+  "category": "GPU",
+  "brand": "ASUS",
+  "part": "ASUS Dual RTX 5060 Ti 16GB GDDR7 Graphics Card",
+  "price_inr": 98009,
+  "source": "TheITDepot",
+  "day": "2026-12-23",
+  "url": "https://www.theitdepot.com/index.php?route=product/product&product_id=8964",
+  "stock": "in stock",
+  "specs": "RTX 5060 Ti, 16GB GDDR7, dual fan",
+  "image": "https://img.terabyteshop.com.br/produto/g/placa-de-video-asus-dual-nvidia-geforce-rtx-5060-ti-oc-16gb-gddr7-dlss-ray-tracing-dual-rtx5060ti-o16g_236261.jpg"
+ },
+ {
+  "category": "GPU",
+  "brand": "MSI",
+  "part": "MSI RTX 5060 Ti Shadow 2X OC Plus 16GB GDDR7 Graphics Card",
+  "price_inr": 107899,
+  "source": "Ezpz Solutions",
+  "day": "2026-12-23",
+  "url": "https://www.ezpzsolutions.in/msi-rtx-5060-ti-shadow-2x-oc-plus-16gb/",
+  "stock": "in stock",
+  "specs": "RTX 5060 Ti, 16GB GDDR7",
+  "image": "https://img.modxcomputers.com/modx/1753701529570-g506t-16s2cp-image-main.jpg"
+ },
+ {
+  "category": "GPU",
+  "brand": "ASUS",
+  "part": "ASUS Prime Radeon RX 9070 XT OC 16GB",
+  "price_inr": 111490,
+  "source": "Green Apple Compunet",
+  "day": "2026-12-23",
+  "url": "https://greenapplecompunet.com/product/asus-prime-amd-radeon-rx-9070-xt-oc-edition-16gb-gddr6-graphics-card/",
+  "stock": "in stock",
+  "specs": "RDNA 4, 4096 stream processors, 16GB GDDR6, 256-bit, 20Gbps, 2.5-slot triple Axial-tech fan design, dual BIOS, phase-change GPU thermal pad",
+  "image": "https://dlcdnwebimgs.asus.com/gain/926199b9-c091-410f-a3ad-bda8a4a8f960/w800"
+ },
+ {
+  "category": "RAM",
+  "brand": "Corsair",
+  "part": "Corsair Vengeance LPX 32GB (2x16GB) DDR4-3200 CL16 Black",
+  "price_inr": 26300,
+  "source": "Comzone",
+  "day": "2026-12-23",
+  "url": "https://comzone.in/product/corsair-vengeance-lpx-32gb-16gbx2-3200mhz-cl16-ddr4-ram/",
+  "stock": "in stock",
+  "specs": "CMK32GX4M2E3200C16, 2x16GB DDR4-3200 CL16 1.35V UDIMM, Intel XMP 2.0, aluminium heatspreader, limited lifetime warranty",
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M2A2666C16/Gallery/VENG_LPX_BLK_02.webp"
+ },
+ {
+  "category": "CPU",
+  "brand": "AMD",
+  "part": "AMD Ryzen 7 7700 OEM Processor",
+  "price_inr": 19180,
+  "source": "Green Apple Compunet",
+  "day": "2026-12-23",
+  "url": "https://greenapplecompunet.com/product/amd-ryzen-7-7700-oem-processor/",
+  "specs": "8 cores / 16 threads, AM5, up to 5.3 GHz",
+  "stock": "in stock",
+  "image": "https://greenapplecompunet.com/wp-content/uploads/2026/10/amd-ryzen-7-7700-oem-processor-300x300.png"
+ },
+ {
+  "category": "CPU",
+  "brand": "AMD",
+  "part": "AMD Ryzen 5 5500GT Desktop Processor with CPU Cooler",
+  "price_inr": 14650,
+  "source": "KRG Kart",
+  "day": "2026-12-23",
+  "url": "https://krgkart.com/product/amd-ryzen-5-5500gt-desktop-processor-with-cpu-cooler-6-cores-12-threads-am4-cpu-socket/",
+  "specs": "6 cores / 12 threads, AM4, up to 4.4 GHz, Radeon Graphics",
+  "stock": "in stock",
+  "image": "https://krgkart.com/wp-content/uploads/2026/12/AMD-Ryzen-5-5500GT-Desktop-Processor-with-CPU-Cooler-Front-300x300.webp"
+ },
+ {
+  "category": "CPU",
+  "brand": "AMD",
+  "part": "AMD Ryzen 7 5700 Tray Processor",
+  "price_inr": 15050,
+  "source": "Green Apple Compunet",
+  "day": "2026-12-23",
+  "url": "https://greenapplecompunet.com/product/amd-ryzen-7-5700-tray-processor/",
+  "specs": "8 cores / 16 threads, AM4, up to 4.6 GHz",
+  "stock": "in stock",
+  "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/amd-ryzen-7-5700-tray-1.jpg"
+ },
+ {
+  "category": "CPU",
+  "brand": "AMD",
+  "part": "AMD Ryzen 5 8400F Tray Processor",
+  "price_inr": 11392,
+  "source": "Green Apple Compunet",
+  "day": "2026-12-23",
+  "url": "https://greenapplecompunet.com/product/amd-ryzen-5-8400f-tray-processor/",
+  "specs": "6 cores / 12 threads, AM5, up to 4.7 GHz",
+  "stock": "in stock",
+  "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/amd-ryzen-5-8400f-tray-1.jpg"
+ },
+ {
+  "category": "CPU",
+  "brand": "AMD",
+  "part": "AMD Ryzen 5 5600GE Tray Processor",
+  "price_inr": 20065,
+  "source": "Green Apple Compunet",
+  "day": "2026-12-23",
+  "url": "https://greenapplecompunet.com/product/amd-ryzen-5-5600ge-tray-processor/",
+  "specs": "6 cores / 12 threads, AM4, up to 4.4 GHz, 35W, Radeon Graphics",
+  "stock": "in stock",
+  "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/amd-ryzen-5-5600ge-tray-1.jpg"
+ },
+ {
+  "category": "CPU",
+  "brand": "AMD",
+  "part": "AMD Ryzen 5 PRO 5655G Tray Processor",
+  "price_inr": 19593,
+  "source": "Green Apple Compunet",
+  "day": "2026-12-23",
+  "url": "https://greenapplecompunet.com/product/amd-ryzen-5-pro-5655g-tray-processor/",
+  "specs": "6 cores / 12 threads, AM4, up to 4.4 GHz, Radeon Graphics",
+  "stock": "in stock",
+  "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/amd-ryzen-5-pro-5655g-tray-1.jpg"
+ },
+ {
+  "category": "CPU",
+  "brand": "AMD",
+  "part": "AMD Ryzen Threadripper PRO 9955WX",
+  "price_inr": 164250,
+  "source": "Green Apple Compunet",
+  "day": "2026-12-23",
+  "url": "https://greenapplecompunet.com/product/amd-ryzen-threadripper-pro-9955wx-16-core-str5-workstation-processor/",
+  "specs": "16 cores / 32 threads, sTR5, up to 5.4 GHz",
+  "stock": "in stock",
+  "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/amd-ryzen-threadripper-pro-9955wx-1.jpg"
+ },
+ {
+  "category": "CPU",
+  "brand": "AMD",
+  "part": "AMD Ryzen Threadripper PRO 9965WX",
+  "price_inr": 295349,
+  "source": "Green Apple Compunet",
+  "day": "2026-12-23",
+  "url": "https://greenapplecompunet.com/product/amd-ryzen-threadripper-pro-9965wx-24-core-str5-workstation-processor/",
+  "specs": "24 cores / 48 threads, sTR5, up to 5.4 GHz",
+  "stock": "in stock",
+  "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/amd-ryzen-threadripper-pro-9965wx-1.jpg"
+ },
+ {
+  "category": "CPU",
+  "brand": "AMD",
+  "part": "AMD Ryzen Threadripper PRO 9985WX",
+  "price_inr": 804990,
+  "source": "Green Apple Compunet",
+  "day": "2026-12-23",
+  "url": "https://greenapplecompunet.com/product/amd-ryzen-threadripper-pro-9985wx-64-core-str5-workstation-processor/",
+  "specs": "64 cores / 128 threads, sTR5, up to 5.4 GHz",
+  "stock": "in stock",
+  "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/amd-ryzen-threadripper-pro-9985wx-1.jpg"
+ },
+ {
+  "category": "CPU",
+  "brand": "AMD",
+  "part": "AMD Ryzen Threadripper 9960X",
+  "price_inr": 144780,
+  "source": "Green Apple Compunet",
+  "day": "2026-12-23",
+  "url": "https://greenapplecompunet.com/product/amd-ryzen-threadripper-9960x-24-core-str5-workstation-processor/",
+  "specs": "24 cores / 48 threads, sTR5, up to 5.4 GHz",
+  "stock": "in stock",
+  "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/amd-ryzen-threadripper-9960x-1.jpg"
+ },
+ {
+  "category": "CPU",
+  "brand": "AMD",
+  "part": "AMD Ryzen Threadripper PRO 7965WX",
+  "price_inr": 269329,
+  "source": "Green Apple Compunet",
+  "day": "2026-12-23",
+  "url": "https://greenapplecompunet.com/product/amd-ryzen-threadripper-pro-7965wx-24-core-str5-workstation-processor/",
+  "specs": "24 cores / 48 threads, sTR5, up to 5.3 GHz",
+  "stock": "in stock",
+  "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/amd-ryzen-threadripper-pro-7965wx-1.jpg"
+ },
+ {
+  "category": "CPU",
+  "brand": "Intel",
+  "part": "Intel Core i9-12900KS Processor",
+  "price_inr": 33949,
+  "source": "Green Apple Compunet",
+  "day": "2026-12-23",
+  "url": "https://greenapplecompunet.com/product/intel-core-i9-12900ks-processor/",
+  "specs": "16 cores / 24 threads, LGA1700, up to 5.5 GHz",
+  "stock": "in stock"
+ },
+ {
+  "category": "CPU",
+  "brand": "Intel",
+  "part": "Intel Core i3-10100F Desktop Processor",
+  "price_inr": 8265,
+  "source": "Green Apple Compunet",
+  "day": "2026-12-23",
+  "url": "https://greenapplecompunet.com/product/intel-core-i3-10100f-desktop-processor-up-to-4-30-ghz-4-cores-8-threads-lga1200/",
+  "specs": "4 cores / 8 threads, LGA1200, up to 4.3 GHz",
+  "stock": "in stock",
+  "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/intel-core-i3-10100f-box-1.jpg"
+ },
+ {
+  "category": "CPU",
+  "brand": "Intel",
+  "part": "Intel Pentium G4560 Desktop Processor",
+  "price_inr": 2660,
+  "source": "Green Apple Compunet",
+  "day": "2026-12-23",
+  "url": "https://greenapplecompunet.com/product/intel-pentium-g4560-desktop-processor-3-50-ghz-2-cores-4-threads-lga1151/",
+  "specs": "2 cores / 4 threads, LGA1151, 3.5 GHz",
+  "stock": "in stock",
+  "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/intel-pentium-g4560-1.jpg"
+ },
+ {
+  "category": "CPU",
+  "brand": "Intel",
+  "part": "Intel Core i5-11400 Processor OEM Without Fan",
+  "price_inr": 15100,
+  "source": "Green Apple Compunet",
+  "day": "2026-12-23",
+  "url": "https://greenapplecompunet.com/product/intel-core-i5-11400-processor-oem-without-fan/",
+  "specs": "6 cores / 12 threads, LGA1200, up to 4.4 GHz, UHD Graphics 730",
+  "stock": "in stock"
+ },
+ {
+  "category": "RAM",
+  "brand": "Crucial",
+  "part": "Crucial Pro OC 32GB (2x16GB) DDR5-6000 CL36 Black",
+  "price_inr": 51470,
+  "source": "ModxComputers",
+  "day": "2026-12-23",
+  "url": "https://modxcomputers.com/product/crucial-pro-overclocking-32gb-2-x-16gb-ddr5-cl36-dual-channel-memory-black/",
+  "specs": "32GB (2x16GB) DDR5-6000 CL36",
+  "stock": "in stock",
+  "image": "https://img.modxcomputers.com/modx/1785835116809-677126_673525_01_front_zoom.jpg"
+ },
+ {
+  "category": "RAM",
+  "brand": "Apacer",
+  "part": "Apacer 16GB (1x16GB) DDR5-4800 CL40 Desktop RAM",
+  "price_inr": 22189,
+  "source": "Green Apple Compunet",
+  "day": "2026-12-23",
+  "url": "https://greenapplecompunet.com/product/apacer-16gb-4800mhz-ddr5-cl40-desktop-memory-ram/",
+  "specs": "16GB (1x16GB) DDR5-4800 CL40 UDIMM",
+  "stock": "in stock"
+ },
+ {
+  "category": "RAM",
+  "brand": "G.Skill",
+  "part": "G.Skill Ripjaws 16GB (1x16GB) DDR5-6000 CL48",
+  "price_inr": 24490,
+  "source": "Green Apple Compunet",
+  "day": "2026-12-23",
+  "url": "https://greenapplecompunet.com/product/gskill-ripjaws-cl48-16gb-ddr5-6000-mhz-desktop-ram/",
+  "specs": "16GB (1x16GB) DDR5-6000 CL48",
+  "stock": "in stock"
+ },
+ {
+  "category": "RAM",
+  "brand": "GeIL",
+  "part": "GeIL ORION V RGB 16GB (1x16GB) DDR5-5600 CL38 Grey",
+  "price_inr": 26999,
+  "source": "Green Apple Compunet",
+  "day": "2026-12-23",
+  "url": "https://greenapplecompunet.com/product/geil-orion-v-rgb-16gb-ddr5-5600mhz-cl38-grey-desktop-ram/",
+  "specs": "16GB (1x16GB) DDR5-5600 CL38 RGB Grey",
+  "stock": "in stock",
+  "image": "https://starcomp.in/wp-content/uploads/2026/11/GAVSG516GB5600C38ASC-1.jpg"
+ },
+ {
+  "category": "RAM",
+  "brand": "Apacer",
+  "part": "Apacer 16GB (1x16GB) DDR5-5600 CL46 SODIMM Laptop RAM",
+  "price_inr": 24929,
+  "source": "Green Apple Compunet",
+  "day": "2026-12-23",
+  "url": "https://greenapplecompunet.com/product/apacer-16gb-5600mhz-ddr5-cl46-laptop-memory-ram-sodimm/",
+  "specs": "16GB (1x16GB) DDR5-5600 CL46 SO-DIMM",
+  "stock": "in stock"
+ },
+ {
+  "category": "RAM",
+  "brand": "Apacer",
+  "part": "Apacer 32GB (1x32GB) DDR5-4800 CL40 Desktop RAM",
+  "price_inr": 47969,
+  "source": "Green Apple Compunet",
+  "day": "2026-12-23",
+  "url": "https://greenapplecompunet.com/product/apacer-32gb-4800mhz-ddr5-cl40-desktop-memory-ram/",
+  "specs": "32GB (1x32GB) DDR5-4800 CL40 UDIMM",
+  "stock": "in stock"
+ },
+ {
+  "category": "RAM",
+  "brand": "Apacer",
+  "part": "Apacer 32GB (1x32GB) DDR5-5600 CL46 Desktop RAM",
+  "price_inr": 53779,
+  "source": "Green Apple Compunet",
+  "day": "2026-12-23",
+  "url": "https://greenapplecompunet.com/product/apacer-32gb-5600mhz-ddr5-cl46-desktop-memory-ram/",
+  "specs": "32GB (1x32GB) DDR5-5600 CL46 UDIMM",
+  "stock": "in stock"
+ },
+ {
+  "category": "RAM",
+  "brand": "Kingston",
+  "part": "Kingston FURY Renegade RGB 32GB (2x16GB) DDR5-7200 CL38 Black/Silver",
+  "price_inr": 71390,
+  "source": "Green Apple Compunet",
+  "day": "2026-12-23",
+  "url": "https://greenapplecompunet.com/product/kingston-fury-renegade-rgb-32gb-2x16gb-7200mt-s-ddr5-cl38-desktop-ram-black-silver/",
+  "specs": "32GB (2x16GB) DDR5-7200 CL38 RGB",
+  "stock": "in stock",
+  "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/kingston-fury-renegade-rgb-32gb-ddr5-7200-1.jpg"
+ },
+ {
+  "category": "RAM",
+  "brand": "Acer",
+  "part": "Acer Predator Pallas II 32GB (2x16GB) DDR5-6000 CL36 Silver",
+  "price_inr": 61869,
+  "source": "Green Apple Compunet",
+  "day": "2026-12-23",
+  "url": "https://greenapplecompunet.com/product/acer-predator-pallas-ii-ddr5-32gb-16gbx2-6000mhz-cl36-ram-silver/",
+  "specs": "32GB (2x16GB) DDR5-6000 CL36 Silver",
+  "stock": "in stock"
+ },
+ {
+  "category": "RAM",
+  "brand": "G.Skill",
+  "part": "G.Skill Ripjaws V 32GB (2x16GB) DDR4-4400 CL19 Black",
+  "price_inr": 29000,
+  "source": "Green Apple Compunet",
+  "day": "2026-12-23",
+  "url": "https://greenapplecompunet.com/product/g-skill-ripjaws-v-32gb-16gbx2-ddr4-4400mhz-memory-ram-black/",
+  "specs": "32GB (2x16GB) DDR4-4400 CL19 Black",
+  "stock": "in stock"
  }
 ]
