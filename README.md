@@ -152,6 +152,12 @@ before you pay. No store pays for its label.
 - New genuine parts are added every day — the catalogue is growing toward
   1,500+ parts, brand by brand, category by category
 
+To audit the price history locally, run `python3 validate_data.py` (or pass
+a JSON file path). It only reports findings: duplicate part/store/day rows,
+missing URLs, invalid prices or categories, and invalid or future dates
+(India time). It never edits the records or checks live store pages.
+Exit codes: 0 = no findings, 1 = findings, 2 = unreadable or invalid input file.
+
 ## Free Open Price API
 
 India's PC prices as free open data — no key, no signup. Every price has its
