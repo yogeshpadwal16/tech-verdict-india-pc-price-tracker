@@ -28416,5 +28416,9 @@
   }
  ],
  "records": 3427,
- "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links."
+ "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
+ "freshness": {
+  "checked_today": 113,
+  "oldest_last_checked": "2026-12-19"
+ }
 }
