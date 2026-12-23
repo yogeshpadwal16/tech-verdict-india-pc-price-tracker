@@ -1970,15 +1970,15 @@
    "cheapest_store": "Easyshoppi",
    "cheapest_url": "https://www.easyshoppi.com/product/lexar-thor-ddr4-3200-cl16-16gb-2x8gb-desktop-ram-black",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 18199,
    "highest_recorded_inr": 18199,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Easyshoppi",
      "price_inr": 18199,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://www.easyshoppi.com/product/lexar-thor-ddr4-3200-cl16-16gb-2x8gb-desktop-ram-black",
      "stock": "in stock"
     }
@@ -1994,15 +1994,15 @@
    "cheapest_store": "Easyshoppi",
    "cheapest_url": "https://www.easyshoppi.com/product/lexar-thor-gen2-oc-ddr5-6000-cl38-8gb-1x8gb-desktop-ram-black",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 16199,
    "highest_recorded_inr": 16199,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Easyshoppi",
      "price_inr": 16199,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://www.easyshoppi.com/product/lexar-thor-gen2-oc-ddr5-6000-cl38-8gb-1x8gb-desktop-ram-black",
      "stock": "in stock"
     }
@@ -2882,7 +2882,11 @@
    ]
   }
  ],
- "records": 3427,
+ "records": 3509,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
+ "freshness": {
+  "checked_today": 195,
+  "oldest_last_checked": "2026-12-19"
+ },
  "category": "RAM"
 }

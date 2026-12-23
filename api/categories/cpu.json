@@ -654,15 +654,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/amd-ryzen-7-5700g-desktop-processor-with-radeon-graphics",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 22490,
    "highest_recorded_inr": 22490,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 22490,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://shop.clarioncomputers.in/product/amd-ryzen-7-5700g-desktop-processor-with-radeon-graphics",
      "stock": "in stock"
     }
@@ -903,15 +903,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/amd-ryzen-7-9800x3d-8-core-16-threads-am5-desktop-processor-with-3d-v-cache",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 47290,
    "highest_recorded_inr": 47290,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 47290,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://shop.clarioncomputers.in/product/amd-ryzen-7-9800x3d-8-core-16-threads-am5-desktop-processor-with-3d-v-cache",
      "stock": "in stock"
     }
@@ -927,15 +927,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/processor/products/amd-ryzen-7-9850x3d-with-radeon-graphics-8-core-16-thread-am5-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 52990,
    "highest_recorded_inr": 52990,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 52990,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://bitkart.com/collections/processor/products/amd-ryzen-7-9850x3d-with-radeon-graphics-8-core-16-thread-am5-desktop-processor",
      "stock": "in stock"
     }
@@ -1047,15 +1047,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/amd-ryzen-9-9950x-16core-57ghz-processor-bitkart",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 59990,
    "highest_recorded_inr": 59990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 59990,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://bitkart.com/products/amd-ryzen-9-9950x-16core-57ghz-processor-bitkart",
      "stock": "in stock"
     }
@@ -1071,15 +1071,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/amd-ryzen-9-9950x3d-16-cores-32-threads-desktop-cpu-with-140mb-3d-v-cache",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 72990,
    "highest_recorded_inr": 72990,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 72990,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://shop.clarioncomputers.in/product/amd-ryzen-9-9950x3d-16-cores-32-threads-desktop-cpu-with-140mb-3d-v-cache",
      "stock": "in stock"
     }
@@ -2166,21 +2166,21 @@
    "brand": "Intel",
    "specs": "16 cores (8P+8E)/24 threads, LGA1700, 3.4/5.4 GHz, UHD Graphics 770, 125W",
    "image": "https://torg-pc.ru/upload/iblock/49d/nrukwr32svmtug2eb4ly8aoyqp74sstf/Core-i7-13700K.webp",
-   "cheapest_inr": 31450,
-   "cheapest_store": "MDComputers",
-   "cheapest_url": "https://mdcomputers.in/product/intel-i7-13700k-bx8071513700k-desktop-processor",
-   "stock": "out of stock",
-   "last_checked": "2026-12-19",
+   "cheapest_inr": 33930,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/intel-core-i7-13700k-desktop-processor-up-to-5-40-ghz-16-cores-24-threads-lga1700/",
+   "stock": "in stock",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 31450,
-   "highest_recorded_inr": 31450,
-   "records": 1,
+   "highest_recorded_inr": 33930,
+   "records": 2,
    "stores": [
     {
-     "store": "MDComputers",
-     "price_inr": 31450,
-     "day": "2026-12-19",
-     "url": "https://mdcomputers.in/product/intel-i7-13700k-bx8071513700k-desktop-processor",
-     "stock": "out of stock"
+     "store": "Green Apple Compunet",
+     "price_inr": 33930,
+     "day": "2026-12-23",
+     "url": "https://greenapplecompunet.com/product/intel-core-i7-13700k-desktop-processor-up-to-5-40-ghz-16-cores-24-threads-lga1700/",
+     "stock": "in stock"
     }
    ]
   },
@@ -2465,15 +2465,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/intel-core-i9-14900f/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 46609,
    "highest_recorded_inr": 46609,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 46609,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://computechstore.in/product/intel-core-i9-14900f/",
      "stock": "in stock"
     }
@@ -2576,7 +2576,11 @@
    ]
   }
  ],
- "records": 3427,
+ "records": 3509,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
+ "freshness": {
+  "checked_today": 195,
+  "oldest_last_checked": "2026-12-19"
+ },
  "category": "CPU"
 }

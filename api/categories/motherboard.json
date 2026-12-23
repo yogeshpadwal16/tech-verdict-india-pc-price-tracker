@@ -286,15 +286,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/asus-prime-b650m-a-ddr5/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 15989,
    "highest_recorded_inr": 15989,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 15989,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://computechstore.in/product/asus-prime-b650m-a-ddr5/",
      "stock": "in stock"
     }
@@ -310,15 +310,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/asus-prime-b650m-a-wifi-ii-am5-micro-atx-motherboard-prime-b650m-a-wifi-ii/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 15550,
    "highest_recorded_inr": 17099,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 15550,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://sclgaming.in/product/asus-prime-b650m-a-wifi-ii-am5-micro-atx-motherboard-prime-b650m-a-wifi-ii/",
      "stock": "in stock"
     }
@@ -1020,15 +1020,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/msi-b850-gaming-pro-wifi6e-amd-b850-am5-atx-motherboard-bitkart",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 18990,
    "highest_recorded_inr": 18990,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 18990,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://bitkart.com/products/msi-b850-gaming-pro-wifi6e-amd-b850-am5-atx-motherboard-bitkart",
      "stock": "in stock"
     }
@@ -1044,15 +1044,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/gigabyte-b850-gaming-x-wifi6e-am5-motherboard-bitkart",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 18990,
    "highest_recorded_inr": 18990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 18990,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://bitkart.com/products/gigabyte-b850-gaming-x-wifi6e-am5-motherboard-bitkart",
      "stock": "in stock"
     }
@@ -1068,15 +1068,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/motherboard/products/b850-pro-rs-wifi",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 18990,
    "highest_recorded_inr": 18990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 18990,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://bitkart.com/collections/motherboard/products/b850-pro-rs-wifi",
      "stock": "in stock"
     }
@@ -1092,15 +1092,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/b850-pro-a-wifi-6e-atx",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 17990,
    "highest_recorded_inr": 17990,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 17990,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://bitkart.com/products/b850-pro-a-wifi-6e-atx",
      "stock": "in stock"
     }
@@ -1242,15 +1242,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/gigabyte-b650-gaming-x-ax-v2-am5-motherboard-bitkart",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 16990,
    "highest_recorded_inr": 16990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 16990,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://bitkart.com/products/gigabyte-b650-gaming-x-ax-v2-am5-motherboard-bitkart",
      "stock": "in stock"
     }
@@ -1755,15 +1755,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/z890-gaming-x-wifi-7",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 26990,
    "highest_recorded_inr": 26990,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 26990,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://bitkart.com/products/z890-gaming-x-wifi-7",
      "stock": "in stock"
     }
@@ -1880,15 +1880,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/msi-b650m-bomber-wifi-amd-b650-am5-micro-atx-motherboard-bitkart",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "lowest_recorded_inr": 9990,
    "highest_recorded_inr": 9990,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 9990,
-     "day": "2026-12-22",
+     "day": "2026-12-23",
      "url": "https://bitkart.com/products/msi-b650m-bomber-wifi-amd-b650-am5-micro-atx-motherboard-bitkart",
      "stock": "in stock"
     }
@@ -3080,7 +3080,11 @@
    ]
   }
  ],
- "records": 3427,
+ "records": 3509,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
+ "freshness": {
+  "checked_today": 195,
+  "oldest_last_checked": "2026-12-19"
+ },
  "category": "Motherboard"
 }
