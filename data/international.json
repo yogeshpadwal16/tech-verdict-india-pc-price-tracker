@@ -1,0 +1,565 @@
+{
+  "updated": "2026-12-24",
+  "note": "Exact-model foreign street prices, refreshed weekly. Converted INR approximate, before import duty/shipping/India warranty. China shown only when JD flagship retail verifies (subsidised labelled); otherwise explicitly unavailable. Marketplace offers labelled, never presented as first-party.",
+  "fx": {
+    "date": "2026-12-24",
+    "source": "Bank of America India FX sheet / Moneycontrol, 24 Dec 2026",
+    "rates": {
+      "USD": 92.82,
+      "CNY": 13.85,
+      "TWD": 2.81,
+      "KRW": 0.0695
+    }
+  },
+  "parts": [
+    {
+      "part_id": "asus-dual-rtx-5060-ti-16gb-oc",
+      "mpn": "DUAL-RTX5060TI-O16G",
+      "part": "ASUS Dual RTX 5060 Ti 16GB OC",
+      "category": "GPU",
+      "india": {
+        "price_inr": 98009,
+        "store": "TheITDepot",
+        "day": "2026-12-23"
+      },
+      "prices": [
+        {
+          "country": "US",
+          "currency": "USD",
+          "price": 839.99,
+          "store": "Newegg (sold by Newegg)",
+          "day": "2026-12-24",
+          "tax_included": false,
+          "price_type": "street",
+          "url": "https://www.newegg.com/asus-dual-rtx5060ti-o16g-geforce-rtx-5060-ti-16gb-graphics-card-double-fans/p/N82E16814126798?item=N82E16814126798",
+          "variant_note": "boxed, black OC; chip MSRP $429, this is street"
+        },
+        {
+          "country": "TW",
+          "currency": "TWD",
+          "price": 25590,
+          "store": "CoolPC (原價屋) estimator quote",
+          "day": "2026-12-24",
+          "tax_included": true,
+          "price_type": "street",
+          "url": "https://coolpc.com.tw/tmp/1796035427925321.htm",
+          "variant_note": "boxed; estimator quote page, tax-inclusive cash price basis; cross-checked Sinya NT$25,590 on 2026-12-15"
+        }
+      ],
+      "unavailable": [
+        {
+          "country": "CN",
+          "reason": "China retail price not verified yet — no guessing"
+        }
+      ],
+      "msrp_usd": 429
+    },
+    {
+      "part_id": "sapphire-pulse-rx-9060-xt-16gb",
+      "mpn": "11350-03-20G",
+      "part": "Sapphire Pulse RX 9060 XT 16GB",
+      "category": "GPU",
+      "india": {
+        "price_inr": 70950,
+        "store": "SCL",
+        "day": "2026-12-23"
+      },
+      "prices": [
+        {
+          "country": "US",
+          "currency": "USD",
+          "price": 749.99,
+          "store": "Newegg marketplace (other sellers; Newegg 1P out of stock in crawl)",
+          "day": "2026-12-24",
+          "tax_included": false,
+          "price_type": "street_marketplace",
+          "url": "https://www.newegg.com/sapphire-tech-pulse-11350-03-20g-radeon-rx-9060-xt-16gb-graphics-card-double-fans/p/N82E16814202457?Item=9SIA0ZXKSF5673",
+          "variant_note": "boxed; lowest new marketplace offer, NOT first-party; chip MSRP $349"
+        }
+      ],
+      "unavailable": [
+        {
+          "country": "CN",
+          "reason": "China retail price not verified yet — no guessing"
+        },
+        {
+          "country": "TW",
+          "reason": "Taiwan price not verified yet"
+        }
+      ],
+      "msrp_usd": 349
+    },
+    {
+      "part_id": "amd-ryzen-7-7800x3d",
+      "mpn": "100-100000910WOF",
+      "part": "AMD Ryzen 7 7800X3D",
+      "category": "CPU",
+      "india": {
+        "price_inr": 39680,
+        "store": "PrimeABGB",
+        "day": "2026-12-23"
+      },
+      "prices": [
+        {
+          "country": "US",
+          "currency": "USD",
+          "price": 335.62,
+          "store": "B&H Photo",
+          "day": "2026-12-24",
+          "tax_included": false,
+          "price_type": "street",
+          "url": "https://www.bhphotovideo.com/c/product/1753575-REG/amd_100_100000910wof_ryzen_7_7800x3d_4_2.html",
+          "variant_note": "boxed WOF, no cooler; launch MSRP $449"
+        },
+        {
+          "country": "CN",
+          "currency": "CNY",
+          "price": 2136.55,
+          "store": "JD AMD self-operated flagship store (via ZOL 2026-11-26)",
+          "day": "2026-11-26",
+          "tax_included": true,
+          "price_type": "street_subsidised",
+          "url": "https://diy.zol.com.cn/1276/12767971.html",
+          "variant_note": "boxed; JD product https://item.jd.com/100046394400.html as printed in ZOL; limited-time subsidy (限时补贴) — subsidised price, stale 28 days at check",
+          "subsidised": true
+        },
+        {
+          "country": "TW",
+          "currency": "TWD",
+          "price": 10290,
+          "store": "CoolPC (原價屋) estimator quote",
+          "day": "2026-12-24",
+          "tax_included": true,
+          "price_type": "street",
+          "url": "https://coolpc.com.tw/tmp/1797505490215049.htm",
+          "variant_note": "TRAY/OEM (代理散裝無扇), no box/cooler — NOT comparable to boxed without label; CoolPC tracker updated 2026-12-24"
+        }
+      ],
+      "unavailable": [],
+      "msrp_usd": 449
+    },
+    {
+      "part_id": "amd-ryzen-5-7600",
+      "mpn": "100-100001015BOX",
+      "part": "AMD Ryzen 5 7600",
+      "category": "CPU",
+      "india": {
+        "price_inr": 19390,
+        "store": "Clarion",
+        "day": "2026-12-24"
+      },
+      "prices": [
+        {
+          "country": "US",
+          "currency": "USD",
+          "price": 235.7,
+          "store": "Walmart marketplace (Thstech)",
+          "day": "2026-12-06",
+          "tax_included": false,
+          "price_type": "street_marketplace",
+          "url": "https://goto.walmart.com/c/1943169/568844/9383",
+          "variant_note": "boxed with Wraith Stealth; marketplace seller, price last seen 2026-12-06, stale"
+        }
+      ],
+      "unavailable": [
+        {
+          "country": "CN",
+          "reason": "China retail price not verified yet — no guessing"
+        }
+      ]
+    },
+    {
+      "part_id": "intel-core-ultra-7-265k",
+      "mpn": "BX80768265K",
+      "part": "Intel Core Ultra 7 265K",
+      "category": "CPU",
+      "india": {
+        "price_inr": 28890,
+        "store": "Clarion",
+        "day": "2026-12-24"
+      },
+      "prices": [
+        {
+          "country": "US",
+          "currency": "USD",
+          "price": 379.99,
+          "store": "Best Buy marketplace (Tech Deal)",
+          "day": "2026-12-24",
+          "tax_included": false,
+          "price_type": "street_marketplace",
+          "url": "https://www.bestbuy.com/product/intel-core-ultra-7-265k-20-cores-20-threads-4-6ghz-5-5-ghz-turbo-socket-lga-1851-unlocked-desktop-processor-multi/JXZRJ5534X/sku/12122566",
+          "variant_note": "boxed, no cooler; marketplace seller, not Best Buy 1P"
+        }
+      ],
+      "unavailable": [
+        {
+          "country": "CN",
+          "reason": "China retail price not verified yet — no guessing"
+        }
+      ]
+    },
+    {
+      "part_id": "samsung-990-pro-1tb",
+      "mpn": "MZ-V9P1T0BW (US: MZ-V9P1T0B/AM)",
+      "part": "Samsung 990 PRO 1TB",
+      "category": "SSD",
+      "india": {
+        "price_inr": 24499,
+        "store": "MDComputers",
+        "day": "2026-12-23"
+      },
+      "prices": [
+        {
+          "country": "US",
+          "currency": "USD",
+          "price": 269.99,
+          "store": "Best Buy",
+          "day": "2026-12-24",
+          "tax_included": false,
+          "price_type": "street",
+          "url": "https://www.bestbuy.com/product/samsung-990-pro-1tb-internal-ssd-pcle-gen-4x4-nvme/J3ZYG28J3X/sku/6523591",
+          "variant_note": "no heatsink; US regional MPN suffix /AM"
+        },
+        {
+          "country": "KR",
+          "currency": "KRW",
+          "price": 490000,
+          "store": "Compuzone (컴퓨존) official-certified",
+          "day": "2026-12-24",
+          "tax_included": true,
+          "price_type": "street",
+          "url": "https://m.compuzone.co.kr/product/product_detail.htm",
+          "variant_note": "no heatsink, MZ-V9P1T0BW; REPLACEMENT — sample Danawa ₩395,310 (16 Dec) could NOT be confirmed; nearest found was overseas-import listings ~₩388,550, excluded"
+        }
+      ],
+      "unavailable": [
+        {
+          "country": "CN",
+          "reason": "China retail price not verified yet — no guessing"
+        }
+      ]
+    },
+    {
+      "part_id": "wd-black-sn850x-2tb",
+      "mpn": "WDS200T2X0E",
+      "part": "WD Black SN850X 2TB",
+      "category": "SSD",
+      "india": {
+        "price_inr": 36190,
+        "store": "Clarion",
+        "day": "2026-12-24"
+      },
+      "prices": [
+        {
+          "country": "US",
+          "currency": "USD",
+          "price": 380.13,
+          "store": "Newegg (seller not shown in index)",
+          "day": "2026-12-24",
+          "tax_included": false,
+          "price_type": "street",
+          "url": "https://www.newegg.com/western-digital-2tb-black-sn850x-nvme/p/N82E16820250247",
+          "variant_note": "no heatsink (heatsink model is WDS200T2X0HE); REPLACEMENT — sample $469.99 tracker/3rd-party could NOT be confirmed as first-party; marketplace offers ranged $372.28-$526.63"
+        }
+      ],
+      "unavailable": [
+        {
+          "country": "CN",
+          "reason": "China retail price not verified yet — no guessing"
+        }
+      ]
+    },
+    {
+      "part_id": "g-skill-trident-z5-rgb-32gb-ddr5-6000-cl36",
+      "mpn": "F5-6000J3636F16GX2-TZ5RK",
+      "part": "G.Skill Trident Z5 RGB 32GB DDR5-6000 CL36",
+      "category": "RAM",
+      "india": {
+        "price_inr": 63999,
+        "store": "TLG",
+        "day": "2026-12-23"
+      },
+      "prices": [
+        {
+          "country": "US",
+          "currency": "USD",
+          "price": 569.99,
+          "store": "Newegg",
+          "day": "2026-12-24",
+          "tax_included": false,
+          "price_type": "street",
+          "url": "https://www.newegg.com/g-skill-trident-z5-rgb-series-32gb-ddr5-6000-cas-latency-cl36-desktop-memory-black/p/N82E16820374351",
+          "variant_note": "2x16GB black RGB; tracker also saw $519.99 incl. shipping 2026-12-23 — volatile"
+        }
+      ],
+      "unavailable": [
+        {
+          "country": "CN",
+          "reason": "China retail price not verified yet — no guessing"
+        }
+      ]
+    },
+    {
+      "part_id": "corsair-vengeance-32gb-ddr5-6000-cl36",
+      "mpn": "CMK32GX5M2E6000C36",
+      "part": "Corsair Vengeance 32GB DDR5-6000 CL36",
+      "category": "RAM",
+      "india": {
+        "price_inr": 54990,
+        "store": "Bitkart",
+        "day": "2026-12-24"
+      },
+      "prices": [
+        {
+          "country": "US",
+          "currency": "USD",
+          "price": 499.99,
+          "store": "Best Buy (sold by Best Buy)",
+          "day": "2026-12-24",
+          "tax_included": false,
+          "price_type": "street",
+          "url": "https://www.bestbuy.com/product/corsair-vengeance-32gb-2x16gb-ddr5-6000mhz-c36-udimm-desktop-memory-black/J39QHTJQZH/sku/6562317",
+          "variant_note": "2x16GB black, non-RGB"
+        }
+      ],
+      "unavailable": [
+        {
+          "country": "CN",
+          "reason": "China retail price not verified yet — no guessing"
+        }
+      ]
+    },
+    {
+      "part_id": "msi-mag-b850-tomahawk-max-wifi",
+      "mpn": "MAG B850 TOMAHAWK MAX WIFI",
+      "part": "MSI MAG B850 Tomahawk Max WiFi",
+      "category": "Motherboard",
+      "india": {
+        "price_inr": 24999,
+        "store": "MDComputers",
+        "day": "2026-12-23"
+      },
+      "prices": [
+        {
+          "country": "US",
+          "currency": "USD",
+          "price": 229.99,
+          "store": "Best Buy (sold by Best Buy)",
+          "day": "2026-12-24",
+          "tax_included": false,
+          "price_type": "street",
+          "url": "https://www.bestbuy.com/product/msi-mag-b850-tomahawk-max-wifi-socket-am5-amd-b850-atx-ddr5-wi-fi-7-motherboard-black/J3P7TX6GR8",
+          "variant_note": "ATX Wi-Fi 7"
+        }
+      ],
+      "unavailable": [
+        {
+          "country": "CN",
+          "reason": "China retail price not verified yet — no guessing"
+        }
+      ]
+    },
+    {
+      "part_id": "amd-ryzen-7-9800x3d",
+      "mpn": "100-100001084WOF",
+      "part": "AMD Ryzen 7 9800X3D",
+      "category": "CPU",
+      "india": {
+        "price_inr": 48295,
+        "store": "ITGadgetsOnline (out of stock)",
+        "day": "2026-12-24"
+      },
+      "prices": [
+        {
+          "country": "US",
+          "currency": "USD",
+          "price": 429.0,
+          "store": "Best Buy (sold by Best Buy)",
+          "day": "2026-12-24",
+          "tax_included": false,
+          "price_type": "street",
+          "url": "https://www.bestbuy.com/product/amd-ryzen-7-9800x3d-8-core-16-thread-4-7-ghz-5-2-ghz-max-boost-socket-am5-pci-express-5-0-unlocked-desktop-processor-silver/JXKQHH5XSR/sku/6606318",
+          "variant_note": "boxed WOF, no cooler; MSRP $479, sale street"
+        },
+        {
+          "country": "TW",
+          "currency": "TWD",
+          "price": 14950,
+          "store": "CoolPC (原價屋) estimator quote",
+          "day": "2026-12-24",
+          "tax_included": true,
+          "price_type": "street",
+          "url": "https://www.coolpc.com.tw/tmp/1797424549949817.htm",
+          "variant_note": "boxed (代理盒裝), bundle-with-purchase price (任搭價) — conditional"
+        }
+      ],
+      "unavailable": [
+        {
+          "country": "CN",
+          "reason": "China retail price not verified yet — no guessing"
+        }
+      ]
+    },
+    {
+      "part_id": "amd-ryzen-5-9600x",
+      "mpn": "100-100001405WOF",
+      "part": "AMD Ryzen 5 9600X",
+      "category": "CPU",
+      "india": {
+        "price_inr": 19299,
+        "store": "TheITDepot",
+        "day": "2026-12-23"
+      },
+      "prices": [
+        {
+          "country": "US",
+          "currency": "USD",
+          "price": 209.0,
+          "store": "Newegg",
+          "day": "2026-12-24",
+          "tax_included": false,
+          "price_type": "street",
+          "url": "https://www.newegg.com/amd-ryzen-5-9000-series-ryzen-5-9600x-granite-ridge-socket-am5-desktop-cpu-processor/p/N82E16819113844",
+          "variant_note": "boxed WOF, no cooler; tray (100-000001405) offers ~$189.99 marketplace excluded; MSRP $279"
+        }
+      ],
+      "unavailable": [
+        {
+          "country": "CN",
+          "reason": "China retail price not verified yet — no guessing"
+        }
+      ]
+    },
+    {
+      "part_id": "samsung-990-pro-2tb",
+      "mpn": "MZ-V9P2T0BW (US: MZ-V9P2T0B/AM)",
+      "part": "Samsung 990 PRO 2TB",
+      "category": "SSD",
+      "india": {
+        "price_inr": 49499,
+        "store": "MDComputers",
+        "day": "2026-12-22"
+      },
+      "prices": [
+        {
+          "country": "US",
+          "currency": "USD",
+          "price": 409.99,
+          "store": "Best Buy",
+          "day": "2026-12-24",
+          "tax_included": false,
+          "price_type": "street",
+          "url": "https://www.bestbuy.com/product/samsung-990-pro-2tb-internal-ssd-pcle-gen-4x4-nvme/6523595",
+          "variant_note": "no heatsink"
+        },
+        {
+          "country": "KR",
+          "currency": "KRW",
+          "price": 941000,
+          "store": "Compuzone (컴퓨존) official-certified",
+          "day": "2026-12-24",
+          "tax_included": true,
+          "price_type": "street",
+          "url": "https://www.compuzone.co.kr/product/product_detail.htm",
+          "variant_note": "no heatsink, MZ-V9P2T0BW"
+        }
+      ],
+      "unavailable": [
+        {
+          "country": "CN",
+          "reason": "China retail price not verified yet — no guessing"
+        }
+      ]
+    },
+    {
+      "part_id": "kingston-kc3000-2tb",
+      "mpn": "SKC3000D/2048G",
+      "part": "Kingston KC3000 2TB",
+      "category": "SSD",
+      "india": {
+        "price_inr": 47999,
+        "store": "Computech Store",
+        "day": "2026-12-23"
+      },
+      "prices": [
+        {
+          "country": "US",
+          "currency": "USD",
+          "price": 495.0,
+          "store": "Newegg marketplace (BioStar, via ListofDisks 2026-12-24)",
+          "day": "2026-12-24",
+          "tax_included": false,
+          "price_type": "street_marketplace",
+          "url": "https://www.newegg.com/kingston-2tb-kc3000-nvme/p/N82E16820242660?item=9SIA12KGU62566",
+          "variant_note": "no heatsink; marketplace only, no 1P offer found"
+        }
+      ],
+      "unavailable": [
+        {
+          "country": "CN",
+          "reason": "China retail price not verified yet — no guessing"
+        }
+      ]
+    },
+    {
+      "part_id": "corsair-rm750e-2025-750w-gold",
+      "mpn": "CP-9020295-NA (IN: CP-9020295-IN)",
+      "part": "Corsair RM750e (2025) 750W Gold",
+      "category": "PSU",
+      "india": {
+        "price_inr": 9890,
+        "store": "ModxComputers",
+        "day": "2026-12-24"
+      },
+      "prices": [
+        {
+          "country": "US",
+          "currency": "USD",
+          "price": 89.99,
+          "store": "Best Buy (sold by Best Buy)",
+          "day": "2026-12-24",
+          "tax_included": false,
+          "price_type": "street",
+          "url": "https://www.bestbuy.com/product/corsair-rme-series-rm750e-80-plus-gold-fully-modular-low-noise-atx-3-1-and-pcie-5-1-power-supply-black/J39QHT23ZX/sku/6611985",
+          "variant_note": "2025 revision ATX 3.1/PCIe 5.1 black; older CP-9020262 revision is a different SKU; list $114.99"
+        }
+      ],
+      "unavailable": [
+        {
+          "country": "CN",
+          "reason": "China retail price not verified yet — no guessing"
+        }
+      ]
+    },
+    {
+      "part_id": "intel-core-i5-14400f",
+      "mpn": "BX8071514400F",
+      "part": "Intel Core i5-14400F",
+      "category": "CPU",
+      "india": {
+        "price_inr": 15410,
+        "store": "TheITDepot",
+        "day": "2026-12-23"
+      },
+      "prices": [
+        {
+          "country": "US",
+          "currency": "USD",
+          "price": 149.99,
+          "store": "Newegg",
+          "day": "2026-12-24",
+          "tax_included": false,
+          "price_type": "street",
+          "url": "https://www.newegg.com/intel-core-i5-14th-gen-core-i5-14400f-raptor-lake-lga-1700-desktop-cpu-processor/p/N82E16819118489",
+          "variant_note": "boxed with Laminar RM1 cooler, no iGPU; Intel RCP ~$196-206"
+        }
+      ],
+      "unavailable": [
+        {
+          "country": "CN",
+          "reason": "China retail price not verified yet — no guessing"
+        }
+      ]
+    }
+  ]
+}
