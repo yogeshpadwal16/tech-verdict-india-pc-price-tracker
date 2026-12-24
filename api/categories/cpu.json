@@ -157,15 +157,15 @@
    "cheapest_store": "Gamesncomps",
    "cheapest_url": "https://gamesncomps.com/product/amd-ryzen-5-3600/",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 8199,
    "highest_recorded_inr": 8199,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "Gamesncomps",
      "price_inr": 8199,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://gamesncomps.com/product/amd-ryzen-5-3600/",
      "stock": "in stock"
     }
@@ -654,15 +654,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/amd-ryzen-7-5700g-desktop-processor-with-radeon-graphics",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 22490,
    "highest_recorded_inr": 22490,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 22490,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://shop.clarioncomputers.in/product/amd-ryzen-7-5700g-desktop-processor-with-radeon-graphics",
      "stock": "in stock"
     }
@@ -678,15 +678,15 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/amd-ryzen-7-5700x-oem-100-000000926",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 16940,
    "highest_recorded_inr": 16940,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 16940,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://www.vedantcomputers.com/amd-ryzen-7-5700x-oem-100-000000926",
      "stock": "in stock"
     }
@@ -702,15 +702,15 @@
    "cheapest_store": "Uniq InfoTech",
    "cheapest_url": "https://uniqinfotech.in/amd-ryzen-7-5800x3d-processor-10th-anniversary-edition-with-carbice-ice-pad/",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 36800,
    "highest_recorded_inr": 36800,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "Uniq InfoTech",
      "price_inr": 36800,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://uniqinfotech.in/amd-ryzen-7-5800x3d-processor-10th-anniversary-edition-with-carbice-ice-pad/",
      "stock": "in stock"
     }
@@ -750,15 +750,15 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/amd-ryzen-7-7700x-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 25089,
    "highest_recorded_inr": 25089,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 25089,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://www.vedantcomputers.com/amd-ryzen-7-7700x-processor",
      "stock": "in stock"
     }
@@ -1335,15 +1335,15 @@
    "cheapest_store": "Ezpz Solutions",
    "cheapest_url": "https://www.ezpzsolutions.in/intel-core-ultra-5-225f/",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 13549,
    "highest_recorded_inr": 13549,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Ezpz Solutions",
      "price_inr": 13549,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://www.ezpzsolutions.in/intel-core-ultra-5-225f/",
      "stock": "in stock"
     }
@@ -1390,15 +1390,15 @@
    "cheapest_store": "Comzone",
    "cheapest_url": "https://comzone.in/product/intel-core-ultra-5-245kf-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 20000,
    "highest_recorded_inr": 20000,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Comzone",
      "price_inr": 20000,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://comzone.in/product/intel-core-ultra-5-245kf-processor/",
      "stock": "in stock"
     }
@@ -1414,15 +1414,15 @@
    "cheapest_store": "Comzone",
    "cheapest_url": "https://comzone.in/product/intel-core-ultra-5-250k-plus-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 22400,
    "highest_recorded_inr": 22400,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Comzone",
      "price_inr": 22400,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://comzone.in/product/intel-core-ultra-5-250k-plus-processor/",
      "stock": "in stock"
     }
@@ -1654,15 +1654,15 @@
    "cheapest_store": "Comzone",
    "cheapest_url": "https://comzone.in/product/intel-core-i3-14100-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 13800,
    "highest_recorded_inr": 13800,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Comzone",
      "price_inr": 13800,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://comzone.in/product/intel-core-i3-14100-processor/",
      "stock": "in stock"
     }
@@ -1882,15 +1882,15 @@
    "cheapest_store": "Comzone",
    "cheapest_url": "https://comzone.in/product/intel-core-i5-13400f-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 16600,
    "highest_recorded_inr": 16600,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Comzone",
      "price_inr": 16600,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://comzone.in/product/intel-core-i5-13400f-processor/",
      "stock": "in stock"
     }
@@ -1978,15 +1978,15 @@
    "cheapest_store": "Ezpz Solutions",
    "cheapest_url": "https://www.ezpzsolutions.in/intel-core-i5-14400-processor/",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 18489,
    "highest_recorded_inr": 18489,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Ezpz Solutions",
      "price_inr": 18489,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://www.ezpzsolutions.in/intel-core-i5-14400-processor/",
      "stock": "in stock"
     }
@@ -2026,15 +2026,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/intel-i5-14500-bx8071514500-desktop-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 24100,
    "highest_recorded_inr": 24100,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 24100,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://mdcomputers.in/product/intel-i5-14500-bx8071514500-desktop-processor",
      "stock": "in stock"
     }
@@ -2273,15 +2273,15 @@
    "cheapest_store": "The Value Store",
    "cheapest_url": "https://thevaluestore.in/products/intel-core-i7-14700f-14th-gen-processor",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 32025,
    "highest_recorded_inr": 32025,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "The Value Store",
      "price_inr": 32025,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://thevaluestore.in/products/intel-core-i7-14700f-14th-gen-processor",
      "stock": "in stock"
     }
@@ -2297,15 +2297,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i7_14700k_3.4_ghz_processor?limit=75",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 45150,
    "highest_recorded_inr": 45150,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 45150,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i7_14700k_3.4_ghz_processor?limit=75",
      "stock": "in stock"
     }
@@ -2345,15 +2345,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i9-10980xe_extreme_edition_3.00_ghz_processor?limit=75",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 74150,
    "highest_recorded_inr": 74150,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 74150,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://www.theitdepot.com/Hardware/Processor/intel_core_i9-10980xe_extreme_edition_3.00_ghz_processor?limit=75",
      "stock": "in stock"
     }
@@ -2513,15 +2513,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i9-14900k-raptor-lake-refresh-processor-bx8071514900k/",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 46128,
    "highest_recorded_inr": 46128,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 46128,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://www.primeabgb.com/online-price-reviews-india/intel-core-i9-14900k-raptor-lake-refresh-processor-bx8071514900k/",
      "stock": "in stock"
     }
@@ -2537,15 +2537,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/intel-i9-14900kf-bx8071514900kf-desktop-processor?tracking=tp9iegdVNj0TfXxOaJLHSIRxwVzmeCPjANGR24kEcYcJGKDYhbPK3ay6CXI7XlkE",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 44800,
    "highest_recorded_inr": 45100,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 44800,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://mdcomputers.in/product/intel-i9-14900kf-bx8071514900kf-desktop-processor?tracking=tp9iegdVNj0TfXxOaJLHSIRxwVzmeCPjANGR24kEcYcJGKDYhbPK3ay6CXI7XlkE",
      "stock": "in stock"
     }
@@ -2600,10 +2600,10 @@
    ]
   }
  ],
- "records": 4686,
+ "records": 5173,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 494,
+  "checked_today": 981,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "CPU"
