@@ -135,6 +135,15 @@ body.dark .moremenu{background:var(--surface2);box-shadow:0 24px 60px rgba(0,0,0
 @media(max-width:1100px){.wordmark{display:none}}
 @media(max-width:900px){.top nav>a,.morenavbtn{padding-left:8px;padding-right:8px;font-size:13px}.hdrtools{padding-left:10px;margin-left:2px;gap:6px}.iconbtn{width:40px;height:40px}}
 @media(max-width:760px){.hdrtools{margin-left:auto;border-left:0;padding-left:0}}
+/* Header alignment fix (2026-12-24): logo / centred nav / tools inside the same 1240px content column */
+.top nav .moremenu a.midonly{display:none}
+@media(max-width:1150px){.top nav>a.navmid{display:none}.top nav .moremenu a.midonly{display:inline-flex}}
+@media(min-width:761px){
+.topin{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center}
+.logolink{justify-self:start}
+.top nav{margin-left:0;justify-self:center}
+.hdrtools{justify-self:end;margin-left:0}
+}
 .viewhidden{display:none!important}
 .sec h2[tabindex="-1"]:focus{outline:none}
 @media print{.viewhidden{display:block!important}}
@@ -886,10 +895,14 @@ button.wishthumb{font:inherit}
       <a href="#builder-sec" data-i18n="builder">Builder</a>
       <a href="#compare-sec" data-i18n="compare">Compare</a>
       <a href="#intl-sec" data-i18n="worldNav">India vs World</a>
+      <a href="#finder-sec" data-i18n="budget">Budget</a>
+      <a class="navmid" href="#games-sec" data-i18n="gamesNav">Games</a>
+      <a class="navmid" href="#upgrade-sec" data-i18n="upgrade">Upgrade</a>
       <div class="morenav">
         <button class="morenavbtn" id="moreBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="moreMenu"><span data-i18n="moreNav">More</span><svg width="11" height="7" viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.5 1.75 6 6.25 10.5 1.75"/></svg></button>
         <div class="moremenu" id="moreMenu" role="menu" hidden>
-          <a href="#finder-sec" data-i18n="budget" role="menuitem">Budget</a>
+          <a class="midonly" href="#games-sec" data-i18n="gamesNav" role="menuitem">Games</a>
+          <a class="midonly" href="#upgrade-sec" data-i18n="upgrade" role="menuitem">Upgrade</a>
           <a href="#games-sec" data-i18n="gamesNav" role="menuitem">Games</a>
           <a href="#upgrade-sec" data-i18n="upgrade" role="menuitem">Upgrade</a>
           <a href="#wish-sec" data-i18n="wishlist" role="menuitem">Wishlist</a>
