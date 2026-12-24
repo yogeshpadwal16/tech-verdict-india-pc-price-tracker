@@ -1,7 +1,7 @@
 {
  "name": "Tech Verdict India Open PC Price API",
  "license": "MIT",
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "parts": [
   {
    "part": "AOC 22P2T 22-inch FHD Touchscreen Monitor",
@@ -645,15 +645,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/acer-ek251q-p6-25-inch-full-hd-144hz-1ms-ips-panel-monitor",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 7899,
    "highest_recorded_inr": 7899,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 7899,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://shop.clarioncomputers.in/product/acer-ek251q-p6-25-inch-full-hd-144hz-1ms-ips-panel-monitor",
      "stock": "in stock"
     }
@@ -674,15 +674,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/acer-ed340cur-x0-34-inch-uwqhd-200hz-1ms-va-panel-gaming-monitor-with-stereo-speakers",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 23390,
    "highest_recorded_inr": 23390,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 23390,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://shop.clarioncomputers.in/product/acer-ed340cur-x0-34-inch-uwqhd-200hz-1ms-va-panel-gaming-monitor-with-stereo-speakers",
      "stock": "in stock"
     }
@@ -703,15 +703,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/acer-ed343cur-j0-34-inch-uwqhd-120hz-1ms-va-panel-monitor-with-stereo-speakers",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 21990,
    "highest_recorded_inr": 21990,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 21990,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://shop.clarioncomputers.in/product/acer-ed343cur-j0-34-inch-uwqhd-120hz-1ms-va-panel-monitor-with-stereo-speakers",
      "stock": "in stock"
     }
@@ -762,15 +762,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/acer-nitro-vg270-x1-27-inch-fhd-200hz-05ms-gaming-monitor-with-speakers",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 11390,
    "highest_recorded_inr": 11390,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 11390,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://shop.clarioncomputers.in/product/acer-nitro-vg270-x1-27-inch-fhd-200hz-05ms-gaming-monitor-with-speakers",
      "stock": "in stock"
     }
@@ -1743,21 +1743,21 @@
     "panel": "QD-OLED"
    },
    "image": "https://buyn.se/cdn/shop/files/Namnlosdesign-2025-01-13T113527.713.jpg?v=1736764567&width=3840",
-   "cheapest_inr": 84320,
+   "cheapest_inr": 92654,
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/dell-alienware-aw3225qf-32-inch-4k-uhd-3840x2160-1700r-curved-gaming-monitor/",
-   "stock": "in stock",
-   "last_checked": "2026-12-19",
+   "stock": "out of stock",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 84320,
-   "highest_recorded_inr": 84320,
-   "records": 1,
+   "highest_recorded_inr": 92654,
+   "records": 2,
    "stores": [
     {
      "store": "PrimeABGB",
-     "price_inr": 84320,
-     "day": "2026-12-19",
+     "price_inr": 92654,
+     "day": "2026-12-24",
      "url": "https://www.primeabgb.com/online-price-reviews-india/dell-alienware-aw3225qf-32-inch-4k-uhd-3840x2160-1700r-curved-gaming-monitor/",
-     "stock": "in stock"
+     "stock": "out of stock"
     }
    ]
   },
@@ -1958,18 +1958,18 @@
    "cheapest_inr": 9690,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/dell-se2425hg-24-inch-fhd-1920-x-1080-200hz-1ms-ips-panel-gaming-monitor",
-   "stock": "in stock",
-   "last_checked": "2026-12-19",
+   "stock": "out of stock",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 9690,
    "highest_recorded_inr": 9690,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 9690,
-     "day": "2026-12-19",
+     "day": "2026-12-24",
      "url": "https://shop.clarioncomputers.in/product/dell-se2425hg-24-inch-fhd-1920-x-1080-200hz-1ms-ips-panel-gaming-monitor",
-     "stock": "in stock"
+     "stock": "out of stock"
     }
    ]
   },
@@ -2393,19 +2393,19 @@
    "image": "https://www.lg.com/content/dam/channel/wcms/in/monitors/gaming/25g523b-b/gallery/2010/ultragear-gaming-25g523b-2026-gallery-gallery-01.jpg",
    "cheapest_inr": 9672,
    "cheapest_store": "PrimeABGB",
-   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/lg-ultragear-g5-25g523b-b-25-inch-fhd-ips-200hz-gaming-monitor/",
-   "stock": "",
-   "last_checked": "2026-12-19",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/lg-ultragear-g5-25g523b-b-25-inch-ips-200hz-gaming-monitor/",
+   "stock": "in stock",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 9672,
    "highest_recorded_inr": 9672,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 9672,
-     "day": "2026-12-19",
-     "url": "https://www.primeabgb.com/online-price-reviews-india/lg-ultragear-g5-25g523b-b-25-inch-fhd-ips-200hz-gaming-monitor/",
-     "stock": ""
+     "day": "2026-12-24",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/lg-ultragear-g5-25g523b-b-25-inch-ips-200hz-gaming-monitor/",
+     "stock": "in stock"
     }
    ]
   },
@@ -2692,18 +2692,18 @@
    "cheapest_inr": 9990,
    "cheapest_store": "Croma",
    "cheapest_url": "https://www.croma.com/lenovo-l24-4c-60-45-cm-23-8-inch-full-hd-ips-panel-lcd-ultra-thin-bezel-gaming-monitor-with-amd-freesync/p/319575",
-   "stock": "",
-   "last_checked": "2026-12-19",
+   "stock": "in stock",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 9990,
    "highest_recorded_inr": 9990,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "Croma",
      "price_inr": 9990,
-     "day": "2026-12-19",
+     "day": "2026-12-24",
      "url": "https://www.croma.com/lenovo-l24-4c-60-45-cm-23-8-inch-full-hd-ips-panel-lcd-ultra-thin-bezel-gaming-monitor-with-amd-freesync/p/319575",
-     "stock": ""
+     "stock": "in stock"
     }
    ]
   },
@@ -2744,15 +2744,15 @@
    "cheapest_store": "EliteHubs",
    "cheapest_url": "https://elitehubs.com/products/msi-275qf-27inch-180hz-gaming-monitor",
    "stock": "out of stock",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 13500,
    "highest_recorded_inr": 15290,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "EliteHubs",
      "price_inr": 13500,
-     "day": "2026-12-19",
+     "day": "2026-12-24",
      "url": "https://elitehubs.com/products/msi-275qf-27inch-180hz-gaming-monitor",
      "stock": "out of stock"
     }
@@ -3493,10 +3493,10 @@
    ]
   }
  ],
- "records": 4192,
+ "records": 4686,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 878,
+  "checked_today": 494,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "Monitor"

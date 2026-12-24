@@ -1,7 +1,7 @@
 {
  "name": "Tech Verdict India Open PC Price API",
  "license": "MIT",
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "parts": [
   {
    "part": "ASRock B650M Pro RS WiFi Motherboard",
@@ -13,15 +13,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asrock-b650m-pro-rs-wifi-motherboard",
    "stock": "out of stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 15750,
    "highest_recorded_inr": 15750,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 15750,
-     "day": "2026-12-22",
+     "day": "2026-12-24",
      "url": "https://mdcomputers.in/product/asrock-b650m-pro-rs-wifi-motherboard",
      "stock": "out of stock"
     }
@@ -76,6 +76,30 @@
      "price_inr": 15999,
      "day": "2026-12-23",
      "url": "https://www.ezpzsolutions.in/asrock-b760m-steel-legend-wifi-motherboard/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ASRock B850M Pro RS WiFi",
+   "category": "Motherboard",
+   "brand": "ASRock",
+   "specs": "AM5 Micro-ATX B850, 4x DDR5 up to 8000+ MT/s OC, PCIe Gen5 M.2, Wi-Fi 6E",
+   "image": "",
+   "cheapest_inr": 15990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/collections/motherboard/products/b850m-pro-rs-wifi",
+   "stock": "in stock",
+   "last_checked": "2026-12-24",
+   "lowest_recorded_inr": 15990,
+   "highest_recorded_inr": 15990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 15990,
+     "day": "2026-12-24",
+     "url": "https://bitkart.com/collections/motherboard/products/b850m-pro-rs-wifi",
      "stock": "in stock"
     }
    ]
@@ -162,15 +186,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/asrock-z890-pro-rs-wifi-ddr5-intel-motherboard/",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 26262,
    "highest_recorded_inr": 26262,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 26262,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://www.primeabgb.com/online-price-reviews-india/asrock-z890-pro-rs-wifi-ddr5-intel-motherboard/",
      "stock": "in stock"
     }
@@ -196,6 +220,30 @@
      "price_inr": 10629,
      "day": "2026-12-23",
      "url": "https://computechstore.in/product/asus-b760m-ayw-wifi-motherboard/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ASUS B850M-AYW GAMING WIFI",
+   "category": "Motherboard",
+   "brand": "ASUS",
+   "specs": "AM5 Micro-ATX B850, DDR5 up to 8200+ MT/s OC, PCIe 5.0, Wi-Fi 6, 2.5G LAN",
+   "image": "",
+   "cheapest_inr": 13990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/collections/motherboard/products/b850m-ayw-gaming-wifi6-m-atx-motherboard",
+   "stock": "in stock",
+   "last_checked": "2026-12-24",
+   "lowest_recorded_inr": 13990,
+   "highest_recorded_inr": 13990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 13990,
+     "day": "2026-12-24",
+     "url": "https://bitkart.com/collections/motherboard/products/b850m-ayw-gaming-wifi6-m-atx-motherboard",
      "stock": "in stock"
     }
    ]
@@ -262,15 +310,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/asus-prime-b650em-a-wifi-csm-m-atx-motherboard/",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 15650,
    "highest_recorded_inr": 15800,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 15650,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://sclgaming.in/product/asus-prime-b650em-a-wifi-csm-m-atx-motherboard/",
      "stock": "in stock"
     }
@@ -310,15 +358,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/asus-prime-b650m-a-wifi-ii-am5-micro-atx-motherboard-prime-b650m-a-wifi-ii/",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 15550,
    "highest_recorded_inr": 17099,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 15550,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://sclgaming.in/product/asus-prime-b650m-a-wifi-ii-am5-micro-atx-motherboard-prime-b650m-a-wifi-ii/",
      "stock": "in stock"
     }
@@ -756,15 +804,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/asus-rog-strix-x870-i-gaming-wifi-motherboard/",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 55180,
    "highest_recorded_inr": 55180,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 55180,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://www.primeabgb.com/online-price-reviews-india/asus-rog-strix-x870-i-gaming-wifi-motherboard/",
      "stock": "in stock"
     }
@@ -828,15 +876,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/asus-tuf-gaming-a620m-plus-am5-micro-atx-motherboard-tuf-gaming-a620m-plus/",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 13615,
    "highest_recorded_inr": 16400,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 16400,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://sclgaming.in/product/asus-tuf-gaming-a620m-plus-am5-micro-atx-motherboard-tuf-gaming-a620m-plus/",
      "stock": "in stock"
     }
@@ -1020,15 +1068,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/msi-b850-gaming-pro-wifi6e-amd-b850-am5-atx-motherboard-bitkart",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 18990,
    "highest_recorded_inr": 18990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 18990,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://bitkart.com/products/msi-b850-gaming-pro-wifi6e-amd-b850-am5-atx-motherboard-bitkart",
      "stock": "in stock"
     }
@@ -1044,15 +1092,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/gigabyte-b850-gaming-x-wifi6e-am5-motherboard-bitkart",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 18990,
    "highest_recorded_inr": 18990,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 18990,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://bitkart.com/products/gigabyte-b850-gaming-x-wifi6e-am5-motherboard-bitkart",
      "stock": "in stock"
     }
@@ -1068,15 +1116,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/motherboard/products/b850-pro-rs-wifi",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 18990,
    "highest_recorded_inr": 18990,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 18990,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://bitkart.com/collections/motherboard/products/b850-pro-rs-wifi",
      "stock": "in stock"
     }
@@ -1092,15 +1140,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/b850-pro-a-wifi-6e-atx",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 17990,
    "highest_recorded_inr": 17990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 17990,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://bitkart.com/products/b850-pro-a-wifi-6e-atx",
      "stock": "in stock"
     }
@@ -1116,15 +1164,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://www.modxcomputers.com/product-category/pc-components/motherboard/amd-motherboard/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 5190,
    "highest_recorded_inr": 5190,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 5190,
-     "day": "2026-12-22",
+     "day": "2026-12-24",
      "url": "https://www.modxcomputers.com/product-category/pc-components/motherboard/amd-motherboard/",
      "stock": "in stock"
     }
@@ -1192,18 +1240,66 @@
    "image": "https://www.pcstudio.in/wp-content/uploads/2025/01/Gigabyte-B550M-DS3H-AC-Motherboard-1-1.webp",
    "cheapest_inr": 9999,
    "cheapest_store": "The IT Gear",
-   "cheapest_url": "https://theitgear.com/search?search=gaming%20pc&page=18",
-   "stock": "in stock",
-   "last_checked": "2026-12-21",
+   "cheapest_url": "https://theitgear.com/motherboard/gigabyte-b550m-ds3h-ac-m-atx-motherboard",
+   "stock": "out of stock",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 9999,
    "highest_recorded_inr": 10540,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "The IT Gear",
      "price_inr": 9999,
-     "day": "2026-12-21",
-     "url": "https://theitgear.com/search?search=gaming%20pc&page=18",
+     "day": "2026-12-24",
+     "url": "https://theitgear.com/motherboard/gigabyte-b550m-ds3h-ac-m-atx-motherboard",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte B650 AORUS ELITE AX ICE WiFi White",
+   "category": "Motherboard",
+   "brand": "Gigabyte",
+   "specs": "AM5 ATX, DDR5 up to 8000 MT/s OC, PCIe 5.0 M.2, Wi-Fi 6E, 2.5GbE",
+   "image": "",
+   "cheapest_inr": 22990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/b650-aorus-elite-ax-ice-wifi-white",
+   "stock": "in stock",
+   "last_checked": "2026-12-24",
+   "lowest_recorded_inr": 22990,
+   "highest_recorded_inr": 22990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 22990,
+     "day": "2026-12-24",
+     "url": "https://bitkart.com/products/b650-aorus-elite-ax-ice-wifi-white",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte B650 AORUS ELITE AX V2 WiFi",
+   "category": "Motherboard",
+   "brand": "Gigabyte",
+   "specs": "AM5 ATX B650, DDR5 up to 8000, max 256GB, PCIe 5.0 M.2, Wi-Fi",
+   "image": "",
+   "cheapest_inr": 22750,
+   "cheapest_store": "PCStudio",
+   "cheapest_url": "https://www.pcstudio.in/product/gigabyte-b650-aorus-elite-ax-v2-wifi-atx-motherboard/",
+   "stock": "in stock",
+   "last_checked": "2026-12-24",
+   "lowest_recorded_inr": 22750,
+   "highest_recorded_inr": 22750,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PCStudio",
+     "price_inr": 22750,
+     "day": "2026-12-24",
+     "url": "https://www.pcstudio.in/product/gigabyte-b650-aorus-elite-ax-v2-wifi-atx-motherboard/",
      "stock": "in stock"
     }
    ]
@@ -1218,15 +1314,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://www.modxcomputers.com/product-category/pc-components/motherboard/amd-motherboard/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 14490,
    "highest_recorded_inr": 14490,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 14490,
-     "day": "2026-12-22",
+     "day": "2026-12-24",
      "url": "https://www.modxcomputers.com/product-category/pc-components/motherboard/amd-motherboard/",
      "stock": "in stock"
     }
@@ -1288,18 +1384,18 @@
    "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/products/b650m-aorus-elite-ax-image-main-600x600-1.webp?v=1683976675",
    "cheapest_inr": 16490,
    "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/motherboard/amd-motherboard/?filter_memory-type=ddr5",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/motherboard/?orderby=name",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 16368,
    "highest_recorded_inr": 16490,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 16490,
-     "day": "2026-12-22",
-     "url": "https://modxcomputers.com/product-category/pc-components/motherboard/amd-motherboard/?filter_memory-type=ddr5",
+     "day": "2026-12-24",
+     "url": "https://modxcomputers.com/product-category/pc-components/motherboard/?orderby=name",
      "stock": "in stock"
     }
    ]
@@ -1314,15 +1410,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://www.modxcomputers.com/product-category/pc-components/motherboard/amd-motherboard/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 11490,
    "highest_recorded_inr": 11490,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 11490,
-     "day": "2026-12-22",
+     "day": "2026-12-24",
      "url": "https://www.modxcomputers.com/product-category/pc-components/motherboard/amd-motherboard/",
      "stock": "in stock"
     }
@@ -1338,15 +1434,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/motherboard/amd-motherboard/?filter_memory-type=ddr5",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 14990,
    "highest_recorded_inr": 14999,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 14990,
-     "day": "2026-12-22",
+     "day": "2026-12-24",
      "url": "https://modxcomputers.com/product-category/pc-components/motherboard/amd-motherboard/?filter_memory-type=ddr5",
      "stock": "in stock"
     }
@@ -1386,15 +1482,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://www.modxcomputers.com/product-category/pc-components/motherboard/intel-motherboard/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 8990,
    "highest_recorded_inr": 8990,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 8990,
-     "day": "2026-12-22",
+     "day": "2026-12-24",
      "url": "https://www.modxcomputers.com/product-category/pc-components/motherboard/intel-motherboard/",
      "stock": "in stock"
     }
@@ -1410,15 +1506,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-b850-ai-top-am5-atx-motherboard/",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 48360,
    "highest_recorded_inr": 48360,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 48360,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-b850-ai-top-am5-atx-motherboard/",
      "stock": "in stock"
     }
@@ -1434,15 +1530,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/gigabyte-b850-eagle-wifi6e-rev-1x/",
    "stock": "out of stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 17018,
    "highest_recorded_inr": 17018,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 17018,
-     "day": "2026-12-22",
+     "day": "2026-12-24",
      "url": "https://modxcomputers.com/product/gigabyte-b850-eagle-wifi6e-rev-1x/",
      "stock": "out of stock"
     }
@@ -1458,15 +1554,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/motherboard/?filter_form-factor=matx&orderby=price-desc",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 22499,
    "highest_recorded_inr": 22990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 22990,
-     "day": "2026-12-22",
+     "day": "2026-12-24",
      "url": "https://modxcomputers.com/product-category/pc-components/motherboard/?filter_form-factor=matx&orderby=price-desc",
      "stock": "in stock"
     }
@@ -1506,16 +1602,40 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/gigabyte-b850m-force-wifi6e-v2-m-atx-motherboard/",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 13350,
    "highest_recorded_inr": 13350,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 13350,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://sclgaming.in/product/gigabyte-b850m-force-wifi6e-v2-m-atx-motherboard/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte B860 AORUS ELITE WIFI7 ICE White",
+   "category": "Motherboard",
+   "brand": "Gigabyte",
+   "specs": "LGA1851 ATX B860, DDR5, Wi-Fi 7, white",
+   "image": "",
+   "cheapest_inr": 23990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/b860-aorus-elite-ice-wifi-7",
+   "stock": "in stock",
+   "last_checked": "2026-12-24",
+   "lowest_recorded_inr": 23990,
+   "highest_recorded_inr": 23990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 23990,
+     "day": "2026-12-24",
+     "url": "https://bitkart.com/products/b860-aorus-elite-ice-wifi-7",
      "stock": "in stock"
     }
    ]
@@ -1530,15 +1650,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/motherboard/?filter_chipset=b860",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 17990,
    "highest_recorded_inr": 17990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 17990,
-     "day": "2026-12-22",
+     "day": "2026-12-24",
      "url": "https://modxcomputers.com/product-category/pc-components/motherboard/?filter_chipset=b860",
      "stock": "in stock"
     }
@@ -1554,15 +1674,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://www.modxcomputers.com/product-category/pc-components/motherboard/intel-motherboard/",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 14990,
    "highest_recorded_inr": 14990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 14990,
-     "day": "2026-12-22",
+     "day": "2026-12-24",
      "url": "https://www.modxcomputers.com/product-category/pc-components/motherboard/intel-motherboard/",
      "stock": "in stock"
     }
@@ -1578,15 +1698,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/motherboard/?filter_chipset=b860",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 16990,
    "highest_recorded_inr": 16990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 16990,
-     "day": "2026-12-22",
+     "day": "2026-12-24",
      "url": "https://modxcomputers.com/product-category/pc-components/motherboard/?filter_chipset=b860",
      "stock": "in stock"
     }
@@ -1597,25 +1717,25 @@
    "category": "Motherboard",
    "brand": "Gigabyte",
    "specs": {
-    "Socket": "LGA1700",
-    "Memory support": "DDR4"
+    "Memory support": "DDR4",
+    "Socket": "LGA1700"
    },
    "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/products/1000_result.webp?v=1718025340",
    "cheapest_inr": 6133,
    "cheapest_store": "PrimeABGB",
-   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-h610m-k-ddr4-intel-motherboard/",
-   "stock": "",
-   "last_checked": "2026-12-19",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-h610m-k-ddr4-intel-h610-chipset-motherboard/",
+   "stock": "in stock",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 6133,
    "highest_recorded_inr": 6133,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 6133,
-     "day": "2026-12-19",
-     "url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-h610m-k-ddr4-intel-motherboard/",
-     "stock": ""
+     "day": "2026-12-24",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-h610m-k-ddr4-intel-h610-chipset-motherboard/",
+     "stock": "in stock"
     }
    ]
   },
@@ -1635,16 +1755,40 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-x870-aorus-tachyon-ice-e-atx-motherboard/",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 47496,
    "highest_recorded_inr": 47496,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 47496,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-x870-aorus-tachyon-ice-e-atx-motherboard/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte X870E AERO X3D Dark Wood",
+   "category": "Motherboard",
+   "brand": "Gigabyte",
+   "specs": "AM5 ATX X870E, DDR5 OC up to 9000 MT/s, Wi-Fi 7, dual 5GbE LAN",
+   "image": "",
+   "cheapest_inr": 46900,
+   "cheapest_store": "PCStudio",
+   "cheapest_url": "https://www.pcstudio.in/product/gigabyte-x870e-aero-x3d-dark-wood-am5-atx-motherboard/",
+   "stock": "in stock",
+   "last_checked": "2026-12-24",
+   "lowest_recorded_inr": 46900,
+   "highest_recorded_inr": 46900,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PCStudio",
+     "price_inr": 46900,
+     "day": "2026-12-24",
+     "url": "https://www.pcstudio.in/product/gigabyte-x870e-aero-x3d-dark-wood-am5-atx-motherboard/",
      "stock": "in stock"
     }
    ]
@@ -1681,18 +1825,18 @@
    "image": "https://img.modxcomputers.com/modx/1753701772440-z790-eagle-ax-image-main.jpg",
    "cheapest_inr": 20990,
    "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/motherboard/?filter_socket=lga1700",
+   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/motherboard/intel-motherboard/?filter_brand=gigabyte",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 20990,
    "highest_recorded_inr": 20990,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 20990,
-     "day": "2026-12-22",
-     "url": "https://modxcomputers.com/product-category/pc-components/motherboard/?filter_socket=lga1700",
+     "day": "2026-12-24",
+     "url": "https://modxcomputers.com/product-category/pc-components/motherboard/intel-motherboard/?filter_brand=gigabyte",
      "stock": "in stock"
     }
    ]
@@ -1707,15 +1851,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Motherboard?limit=50&page=3",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 22699,
    "highest_recorded_inr": 22699,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 22699,
-     "day": "2026-12-22",
+     "day": "2026-12-24",
      "url": "https://www.theitdepot.com/Hardware/Motherboard?limit=50&page=3",
      "stock": "in stock"
     }
@@ -1746,6 +1890,30 @@
    ]
   },
   {
+   "part": "Gigabyte Z890 EAGLE WIFI7 PLUS",
+   "category": "Motherboard",
+   "brand": "Gigabyte",
+   "specs": "LGA1851 ATX Z890, DDR5, Wi-Fi 7",
+   "image": "",
+   "cheapest_inr": 27990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/z890-eagle-wifi-7",
+   "stock": "in stock",
+   "last_checked": "2026-12-24",
+   "lowest_recorded_inr": 27990,
+   "highest_recorded_inr": 27990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 27990,
+     "day": "2026-12-24",
+     "url": "https://bitkart.com/products/z890-eagle-wifi-7",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Gigabyte Z890 Gaming X WIFI7",
    "category": "Motherboard",
    "brand": "Gigabyte",
@@ -1755,16 +1923,40 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/z890-gaming-x-wifi-7",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 26990,
    "highest_recorded_inr": 26990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 26990,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://bitkart.com/products/z890-gaming-x-wifi-7",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte Z890 UD WIFI6E",
+   "category": "Motherboard",
+   "brand": "Gigabyte",
+   "specs": "LGA1851 ATX Z890, DDR5 OC up to 9200 MT/s, PCIe 5.0 M.2, Wi-Fi 6E, USB4",
+   "image": "",
+   "cheapest_inr": 25990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/z890-ud-wifi-6e",
+   "stock": "in stock",
+   "last_checked": "2026-12-24",
+   "lowest_recorded_inr": 25990,
+   "highest_recorded_inr": 25990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 25990,
+     "day": "2026-12-24",
+     "url": "https://bitkart.com/products/z890-ud-wifi-6e",
      "stock": "in stock"
     }
    ]
@@ -1976,15 +2168,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/msi-b760-gaming-plus-wifi-lga1700-atx-motherboard-b760-gaming-plus-wifi/",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 17440,
    "highest_recorded_inr": 17440,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 17440,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://sclgaming.in/product/msi-b760-gaming-plus-wifi-lga1700-atx-motherboard-b760-gaming-plus-wifi/",
      "stock": "in stock"
     }
@@ -2010,6 +2202,30 @@
      "price_inr": 11600,
      "day": "2026-12-23",
      "url": "https://comzone.in/product/msi-b760m-bomber-wifi-motherboard-ddr4/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "MSI B760M GAMING PLUS WIFI DDR4",
+   "category": "Motherboard",
+   "brand": "MSI",
+   "specs": "LGA1700 Micro-ATX B760, DDR4 up to 5333+ MT/s OC, 2x PCIe 4.0 M.2, Wi-Fi 6E",
+   "image": "",
+   "cheapest_inr": 17990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/collections/components/products/b760m-gaming-plus-wifi-ddr4",
+   "stock": "in stock",
+   "last_checked": "2026-12-24",
+   "lowest_recorded_inr": 17990,
+   "highest_recorded_inr": 17990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 17990,
+     "day": "2026-12-24",
+     "url": "https://bitkart.com/collections/components/products/b760m-gaming-plus-wifi-ddr4",
      "stock": "in stock"
     }
    ]
@@ -2123,15 +2339,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/motherboard/intel-motherboard/?filter_memory-type=ddr5&filter_socket=lga-1851",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 21990,
    "highest_recorded_inr": 21990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 21990,
-     "day": "2026-12-22",
+     "day": "2026-12-24",
      "url": "https://modxcomputers.com/product-category/pc-components/motherboard/intel-motherboard/?filter_memory-type=ddr5&filter_socket=lga-1851",
      "stock": "in stock"
     }
@@ -2171,15 +2387,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/motherboard/intel-motherboard/?filter_memory-type=ddr5&filter_socket=lga-1851",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 14990,
    "highest_recorded_inr": 14990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 14990,
-     "day": "2026-12-22",
+     "day": "2026-12-24",
      "url": "https://modxcomputers.com/product-category/pc-components/motherboard/intel-motherboard/?filter_memory-type=ddr5&filter_socket=lga-1851",
      "stock": "in stock"
     }
@@ -2267,15 +2483,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/msi-mag-b760-tomahawk-wifi-lga1700-atx-motherboard-mag-b760-tomahawk-wifi/",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 22450,
    "highest_recorded_inr": 22630,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 22450,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://sclgaming.in/product/msi-mag-b760-tomahawk-wifi-lga1700-atx-motherboard-mag-b760-tomahawk-wifi/",
      "stock": "in stock"
     }
@@ -2363,15 +2579,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/msi-mag-b850-gaming-plus-max-wifi7-atx-motherboard/",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 25450,
    "highest_recorded_inr": 25450,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 25450,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://sclgaming.in/product/msi-mag-b850-gaming-plus-max-wifi7-atx-motherboard/",
      "stock": "in stock"
     }
@@ -2417,15 +2633,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/motherboard/intel-motherboard/?filter_memory-type=ddr5&filter_socket=lga-1851",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 22990,
    "highest_recorded_inr": 22990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 22990,
-     "day": "2026-12-22",
+     "day": "2026-12-24",
      "url": "https://modxcomputers.com/product-category/pc-components/motherboard/intel-motherboard/?filter_memory-type=ddr5&filter_socket=lga-1851",
      "stock": "in stock"
     }
@@ -2537,16 +2753,40 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/msi-mag-z890-tomahwak-wifi-ii-lga1851-atx-motherboard/",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 31600,
    "highest_recorded_inr": 31600,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 31600,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://sclgaming.in/product/msi-mag-z890-tomahwak-wifi-ii-lga1851-atx-motherboard/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "MSI MEG Z890 ACE",
+   "category": "Motherboard",
+   "brand": "MSI",
+   "specs": "LGA1851 E-ATX Z890, DDR5",
+   "image": "",
+   "cheapest_inr": 75990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/collections/motherboard/products/meg-z890-ace",
+   "stock": "in stock",
+   "last_checked": "2026-12-24",
+   "lowest_recorded_inr": 75990,
+   "highest_recorded_inr": 75990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 75990,
+     "day": "2026-12-24",
+     "url": "https://bitkart.com/collections/motherboard/products/meg-z890-ace",
      "stock": "in stock"
     }
    ]
@@ -2619,6 +2859,30 @@
      "price_inr": 25167,
      "day": "2026-12-23",
      "url": "https://www.theitdepot.com/Hardware/Motherboard?limit=50&page=3",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "MSI MPG Z890 EDGE TI WIFI",
+   "category": "Motherboard",
+   "brand": "MSI",
+   "specs": "LGA1851 ATX Z890, DDR5, Wi-Fi, white",
+   "image": "",
+   "cheapest_inr": 44900,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/mpg-z890-edge-ti-wifi",
+   "stock": "in stock",
+   "last_checked": "2026-12-24",
+   "lowest_recorded_inr": 44900,
+   "highest_recorded_inr": 44900,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 44900,
+     "day": "2026-12-24",
+     "url": "https://bitkart.com/products/mpg-z890-edge-ti-wifi",
      "stock": "in stock"
     }
    ]
@@ -2768,6 +3032,30 @@
    ]
   },
   {
+   "part": "MSI PRO B760M-A WIFI DDR5",
+   "category": "Motherboard",
+   "brand": "MSI",
+   "specs": "LGA1700 Micro-ATX B760, DDR5 up to 6800+ MHz OC, 2x PCIe 4.0 M.2, Wi-Fi 6E",
+   "image": "",
+   "cheapest_inr": 15990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/pro-b760m-a-wifi-ddr5",
+   "stock": "in stock",
+   "last_checked": "2026-12-24",
+   "lowest_recorded_inr": 15990,
+   "highest_recorded_inr": 15990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 15990,
+     "day": "2026-12-24",
+     "url": "https://bitkart.com/products/pro-b760m-a-wifi-ddr5",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "MSI PRO B760M-A WiFi DDR4 Motherboard",
    "category": "Motherboard",
    "brand": "MSI",
@@ -2777,15 +3065,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/msi-pro-b760m-a-wifi-ddr4-motherboard",
    "stock": "out of stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 15400,
    "highest_recorded_inr": 15400,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 15400,
-     "day": "2026-12-22",
+     "day": "2026-12-24",
      "url": "https://mdcomputers.in/product/msi-pro-b760m-a-wifi-ddr4-motherboard",
      "stock": "out of stock"
     }
@@ -2825,15 +3113,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/msi-pro-b760m-p-lga1700-micro-atx-motherboard-pro-b760m-p/",
    "stock": "in stock",
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 11850,
    "highest_recorded_inr": 12990,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 11850,
-     "day": "2026-12-23",
+     "day": "2026-12-24",
      "url": "https://sclgaming.in/product/msi-pro-b760m-p-lga1700-micro-atx-motherboard-pro-b760m-p/",
      "stock": "in stock"
     }
@@ -2849,15 +3137,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/motherboard/intel-motherboard/?filter_socket=lga1851_lga-1851",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 19490,
    "highest_recorded_inr": 19490,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 19490,
-     "day": "2026-12-22",
+     "day": "2026-12-24",
      "url": "https://modxcomputers.com/product-category/pc-components/motherboard/intel-motherboard/?filter_socket=lga1851_lga-1851",
      "stock": "in stock"
     }
@@ -2873,15 +3161,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/motherboard/intel-motherboard/?filter_socket=lga1851_lga-1851",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 19990,
    "highest_recorded_inr": 19990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 19990,
-     "day": "2026-12-22",
+     "day": "2026-12-24",
      "url": "https://modxcomputers.com/product-category/pc-components/motherboard/intel-motherboard/?filter_socket=lga1851_lga-1851",
      "stock": "in stock"
     }
@@ -2897,15 +3185,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/motherboard/intel-motherboard/?filter_socket=lga1851_lga-1851",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 13990,
    "highest_recorded_inr": 13990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 13990,
-     "day": "2026-12-22",
+     "day": "2026-12-24",
      "url": "https://modxcomputers.com/product-category/pc-components/motherboard/intel-motherboard/?filter_socket=lga1851_lga-1851",
      "stock": "in stock"
     }
@@ -2921,15 +3209,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/motherboard/intel-motherboard/?filter_socket=lga1851_lga-1851",
    "stock": "in stock",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 18490,
    "highest_recorded_inr": 18490,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 18490,
-     "day": "2026-12-22",
+     "day": "2026-12-24",
      "url": "https://modxcomputers.com/product-category/pc-components/motherboard/intel-motherboard/?filter_socket=lga1851_lga-1851",
      "stock": "in stock"
     }
@@ -3008,6 +3296,78 @@
    ]
   },
   {
+   "part": "MSI PRO Z890-A WIFI",
+   "category": "Motherboard",
+   "brand": "MSI",
+   "specs": "LGA1851 ATX Z890, DDR5, Wi-Fi 7",
+   "image": "",
+   "cheapest_inr": 28990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/pro-z890-a-wifi-7",
+   "stock": "in stock",
+   "last_checked": "2026-12-24",
+   "lowest_recorded_inr": 28990,
+   "highest_recorded_inr": 28990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 28990,
+     "day": "2026-12-24",
+     "url": "https://bitkart.com/products/pro-z890-a-wifi-7",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "MSI PRO Z890-P WIFI",
+   "category": "Motherboard",
+   "brand": "MSI",
+   "specs": "LGA1851 ATX Z890, DDR5, Wi-Fi 7",
+   "image": "",
+   "cheapest_inr": 25990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/pro-z890-p-wifi-7",
+   "stock": "in stock",
+   "last_checked": "2026-12-24",
+   "lowest_recorded_inr": 25990,
+   "highest_recorded_inr": 25990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 25990,
+     "day": "2026-12-24",
+     "url": "https://bitkart.com/products/pro-z890-p-wifi-7",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "MSI PRO Z890-S WIFI WHITE",
+   "category": "Motherboard",
+   "brand": "MSI",
+   "specs": "LGA1851 ATX Z890, DDR5, white, Wi-Fi",
+   "image": "",
+   "cheapest_inr": 24990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/pro-z890-s-white-wifi",
+   "stock": "in stock",
+   "last_checked": "2026-12-24",
+   "lowest_recorded_inr": 24990,
+   "highest_recorded_inr": 24990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 24990,
+     "day": "2026-12-24",
+     "url": "https://bitkart.com/products/pro-z890-s-white-wifi",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "MSI Pro B860M-E DDR5",
    "category": "Motherboard",
    "brand": "MSI",
@@ -3078,12 +3438,84 @@
      "stock": "in stock"
     }
    ]
+  },
+  {
+   "part": "Sapphire NITRO+ B850A WIFI 7",
+   "category": "Motherboard",
+   "brand": "Sapphire",
+   "specs": "AM5 ATX B850, DDR5, PCIe 5.0, Wi-Fi 7",
+   "image": "",
+   "cheapest_inr": 19990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/collections/components/products/nitro-plus-b850a-wifi-7-motherboard",
+   "stock": "in stock",
+   "last_checked": "2026-12-24",
+   "lowest_recorded_inr": 19990,
+   "highest_recorded_inr": 19990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 19990,
+     "day": "2026-12-24",
+     "url": "https://bitkart.com/collections/components/products/nitro-plus-b850a-wifi-7-motherboard",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Sapphire NITRO+ B850M WIFI",
+   "category": "Motherboard",
+   "brand": "Sapphire",
+   "specs": "AM5 Micro-ATX B850, DDR5, PCIe 5.0, Wi-Fi",
+   "image": "",
+   "cheapest_inr": 16990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/collections/components/products/nitro-plus-b850m-wifi-motherboard",
+   "stock": "in stock",
+   "last_checked": "2026-12-24",
+   "lowest_recorded_inr": 16990,
+   "highest_recorded_inr": 16990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 16990,
+     "day": "2026-12-24",
+     "url": "https://bitkart.com/collections/components/products/nitro-plus-b850m-wifi-motherboard",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Sapphire PURE X870A WIFI 7 White",
+   "category": "Motherboard",
+   "brand": "Sapphire",
+   "specs": "AM5 ATX X870, DDR5, PCIe 5.0, Wi-Fi 7, white",
+   "image": "",
+   "cheapest_inr": 26990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/pure-x870a-wifi-7-white-motherboard",
+   "stock": "in stock",
+   "last_checked": "2026-12-24",
+   "lowest_recorded_inr": 26990,
+   "highest_recorded_inr": 26990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 26990,
+     "day": "2026-12-24",
+     "url": "https://bitkart.com/products/pure-x870a-wifi-7-white-motherboard",
+     "stock": "in stock"
+    }
+   ]
   }
  ],
- "records": 4192,
+ "records": 4686,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 878,
+  "checked_today": 494,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "Motherboard"
