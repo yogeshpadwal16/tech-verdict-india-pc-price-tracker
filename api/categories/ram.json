@@ -193,15 +193,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/adata-xpg-lancer-8gb-8gb-x-1-ddr5-5600-mhz-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "lowest_recorded_inr": 13780,
    "highest_recorded_inr": 13850,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 13850,
-     "day": "2026-12-24",
+     "day": "2026-12-25",
      "url": "https://modxcomputers.com/product/adata-xpg-lancer-8gb-8gb-x-1-ddr5-5600-mhz-ram/",
      "stock": "in stock"
     }
@@ -797,18 +797,18 @@
    "cheapest_inr": 24990,
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/biwin-dw100-ddr5-rgb-16gb-1x16gb-6000mhz-cl28-desktop-ram-white/",
-   "stock": "out of stock",
-   "last_checked": "2026-12-24",
+   "stock": "in stock",
+   "last_checked": "2026-12-25",
    "lowest_recorded_inr": 24990,
    "highest_recorded_inr": 24990,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 24990,
-     "day": "2026-12-24",
+     "day": "2026-12-25",
      "url": "https://greenapplecompunet.com/product/biwin-dw100-ddr5-rgb-16gb-1x16gb-6000mhz-cl28-desktop-ram-white/",
-     "stock": "out of stock"
+     "stock": "in stock"
     }
    ]
   },
@@ -921,15 +921,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/corsair-ram-vengeance-16gb-cmk16gx5m1e6000z36",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "lowest_recorded_inr": 25498,
    "highest_recorded_inr": 27999,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 27999,
-     "day": "2026-12-24",
+     "day": "2026-12-25",
      "url": "https://mdcomputers.in/product/corsair-ram-vengeance-16gb-cmk16gx5m1e6000z36",
      "stock": "in stock"
     }
@@ -969,15 +969,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/corsair-vengeance-48gb-2x24gb-ddr5-dram-4800mhz-cl38-memory-kit-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "lowest_recorded_inr": 61060,
    "highest_recorded_inr": 61370,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 61370,
-     "day": "2026-12-24",
+     "day": "2026-12-25",
      "url": "https://modxcomputers.com/product/corsair-vengeance-48gb-2x24gb-ddr5-dram-4800mhz-cl38-memory-kit-black/",
      "stock": "in stock"
     }
@@ -1173,15 +1173,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/corsair-vengeance-rgb-8gb-8gb-x-1-5200mhz-cl40-ddr5-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "lowest_recorded_inr": 14273,
    "highest_recorded_inr": 14345,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 14345,
-     "day": "2026-12-24",
+     "day": "2026-12-25",
      "url": "https://modxcomputers.com/product/corsair-vengeance-rgb-8gb-8gb-x-1-5200mhz-cl40-ddr5-ram/",
      "stock": "in stock"
     }
@@ -1381,15 +1381,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/crucial-pro-overclocking-32gb-2-x-16gb-ddr5-cl36-dual-channel-memory-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "lowest_recorded_inr": 51470,
    "highest_recorded_inr": 51470,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 51470,
-     "day": "2026-12-24",
+     "day": "2026-12-25",
      "url": "https://modxcomputers.com/product/crucial-pro-overclocking-32gb-2-x-16gb-ddr5-cl36-dual-channel-memory-black/",
      "stock": "in stock"
     }
@@ -1405,15 +1405,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/evm-ram-16gb-ddr4-evmt16g3200u88p",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "lowest_recorded_inr": 9280,
    "highest_recorded_inr": 9295,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 9280,
-     "day": "2026-12-24",
+     "day": "2026-12-25",
      "url": "https://mdcomputers.in/product/evm-ram-16gb-ddr4-evmt16g3200u88p",
      "stock": "in stock"
     }
@@ -1605,15 +1605,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/g-skill-ripjaws-s5-16gb-16gbx1-ddr5-6000mhz-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "lowest_recorded_inr": 26720,
    "highest_recorded_inr": 27790,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 26720,
-     "day": "2026-12-24",
+     "day": "2026-12-25",
      "url": "https://modxcomputers.com/product/g-skill-ripjaws-s5-16gb-16gbx1-ddr5-6000mhz-black/",
      "stock": "in stock"
     }
@@ -1778,15 +1778,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/g-skill-ripjaws-v-8gb-8gbx1-ddr4-3200mhz/",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "lowest_recorded_inr": 6885,
    "highest_recorded_inr": 6920,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 6920,
-     "day": "2026-12-24",
+     "day": "2026-12-25",
      "url": "https://modxcomputers.com/product/g-skill-ripjaws-v-8gb-8gbx1-ddr4-3200mhz/",
      "stock": "in stock"
     }
@@ -2071,15 +2071,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/kingston-fury-beast-16gb-16gbx1-ddr5-5200mhz-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "lowest_recorded_inr": 25235,
    "highest_recorded_inr": 25990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 25235,
-     "day": "2026-12-24",
+     "day": "2026-12-25",
      "url": "https://modxcomputers.com/product/kingston-fury-beast-16gb-16gbx1-ddr5-5200mhz-black/",
      "stock": "in stock"
     }
@@ -2510,15 +2510,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/teamgroup-laptop-ram-classic-32gb-ctccd532g5600hc46a-s01",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "lowest_recorded_inr": 44680,
    "highest_recorded_inr": 44680,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 44680,
-     "day": "2026-12-24",
+     "day": "2026-12-25",
      "url": "https://mdcomputers.in/product/teamgroup-laptop-ram-classic-32gb-ctccd532g5600hc46a-s01",
      "stock": "in stock"
     }
@@ -2582,15 +2582,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/teamgroup-t-create-expert-ram-96gb-ctced596g6400hc32adc01",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "lowest_recorded_inr": 176499,
    "highest_recorded_inr": 176499,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 176499,
-     "day": "2026-12-24",
+     "day": "2026-12-25",
      "url": "https://mdcomputers.in/product/teamgroup-t-create-expert-ram-96gb-ctced596g6400hc32adc01",
      "stock": "in stock"
     }
@@ -2683,15 +2683,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/teamgroup-ram-expert-ddr5-32gb-white-ctcwd532g6000hc30dc01?page=500",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "lowest_recorded_inr": 60799,
    "highest_recorded_inr": 61299,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 60799,
-     "day": "2026-12-24",
+     "day": "2026-12-25",
      "url": "https://mdcomputers.in/product/teamgroup-ram-expert-ddr5-32gb-white-ctcwd532g6000hc30dc01?page=500",
      "stock": "in stock"
     }
@@ -2779,15 +2779,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/teamgroup-t-force-delta-rgb-32gb-32gbx1-ddr5-6000mhz-white/",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "lowest_recorded_inr": 59090,
    "highest_recorded_inr": 59390,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 59390,
-     "day": "2026-12-24",
+     "day": "2026-12-25",
      "url": "https://modxcomputers.com/product/teamgroup-t-force-delta-rgb-32gb-32gbx1-ddr5-6000mhz-white/",
      "stock": "in stock"
     }
@@ -3005,15 +3005,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/teamgroup-ram-t-force-vulcan-flbd516g6000hc38a01?sort=p.sort_order&order=ASC&page=494",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-25",
    "lowest_recorded_inr": 27880,
    "highest_recorded_inr": 28839,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 27880,
-     "day": "2026-12-24",
+     "day": "2026-12-25",
      "url": "https://mdcomputers.in/product/teamgroup-ram-t-force-vulcan-flbd516g6000hc38a01?sort=p.sort_order&order=ASC&page=494",
      "stock": "in stock"
     }
@@ -3236,10 +3236,10 @@
    ]
   }
  ],
- "records": 5928,
+ "records": 6081,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 619,
+  "checked_today": 772,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "RAM"
