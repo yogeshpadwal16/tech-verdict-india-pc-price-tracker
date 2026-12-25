@@ -42,8 +42,12 @@ MANUAL_ONLY_DOMAINS = {"www.amazon.in", "amazon.in", "www.flipkart.com",
                        "flipkart.com", "www.croma.com", "croma.com"}
 PRICE_BAND = 0.40          # reject >40% move vs last price -> manual review
 DOMAIN_GAP_S = 1.2         # polite per-domain spacing
-TIMEOUT_S = 20
-MAX_RETRIES = 2            # on 429/5xx/network, exponential backoff
+TIMEOUT_S = 12
+MAX_RETRIES = 1            # on 429/5xx/network, exponential backoff
+# Bot-walled domains (e.g. MDComputers) hang every request; after this many
+# consecutive fetch failures, skip the rest of that domain for manual fallback
+# instead of stalling the whole run for an hour.
+DOMAIN_FAIL_LIMIT = 4
 
 
 def today_ist():
@@ -325,26 +329,50 @@ def main():
         targets = targets[:args.limit]
 
     results, new_records = [], []
+    total_appended = 0
     last_hit = {}
+    domain_fails = collections.Counter()
+    existing_today = {(r["part"], r["source"]) for r in records
+                      if r["day"] == today}
     for i, rec in enumerate(targets, 1):
         domain = urllib.parse.urlparse(rec.get("url") or "").netloc.lower()
-        wait = DOMAIN_GAP_S - (time.time() - last_hit.get(domain, 0))
-        if wait > 0:
-            time.sleep(wait)
-        status, detail = verify_one(rec)
-        last_hit[domain] = time.time()
+        if domain and domain_fails[domain] >= DOMAIN_FAIL_LIMIT:
+            status, detail = "failed", {"reason": "domain_circuit_open"}
+        else:
+            wait = DOMAIN_GAP_S - (time.time() - last_hit.get(domain, 0))
+            if wait > 0:
+                time.sleep(wait)
+            status, detail = verify_one(rec)
+            last_hit[domain] = time.time()
+            reason = str(detail.get("reason", ""))
+            if status == "failed" and (reason.startswith("fetch_error")
+                                       or reason == "bot_wall"
+                                       or reason.startswith("http_")):
+                domain_fails[domain] += 1
+            elif status == "verified":
+                domain_fails[domain] = 0
         row = {"part": rec["part"], "source": rec["source"],
                "last_day": rec["day"], "last_price": rec["price_inr"],
                "status": status, **detail}
         results.append(row)
-        if status == "verified":
+        if status == "verified" and (rec["part"], rec["source"]) not in existing_today:
             new = {k: rec[k] for k in
                    ("category", "brand", "part", "source", "url", "specs", "image")
                    if rec.get(k)}
             new.update(price_inr=detail["price"], day=today, stock="in stock")
             new_records.append(new)
+            existing_today.add((rec["part"], rec["source"]))
         if i % 50 == 0:
             print(f"  ...{i}/{len(targets)}", flush=True)
+            # Checkpoint: persist verified records so a stalled/killed run
+            # never loses them (they stay valid dated records).
+            if new_records and not args.dry_run:
+                records.extend(new_records)
+                (ROOT / "data" / "prices.json").write_text(
+                    json.dumps(records, indent=1))
+                total_appended += len(new_records)
+                print(f"  checkpoint: appended {len(new_records)}", flush=True)
+                new_records = []
 
     by_store = {}
     for row in results:
@@ -372,12 +400,13 @@ def main():
     if new_records and not args.dry_run:
         records.extend(new_records)
         (ROOT / "data" / "prices.json").write_text(json.dumps(records, indent=1))
-        print(f"appended {len(new_records)} verified records for {today}")
+        total_appended += len(new_records)
+        print(f"appended {total_appended} verified records for {today}")
     elif args.dry_run:
         print(f"dry-run: {len(new_records)} records would be appended; "
               "data/prices.json untouched")
     # Machine-readable line for the workflow commit message.
-    print(f"VERIFIED_COUNT={len(new_records)}")
+    print(f"VERIFIED_COUNT={total_appended}")
     return 0
 
 
