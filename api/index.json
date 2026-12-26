@@ -1,12 +1,12 @@
 {
  "name": "Tech Verdict India Open PC Price API",
  "license": "MIT",
- "generated": "2026-12-25",
- "parts": 1179,
- "records": 6081,
+ "generated": "2026-12-26",
+ "parts": 1207,
+ "records": 6520,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 772,
+  "checked_today": 592,
   "oldest_last_checked": "2026-12-19"
  },
  "endpoints": [
