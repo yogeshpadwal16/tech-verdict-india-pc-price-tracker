@@ -258,15 +258,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/adata-legend-800-2000gb-nvme-ssd-aleg-800-2000gcs",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 28640,
    "highest_recorded_inr": 31899,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 28640,
-     "day": "2026-12-24",
+     "day": "2026-12-26",
      "url": "https://mdcomputers.in/product/adata-legend-800-2000gb-nvme-ssd-aleg-800-2000gcs",
      "stock": "in stock"
     }
@@ -412,19 +412,19 @@
     "Write speed": "Up to 6,800MB/s"
    },
    "image": "https://gamesncomps.com/wp-content/uploads/2025/01/A4-1-21.jpg",
-   "cheapest_inr": 35999,
+   "cheapest_inr": 36140,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/adata-legend-960-2tb-nvme-ssd-aleg-960-2tcs",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 35999,
-   "highest_recorded_inr": 35999,
-   "records": 6,
+   "highest_recorded_inr": 36140,
+   "records": 7,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 35999,
-     "day": "2026-12-24",
+     "price_inr": 36140,
+     "day": "2026-12-26",
      "url": "https://mdcomputers.in/product/adata-legend-960-2tb-nvme-ssd-aleg-960-2tcs",
      "stock": "in stock"
     }
@@ -470,19 +470,19 @@
     "model": "ALEG-960M-1TCS"
    },
    "image": "https://i.moyo.ua/img/gallery/7300/17/3555711_main.jpg",
-   "cheapest_inr": 21599,
+   "cheapest_inr": 21740,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/adata-legend-960-max-1tb-nvme-ssd-aleg-960m-1tcs",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 21599,
-   "highest_recorded_inr": 21599,
-   "records": 6,
+   "highest_recorded_inr": 21740,
+   "records": 7,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 21599,
-     "day": "2026-12-24",
+     "price_inr": 21740,
+     "day": "2026-12-26",
      "url": "https://mdcomputers.in/product/adata-legend-960-max-1tb-nvme-ssd-aleg-960m-1tcs",
      "stock": "in stock"
     }
@@ -638,19 +638,19 @@
     "model": "ASU800SS-512GT-C"
    },
    "image": "https://i.ebayimg.com/images/g/rqYAAOSwWNZd8nny/s-l1200.jpg",
-   "cheapest_inr": 9199,
+   "cheapest_inr": 9380,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product&product_id=10085",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 9199,
-   "highest_recorded_inr": 9199,
-   "records": 6,
+   "highest_recorded_inr": 9380,
+   "records": 7,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 9199,
-     "day": "2026-12-24",
+     "price_inr": 9380,
+     "day": "2026-12-26",
      "url": "https://mdcomputers.in/product&product_id=10085",
      "stock": "in stock"
     }
@@ -745,19 +745,19 @@
     "heatsink": "RGB heatsink"
    },
    "image": "",
-   "cheapest_inr": 19599,
+   "cheapest_inr": 19899,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/adata-xpg-spectrix-s65g-1000gb-nvme-ssd-sspectrixs65g-1000g-ci",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 19599,
-   "highest_recorded_inr": 19599,
-   "records": 1,
+   "highest_recorded_inr": 19899,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 19599,
-     "day": "2026-12-25",
+     "price_inr": 19899,
+     "day": "2026-12-26",
      "url": "https://mdcomputers.in/product/adata-xpg-spectrix-s65g-1000gb-nvme-ssd-sspectrixs65g-1000g-ci",
      "stock": "in stock"
     }
@@ -775,19 +775,19 @@
     "heatsink": "RGB heatsink"
    },
    "image": "",
-   "cheapest_inr": 11150,
+   "cheapest_inr": 11199,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/adata-xpg-spectrix-s65g-500gb-nvme-ssd-sspectrixs65g-500g-ci",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 11150,
-   "highest_recorded_inr": 11150,
-   "records": 1,
+   "highest_recorded_inr": 11199,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 11150,
-     "day": "2026-12-25",
+     "price_inr": 11199,
+     "day": "2026-12-26",
      "url": "https://mdcomputers.in/product/adata-xpg-spectrix-s65g-500gb-nvme-ssd-sspectrixs65g-500g-ci",
      "stock": "in stock"
     }
@@ -1210,19 +1210,19 @@
    "brand": "Crucial",
    "specs": "2TB, M.2 2280, PCIe Gen4 NVMe, up to 7100/6000 MB/s, 440 TBW, CT2000P310SSD8",
    "image": "",
-   "cheapest_inr": 29999,
+   "cheapest_inr": 29640,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/crucial-p310-2tb-nvme-ssd-ct2000p310ssd8",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
-   "lowest_recorded_inr": 29999,
+   "last_checked": "2026-12-26",
+   "lowest_recorded_inr": 29640,
    "highest_recorded_inr": 29999,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 29999,
-     "day": "2026-12-24",
+     "price_inr": 29640,
+     "day": "2026-12-26",
      "url": "https://mdcomputers.in/product/crucial-p310-2tb-nvme-ssd-ct2000p310ssd8",
      "stock": "in stock"
     }
@@ -1264,19 +1264,19 @@
     "model": "CT2000P510SSD8"
    },
    "image": "",
-   "cheapest_inr": 37299,
+   "cheapest_inr": 37899,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/crucial-p510-2tb-nvme-ssd-ct2000p510ssd8",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 37299,
-   "highest_recorded_inr": 37299,
-   "records": 1,
+   "highest_recorded_inr": 37899,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 37299,
-     "day": "2026-12-25",
+     "price_inr": 37899,
+     "day": "2026-12-26",
      "url": "https://mdcomputers.in/product/crucial-p510-2tb-nvme-ssd-ct2000p510ssd8",
      "stock": "in stock"
     }
@@ -1437,19 +1437,19 @@
     "warranty": "5 years"
    },
    "image": "",
-   "cheapest_inr": 4399,
+   "cheapest_inr": 4390,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/evm-256gb-nvme-ssd",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
-   "lowest_recorded_inr": 4399,
+   "last_checked": "2026-12-26",
+   "lowest_recorded_inr": 4390,
    "highest_recorded_inr": 4399,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 4399,
-     "day": "2026-12-25",
+     "price_inr": 4390,
+     "day": "2026-12-26",
      "url": "https://mdcomputers.in/product/evm-256gb-nvme-ssd",
      "stock": "in stock"
     }
@@ -2227,15 +2227,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lexar-nm610pro-500gb-nvme-ssd-lnm610p500g-rnnng",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 9280,
    "highest_recorded_inr": 9280,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 9280,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://mdcomputers.in/product/lexar-nm610pro-500gb-nvme-ssd-lnm610p500g-rnnng",
      "stock": "in stock"
     }
@@ -2532,15 +2532,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lexar-professional-nm1090-pro-1tb-nvme-ssd-lnm109p001t-rnnng",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 33530,
    "highest_recorded_inr": 33530,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 33530,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://mdcomputers.in/product/lexar-professional-nm1090-pro-1tb-nvme-ssd-lnm109p001t-rnnng",
      "stock": "in stock"
     }
@@ -2583,19 +2583,19 @@
    "brand": "Samsung",
    "specs": "MZ-77E1T0BW, 2.5-inch SATA 6Gb/s, Samsung V-NAND 3bit MLC, 512MB LPDDR4 cache, up to 560 MB/s read / 530 MB/s write, 600TBW, 5-year warranty",
    "image": "https://cuiii.eu/18083-product_main/dysk-ssd-samsung-870-evo-mz-77e1t0b-1tb-sata.jpg",
-   "cheapest_inr": 31599,
+   "cheapest_inr": 31760,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/samsung-870-evo-1tb-ssd-mz-77e1t0bw",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 31599,
-   "highest_recorded_inr": 31599,
-   "records": 6,
+   "highest_recorded_inr": 31760,
+   "records": 7,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 31599,
-     "day": "2026-12-24",
+     "price_inr": 31760,
+     "day": "2026-12-26",
      "url": "https://mdcomputers.in/product/samsung-870-evo-1tb-ssd-mz-77e1t0bw",
      "stock": "in stock"
     }
@@ -2616,15 +2616,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/samsung-870-evo-250gb-ssd-mz-77e250bw",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 14770,
    "highest_recorded_inr": 14770,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 14770,
-     "day": "2026-12-24",
+     "day": "2026-12-26",
      "url": "https://mdcomputers.in/product/samsung-870-evo-250gb-ssd-mz-77e250bw",
      "stock": "in stock"
     }
@@ -2636,19 +2636,19 @@
    "brand": "Samsung",
    "specs": "500GB 2.5-inch SATA III 6Gb/s SSD, up to 560MB/s read, MZ-77E500BW, 300TBW",
    "image": "https://media.cdn.kaufland.de/product-images/original/fbe747cb8e676e0afaa4c2a3303d27d0.jpg",
-   "cheapest_inr": 19780,
+   "cheapest_inr": 19880,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/samsung-870-evo-500gb-ssd-mz-77e500bw",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 19780,
-   "highest_recorded_inr": 19780,
-   "records": 6,
+   "highest_recorded_inr": 19880,
+   "records": 7,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 19780,
-     "day": "2026-12-24",
+     "price_inr": 19880,
+     "day": "2026-12-26",
      "url": "https://mdcomputers.in/product/samsung-870-evo-500gb-ssd-mz-77e500bw",
      "stock": "in stock"
     }
@@ -2724,15 +2724,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/samsung-8tb-9100-pro-pcie-5-0-m-2-internal-ssd-mz-vap8t0bw/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 241800,
    "highest_recorded_inr": 241800,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 241800,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://www.primeabgb.com/online-price-reviews-india/samsung-8tb-9100-pro-pcie-5-0-m-2-internal-ssd-mz-vap8t0bw/",
      "stock": "in stock"
     }
@@ -2800,19 +2800,19 @@
     "Model": "MZ-V9S1T0BW"
    },
    "image": "https://www.pcstudio.in/wp-content/uploads/2025/02/Samsung-990-Evo-Plus-1TB-M2-NVMe-Gen5-Internal-SSD-1.webp",
-   "cheapest_inr": 22100,
+   "cheapest_inr": 22340,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/samsung-990-evo-plus-1tb-nvme-ssd-mz-v9s1t0bw",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 22100,
    "highest_recorded_inr": 23560,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 22100,
-     "day": "2026-12-25",
+     "price_inr": 22340,
+     "day": "2026-12-26",
      "url": "https://mdcomputers.in/product/samsung-990-evo-plus-1tb-nvme-ssd-mz-v9s1t0bw",
      "stock": "in stock"
     }
@@ -2876,15 +2876,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/samsung-990-pro-1tb-nvme-ssd-mz-v9p1t0bw",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 24499,
    "highest_recorded_inr": 25100,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 24980,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://mdcomputers.in/product/samsung-990-pro-1tb-nvme-ssd-mz-v9p1t0bw",
      "stock": "in stock"
     }
@@ -2900,19 +2900,19 @@
     "Interface": "PCIe Gen4 NVMe"
    },
    "image": "https://img.global.news.samsung.com/global/wp-content/uploads/2022/08/SamsungSSD990PRO_main1.jpg",
-   "cheapest_inr": 49499,
+   "cheapest_inr": 49940,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/samsung-990-pro-2tb-nvme-ssd-mz-v9p2t0bw",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 49499,
-   "highest_recorded_inr": 49499,
-   "records": 5,
+   "highest_recorded_inr": 49940,
+   "records": 6,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 49499,
-     "day": "2026-12-25",
+     "price_inr": 49940,
+     "day": "2026-12-26",
      "url": "https://mdcomputers.in/product/samsung-990-pro-2tb-nvme-ssd-mz-v9p2t0bw",
      "stock": "in stock"
     }
@@ -2928,15 +2928,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product&product_id=21870",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 85799,
    "highest_recorded_inr": 85799,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 85799,
-     "day": "2026-12-24",
+     "day": "2026-12-26",
      "url": "https://mdcomputers.in/product&product_id=21870",
      "stock": "in stock"
     }
@@ -3002,19 +3002,19 @@
     "model": "SDSS51500GAB-000G0"
    },
    "image": "",
-   "cheapest_inr": 10150,
+   "cheapest_inr": 10280,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/sandisk-520-500gb-sata-ssd-sdss51500gab-000g0",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 10150,
-   "highest_recorded_inr": 10150,
-   "records": 1,
+   "highest_recorded_inr": 10280,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 10150,
-     "day": "2026-12-25",
+     "price_inr": 10280,
+     "day": "2026-12-26",
      "url": "https://mdcomputers.in/product/sandisk-520-500gb-sata-ssd-sdss51500gab-000g0",
      "stock": "in stock"
     }
@@ -3117,15 +3117,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/team-group-mp33-pro-1-tb-nvme-pci-e-ssd-tm8fpd001t0c101/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 18231,
    "highest_recorded_inr": 18231,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 18231,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://www.primeabgb.com/online-price-reviews-india/team-group-mp33-pro-1-tb-nvme-pci-e-ssd-tm8fpd001t0c101/",
      "stock": "in stock"
     }
@@ -3146,15 +3146,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/verbatim-1tb-vi550-s3-sata-ssd-49353/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 13500,
    "highest_recorded_inr": 13500,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 13500,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://www.primeabgb.com/online-price-reviews-india/verbatim-1tb-vi550-s3-sata-ssd-49353/",
      "stock": "in stock"
     }
@@ -3176,15 +3176,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/verbatim-256gb-vi550-s3-sata-ssd-49351/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 5800,
    "highest_recorded_inr": 5800,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 5800,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://www.primeabgb.com/online-price-reviews-india/verbatim-256gb-vi550-s3-sata-ssd-49351/",
      "stock": "in stock"
     }
@@ -3206,15 +3206,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/verbatim-1tb-vi7000-pcie-nvme-m-2-2280-gen4-internal-ssd-49367/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 18650,
    "highest_recorded_inr": 18650,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 18650,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://www.primeabgb.com/online-price-reviews-india/verbatim-1tb-vi7000-pcie-nvme-m-2-2280-gen4-internal-ssd-49367/",
      "stock": "in stock"
     }
@@ -3494,15 +3494,15 @@
    "cheapest_store": "The IT Gear",
    "cheapest_url": "https://theitgear.com/storage/wd-blue-sn5100-1tb-nvme-gen4-ssd",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 16800,
    "highest_recorded_inr": 16999,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "The IT Gear",
      "price_inr": 16999,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://theitgear.com/storage/wd-blue-sn5100-1tb-nvme-gen4-ssd",
      "stock": "in stock"
     }
@@ -3519,19 +3519,19 @@
     "write": "5600 MB/s"
    },
    "image": "",
-   "cheapest_inr": 10699,
+   "cheapest_inr": 10799,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/wd-blue-sn5100-500gb-nvme-ssd-wds500g5b0e",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 10699,
-   "highest_recorded_inr": 10699,
-   "records": 1,
+   "highest_recorded_inr": 10799,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 10699,
-     "day": "2026-12-25",
+     "price_inr": 10799,
+     "day": "2026-12-26",
      "url": "https://mdcomputers.in/product/wd-blue-sn5100-500gb-nvme-ssd-wds500g5b0e",
      "stock": "in stock"
     }
@@ -3601,15 +3601,15 @@
    "cheapest_store": "The IT Gear",
    "cheapest_url": "https://theitgear.com/storage/western-digital-1tb-wd-green-sn3000-nvme-internal-ssd",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 15299,
    "highest_recorded_inr": 15390,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "The IT Gear",
      "price_inr": 15299,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://theitgear.com/storage/western-digital-1tb-wd-green-sn3000-nvme-internal-ssd",
      "stock": "in stock"
     }
@@ -3658,25 +3658,25 @@
    "cheapest_store": "TLG Gaming",
    "cheapest_url": "https://tlggaming.com/xpg-s70-blade-1tb",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 20499,
    "highest_recorded_inr": 20499,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "TLG Gaming",
      "price_inr": 20499,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://tlggaming.com/xpg-s70-blade-1tb",
      "stock": "in stock"
     }
    ]
   }
  ],
- "records": 6520,
+ "records": 6701,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 592,
+  "checked_today": 773,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "SSD"
