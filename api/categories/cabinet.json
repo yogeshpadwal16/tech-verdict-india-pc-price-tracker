@@ -1,7 +1,7 @@
 {
  "name": "Tech Verdict India Open PC Price API",
  "license": "MIT",
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "parts": [
   {
    "part": "205 Mini Air ARGB White",
@@ -13,15 +13,15 @@
    "cheapest_store": "EliteHubs",
    "cheapest_url": "https://elitehubs.com/products/ant-esports-205-mini-air-argb-matx-mini-tower-cabinet-white",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 3667,
    "highest_recorded_inr": 3667,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "EliteHubs",
      "price_inr": 3667,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://elitehubs.com/products/ant-esports-205-mini-air-argb-matx-mini-tower-cabinet-white",
      "stock": "in stock"
     }
@@ -37,15 +37,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/corsair-3200d-rs-argb-mid-tower-cabinet-cc-9011344-ww",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 6350,
    "highest_recorded_inr": 7899,
-   "records": 7,
+   "records": 6,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 6350,
-     "day": "2026-12-25",
+     "day": "2026-12-24",
      "url": "https://mdcomputers.in/product/corsair-3200d-rs-argb-mid-tower-cabinet-cc-9011344-ww",
      "stock": "in stock"
     }
@@ -61,15 +61,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/cabinets/products/ant-esports-690-air-e-atx-mid-tower-argb-gaming-cabinet-white",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 7699,
    "highest_recorded_inr": 7699,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 7699,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://bitkart.com/collections/cabinets/products/ant-esports-690-air-e-atx-mid-tower-argb-gaming-cabinet-white",
      "stock": "in stock"
     }
@@ -85,15 +85,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/asus-prime-ap201-microatx-black-cabinet/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 6076,
    "highest_recorded_inr": 6076,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 6076,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://www.primeabgb.com/online-price-reviews-india/asus-prime-ap201-microatx-black-cabinet/",
      "stock": "in stock"
     }
@@ -135,15 +135,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/asus-tuf-gaming-gt502-atx-mid-tower-cabinet-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 12369,
    "highest_recorded_inr": 12369,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 12369,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://greenapplecompunet.com/product/asus-tuf-gaming-gt502-atx-mid-tower-cabinet-black/",
      "stock": "in stock"
     }
@@ -159,15 +159,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/ant-esports-200-air-mini-mesh-white-m-atx-cabinet/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 3172,
    "highest_recorded_inr": 3172,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 3172,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://www.primeabgb.com/online-price-reviews-india/ant-esports-200-air-mini-mesh-white-m-atx-cabinet/",
      "stock": "in stock"
     }
@@ -294,7 +294,7 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/ant-esports-411-air-argb-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 4718,
    "highest_recorded_inr": 4742,
    "records": 7,
@@ -302,7 +302,7 @@
     {
      "store": "ModxComputers",
      "price_inr": 4742,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://modxcomputers.com/product/ant-esports-411-air-argb-black/",
      "stock": "in stock"
     }
@@ -323,15 +323,15 @@
    "cheapest_store": "EliteHubs",
    "cheapest_url": "https://elitehubs.com/products/ant-esports-511-air-5f-argb-eatx-mid-tower-cabinet-black",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 4631,
    "highest_recorded_inr": 4636,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "EliteHubs",
      "price_inr": 4631,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://elitehubs.com/products/ant-esports-511-air-5f-argb-eatx-mid-tower-cabinet-black",
      "stock": "in stock"
     }
@@ -347,15 +347,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/ant-esports-611-air-argb-atx-mid-tower-cabinet-white/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 4649,
    "highest_recorded_inr": 4649,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 4649,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://greenapplecompunet.com/product/ant-esports-611-air-argb-atx-mid-tower-cabinet-white/",
      "stock": "in stock"
     }
@@ -530,15 +530,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/ant-esports-cypher-g5-mid-tower-gaming-cabinet-white/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 9600,
    "highest_recorded_inr": 9700,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 9600,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://greenapplecompunet.com/product/ant-esports-cypher-g5-mid-tower-gaming-cabinet-white/",
      "stock": "in stock"
     }
@@ -554,15 +554,15 @@
    "cheapest_store": "EliteHubs",
    "cheapest_url": "https://elitehubs.com/products/ant-esports-cypher-k9-argb-atx-mid-tower-cabinet-black",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 11835,
    "highest_recorded_inr": 11835,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "EliteHubs",
      "price_inr": 11835,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://elitehubs.com/products/ant-esports-cypher-k9-argb-atx-mid-tower-cabinet-black",
      "stock": "in stock"
     }
@@ -581,7 +581,7 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/ant-esports-dynamic-gt-argb-e-atx-mid-tower-cabinet-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 5408,
    "highest_recorded_inr": 5435,
    "records": 7,
@@ -589,7 +589,7 @@
     {
      "store": "ModxComputers",
      "price_inr": 5435,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://modxcomputers.com/product/ant-esports-dynamic-gt-argb-e-atx-mid-tower-cabinet-black/",
      "stock": "in stock"
     }
@@ -605,15 +605,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/ant-esports-elite-1000-ps-m-atx-mini-tower-cabinet/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 2850,
    "highest_recorded_inr": 2850,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 2850,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://greenapplecompunet.com/product/ant-esports-elite-1000-ps-m-atx-mini-tower-cabinet/",
      "stock": "in stock"
     }
@@ -629,15 +629,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/ant-esports-elite-1100-mid-tower-cabinet",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 2578,
    "highest_recorded_inr": 2850,
-   "records": 7,
+   "records": 6,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 2850,
-     "day": "2026-12-25",
+     "day": "2026-12-24",
      "url": "https://mdcomputers.in/product/ant-esports-elite-1100-mid-tower-cabinet",
      "stock": "in stock"
     }
@@ -653,15 +653,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/ant-esports-ice-100-air-mini-mesh-m-atx-mini-tower-cabinet-white/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 2590,
    "highest_recorded_inr": 2590,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 2590,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://greenapplecompunet.com/product/ant-esports-ice-100-air-mini-mesh-m-atx-mini-tower-cabinet-white/",
      "stock": "in stock"
     }
@@ -703,16 +703,40 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/ant-esports-ice-170tg-atx-mid-tower-cabinet-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 3900,
    "highest_recorded_inr": 3900,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 3900,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://greenapplecompunet.com/product/ant-esports-ice-170tg-atx-mid-tower-cabinet-black/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Ant Esports ICE-200TG Mid Tower Gaming Cabinet",
+   "category": "Cabinet",
+   "brand": "Ant Esports",
+   "specs": "Mid-tower ATX/mATX/ITX, tempered glass, RGB fans",
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2025/11/ice-200tg-image-main-600x600-1.png",
+   "cheapest_inr": 3019,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/ant-esports-ice-200tg-mid-tower-gaming-cabinet/",
+   "stock": "in stock",
+   "last_checked": "2026-12-26",
+   "lowest_recorded_inr": 3019,
+   "highest_recorded_inr": 3019,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 3019,
+     "day": "2026-12-26",
+     "url": "https://greenapplecompunet.com/product/ant-esports-ice-200tg-mid-tower-gaming-cabinet/",
      "stock": "in stock"
     }
    ]
@@ -754,15 +778,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/ant-esports-ice-311gt-rgb-atx-mid-tower-cabinet-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 3950,
    "highest_recorded_inr": 4050,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 4050,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://greenapplecompunet.com/product/ant-esports-ice-311gt-rgb-atx-mid-tower-cabinet-black/",
      "stock": "in stock"
     }
@@ -889,15 +913,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/antec-st5m-argb-micro-atx-mini-tower-gaming-cabinet-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 2819,
    "highest_recorded_inr": 2990,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 2819,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://greenapplecompunet.com/product/antec-st5m-argb-micro-atx-mini-tower-gaming-cabinet-black/",
      "stock": "in stock"
     }
@@ -928,6 +952,30 @@
    ]
   },
   {
+   "part": "Asus A21 (M-ATX) Mid Tower Cabinet (White)",
+   "category": "Cabinet",
+   "brand": "ASUS",
+   "specs": "M-ATX mid-tower white, A21-WHITE",
+   "image": "https://computechstore.in/media/uploads/wp/2025/04/Asus-A21-M-ATX-Mid-Tower-Cabinet-White-1.jpg",
+   "cheapest_inr": 4988,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/asus-a21-m-atx-mid-tower-cabinet-white/",
+   "stock": "in stock",
+   "last_checked": "2026-12-26",
+   "lowest_recorded_inr": 4988,
+   "highest_recorded_inr": 4988,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 4988,
+     "day": "2026-12-26",
+     "url": "https://computechstore.in/product/asus-a21-m-atx-mid-tower-cabinet-white/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "C3 ARGB White",
    "category": "Cabinet",
    "brand": "Antec",
@@ -937,15 +985,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/c-3-white-with-4-argb-fans",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 8490,
    "highest_recorded_inr": 8490,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 8490,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://bitkart.com/products/c-3-white-with-4-argb-fans",
      "stock": "in stock"
     }
@@ -961,15 +1009,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/deepcool-cg330-3f-micro-atx-dual-chamber-gaming-cabinet-black-with-3-argb-fans",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 4799,
    "highest_recorded_inr": 4799,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 4799,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://bitkart.com/products/deepcool-cg330-3f-micro-atx-dual-chamber-gaming-cabinet-black-with-3-argb-fans",
      "stock": "in stock"
     }
@@ -985,15 +1033,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/deepcool-ch370-wh-micro-atx-gaming-cabinet-white",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 4699,
    "highest_recorded_inr": 4699,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 4699,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://bitkart.com/products/deepcool-ch370-wh-micro-atx-gaming-cabinet-white",
      "stock": "in stock"
     }
@@ -1009,15 +1057,15 @@
    "cheapest_store": "ITGadgetsOnline",
    "cheapest_url": "https://itgadgetsonline.com/product/cooler-master-elite-350-black-argb/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 4680,
    "highest_recorded_inr": 4680,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "ITGadgetsOnline",
      "price_inr": 4680,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://itgadgetsonline.com/product/cooler-master-elite-350-black-argb/",
      "stock": "in stock"
     }
@@ -1037,15 +1085,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/cooler-master-haf-mid-tower-cabinet-h500-wgnn-s00",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 10900,
    "highest_recorded_inr": 10900,
-   "records": 7,
+   "records": 6,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 10900,
-     "day": "2026-12-25",
+     "day": "2026-12-24",
      "url": "https://mdcomputers.in/product/cooler-master-haf-mid-tower-cabinet-h500-wgnn-s00",
      "stock": "in stock"
     }
@@ -1064,15 +1112,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/cooler-master-hafII-500-full-tower-cabinet-h500g2-kgnn-s00",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 17600,
    "highest_recorded_inr": 17600,
-   "records": 7,
+   "records": 6,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 17600,
-     "day": "2026-12-25",
+     "day": "2026-12-24",
      "url": "https://mdcomputers.in/product/cooler-master-hafII-500-full-tower-cabinet-h500g2-kgnn-s00",
      "stock": "in stock"
     }
@@ -1092,15 +1140,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/cooler-master-masterbox-520-mesh-argb-white-mid-tower-cabinet-with-tempered-glass-side-panel-mb520-wgnn-s00/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 7400,
    "highest_recorded_inr": 7400,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 7400,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://www.primeabgb.com/online-price-reviews-india/cooler-master-masterbox-520-mesh-argb-white-mid-tower-cabinet-with-tempered-glass-side-panel-mb520-wgnn-s00/",
      "stock": "in stock"
     }
@@ -1116,15 +1164,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/cooler-master-masterbox-600-argb-e-atx-mid-tower-cabinet-white-mb600-wgnn-s00/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 8200,
    "highest_recorded_inr": 8200,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 8200,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://www.primeabgb.com/online-price-reviews-india/cooler-master-masterbox-600-argb-e-atx-mid-tower-cabinet-white-mb600-wgnn-s00/",
      "stock": "in stock"
     }
@@ -1164,15 +1212,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/corsair-3000d-airflow-si-edition-atx-mid-tower-cabinet-white/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 4999,
    "highest_recorded_inr": 4999,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 4999,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://greenapplecompunet.com/product/corsair-3000d-airflow-si-edition-atx-mid-tower-cabinet-white/",
      "stock": "in stock"
     }
@@ -1223,6 +1271,30 @@
      "day": "2026-12-24",
      "url": "https://mdcomputers.in/product/corsair-4000d-airflow-mid-tower-cabinet-cc-9011200-ww",
      "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Corsair 5000D Airflow ATX Mid-Tower Case White (CC-9011211-WW)",
+   "category": "Cabinet",
+   "brand": "Corsair",
+   "specs": "ATX mid-tower, tempered glass, GPU clearance up to 420mm",
+   "image": "",
+   "cheapest_inr": 15350,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/corsair-5000d-airflow-atx-mid-tower-case-white-cc-9011211-ww/",
+   "stock": "in stock",
+   "last_checked": "2026-12-26",
+   "lowest_recorded_inr": 15350,
+   "highest_recorded_inr": 15350,
+   "records": 1,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 15350,
+     "day": "2026-12-26",
+     "url": "https://sclgaming.in/product/corsair-5000d-airflow-atx-mid-tower-case-white-cc-9011211-ww/",
+     "stock": "in stock"
     }
    ]
   },
@@ -1287,15 +1359,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/corsair-frame-4000d-rs-argb-modular-mid-tower-atx-cabinet-with-3x-rs120-argb-fans-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 7699,
    "highest_recorded_inr": 8990,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 7699,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://greenapplecompunet.com/product/corsair-frame-4000d-rs-argb-modular-mid-tower-atx-cabinet-with-3x-rs120-argb-fans-black/",
      "stock": "in stock"
     }
@@ -1394,15 +1466,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/cougar-omnyx-mid-tower-cabinet-cgr-2wa3b-rgb",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 12880,
    "highest_recorded_inr": 13299,
-   "records": 7,
+   "records": 6,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 13299,
-     "day": "2026-12-25",
+     "day": "2026-12-24",
      "url": "https://mdcomputers.in/product/cougar-omnyx-mid-tower-cabinet-cgr-2wa3b-rgb",
      "stock": "in stock"
     }
@@ -1423,15 +1495,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/cougar-omnyx-wh-mid-tower-cabinet-cgr-2wa3w-rgb",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 13150,
    "highest_recorded_inr": 13860,
-   "records": 7,
+   "records": 6,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 13860,
-     "day": "2026-12-25",
+     "day": "2026-12-24",
      "url": "https://mdcomputers.in/product/cougar-omnyx-wh-mid-tower-cabinet-cgr-2wa3w-rgb",
      "stock": "in stock"
     }
@@ -1591,15 +1663,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/deepcool-cg-series-4f-mid-tower-cabinet-r-cg530-whada4-g-1",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 5950,
    "highest_recorded_inr": 6000,
-   "records": 3,
+   "records": 2,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 6000,
-     "day": "2026-12-25",
+     "day": "2026-12-24",
      "url": "https://mdcomputers.in/product/deepcool-cg-series-4f-mid-tower-cabinet-r-cg530-whada4-g-1",
      "stock": "in stock"
     }
@@ -1618,15 +1690,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/cg580-4f-argb-atx-mid-tower-cabinet-white",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 7990,
    "highest_recorded_inr": 8990,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 8990,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://bitkart.com/products/cg580-4f-argb-atx-mid-tower-cabinet-white",
      "stock": "in stock"
     }
@@ -1674,15 +1746,15 @@
    "cheapest_store": "Aashirwad Computers",
    "cheapest_url": "https://aashirwadcomputers.in/product/deepcool-cg590-mesh-2f-cabinet/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 7749,
    "highest_recorded_inr": 7990,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "Aashirwad Computers",
      "price_inr": 7749,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://aashirwadcomputers.in/product/deepcool-cg590-mesh-2f-cabinet/",
      "stock": "in stock"
     }
@@ -1698,15 +1770,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/deepcool-ch160-plus-mini-tower-cabinet-r-ch160-bkngm0-g",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 5415,
    "highest_recorded_inr": 5415,
-   "records": 4,
+   "records": 3,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 5415,
-     "day": "2026-12-25",
+     "day": "2026-12-24",
      "url": "https://mdcomputers.in/product/deepcool-ch160-plus-mini-tower-cabinet-r-ch160-bkngm0-g",
      "stock": "in stock"
     }
@@ -1722,15 +1794,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/deepcool-ch160-plus-white-mini-tower-cabinet-r-ch160-whngm0-g",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 5625,
    "highest_recorded_inr": 5625,
-   "records": 4,
+   "records": 3,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 5625,
-     "day": "2026-12-25",
+     "day": "2026-12-24",
      "url": "https://mdcomputers.in/product/deepcool-ch160-plus-white-mini-tower-cabinet-r-ch160-whngm0-g",
      "stock": "in stock"
     }
@@ -1798,15 +1870,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/deepcool-ch560-mesh-argb-e-atx-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 8225,
    "highest_recorded_inr": 8225,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 8225,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://greenapplecompunet.com/product/deepcool-ch560-mesh-argb-e-atx-black/",
      "stock": "in stock"
     }
@@ -1851,16 +1923,40 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/cabinets/products/fractal-design-north-chalk-white-tg-clear",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 19990,
    "highest_recorded_inr": 19990,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 19990,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://bitkart.com/collections/cabinets/products/fractal-design-north-chalk-white-tg-clear",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Fractal Design North Charcoal Black TG Dark Case Cabinet FD-C-NOR1C-02",
+   "category": "Cabinet",
+   "brand": "Fractal Design",
+   "specs": "Charcoal Black TG Dark, ATX/mATX/ITX mid-tower",
+   "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Fractal-Design-North-Charcoal-Black-TG-Dark-Case-Cabinet-FD-C-NOR1C-02.jpg",
+   "cheapest_inr": 20190,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/fractal-design-north-charcoal-black-tg-dark-case-cabinet-fd-c-nor1c-02/",
+   "stock": "in stock",
+   "last_checked": "2026-12-26",
+   "lowest_recorded_inr": 20190,
+   "highest_recorded_inr": 20190,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 20190,
+     "day": "2026-12-26",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/fractal-design-north-charcoal-black-tg-dark-case-cabinet-fd-c-nor1c-02/",
      "stock": "in stock"
     }
    ]
@@ -1875,15 +1971,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/fractal-design-north-xl-chalk-white-tg-clear-cabinet-white",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 24890,
    "highest_recorded_inr": 24890,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 24890,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://shop.clarioncomputers.in/product/fractal-design-north-xl-chalk-white-tg-clear-cabinet-white",
      "stock": "in stock"
     }
@@ -1899,16 +1995,40 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/fractal-design-pop-2-vision-with-4-argb-fans-white",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 13990,
    "highest_recorded_inr": 13990,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 13990,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://bitkart.com/products/fractal-design-pop-2-vision-with-4-argb-fans-white",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "GIGABYTE C200 Glass ATX Gaming Cabinet",
+   "category": "Cabinet",
+   "brand": "Gigabyte",
+   "specs": "ATX gaming cabinet, GB-C200G",
+   "image": "https://computechstore.in/media/uploads/wp/2022/10/gb-c200g-image-main-600x600-1.png",
+   "cheapest_inr": 3394,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/gigabyte-c200/",
+   "stock": "in stock",
+   "last_checked": "2026-12-26",
+   "lowest_recorded_inr": 3394,
+   "highest_recorded_inr": 3394,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 3394,
+     "day": "2026-12-26",
+     "url": "https://computechstore.in/product/gigabyte-c200/",
      "stock": "in stock"
     }
    ]
@@ -1928,15 +2048,15 @@
    "cheapest_store": "EliteHubs",
    "cheapest_url": "https://elitehubs.com/products/gamdias-talos-e3-mesh-argb-atx-tg-mid-tower-cabinet-white",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 3300,
    "highest_recorded_inr": 3300,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "EliteHubs",
      "price_inr": 3300,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://elitehubs.com/products/gamdias-talos-e3-mesh-argb-atx-tg-mid-tower-cabinet-white",
      "stock": "in stock"
     }
@@ -1952,15 +2072,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/nzxt-h7-flow-rgb-2024-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 14740,
    "highest_recorded_inr": 14740,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 14740,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://computechstore.in/product/nzxt-h7-flow-rgb-2024-black/",
      "stock": "in stock"
     }
@@ -1976,15 +2096,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/hyte-y40-atx-mid-tower-cabinet-white-cs-hyte-y40-ww/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 12999,
    "highest_recorded_inr": 12999,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 12999,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://www.primeabgb.com/online-price-reviews-india/hyte-y40-atx-mid-tower-cabinet-white-cs-hyte-y40-ww/",
      "stock": "in stock"
     }
@@ -2003,15 +2123,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/hyte-y50-argb-mid-tower-gaming-cabinet-pitch-black",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 13499,
    "highest_recorded_inr": 14490,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 13499,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://shop.clarioncomputers.in/product/hyte-y50-argb-mid-tower-gaming-cabinet-pitch-black",
      "stock": "in stock"
     }
@@ -2030,15 +2150,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/cabinets/products/hyte-y50-e-atx-mid-tower-cabinet-white-with-4-argb-fans",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 14490,
    "highest_recorded_inr": 14990,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 14990,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://bitkart.com/collections/cabinets/products/hyte-y50-e-atx-mid-tower-cabinet-white-with-4-argb-fans",
      "stock": "in stock"
     }
@@ -2078,15 +2198,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/hyte-y70-touch-infinite-mid-tower-cabinet",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 38000,
    "highest_recorded_inr": 42699,
-   "records": 7,
+   "records": 6,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 42699,
-     "day": "2026-12-25",
+     "day": "2026-12-24",
      "url": "https://mdcomputers.in/product/hyte-y70-touch-infinite-mid-tower-cabinet",
      "stock": "in stock"
     }
@@ -2102,16 +2222,40 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/ant-esports-ice-4000-rgb-mid-tower-atx-gaming-cabinet-black",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 5999,
    "highest_recorded_inr": 5999,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 5999,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://bitkart.com/products/ant-esports-ice-4000-rgb-mid-tower-atx-gaming-cabinet-black",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lian Li A3-mATX White Mini Tower Case (G99-A3W-IN)",
+   "category": "Cabinet",
+   "brand": "Lian Li",
+   "specs": "26.3L white mini-tower, mATX/ITX, GPU clearance up to 415mm",
+   "image": "https://computechstore.in/media/products/2026/07/10/download_3.jpeg",
+   "cheapest_inr": 7049,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/lian-li-a3-matx-white-mini-tower-case-g99-a3w-in/",
+   "stock": "in stock",
+   "last_checked": "2026-12-26",
+   "lowest_recorded_inr": 7049,
+   "highest_recorded_inr": 7049,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 7049,
+     "day": "2026-12-26",
+     "url": "https://computechstore.in/product/lian-li-a3-matx-white-mini-tower-case-g99-a3w-in/",
      "stock": "in stock"
     }
    ]
@@ -2126,15 +2270,15 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/lian-li-lancool-207-g99-lan207rw-in",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 8630,
    "highest_recorded_inr": 8630,
-   "records": 4,
+   "records": 3,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 8630,
-     "day": "2026-12-25",
+     "day": "2026-12-24",
      "url": "https://www.vedantcomputers.com/lian-li-lancool-207-g99-lan207rw-in",
      "stock": "in stock"
     }
@@ -2177,15 +2321,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/lian-li-lancool-217-inf-argb-e-atx-mid-tower-cabinet-g99-lan217infx-in/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 13020,
    "highest_recorded_inr": 13020,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 13020,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://www.primeabgb.com/online-price-reviews-india/lian-li-lancool-217-inf-argb-e-atx-mid-tower-cabinet-g99-lan217infx-in/",
      "stock": "in stock"
     }
@@ -2201,15 +2345,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/lian-li-o11-dynamic-evo-rgb-e-atx-mid-tower-cabinet-black-g99-o11dergbx-in/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 18600,
    "highest_recorded_inr": 18600,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 18600,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://www.primeabgb.com/online-price-reviews-india/lian-li-o11-dynamic-evo-rgb-e-atx-mid-tower-cabinet-black-g99-o11dergbx-in/",
      "stock": "in stock"
     }
@@ -2225,15 +2369,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lian-li-o11-dynamic-mini-v2-flow-mid-tower-cabinet",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 10100,
    "highest_recorded_inr": 10100,
-   "records": 7,
+   "records": 6,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 10100,
-     "day": "2026-12-25",
+     "day": "2026-12-24",
      "url": "https://mdcomputers.in/product/lian-li-o11-dynamic-mini-v2-flow-mid-tower-cabinet",
      "stock": "in stock"
     }
@@ -2249,15 +2393,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lian-li-o11-dynamic-mini-v2-flow-white-mid-tower-cabinet",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 10200,
    "highest_recorded_inr": 10200,
-   "records": 7,
+   "records": 6,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 10200,
-     "day": "2026-12-25",
+     "day": "2026-12-24",
      "url": "https://mdcomputers.in/product/lian-li-o11-dynamic-mini-v2-flow-white-mid-tower-cabinet",
      "stock": "in stock"
     }
@@ -2278,15 +2422,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lian-li-o11-vision-m-mini-tower-cabinet-g99-o11vmx-in",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 7150,
    "highest_recorded_inr": 7500,
-   "records": 7,
+   "records": 6,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 7150,
-     "day": "2026-12-25",
+     "day": "2026-12-24",
      "url": "https://mdcomputers.in/product/lian-li-o11-vision-m-mini-tower-cabinet-g99-o11vmx-in",
      "stock": "in stock"
     }
@@ -2305,15 +2449,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/lian-li-vector-v150-inf-mini-tower-cabinet-g99-v150infx-in",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-24",
    "lowest_recorded_inr": 7950,
    "highest_recorded_inr": 8300,
-   "records": 7,
+   "records": 6,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 7950,
-     "day": "2026-12-25",
+     "day": "2026-12-24",
      "url": "https://mdcomputers.in/product/lian-li-vector-v150-inf-mini-tower-cabinet-g99-v150infx-in",
      "stock": "in stock"
     }
@@ -2409,15 +2553,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/msi-mag-forge-320r-airflow-atx-mid-tower-cabinet-mag-forge-320r-airflow/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 5456,
    "highest_recorded_inr": 5456,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 5456,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://www.primeabgb.com/online-price-reviews-india/msi-mag-forge-320r-airflow-atx-mid-tower-cabinet-mag-forge-320r-airflow/",
      "stock": "in stock"
     }
@@ -2435,7 +2579,7 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/msi-mag-pano-100r-pz-argb-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 12401,
    "highest_recorded_inr": 12464,
    "records": 7,
@@ -2443,7 +2587,7 @@
     {
      "store": "ModxComputers",
      "price_inr": 12464,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://modxcomputers.com/product/msi-mag-pano-100r-pz-argb-black/",
      "stock": "in stock"
     }
@@ -2615,6 +2759,30 @@
    ]
   },
   {
+   "part": "Montech Air 903 Max E-ATX Mid Tower Gaming Cabinet",
+   "category": "Cabinet",
+   "brand": "Montech",
+   "specs": "E-ATX mid-tower, mesh front, up to 360mm radiator support",
+   "image": "https://shop.clarioncomputers.in/storage/media/SzORA4EcxTS4DTyBQjhiZxYsJkqLpvn6U7LPMPmd.webp",
+   "cheapest_inr": 9390,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/montech-air-903-max-e-atx-mid-tower-gaming-cabinet",
+   "stock": "in stock",
+   "last_checked": "2026-12-26",
+   "lowest_recorded_inr": 9390,
+   "highest_recorded_inr": 9390,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 9390,
+     "day": "2026-12-26",
+     "url": "https://shop.clarioncomputers.in/product/montech-air-903-max-e-atx-mid-tower-gaming-cabinet",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Montech King 95 Pro ARGB White ATX Mid Tower Case",
    "category": "Cabinet",
    "brand": "Montech",
@@ -2659,6 +2827,30 @@
      "day": "2026-12-24",
      "url": "https://mdcomputers.in/product/montech-sky-two-argb-white-mid-tower-cabinet",
      "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Montech XR Mid-Tower ATX Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "Montech",
+   "specs": "ATX mid-tower black, tempered glass, 3x120mm ARGB fans, 360mm radiator support",
+   "image": "https://computechstore.in/media/uploads/wp/2024/09/Montech-XR-Mid-Tower-ATX-Cabinet-Black.jpg",
+   "cheapest_inr": 6588,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/montech-xr-mid-tower-atx-cabinet-black/",
+   "stock": "in stock",
+   "last_checked": "2026-12-26",
+   "lowest_recorded_inr": 6588,
+   "highest_recorded_inr": 6588,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 6588,
+     "day": "2026-12-26",
+     "url": "https://computechstore.in/product/montech-xr-mid-tower-atx-cabinet-black/",
+     "stock": "in stock"
     }
    ]
   },
@@ -2752,15 +2944,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/nzxt-h5-flow-rgb-atx-mid-tower-cabinet-white/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 10200,
    "highest_recorded_inr": 10200,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 10200,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://greenapplecompunet.com/product/nzxt-h5-flow-rgb-atx-mid-tower-cabinet-white/",
      "stock": "in stock"
     }
@@ -2800,15 +2992,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/nzxt-h7-flow-rgb-2024-white/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 12999,
    "highest_recorded_inr": 12999,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 12999,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://computechstore.in/product/nzxt-h7-flow-rgb-2024-white/",
      "stock": "in stock"
     }
@@ -3087,15 +3279,15 @@
    "cheapest_store": "EliteHubs",
    "cheapest_url": "https://elitehubs.com/products/thermaltake-the-tower-250-mitx-mini-tower-cabinet-black",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 10678,
    "highest_recorded_inr": 10678,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "EliteHubs",
      "price_inr": 10678,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://elitehubs.com/products/thermaltake-the-tower-250-mitx-mini-tower-cabinet-black",
      "stock": "in stock"
     }
@@ -3111,15 +3303,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/thermaltake-the-tower-500-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 16398,
    "highest_recorded_inr": 16398,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 16398,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://computechstore.in/product/thermaltake-the-tower-500-black/",
      "stock": "in stock"
     }
@@ -3140,15 +3332,15 @@
    "cheapest_store": "EliteHubs",
    "cheapest_url": "https://elitehubs.com/products/thermaltake-the-tower-600-atx-mid-tower-cabinet-black",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 11500,
    "highest_recorded_inr": 11500,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "EliteHubs",
      "price_inr": 11500,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://elitehubs.com/products/thermaltake-the-tower-600-atx-mid-tower-cabinet-black",
      "stock": "in stock"
     }
@@ -3179,6 +3371,30 @@
    ]
   },
   {
+   "part": "Thermaltake View 380 TG ARGB ATX Mid Tower Cabinet (Black)",
+   "category": "Cabinet",
+   "brand": "Thermaltake",
+   "specs": "ATX mid-tower, tempered glass, 4x120mm ARGB fans, 360mm radiator support",
+   "image": "",
+   "cheapest_inr": 6850,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/thermaltake-view-380-tg-argb-atx-mid-tower-cabinet-black-ca-1z2-00m1wn-00/",
+   "stock": "in stock",
+   "last_checked": "2026-12-26",
+   "lowest_recorded_inr": 6850,
+   "highest_recorded_inr": 6850,
+   "records": 1,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 6850,
+     "day": "2026-12-26",
+     "url": "https://sclgaming.in/product/thermaltake-view-380-tg-argb-atx-mid-tower-cabinet-black-ca-1z2-00m1wn-00/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
    "part": "Zebronics Apex Pro Premium Gaming Cabinet White",
    "category": "Cabinet",
    "brand": "Zebronics",
@@ -3188,15 +3404,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/zebronics-apex-pro-premium-gaming-cabinet-white/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 3489,
    "highest_recorded_inr": 3489,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 3489,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://greenapplecompunet.com/product/zebronics-apex-pro-premium-gaming-cabinet-white/",
      "stock": "in stock"
     }
@@ -3236,15 +3452,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/zebronics-robust-white-gaming-cabinet-for-high-performance-builds/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 2939,
    "highest_recorded_inr": 2939,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 2939,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://greenapplecompunet.com/product/zebronics-robust-white-gaming-cabinet-for-high-performance-builds/",
      "stock": "in stock"
     }
@@ -3260,25 +3476,25 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/zebronics-zeb-cronus-gaming-cabinet-premium-pc-case/",
    "stock": "in stock",
-   "last_checked": "2026-12-25",
+   "last_checked": "2026-12-26",
    "lowest_recorded_inr": 3349,
    "highest_recorded_inr": 3349,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 3349,
-     "day": "2026-12-25",
+     "day": "2026-12-26",
      "url": "https://greenapplecompunet.com/product/zebronics-zeb-cronus-gaming-cabinet-premium-pc-case/",
      "stock": "in stock"
     }
    ]
   }
  ],
- "records": 6081,
+ "records": 6520,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 772,
+  "checked_today": 592,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "Cabinet"
