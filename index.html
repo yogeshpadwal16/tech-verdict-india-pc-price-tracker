@@ -503,6 +503,7 @@ td.win{background:var(--ok-bg);font-weight:800}
 body.dark .cmpthumb{background:#f7f4ec}
 
 /* ===== M. Wishlist & alerts ===== */
+#wish [data-wish-action]{scroll-margin-block:calc(var(--header-h) + 8px) 8px}
 .wishrow:last-child{border-bottom:0}
 .wishrow .wp{font-weight:700;overflow-wrap:anywhere}
 .wishrow .wm{color:var(--muted);font-size:13.5px}
@@ -784,6 +785,7 @@ html[lang^="hi"] h2,html[lang^="mr"] h2,html[lang^="hi"] .about h3,html[lang^="m
   .grid{grid-template-columns:1fr}
   .wishctl{display:grid;grid-template-columns:1fr 1fr}
   .panel .wishctl input{width:100%;grid-column:1/-1}
+  #wish [data-wish-action]{scroll-margin-block-end:calc(88px + env(safe-area-inset-bottom))}
   .wishrow{grid-template-columns:72px minmax(0,1fr)}
   .wishthumb{width:72px;height:64px;padding-top:8px;padding-right:8px;padding-bottom:8px;padding-left:8px}
   .wishrow>:nth-child(5){grid-column:2;grid-row:3}
@@ -1521,7 +1523,7 @@ function alertCentreHTML(){
   const btn=perm==='granted'?'<span class="meta" style="font-weight:800">🔔 Notifications on</span>'
     :perm==='denied'?'<span class="meta">Notifications blocked in browser settings</span>'
     :perm==='unsupported'?'<span class="meta">Notifications not supported here</span>'
-    :'<button class="btn" onclick="enableAlerts()">Enable notifications</button>';
+    :'<button data-wish-action="notify" class="btn" onclick="enableAlerts()">Enable notifications</button>';
   return '<div class="alertcentre"><div class="acrow"><b>🔔 Alert centre</b>'+btn+'</div>'+
     '<p class="meta" style="margin:8px 0 0">'+(items.length?items.length+' part'+(items.length>1?'s':'')+' watched · '+hits.length+' at/below target or dropped':'No parts watched yet — tap ♡ Wishlist on any part.')+
     ' Alerts check <b>when you visit or open the app</b>, after each daily update — this static site cannot push in the background yet.</p>'+
@@ -1551,19 +1553,32 @@ function notifyDrops(){
 }
 function renderWish(){
   const el=document.getElementById('wish');
+  const active=el.contains(document.activeElement)?document.activeElement:null;
+  const action=active?.dataset.wishAction;
+  const oldRow=active?.closest('.wishrow');
+  const oldIndex=oldRow?Array.from(el.querySelectorAll('.wishrow')).indexOf(oldRow):-1;
   const items=PARTS.filter(p=>inWish(p.part));
   el.innerHTML=alertCentreHTML()+(items.length?items.map(p=>{
     const e=wishEntry(p.part), st=wishStatus(p);
-    return '<div class="wishrow"><button class="wishthumb" aria-label="View '+esc(p.part)+'" onclick="openSheet('+p.idx+')">'+(imgOf(p)?'<img src="'+esc(imgOf(p))+'" alt="" loading="lazy" decoding="async" onerror="this.remove()">':'<span class="noimg">'+esc(p.brand||p.category)+'</span>')+'</button><div><div><button class="wp linklike" onclick="openSheet('+p.idx+')">'+esc(p.part)+'</button></div><div class="wm">'+esc(p.latest.source)+' · '+checkedLabel(p.latest.day)+'</div></div>'+
+    return '<div class="wishrow" data-wish-part="'+esc(p.part)+'"><button data-wish-action="thumb" class="wishthumb" aria-label="View '+esc(p.part)+'" onclick="openSheet('+p.idx+')">'+(imgOf(p)?'<img src="'+esc(imgOf(p))+'" alt="" loading="lazy" decoding="async" onerror="this.remove()">':'<span class="noimg">'+esc(p.brand||p.category)+'</span>')+'</button><div><div><button data-wish-action="title" class="wp linklike" onclick="openSheet('+p.idx+')">'+esc(p.part)+'</button></div><div class="wm">'+esc(p.latest.source)+' · '+checkedLabel(p.latest.day)+'</div></div>'+
     '<div class="'+(st&&st.drop?'dropnote':'wm')+'" style="margin-top:6px">'+esc(st?st.text:'')+'</div>'+
-    '<div class="wishctl"><input type="number" inputmode="numeric" min="1" placeholder="Target ₹" value="'+(e&&e.target?e.target:'')+'" aria-label="Target price for '+esc(p.part)+'" onchange="setWishTarget('+p.idx+',this.value)">'+
-    '<button class="btn" onclick="toggleWishAlert('+p.idx+')">'+(e&&e.alert?'🔔 Alert on':'🔕 Alert off')+'</button>'+
-    '<a class="btn" target="_blank" rel="noopener" href="'+wishWhatsAppURL(p)+'">WhatsApp alert</a></div>'+
+    '<div class="wishctl"><input data-wish-action="target" type="number" inputmode="numeric" min="1" placeholder="Target ₹" value="'+(e&&e.target?e.target:'')+'" aria-label="Target price for '+esc(p.part)+'" onchange="setWishTarget('+p.idx+',this.value)">'+
+    '<button data-wish-action="alert" class="btn" onclick="toggleWishAlert('+p.idx+')">'+(e&&e.alert?'🔔 Alert on':'🔕 Alert off')+'</button>'+
+    '<a data-wish-action="share" class="btn" target="_blank" rel="noopener" href="'+wishWhatsAppURL(p)+'">WhatsApp alert</a></div>'+
     '<div style="display:flex;align-items:center;gap:12px"><span class="wprice">'+fmt(p.latest.price_inr)+'</span>'+
-    '<button class="btn" style="min-height:42px;padding:9px 16px" onclick="toggleWish('+p.idx+')">Remove</button></div></div>';
+    '<button data-wish-action="remove" class="btn" style="min-height:42px;padding:9px 16px" onclick="toggleWish('+p.idx+')">Remove</button></div></div>';
   }).join('')
-    :'<p class="meta" style="font-size:15px;margin:0">Tap “♡ Wishlist” on any part and it stays saved here on this device.</p><p style="margin:14px 0 0"><button class="btn primary" onclick="goToSection(\'prices\')">'+t('browseParts')+' →</button></p>')
+    :'<p class="meta" style="font-size:15px;margin:0">Tap “♡ Wishlist” on any part and it stays saved here on this device.</p><p style="margin:14px 0 0"><button data-wish-action="browse" class="btn primary" onclick="goToSection(\'prices\')">'+t('browseParts')+' →</button></p>')
     +'<p class="meta" style="margin-top:16px">Price-drop alerts: set a target price (or just leave the alert on) and it is compared with the latest recorded price <b>every time you visit</b>, after each daily update. No background push or email yet — the alert shows here, at the top of the page, and as a notification when you open the site/app if you enabled notifications. Use “WhatsApp alert” to send yourself (or a friend) the part, target and current price on WhatsApp.</p>';
+  // Keep the same item and action, or the nearest remaining row after a removal.
+  if(action){
+    const rows=Array.from(el.querySelectorAll('.wishrow'));
+    const row=oldRow&&(rows.find(r=>r.dataset.wishPart===oldRow.dataset.wishPart)||rows[Math.min(oldIndex,rows.length-1)]);
+    const next=(row||el).querySelector('[data-wish-action="'+action+'"]')||
+      el.querySelector('[data-wish-action="browse"]')||document.querySelector('#wish-sec h2');
+    next?.focus({preventScroll:true});
+    next?.scrollIntoView({block:'nearest',inline:'nearest',behavior:'instant'});
+  }
 }
 function renderBuilder(){
   const cats=['CPU','GPU','RAM','SSD','Motherboard','PSU','Cabinet','Cooler','Monitor'];
