@@ -6,7 +6,9 @@
 
 ### PC prices, decoded for India.
 
-Real prices for **1,230 PC parts** from **40 direct Indian stores** —
+## 👉 [Open the live site — yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker](https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/)
+
+Real prices for **1,500 PC parts** (10,431 dated price records) from **40 direct Indian stores** —
 every price with its **source and date**, and one clear
 **BUY / WAIT / SKIP** verdict before you spend.
 
@@ -20,9 +22,9 @@ every price with its **source and date**, and one clear
 **[Threads](https://www.threads.net/@techverdict.india)** ·
 **[Report a wrong price](https://github.com/yogeshpadwal16/tech-verdict-india-pc-price-tracker/issues/new?template=wrong-price.yml)**
 
-![Screenshot tour — Prices, Drops, Builder, Compare, Games, Tools, Store trust, About](docs/screenshots/carousel.gif)
+[![Tech Verdict India PC Price Tracker — live site](docs/screenshot.png)](https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/)
 
-*The tour above cycles through every view. Expand any screenshot below to see it full-size.*
+*Click the screenshot to open the live site. Expand any view below to see it full-size.*
 
 <details>
 <summary><b>📸 Prices &amp; today's best deals</b></summary>
@@ -105,28 +107,30 @@ anyone can audit.
 
 | | |
 |---|---|
-| 📦 **1,230 parts tracked** | CPU, GPU, motherboard, RAM, SSD, PSU, cabinet, cooler, monitor — updated daily, new parts added every day |
+| 📦 **1,500 parts tracked** | CPU, GPU, motherboard, RAM, SSD, PSU, cabinet, cooler, monitor — updated daily, new parts added every day |
 | 🏪 **40 direct Indian stores** | Prices from the store selling the part, with a direct product link. Every store is audited for genuineness — see [Store trust](#store-trust) |
 | ✅ **BUY / WAIT / SKIP verdict** | On every part, from its own recorded price history — not from the store's "MRP" |
 | 🎮 **PC for your game** | Pick a game (Valorant, CS2, GTA V, Cyberpunk 2077, BGMI + 16 more), resolution and FPS target → cheapest compatible build at today's prices. FPS is always a labelled estimate |
 | 🔥 **Today's best deals & drops** | Real recorded falls, with a shareable deals poster (WhatsApp-ready image) |
 | 🛠️ **PC Builder** | Socket/DDR compatibility checks, live total, EMI + PSU wattage calculators, build share image |
 | 💰 **Budget builds** | Cheapest compatible build for your budget, plus Build of the Week |
-| ⚖️ **Compare up to 4** | Side-by-side specs and prices, BEST marked only where numbers are truly comparable |
+| ⚖️ **Compare up to 4** | Side-by-side specs and prices with at-a-glance score bars (price, value, capacity, timing percentile), BEST marked only where numbers are truly comparable |
 | ⬆️ **Upgrade + net cost** | Is the upgrade worth it? New price minus your old part's resale, honestly shown |
 | 🧰 **Tools** | AI VRAM checker (which GPU runs which LLM), UPS/inverter backup calculator, bijli (electricity) cost by state |
 | 🛡️ **Store trust** | 13 Trusted / 27 Caution stores with a one-line reason each, from a documented audit |
-| 🔔 **Wishlist + price alerts** | Save parts, set a target price, get told when it's hit |
-| 📄 **100 part price pages** | e.g. [RTX 5060 price in India](https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/parts/rtx-5060-price-in-india.html), generated from the same data |
+| 🔔 **Wishlist + price alerts** | Save parts, set a target price (also from the part detail view), get told on visit/app-open when it's hit — banner, alert centre, browser notification if enabled, WhatsApp handoff; no background push claimed |
+| 📄 **99 part price pages** | e.g. [RTX 5060 price in India](https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/parts/rtx-5060-price-in-india.html), generated from the same data |
 | 📱 **PWA + 3 languages** | Installable app, dark mode, English / हिन्दी / मराठी |
 
 ## How the verdict works
 
-- **BUY** — latest price is the lowest recorded, the price has actually
-  moved before, and it is at/below the usual (median) price. An unchanged
-  price is never called a deal
-- **WAIT** — above the usual price, or only one price recorded so far
-- **SKIP** — more than 10% above the usual price
+- **BUY** — latest price is fresh (checked within 3 days), in stock, the
+  lowest recorded in-stock price, the price has actually moved before, and
+  it is at/below the usual (median) price. An unchanged, stale or
+  out-of-stock price is never called a deal
+- **WAIT** — above the usual price, stale, out of stock, or only one price
+  recorded so far
+- **SKIP** — fresh and in stock, but more than 10% above the usual price
 
 A separate **timing signal** (good time / usual / high) appears once a part
 has enough history — it is withheld, not guessed, when the data is thin.
@@ -152,12 +156,6 @@ before you pay. No store pays for its label.
   and an old price is never presented as today's
 - New genuine parts are added every day — the catalogue is growing toward
   1,500+ parts, brand by brand, category by category
-
-To audit the price history locally, run `python3 validate_data.py` (or pass
-a JSON file path). It only reports findings: duplicate part/store/day rows,
-missing URLs, invalid prices or categories, and invalid or future dates
-(India time). It never edits the records or checks live store pages.
-Exit codes: 0 = no findings, 1 = findings, 2 = unreadable or invalid input file.
 
 ## Free Open Price API
 
@@ -189,7 +187,7 @@ python3 -m http.server 8000
 - **`index.html`** — the whole site: one readable file, vanilla JS, no
   build tooling. View routing, builder, compare, tools — all in there
 - **`data/prices.json`** — the price database (plain JSON, auditable)
-- **`generate_seo.py`** — generates the 100 part price pages under `parts/`
+- **`generate_seo.py`** — generates the 99 part price pages under `parts/`
 - **`pc_price_tracker.py`** — small CLI for recording prices and verdicts
 - **`sw.js`** — service worker: installable PWA, price data always
   network-first so you never see stale prices
@@ -202,7 +200,28 @@ python3 -m pytest tests/
 ```
 
 Security and quality run in CI on every push: CodeQL, Gitleaks, link
-checking and Lighthouse.
+checking, Lighthouse, data validation and the pytest suite. CodeRabbit
+reviews pull requests on this repo.
+
+## Design
+
+"The Price Lab" — an editorial, blueprint-inspired identity: Fraunces
+display serif for headlines, Inter for UI, JetBrains Mono for prices and
+data, espresso/cream/bronze-gold palette, pill menubar with submenus,
+live price-drop ticker, and a premium light **and** dark mode. Cards stay
+compact — price, verdict and history signal first; details in the detail
+view.
+
+## Changelog
+
+- **2026-12-30** — Ultra-premium editorial redesign (unified typography,
+  multi-column footer, instrument-panel toolbar); India vs World polish;
+  CodeRabbit + detailed code review fixes (verdict honesty, XSS hardening,
+  SEO/API freshness); catalogue at 1,500 parts / 10,431 records.
+- **2026-12-29** — Premium "Price Lab" redesign, luxury colour grading,
+  every part photographed, menu names clarified.
+- **2026-12-23** — Honest verdict rule, shareable build links, free Open
+  Price API, round gold-edged logo.
 
 ## Contributing
 
@@ -229,7 +248,7 @@ number needs a source, a date, or an honest "estimate" label.
 - [x] AI VRAM checker, UPS + bijli calculators, net upgrade cost
 - [ ] 1,500+ parts, every brand in every category
 - [ ] Full Hindi/Marathi tool output
-- [ ] Public data API
+- [x] Public data API (free, no key — see [API.md](API.md))
 - [ ] Background price alerts
 
 ## FAQ

@@ -7,7 +7,7 @@ only from prices you recorded, with the date and source kept alongside.
 """
 import argparse, csv, json, statistics, sys
 from dataclasses import dataclass, asdict, field
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 DATA = Path(__file__).parent / "data" / "prices.json"
@@ -34,24 +34,36 @@ def save(records, path=DATA):
     Path(path).parent.mkdir(parents=True, exist_ok=True)
     Path(path).write_text(json.dumps([{k: v for k, v in asdict(r).items() if v not in ("", {}, None)} for r in records], indent=2))
 
-def verdict(records, part):
-    """BUY if latest price is at/below the recorded median, WAIT if well above."""
-    rows = sorted([r for r in records if r.part.lower() == part.lower()], key=lambda r: r.day)
+def verdict(records, part, today=None):
+    """Same rule as the site: BUY only for a fresh (<=3 days) in-stock
+    latest price at the recorded in-stock low and below the in-stock
+    median; SKIP only for a fresh in-stock price >10% above that median;
+    WAIT otherwise (stale/out-of-stock/unknown never earns BUY)."""
+    rows = sorted([r for r in records if r.part.lower() == part.lower()
+                   and "pickpcparts" not in r.source.lower()], key=lambda r: r.day)
     if not rows:
         return f"No prices recorded for {part!r} yet."
     latest = rows[-1]
     prices = [r.price_inr for r in rows]
     low, med = min(prices), statistics.median(prices)
-    if len(rows) == 1:
-        call = "WAIT (only one price recorded; track a few days first)"
-    elif latest.price_inr <= low:
-        call = "BUY (lowest recorded price)"
-    elif latest.price_inr <= med:
-        call = "BUY (at or below the usual price)"
-    elif latest.price_inr <= med * 1.10:
-        call = "WAIT (above the usual price)"
+    today = today or date.today()
+    try:
+        age = (today - date.fromisoformat(latest.day)).days
+    except ValueError:
+        age = 999
+    ins = [r.price_inr for r in rows if r.stock == "in stock"]
+    fresh_in = latest.stock == "in stock" and 0 <= age <= 3
+    if len(rows) == 1 or len(ins) < 2:
+        call = "WAIT (not enough in-stock history yet)"
+    elif fresh_in and latest.price_inr <= min(ins) and max(ins) > min(ins) \
+            and latest.price_inr <= statistics.median(ins):
+        call = "BUY (fresh in-stock price at recorded in-stock low)"
+    elif fresh_in and latest.price_inr > statistics.median(ins) * 1.10:
+        call = "SKIP for now (well above the usual in-stock price)"
+    elif not fresh_in:
+        call = "WAIT (latest price is stale, out of stock, or stock unknown)"
     else:
-        call = "SKIP for now (well above the usual price)"
+        call = "WAIT (above the usual in-stock price)"
     return (f"{latest.part}: Rs {latest.price_inr:,} at {latest.source} on {latest.day}\n"
             f"  recorded low Rs {low:,}, usual (median) Rs {med:,.0f}, {len(rows)} price(s)\n"
             f"  Verdict: {call}")
@@ -88,7 +100,13 @@ def main(argv=None):
     elif args.cmd == "import-csv":
         with open(args.file, newline="") as f:
             for row in csv.DictReader(f):
-                records.append(Record(row["part"], int(row["price_inr"]), row.get("source", "csv"), row.get("day") or date.today().isoformat(), row.get("category", ""), row.get("brand", ""), row.get("url", ""), stock=row.get("stock", "")))
+                price = int(row["price_inr"])
+                if price <= 0 or not row["part"].strip():
+                    raise ValueError(f"bad CSV row: {row!r}")
+                stock = row.get("stock", "")
+                if stock not in ("", "in stock", "out of stock"):
+                    stock = ""
+                records.append(Record(row["part"], price, row.get("source", "csv"), row.get("day") or date.today().isoformat(), row.get("category", ""), row.get("brand", ""), row.get("url", ""), stock=stock))
         save(records); print(f"Imported. {len(records)} price(s) tracked.")
     return 0
 

@@ -12,17 +12,17 @@ jobs:
     name: Secret scan (Gitleaks)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - uses: gitleaks/gitleaks-action@v3
+      - uses: gitleaks/gitleaks-action@v2
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
   link-check:
     name: Broken link check (Lychee)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v4
       - uses: lycheeverse/lychee-action@v2
         with:
           args: --no-progress --accept 200,403,429 --exclude 'github.com/yogeshpadwal16/tech-verdict-india-pc-price-tracker/issues' README.md CONTRIBUTING.md index.html
@@ -31,10 +31,20 @@ jobs:
     name: Lighthouse (live site)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v4
       - uses: treosh/lighthouse-ci-action@v12
         with:
           urls: |
             https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/
           uploadArtifacts: true
           temporaryPublicStorage: true
+  validate-and-test:
+    name: Data validation + tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 scripts/validate_data.py
+      - run: pip install pytest && python3 -m pytest tests -q

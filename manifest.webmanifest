@@ -7,8 +7,8 @@
   "scope": ".",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "theme_color": "#faf7f0",
-  "background_color": "#faf7f0",
+  "theme_color": "#F6F1E7",
+  "background_color": "#F6F1E7",
   "lang": "en-IN",
   "dir": "ltr",
   "categories": [

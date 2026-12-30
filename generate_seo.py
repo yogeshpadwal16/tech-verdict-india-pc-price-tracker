@@ -4,7 +4,7 @@ NOTE: there is no plain RTX 4060 in the data (only RTX 4060 Ti variants), so
 there is deliberately no rtx-4060 slug; the Ti cards get their own slugs.
 Real recorded data only: price, source and date come straight from the records.
 Re-run after each daily price update so pages stay fresh."""
-import html, json, re, statistics, sys
+import datetime, html, json, re, statistics, sys
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -119,6 +119,19 @@ PAGES = {
  "msi-mag-a750gl-price-in-india": "MSI MAG A750GL 750W Gold",
  "msi-mag-a850gl-price-in-india": "MSI MAG A850GL PCIE5",
 }
+def json_ld(obj):
+    """JSON safe to embed in <script>: a part name containing </script>
+    (or <!--) must not break out of the JSON-LD block."""
+    return (json.dumps(obj, ensure_ascii=False)
+            .replace("<", "\\u003c").replace(">", "\\u003e")
+            .replace("&", "\\u0026")
+            .replace("\u2028", "\\u2028").replace("\u2029", "\\u2029"))
+
+def safe_url(u):
+    """Only http(s) data URLs may become href/src (no javascript:)."""
+    u = str(u or "").strip()
+    return u if u.lower().startswith(("https://", "http://")) else ""
+
 def fmt(n): return "₹" + f"{n:,}".replace(",", ",")  # en-IN grouping below
 def inr(n):
     s = str(n)
@@ -130,16 +143,31 @@ def inr(n):
     if head: parts.insert(0, head)
     return "₹" + ",".join(parts + [tail])
 
-def verdict(rows):
-    prices = [r["price_inr"] for r in rows]
-    latest, med = rows[-1]["price_inr"], statistics.median(prices)
-    if len(rows) > 1 and latest <= med: return "BUY"
-    if len(rows) > 1 and latest > med * 1.10: return "SKIP FOR NOW"
+def verdict(rows, today=None):
+    """Same rule as the site/CLI: BUY only fresh in-stock at in-stock low."""
+    rows = [r for r in rows if "pickpcparts" not in r["source"].lower()]
+    if not rows: return "WAIT"
+    latest = rows[-1]
+    ins = [r["price_inr"] for r in rows if r.get("stock") == "in stock"]
+    today = today or datetime.datetime.now(
+        datetime.timezone(datetime.timedelta(hours=5, minutes=30))).date()
+    try: age = (today - datetime.date.fromisoformat(latest["day"])).days
+    except ValueError: age = 999
+    fresh_in = latest.get("stock") == "in stock" and 0 <= age <= 3
+    if len(ins) > 1 and fresh_in and latest["price_inr"] <= min(ins) \
+            and max(ins) > min(ins) and latest["price_inr"] <= statistics.median(ins):
+        return "BUY"
+    if len(ins) > 1 and fresh_in and latest["price_inr"] > statistics.median(ins) * 1.10:
+        return "SKIP FOR NOW"
     return "WAIT"
 
 def page(slug, part, rows, total_parts, related=()):
-    rows = sorted(rows, key=lambda r: r["day"])
-    latest = rows[-1]
+    rows = sorted([r for r in rows if "pickpcparts" not in r["source"].lower()],
+                  key=lambda r: r["day"])
+    last_day = rows[-1]["day"]
+    same_day = [r for r in rows if r["day"] == last_day]
+    in_stock = [r for r in same_day if r.get("stock") == "in stock"]
+    latest = min(in_stock or same_day, key=lambda r: r["price_inr"])
     prices = [r["price_inr"] for r in rows]
     low, med = min(prices), round(statistics.median(prices))
     v = verdict(rows)
@@ -148,7 +176,7 @@ def page(slug, part, rows, total_parts, related=()):
     desc = (f"{part} recorded at {inr(latest['price_inr'])} at {latest['source']} on {latest['day']}. "
             f"Verdict: {v}. Recorded low {inr(low)}, usual {inr(med)}. Real prices from Indian stores, source and date on every part.")
     offer = {"@type": "Offer", "priceCurrency": "INR", "price": latest["price_inr"],
-             "url": latest.get("url") or f"{BASE}/", "seller": {"@type": "Organization", "name": latest["source"]}}
+             "url": safe_url(latest.get("url")) or f"{BASE}/", "seller": {"@type": "Organization", "name": latest["source"]}}
     stock = str(latest.get("stock", "")).lower()
     if "out" in stock: offer["availability"] = "https://schema.org/OutOfStock"
     elif "in stock" in stock: offer["availability"] = "https://schema.org/InStock"
@@ -157,16 +185,16 @@ def page(slug, part, rows, total_parts, related=()):
           "image": latest.get("image", ""), "offers": offer}
     hist = "".join(
         f"<tr><td>{e(r['day'])}</td><td class='num'><b>{inr(r['price_inr'])}</b></td><td>"
-        + (f"<a target='_blank' rel='noopener sponsored' href='{e(r['url'])}'>{e(r['source'])} ↗</a>" if r.get("url") else e(r["source"]))
+        + (f"<a target='_blank' rel='noopener' href='{e(safe_url(r['url']))}'>{e(r['source'])} ↗</a>" if safe_url(r.get("url")) else e(r["source"]))
         + "</td></tr>" for r in reversed(rows))
-    store_btn = (f"<a class='btn primary' target='_blank' rel='noopener sponsored' href='{e(latest['url'])}'>Check store ↗</a>"
-                 if latest.get("url") else "")
+    store_btn = (f"<a class='btn primary' target='_blank' rel='noopener' href='{e(safe_url(latest['url']))}'>Check store ↗</a>"
+                 if safe_url(latest.get("url")) else "")
     related_html = ""
     if related:
         links = " · ".join(f"<a href='{e(s)}.html'>{e(p)}</a>" for s, p in related)
         related_html = f"<h2>More tracked prices</h2><p class='meta'>{links}</p>"
-    img = (f"<div class='imgwrap'><img src='{e(latest['image'])}' alt='{e(part)}' loading='lazy'></div>"
-           if latest.get("image") else "")
+    img = (f"<div class='imgwrap'><img src='{e(safe_url(latest['image']))}' alt='{e(part)}' loading='lazy'></div>"
+           if safe_url(latest.get("image")) else "")
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -176,9 +204,9 @@ def page(slug, part, rows, total_parts, related=()):
 <link rel="icon" href="../logo-round.png">
 <meta property="og:type" content="product"><meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{BASE}/parts/{slug}.html">
-<meta property="og:image" content="{e(latest.get('image') or BASE + '/logo-round.png')}">
+<meta property="og:image" content="{e(safe_url(latest.get('image')) or BASE + '/logo-round.png')}">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{json.dumps(ld)}</script>
+<script type="application/ld+json">{json_ld(ld)}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -233,17 +261,24 @@ def main():
         todo.append((slug, part))
     def category(part):
         return sorted(by_part[part], key=lambda r: r["day"])[-1].get("category", "")
-    urls = [f"{BASE}/"]
+    urls = [(f"{BASE}/", last)]
+    keep = {f"{slug}.html" for slug, _ in todo}
+    parts_dir = ROOT / "parts"
+    if parts_dir.exists():
+        for old in parts_dir.glob("*.html"):
+            if old.name not in keep:
+                old.unlink()  # orphan page for a part no longer in data
     for slug, part in todo:
         related = [(s, p) for s, p in todo
                    if s != slug and category(p) == category(part)][:6]
         (ROOT / "parts").mkdir(exist_ok=True)
         (ROOT / "parts" / f"{slug}.html").write_text(
-            page(slug, part, by_part[part], len(by_part), related))
-        urls.append(f"{BASE}/parts/{slug}.html")
+            page(slug, part, by_part[part], sum(1 for rs in by_part.values() if any("pickpcparts" not in r["source"].lower() for r in rs)), related))
+        urls.append((f"{BASE}/parts/{slug}.html",
+                     max(r["day"] for r in by_part[part])))
     sitemap = ('<?xml version="1.0" encoding="UTF-8"?>\n'
                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-               + "".join(f"  <url><loc>{u}</loc><lastmod>{last}</lastmod></url>\n" for u in urls)
+               + "".join(f"  <url><loc>{u}</loc><lastmod>{lm}</lastmod></url>\n" for u, lm in urls)
                + "</urlset>\n")
     (ROOT / "sitemap.xml").write_text(sitemap)
     (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")

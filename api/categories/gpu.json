@@ -1,7 +1,7 @@
 {
  "name": "Tech Verdict India Open PC Price API",
  "license": "MIT",
- "generated": "2026-12-28",
+ "generated": "2026-12-30",
  "parts": [
   {
    "part": "AARVEX Radeon RX 550 4GB GDDR5",
@@ -13,15 +13,15 @@
    "cheapest_store": "KRG Kart",
    "cheapest_url": "https://krgkart.com/product/aarvex-rx-550-4gb-gddr5-128-bit-graphics-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 11919,
    "highest_recorded_inr": 11919,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "KRG Kart",
      "price_inr": 11919,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://krgkart.com/product/aarvex-rx-550-4gb-gddr5-128-bit-graphics-card/",
      "stock": "in stock"
     }
@@ -33,20 +33,20 @@
    "brand": "AARVEX",
    "specs": "RX 580, 8GB GDDR5",
    "image": "https://img.modxcomputers.com/modx-images/1795608495814-1.jpg",
-   "cheapest_inr": 14990,
+   "cheapest_inr": 14765,
    "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?add-to-cart=125840",
+   "cheapest_url": "https://modxcomputers.com/product/aarvex-amd-radeon-rx-580-8gb-gddr5-graphics-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
-   "lowest_recorded_inr": 14990,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 14690,
    "highest_recorded_inr": 14990,
-   "records": 5,
+   "records": 7,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 14990,
-     "day": "2026-12-24",
-     "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?add-to-cart=125840",
+     "price_inr": 14765,
+     "day": "2026-12-30",
+     "url": "https://modxcomputers.com/product/aarvex-amd-radeon-rx-580-8gb-gddr5-graphics-card/",
      "stock": "in stock"
     }
    ]
@@ -61,15 +61,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_memory-type=gddr6",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 21990,
    "highest_recorded_inr": 21990,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 21990,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_memory-type=gddr6",
      "stock": "in stock"
     }
@@ -87,20 +87,20 @@
     "Xe Cores": "18"
    },
    "image": "https://www.asrock.com/Graphics-Card/photo/Intel%20Arc%20B570%20Challenger%2010GB%20OC(L1).png",
-   "cheapest_inr": 34990,
+   "cheapest_inr": 34465,
    "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?add-to-cart=125840",
+   "cheapest_url": "https://modxcomputers.com/product/intel-arc-b570-challenger-10gb-oc/",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 32990,
    "highest_recorded_inr": 34990,
-   "records": 5,
+   "records": 7,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 34990,
-     "day": "2026-12-24",
-     "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?add-to-cart=125840",
+     "price_inr": 34465,
+     "day": "2026-12-30",
+     "url": "https://modxcomputers.com/product/intel-arc-b570-challenger-10gb-oc/",
      "stock": "in stock"
     }
    ]
@@ -115,21 +115,28 @@
     "model": "B580 CL 12GO"
    },
    "image": "https://www.asrock.com/Graphics-Card/photo/Intel%20Arc%20B580%20Challenger%2012GB%20OC(L1).png",
-   "cheapest_inr": 42990,
-   "cheapest_store": "Clarion Computers",
-   "cheapest_url": "https://shop.clarioncomputers.in/product/asrock-challenger-arc-b580-oc-12gb-gddr6-graphics-card",
-   "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "cheapest_inr": 43110,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product/intel-arc-b580-challenger-12gb-oc/",
+   "stock": "in stock",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 42990,
-   "highest_recorded_inr": 42990,
-   "records": 5,
+   "highest_recorded_inr": 43110,
+   "records": 7,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 42990,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://shop.clarioncomputers.in/product/asrock-challenger-arc-b580-oc-12gb-gddr6-graphics-card",
      "stock": "out of stock"
+    },
+    {
+     "store": "ModxComputers",
+     "price_inr": 43110,
+     "day": "2026-12-29",
+     "url": "https://modxcomputers.com/product/intel-arc-b580-challenger-12gb-oc/",
+     "stock": "in stock"
     }
    ]
   },
@@ -143,15 +150,15 @@
    "cheapest_store": "Mehta Brothers",
    "cheapest_url": "https://mehtabrothers.in/products/asrock-intel-arc-b580-steel-legend-12gb-oc?variant=43063197401136",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 32000,
    "highest_recorded_inr": 32000,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Mehta Brothers",
      "price_inr": 32000,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mehtabrothers.in/products/asrock-intel-arc-b580-steel-legend-12gb-oc?variant=43063197401136",
      "stock": "out of stock"
     }
@@ -167,15 +174,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_memory-type=gddr6",
    "stock": "",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 41990,
    "highest_recorded_inr": 42990,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 41990,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_memory-type=gddr6",
      "stock": ""
     }
@@ -191,15 +198,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_gpu=rx-9060-xt&srsltid=AfmBOormjfoYrGLeOoZ6jSxD5nDeSgqCpRYnD61PfuM7hDxFwK9uf3a8",
    "stock": "",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 69990,
    "highest_recorded_inr": 71990,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 69990,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_gpu=rx-9060-xt&srsltid=AfmBOormjfoYrGLeOoZ6jSxD5nDeSgqCpRYnD61PfuM7hDxFwK9uf3a8",
      "stock": ""
     }
@@ -215,16 +222,42 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asrock-steel-legend-graphics-card-rx9060xt-sl-16go",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 49680,
    "highest_recorded_inr": 49680,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 49680,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/asrock-steel-legend-graphics-card-rx9060xt-sl-16go",
+     "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "ASRock RX 9070 Steel Legend 16GB OC Graphics Card",
+   "category": "GPU",
+   "brand": "ASRock",
+   "specs": {
+    "details": "RX 9070 RDNA4, 16GB GDDR6, triple fan, Polychrome SYNC, metal backplate"
+   },
+   "image": "https://www.asrock.com/Graphics-Card/features/TripleFanDesign-Radeon%20RX%209070%20Steel%20Legend%2016GB%20OC.jpg",
+   "cheapest_inr": 79000,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/asrock-rx-9070-steel-legend-16gb-oc-graphics-card/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 79000,
+   "highest_recorded_inr": 79000,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 79000,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/asrock-rx-9070-steel-legend-16gb-oc-graphics-card/",
      "stock": "out of stock"
     }
    ]
@@ -239,15 +272,15 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/gpu/asrock-radeon-rx9070xt-cl-16g",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 107500,
    "highest_recorded_inr": 107500,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 107500,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.vedantcomputers.com/gpu/asrock-radeon-rx9070xt-cl-16g",
      "stock": "in stock"
     }
@@ -263,16 +296,42 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/asrock-rx-9070-xt-steel-legend-dark-16gb/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 107999,
    "highest_recorded_inr": 110990,
-   "records": 6,
+   "records": 8,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 107999,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/asrock-rx-9070-xt-steel-legend-dark-16gb/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ASRock RX 9070 XT Steel Legend White 16GB GDDR6 Graphics Card",
+   "category": "GPU",
+   "brand": "ASRock",
+   "specs": {
+    "vram": "16GB GDDR6"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/RadeonRX9070XTSteelLegend16GB_L1.png?v=1765924212",
+   "cheapest_inr": 109990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.in/products/amd-radeon-rx-9070-xt-steel-legend-16gb-white-graphics-card-bitkart",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 109990,
+   "highest_recorded_inr": 109990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 109990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.in/products/amd-radeon-rx-9070-xt-steel-legend-16gb-white-graphics-card-bitkart",
      "stock": "in stock"
     }
    ]
@@ -287,15 +346,15 @@
    "cheapest_store": "EliteHubs",
    "cheapest_url": "https://elitehubs.com/products/asrock-rx-7900-gre-steel-legend-oc-16gb-graphics-card",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 78739,
    "highest_recorded_inr": 78739,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "EliteHubs",
      "price_inr": 78739,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://elitehubs.com/products/asrock-rx-7900-gre-steel-legend-oc-16gb-graphics-card",
      "stock": "in stock"
     }
@@ -315,15 +374,15 @@
    "cheapest_store": "Ezpz Solutions",
    "cheapest_url": "https://www.ezpzsolutions.in/asrock-rx-9070-challenger-16gb/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 90699,
    "highest_recorded_inr": 90699,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Ezpz Solutions",
      "price_inr": 90699,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://www.ezpzsolutions.in/asrock-rx-9070-challenger-16gb/",
      "stock": "in stock"
     }
@@ -339,16 +398,42 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/asrock-radeon-rx-9070-gre-steel-legend-dark-12gb-oc-high-performance-gaming-graphics-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 70249,
    "highest_recorded_inr": 70249,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 70249,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/asrock-radeon-rx-9070-gre-steel-legend-dark-12gb-oc-high-performance-gaming-graphics-card/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ASRock Radeon RX 9070 XT Taichi White 16GB OC Graphics Card",
+   "category": "GPU",
+   "brand": "ASRock",
+   "specs": {
+    "vram": "16GB"
+   },
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/asrock-radeon-rx-9070-xt-taichi-white-16gb-oc-1.jpg",
+   "cheapest_inr": 119999,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/asrock-radeon-rx-9070-xt-taichi-white-16gb-oc-graphics-card/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 119999,
+   "highest_recorded_inr": 119999,
+   "records": 2,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 119999,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/asrock-radeon-rx-9070-xt-taichi-white-16gb-oc-graphics-card/",
      "stock": "in stock"
     }
    ]
@@ -359,19 +444,26 @@
    "brand": "ASUS",
    "specs": "RTX 5060, 8GB GDDR7 128-bit, 3840 CUDA cores, boost 2565 MHz OC, dual Axial-tech fans, 2.5-slot, 0dB technology, dual BIOS",
    "image": "https://dlcdnwebimgs.asus.com/gain/63ebac10-0857-4538-8e5e-3d338d130503/w800",
-   "cheapest_inr": 56999,
-   "cheapest_store": "Computech Store",
-   "cheapest_url": "https://computechstore.in/product/asus-dual-rtx-5060-8gb-oc/",
+   "cheapest_inr": 54580,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/asus-dual-rtx-5060-8gb-oc-edition-gddr7-graphics-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
-   "lowest_recorded_inr": 56999,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 54580,
    "highest_recorded_inr": 58999,
-   "records": 10,
+   "records": 13,
    "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 54580,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/asus-dual-rtx-5060-8gb-oc-edition-gddr7-graphics-card/",
+     "stock": "in stock"
+    },
     {
      "store": "Computech Store",
      "price_inr": 56999,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/asus-dual-rtx-5060-8gb-oc/",
      "stock": "in stock"
     }
@@ -387,15 +479,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/asus-dual-rtx-5060-ti-8gb-oc/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 60499,
    "highest_recorded_inr": 63799,
-   "records": 10,
+   "records": 13,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 60499,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/asus-dual-rtx-5060-ti-8gb-oc/",
      "stock": "in stock"
     }
@@ -415,18 +507,18 @@
    "cheapest_inr": 29490,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_brand=asus",
-   "stock": "",
-   "last_checked": "2026-12-28",
+   "stock": "in stock",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 29146,
    "highest_recorded_inr": 29990,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 29490,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_brand=asus",
-     "stock": ""
+     "stock": "in stock"
     }
    ]
   },
@@ -440,15 +532,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/index.php?route=product/product&product_id=8964",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 95585,
    "highest_recorded_inr": 98009,
-   "records": 7,
+   "records": 9,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 98009,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://www.theitdepot.com/index.php?route=product/product&product_id=8964",
      "stock": "in stock"
     }
@@ -459,20 +551,20 @@
    "category": "GPU",
    "brand": "ASUS",
    "specs": "RTX 5070, 12GB GDDR7, 6144 CUDA cores, dual fan",
-   "image": "https://www.prevo.lt/images/uploader/as/428x571.g/asus-dual-geforce-rtx-5070-12gb-gddr7-oc-edition-nvidia-12-gb-geforce-rtx-5070-gddr7-hdmi-ports-quantity-1-pci-express-50-memory.png?v=1777417586",
+   "image": "https://www.prevo.lt/images/uploader/as/asus-dual-geforce-rtx-5070-12gb-gddr7-oc-edition-nvidia-12-gb-geforce-rtx-5070-gddr7-hdmi-ports-quantity-1-pci-express-50-memory.png?v=1777417586",
    "cheapest_inr": 118990,
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/asus-dual-rtx-5070-12gb-gddr7-oc-edition-graphics-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 108824,
    "highest_recorded_inr": 118990,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 118990,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/asus-dual-rtx-5070-12gb-gddr7-oc-edition-graphics-card/",
      "stock": "in stock"
     }
@@ -488,15 +580,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/asus-dual-rx-9060xt-16gb-gddr6-graphics-card",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 73890,
    "highest_recorded_inr": 73920,
-   "records": 9,
+   "records": 11,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 73890,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/asus-dual-rx-9060xt-16gb-gddr6-graphics-card",
      "stock": "in stock"
     }
@@ -512,15 +604,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/asus-dual-radeon-rx-6700-xt-12gb/",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 32799,
    "highest_recorded_inr": 32799,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 32799,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://computechstore.in/product/asus-dual-radeon-rx-6700-xt-12gb/",
      "stock": "out of stock"
     }
@@ -542,15 +634,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/asus-prime-rtx-5070-ti-oc/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 168949,
    "highest_recorded_inr": 188350,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 168949,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/asus-prime-rtx-5070-ti-oc/",
      "stock": "in stock"
     }
@@ -566,15 +658,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/asus-prime-amd-radeon-rx-9070-oc/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 118499,
    "highest_recorded_inr": 118499,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 118499,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/asus-prime-amd-radeon-rx-9070-oc/",
      "stock": "in stock"
     }
@@ -594,15 +686,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/asus-prime-rtx-5060-oc-8gb/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 57949,
-   "highest_recorded_inr": 57949,
-   "records": 10,
+   "highest_recorded_inr": 61999,
+   "records": 13,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 57949,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/asus-prime-rtx-5060-oc-8gb/",
      "stock": "in stock"
     }
@@ -622,17 +714,43 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/asus-prime-rtx-5080-oc-16gb/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 255999,
    "highest_recorded_inr": 255999,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 255999,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/asus-prime-rtx-5080-oc-16gb/",
      "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ASUS Prime RTX 5060 Ti 16GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "ASUS",
+   "specs": {
+    "details": "RTX 5060 Ti, 16GB GDDR7 128-bit 28Gbps, 4608 CUDA, boost 2572 MHz, non-OC PRIME-RTX5060TI-16G (tracked OC O16G distinct)"
+   },
+   "image": "https://media.pichau.com.br/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/p/r/prime-rtx5060ti-16g2.jpg",
+   "cheapest_inr": 119990,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/asus-prime-rtx-5060ti-16gb-gddr7-graphics-card",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 119990,
+   "highest_recorded_inr": 119990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 119990,
+     "day": "2026-12-30",
+     "url": "https://shop.clarioncomputers.in/product/asus-prime-rtx-5060ti-16gb-gddr7-graphics-card",
+     "stock": "out of stock"
     }
    ]
   },
@@ -646,15 +764,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asus-prime-graphics-card-rtx5060ti-o16g?tracking=c3f87542b8",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 113638,
    "highest_recorded_inr": 113638,
-   "records": 8,
+   "records": 10,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 113638,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://mdcomputers.in/product/asus-prime-graphics-card-rtx5060ti-o16g?tracking=c3f87542b8",
      "stock": "in stock"
     }
@@ -665,20 +783,20 @@
    "category": "GPU",
    "brand": "ASUS",
    "specs": "RTX 5060 Ti, 8GB GDDR7, triple fan",
-   "image": "https://www.prevo.lt/images/uploader/as/428x571.g/asus-prime-geforce-rtx-5060-ti-8gb-gddr7-oc-edition-nvidia-8-gb-geforce-rtx-5060-ti-gddr7-hdmi-ports-quantity-1-pci-express-50-2.png?v=1777354298",
+   "image": "https://www.prevo.lt/images/uploader/as/asus-prime-geforce-rtx-5060-ti-8gb-gddr7-oc-edition-nvidia-8-gb-geforce-rtx-5060-ti-gddr7-hdmi-ports-quantity-1-pci-express-50-2.png?v=1777354298",
    "cheapest_inr": 58080,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asus-prime-graphics-card-rtx5060ti-o8g",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 58080,
    "highest_recorded_inr": 58080,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 58080,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/asus-prime-graphics-card-rtx5060ti-o8g",
      "stock": "out of stock"
     }
@@ -689,20 +807,20 @@
    "category": "GPU",
    "brand": "ASUS",
    "specs": "GeForce RTX 5070 Prime OC, 12GB GDDR7, triple-fan",
-   "image": "https://media.maverickpcbuilds.com/cdn-cgi/image/width=500,quality=85,format=auto/asus-prime-rtx-5070-oc-12gb-gddr7-graphics-card/1.jpg?v=2",
+   "image": "https://media.maverickpcbuilds.com/cdn-cgi/image/width=1200,quality=85,format=auto/asus-prime-rtx-5070-oc-12gb-gddr7-graphics-card/1.jpg?v=2",
    "cheapest_inr": 126399,
    "cheapest_store": "The IT Gear",
    "cheapest_url": "https://theitgear.com/graphics-card/asus-prime-geforce-rtx-5070-oc-12gb-graphics-card",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 114842,
    "highest_recorded_inr": 126399,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "The IT Gear",
      "price_inr": 126399,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://theitgear.com/graphics-card/asus-prime-geforce-rtx-5070-oc-12gb-graphics-card",
      "stock": "in stock"
     }
@@ -714,19 +832,19 @@
    "brand": "ASUS",
    "specs": "RTX 5080, 16GB GDDR7, 10752 CUDA cores, triple fan",
    "image": "https://p.jarcomputers.com/1000x1000/65/asus-gf-rtx-5080-prime-vcrasus90yv0lx4m0na00_1000x1000.webp",
-   "cheapest_inr": 244999,
+   "cheapest_inr": 249999,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asus-prime-graphics-card-rtx5080-o16g-evo",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 236840,
    "highest_recorded_inr": 253256,
-   "records": 8,
+   "records": 10,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 244999,
-     "day": "2026-12-28",
+     "price_inr": 249999,
+     "day": "2026-12-30",
      "url": "https://mdcomputers.in/product/asus-prime-graphics-card-rtx5080-o16g-evo",
      "stock": "in stock"
     }
@@ -748,15 +866,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asus-prime-graphics-card-rx9060xt-o16g",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 76327,
    "highest_recorded_inr": 76327,
-   "records": 8,
+   "records": 10,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 76327,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://mdcomputers.in/product/asus-prime-graphics-card-rx9060xt-o16g",
      "stock": "in stock"
     }
@@ -772,15 +890,15 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Graphic_Card?product_id=7915&limit=75",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 56750,
    "highest_recorded_inr": 56750,
-   "records": 9,
+   "records": 10,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 56750,
-     "day": "2026-12-27",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Graphic_Card?product_id=7915&limit=75",
      "stock": "in stock"
     }
@@ -796,16 +914,42 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/asus-prime-amd-radeon-rx-9070-xt-oc-edition-16gb-gddr6-graphics-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 106500,
    "highest_recorded_inr": 114990,
-   "records": 9,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 106500,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/asus-prime-amd-radeon-rx-9070-xt-oc-edition-16gb-gddr6-graphics-card/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ASUS ProArt GeForce RTX 5070 Ti OC Edition 16GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "ASUS",
+   "specs": {
+    "vram": "16GB"
+   },
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/asus-proart-rtx-5070-ti-oc-16gb-1.jpg",
+   "cheapest_inr": 193900,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/asus-proart-geforce-rtx-5070-ti-oc-edition-16gb-gddr7-graphics-card/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 193900,
+   "highest_recorded_inr": 193900,
+   "records": 2,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 193900,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/asus-proart-geforce-rtx-5070-ti-oc-edition-16gb-gddr7-graphics-card/",
      "stock": "in stock"
     }
    ]
@@ -820,15 +964,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/asus-proart-geforce-rtx-5070-ti-oc-edition-16gb-gddr7-graphics-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 180540,
    "highest_recorded_inr": 193900,
-   "records": 7,
+   "records": 9,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 193900,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/asus-proart-geforce-rtx-5070-ti-oc-edition-16gb-gddr7-graphics-card/",
      "stock": "in stock"
     }
@@ -844,15 +988,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/asus-rog-astral-graphics-card-rtx5090-p32g-edition-20",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 763799,
    "highest_recorded_inr": 774786,
-   "records": 8,
+   "records": 10,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 774786,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://mdcomputers.in/product/asus-rog-astral-graphics-card-rtx5090-p32g-edition-20",
      "stock": "in stock"
     }
@@ -868,15 +1012,15 @@
    "cheapest_store": "ITGadgetsOnline",
    "cheapest_url": "https://itgadgetsonline.com/product/asus-tuf-gaming-geforce-rtx-5070-ti-16gb-oc-edition/",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 116950,
    "highest_recorded_inr": 219299,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "ITGadgetsOnline",
      "price_inr": 116950,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://itgadgetsonline.com/product/asus-tuf-gaming-geforce-rtx-5070-ti-16gb-oc-edition/",
      "stock": "out of stock"
     }
@@ -892,15 +1036,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/asus-tuf-gaming-geforce-rtx-5060-oc-8gb-nvidia-graphic-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 59890,
    "highest_recorded_inr": 61399,
-   "records": 9,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 59890,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/asus-tuf-gaming-geforce-rtx-5060-oc-8gb-nvidia-graphic-card/",
      "stock": "in stock"
     }
@@ -916,16 +1060,42 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/asus-gt730-2gb-gddr5-4-hdmi/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 11399,
    "highest_recorded_inr": 11399,
-   "records": 3,
+   "records": 5,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 11399,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/asus-gt730-2gb-gddr5-4-hdmi/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Biostar Radeon RX 580 8GB GDDR5 Graphics Card (VA5815RF82)",
+   "category": "GPU",
+   "brand": "Biostar",
+   "specs": {
+    "vram": "8GB"
+   },
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/biostar-rx-580-8gb-va5815rf82-main.jpg",
+   "cheapest_inr": 15250,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/biostar-radeon-rx-580-8gb-gddr5-graphics-card-va5815rf82/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 15250,
+   "highest_recorded_inr": 15250,
+   "records": 2,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 15250,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/biostar-radeon-rx-580-8gb-gddr5-graphics-card-va5815rf82/",
      "stock": "in stock"
     }
    ]
@@ -940,17 +1110,41 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/colorful-geforce-rtx-5070-nb-ex-12gb-v-graphics-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 97598,
    "highest_recorded_inr": 109900,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 109900,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/colorful-geforce-rtx-5070-nb-ex-12gb-v-graphics-card/",
      "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Colorful GeForce RTX 5060 Ti Battle AX DUO 16GB-V GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "Colorful",
+   "specs": "RTX 5060 Ti, 16GB GDDR7, 128-bit, 4608 CUDA cores, boost 2572MHz, 180W, dual-fan",
+   "image": "https://cdn11.bigcommerce.com/s-ms4wz8cgi2/images/stencil/1280x1280/products/128564/38633/RTX_5060_Ti_Battle_AX_DUO_16GB-V__57016.1759202605.jpg?c=1",
+   "cheapest_inr": 66882,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/colorful-geforce-rtx-5060-ti-battle-ax-duo-16gb-v-graphics-card/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 66882,
+   "highest_recorded_inr": 66882,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 66882,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/colorful-geforce-rtx-5060-ti-battle-ax-duo-16gb-v-graphics-card/",
+     "stock": "out of stock"
     }
    ]
   },
@@ -964,15 +1158,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_memory-type=gddr6",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 28990,
    "highest_recorded_inr": 31990,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 28990,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_memory-type=gddr6",
      "stock": "in stock"
     }
@@ -988,15 +1182,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_memory-type=gddr6",
    "stock": "",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 42990,
    "highest_recorded_inr": 42990,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 42990,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_memory-type=gddr6",
      "stock": ""
     }
@@ -1012,15 +1206,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_memory-type=gddr7&filter_gpu=rtx-5060&per_page=18",
    "stock": "",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 56490,
    "highest_recorded_inr": 56490,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 56490,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_memory-type=gddr7&filter_gpu=rtx-5060&per_page=18",
      "stock": ""
     }
@@ -1032,20 +1226,20 @@
    "brand": "Colorful",
    "specs": "RTX 5060 Ti, 8GB GDDR7",
    "image": "https://img.terabyteshop.com.br/produto/g/placa-de-video-colorful-nvidia-geforce-rtx-5060-ti-gaming-duo-8gb-v-8gb-gddr7-dlss-ray-tracing_271416.jpg",
-   "cheapest_inr": 61990,
+   "cheapest_inr": 61060,
    "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?per_row=4&per_page=18&shop_view=list&filter_gpu=rtx-5060-ti&filter_memory-type=gddr7",
+   "cheapest_url": "https://modxcomputers.com/product/colorful-rtx-5060-ti-gaming-duo-8gbv-gddr7/",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
-   "lowest_recorded_inr": 61990,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 60750,
    "highest_recorded_inr": 61990,
-   "records": 5,
+   "records": 7,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 61990,
-     "day": "2026-12-24",
-     "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?per_row=4&per_page=18&shop_view=list&filter_gpu=rtx-5060-ti&filter_memory-type=gddr7",
+     "price_inr": 61060,
+     "day": "2026-12-30",
+     "url": "https://modxcomputers.com/product/colorful-rtx-5060-ti-gaming-duo-8gbv-gddr7/",
      "stock": "in stock"
     }
    ]
@@ -1065,15 +1259,15 @@
    "cheapest_store": "The IT Gear",
    "cheapest_url": "https://theitgear.com/graphics-card/colorful-rtx-5060-ti-ultra-duo-oc-16gb-v-white-graphics-card",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 91799,
    "highest_recorded_inr": 91799,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "The IT Gear",
      "price_inr": 91799,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://theitgear.com/graphics-card/colorful-rtx-5060-ti-ultra-duo-oc-16gb-v-white-graphics-card",
      "stock": "in stock"
     }
@@ -1089,15 +1283,15 @@
    "cheapest_store": "The IT Gear",
    "cheapest_url": "https://theitgear.com/graphics-card/colorful-igame-geforce-rtx-5050-ultra-w-duo-oc-8gb-v-graphic-card",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 61599,
    "highest_recorded_inr": 61599,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "The IT Gear",
      "price_inr": 61599,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://theitgear.com/graphics-card/colorful-igame-geforce-rtx-5050-ultra-w-duo-oc-8gb-v-graphic-card",
      "stock": "in stock"
     }
@@ -1112,18 +1306,18 @@
    "cheapest_inr": 93090,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/igame-rtx-5060-ti-ultra-w-duo-oc-16gb-v-gddr7/",
-   "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "stock": "out of stock",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 93090,
    "highest_recorded_inr": 94990,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 93090,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product/igame-rtx-5060-ti-ultra-w-duo-oc-16gb-v-gddr7/",
-     "stock": "in stock"
+     "stock": "out of stock"
     }
    ]
   },
@@ -1133,20 +1327,20 @@
    "brand": "Colorful",
    "specs": "RTX 5060 Ti, 8GB GDDR7",
    "image": "https://cdn.store-assets.com/s/358885/i/111106422.png?width=1024&format=webp",
-   "cheapest_inr": 60990,
+   "cheapest_inr": 60075,
    "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?per_row=4&per_page=18&shop_view=list&filter_gpu=rtx-5060-ti&filter_memory-type=gddr7",
+   "cheapest_url": "https://modxcomputers.com/product/igame-rtx-5060-ti-ultra-w-duo-oc-8gb-v-gddr7/",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
-   "lowest_recorded_inr": 60990,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 59770,
    "highest_recorded_inr": 60990,
-   "records": 5,
+   "records": 7,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 60990,
-     "day": "2026-12-24",
-     "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?per_row=4&per_page=18&shop_view=list&filter_gpu=rtx-5060-ti&filter_memory-type=gddr7",
+     "price_inr": 60075,
+     "day": "2026-12-30",
+     "url": "https://modxcomputers.com/product/igame-rtx-5060-ti-ultra-w-duo-oc-8gb-v-gddr7/",
      "stock": "in stock"
     }
    ]
@@ -1157,20 +1351,20 @@
    "brand": "Colorful",
    "specs": "RTX 5070, 12GB GDDR7",
    "image": "https://ecommerce.datablitz.com.ph/cdn/shop/files/1566e7bd-ea03-49a5-b6ec-3a5ef6495636_1024x.jpg?v=1780656936",
-   "cheapest_inr": 116990,
+   "cheapest_inr": 115235,
    "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?per_page=24&filter_gpu=rtx-5070",
+   "cheapest_url": "https://modxcomputers.com/product/colorful-igame-rtx-5070-ultra-oc-12gbv-gddr7/",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
-   "lowest_recorded_inr": 116990,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 114650,
    "highest_recorded_inr": 116990,
-   "records": 5,
+   "records": 7,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 116990,
-     "day": "2026-12-24",
-     "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?per_page=24&filter_gpu=rtx-5070",
+     "price_inr": 115235,
+     "day": "2026-12-30",
+     "url": "https://modxcomputers.com/product/colorful-igame-rtx-5070-ultra-oc-12gbv-gddr7/",
      "stock": "in stock"
     }
    ]
@@ -1181,21 +1375,21 @@
    "brand": "Colorful",
    "specs": "RTX 5080, 16GB GDDR7",
    "image": "https://www.price.com.hk//space/ec_product/shop/2274000/2274435_suzn1v_0.png",
-   "cheapest_inr": 249990,
+   "cheapest_inr": 244990,
    "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_memory-type=gddr6",
-   "stock": "in stock",
-   "last_checked": "2026-12-22",
-   "lowest_recorded_inr": 249990,
+   "cheapest_url": "https://modxcomputers.com/product/igame-geforce-rtx-5080-ultra-oc-16gb-v2v/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-29",
+   "lowest_recorded_inr": 244990,
    "highest_recorded_inr": 249990,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 249990,
-     "day": "2026-12-22",
-     "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_memory-type=gddr6",
-     "stock": "in stock"
+     "price_inr": 244990,
+     "day": "2026-12-29",
+     "url": "https://modxcomputers.com/product/igame-geforce-rtx-5080-ultra-oc-16gb-v2v/",
+     "stock": "out of stock"
     }
    ]
   },
@@ -1209,15 +1403,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/galax-rtx-4070-ex-gamer-12gb-graphics-card/",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 55900,
    "highest_recorded_inr": 55900,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 55900,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/galax-rtx-4070-ex-gamer-12gb-graphics-card/",
      "stock": "out of stock"
     }
@@ -1233,15 +1427,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/galax-rtx-5050-1-click-oc-v2-8gb-gddr6-graphics-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 46150,
    "highest_recorded_inr": 46150,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 46150,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/galax-rtx-5050-1-click-oc-v2-8gb-gddr6-graphics-card/",
      "stock": "in stock"
     }
@@ -1257,15 +1451,15 @@
    "cheapest_store": "Easyshoppi",
    "cheapest_url": "https://www.easyshoppi.com/product/galax-geforce-rtx-5060-1-click-oc-v2-8gb-gddr7-graphics-card",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 58994,
    "highest_recorded_inr": 58994,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Easyshoppi",
      "price_inr": 58994,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://www.easyshoppi.com/product/galax-geforce-rtx-5060-1-click-oc-v2-8gb-gddr7-graphics-card",
      "stock": "in stock"
     }
@@ -1281,17 +1475,65 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/galax-geforce-rtx-5070-1-click-oc-12gb-gddr7-rgb-gaming-graphics-card-57non7mdbroc/",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 69949,
    "highest_recorded_inr": 117988,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 69949,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.primeabgb.com/online-price-reviews-india/galax-geforce-rtx-5070-1-click-oc-12gb-gddr7-rgb-gaming-graphics-card-57non7mdbroc/",
      "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "GALAX GeForce RTX 5070 EX Gamer 1-Click OC 12GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "GALAX",
+   "specs": "RTX 5070, 12GB GDDR7, 192-bit, 6144 CUDA cores, boost 2557MHz / 1-Click OC 2572MHz, PCIe 5.0, model 57NON7MDBUEX",
+   "image": "https://netcodex.ph/wp-content/uploads/2025/05/57NON7MDBUEX.png.webp",
+   "cheapest_inr": 114845,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/galax-rtx-5070-ex-gamer-1-click-oc-graphics-card-57non7mdbuex/graphics-card",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 114845,
+   "highest_recorded_inr": 114845,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 114845,
+     "day": "2026-12-30",
+     "url": "https://mdcomputers.in/product/galax-rtx-5070-ex-gamer-1-click-oc-graphics-card-57non7mdbuex/graphics-card",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "GALAX GeForce RTX 5070 Ti EX Gamer 1-Click OC 16GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "GALAX",
+   "specs": "RTX 5070 Ti, 16GB GDDR7, 256-bit, 8960 CUDA cores, boost 2497MHz / 1-Click OC 2512MHz, triple-fan ARGB, model 57IZN6MDBUEX (Bitkart listing title omits brand; EX Gamer model/series corroborated as GALAX)",
+   "image": "https://media.pichau.com.br/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/5/7/57izn6mdbuex4.jpg",
+   "cheapest_inr": 159990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.com/products/rtx-5070-ti-ex-gamer-16gb-gddr7-triple-fan-argb-oc-graphics-card-bitkart",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 159990,
+   "highest_recorded_inr": 159990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 159990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.com/products/rtx-5070-ti-ex-gamer-16gb-gddr7-triple-fan-argb-oc-graphics-card-bitkart",
+     "stock": "in stock"
     }
    ]
   },
@@ -1305,16 +1547,68 @@
    "cheapest_store": "Easyshoppi",
    "cheapest_url": "https://www.easyshoppi.com/product/galax-geforce-rtx-5080-hof-gaming-black-edition-16gb-gddr7-graphics-card",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 310000,
    "highest_recorded_inr": 310000,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Easyshoppi",
      "price_inr": 310000,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://www.easyshoppi.com/product/galax-geforce-rtx-5080-hof-gaming-black-edition-16gb-gddr7-graphics-card",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte AORUS GeForce RTX 5060 Ti ELITE 16G",
+   "category": "GPU",
+   "brand": "Gigabyte",
+   "specs": {
+    "details": "RTX 5060 Ti, 16GB GDDR7 128-bit, WINDFORCE Hawk fan, RGB Halo, dual BIOS, GV-N506TAORUS-E-16GD"
+   },
+   "image": "https://www.gigabyte.com/FileUpload/Global/KeyFeature/3975/innergigabyte/images/kv-img.png",
+   "cheapest_inr": 128449,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/gigabyte-aorus-geforce-rtx-5060-ti-elite-16g/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 128449,
+   "highest_recorded_inr": 128449,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 128449,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/gigabyte-aorus-geforce-rtx-5060-ti-elite-16g/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte AORUS GeForce RTX 5070 INFINITY 12GB Graphics Card",
+   "category": "GPU",
+   "brand": "Gigabyte",
+   "specs": {
+    "details": "RTX 5070, 12GB GDDR7 192-bit, WINDFORCE Hyperburst, RGB Halo, Stealth compatible"
+   },
+   "image": "https://static.gigabyte.com/StaticFile/Image/Global/ded98a811ff71259ef5986fddc40fa31/ProductRemoveBg/48555",
+   "cheapest_inr": 123499,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/gigabyte-aorus-geforce-rtx-5070-infinity-12gb-graphics-card/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 123499,
+   "highest_recorded_inr": 123499,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 123499,
+     "day": "2026-12-30",
+     "url": "https://computechstore.in/product/gigabyte-aorus-geforce-rtx-5070-infinity-12gb-graphics-card/",
      "stock": "in stock"
     }
    ]
@@ -1329,15 +1623,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/gigabyte-aorus-geforce-rtx-5080-x-w-wb/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 289999,
    "highest_recorded_inr": 289999,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 289999,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/gigabyte-aorus-geforce-rtx-5080-x-w-wb/",
      "stock": "in stock"
     }
@@ -1357,15 +1651,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/gigabyte-geforce-rtx-4060ti-eagle-8gb-gddr6x-graphics-card",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 58990,
    "highest_recorded_inr": 58990,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 58990,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/gigabyte-geforce-rtx-4060ti-eagle-8gb-gddr6x-graphics-card",
      "stock": "in stock"
     }
@@ -1381,16 +1675,42 @@
    "cheapest_store": "Comzone",
    "cheapest_url": "https://comzone.in/product/gigabyte-rtx-5060-ti-gaming-oc-8gb-gddr7-graphics-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 66500,
    "highest_recorded_inr": 66990,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Comzone",
      "price_inr": 66500,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://comzone.in/product/gigabyte-rtx-5060-ti-gaming-oc-8gb-gddr7-graphics-card/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte GeForce RTX 5070 AORUS MASTER 12G Graphics Card",
+   "category": "GPU",
+   "brand": "Gigabyte",
+   "specs": {
+    "details": "RTX 5070, 12GB GDDR7 192-bit, WINDFORCE Hawk fan, RGB Halo, dual BIOS, GV-N5070AORUS-M-12GD"
+   },
+   "image": "https://www.gigabyte.com/FileUpload/Global/KeyFeature/3876/innergigabyte/images/kv-img.png",
+   "cheapest_inr": 122499,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/gigabyte-rtx-5070-aorus-master-12g/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 122499,
+   "highest_recorded_inr": 122499,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 122499,
+     "day": "2026-12-30",
+     "url": "https://computechstore.in/product/gigabyte-rtx-5070-aorus-master-12g/",
      "stock": "in stock"
     }
    ]
@@ -1405,17 +1725,93 @@
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Graphic_Card/Nvidia?product_id=7607",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 112185,
    "highest_recorded_inr": 166999,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 112185,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.theitdepot.com/Graphic_Card/Nvidia?product_id=7607",
      "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte GeForce RTX 5070 Windforce SFF 12GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "Gigabyte",
+   "specs": "RTX 5070, 12GB GDDR7, 192-bit, 6144 CUDA cores, core 2512MHz, PCIe 5.0, triple-fan SFF-ready, model GV-N5070WF3-12GD (non-OC, tracked Windforce OC SFF is different)",
+   "image": "https://img.terabyteshop.com.br/produto/g/placa-de-video-gigabyte-nvidia-geforce-rtx-5070-windforce-sff-12gb-gddr7-dlss-ray-tracing-gv-n5070wf3-12gd_233978.jpg",
+   "cheapest_inr": 111111,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/gigabyte-rtx-5070-windforce-sff-12gb-gddr7-graphics-card/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 111111,
+   "highest_recorded_inr": 111111,
+   "records": 1,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 111111,
+     "day": "2026-12-30",
+     "url": "https://sclgaming.in/product/gigabyte-rtx-5070-windforce-sff-12gb-gddr7-graphics-card/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte GeForce RTX 5090 Gaming OC 32GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "Gigabyte",
+   "specs": {
+    "vram": "32GB GDDR7"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/GeForceRTX_5090GAMINGOC32G_01.png?v=1779612584",
+   "cheapest_inr": 789900,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.in/products/gigabyte-rtx-5090-gaming-oc-32gb-gddr7-graphics-card-bitkart",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 789900,
+   "highest_recorded_inr": 789900,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 789900,
+     "day": "2026-12-30",
+     "url": "https://bitkart.in/products/gigabyte-rtx-5090-gaming-oc-32gb-gddr7-graphics-card-bitkart",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte GeForce RTX 5090 Windforce OC 32GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "Gigabyte",
+   "specs": {
+    "vram": "32GB GDDR7"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/GeForceRTX_5090WINDFORCEOC32G_01.png?v=1779612471",
+   "cheapest_inr": 779900,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.in/products/gigabyte-rtx-5090-windforce-oc-32gb-gddr7-graphics-card-bitkart",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 779900,
+   "highest_recorded_inr": 779900,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 779900,
+     "day": "2026-12-30",
+     "url": "https://bitkart.in/products/gigabyte-rtx-5090-windforce-oc-32gb-gddr7-graphics-card-bitkart",
+     "stock": "in stock"
     }
    ]
   },
@@ -1429,15 +1825,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_memory-type=gddr6",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 29490,
    "highest_recorded_inr": 29790,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 29490,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_memory-type=gddr6",
      "stock": "in stock"
     }
@@ -1449,19 +1845,19 @@
    "brand": "Gigabyte",
    "specs": "RTX 3060, 12GB GDDR6",
    "image": "https://img.modxcomputers.com/modx/1753703739393-Gigabyte-RTX-3060-Windforce-OC-12GB.jpg",
-   "cheapest_inr": 52910,
+   "cheapest_inr": 53180,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/gigabyte-rtx-3060-windforce-oc-12gb/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 52910,
    "highest_recorded_inr": 53990,
-   "records": 8,
+   "records": 10,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 52910,
-     "day": "2026-12-28",
+     "price_inr": 53180,
+     "day": "2026-12-30",
      "url": "https://modxcomputers.com/product/gigabyte-rtx-3060-windforce-oc-12gb/",
      "stock": "in stock"
     }
@@ -1477,15 +1873,15 @@
    "cheapest_store": "Comzone",
    "cheapest_url": "https://comzone.in/product/gigabyte-rtx-5050-windforce-oc-v2-8gb-gddr6-graphics-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 46100,
    "highest_recorded_inr": 46100,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Comzone",
      "price_inr": 46100,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://comzone.in/product/gigabyte-rtx-5050-windforce-oc-v2-8gb-gddr6-graphics-card/",
      "stock": "in stock"
     }
@@ -1496,20 +1892,20 @@
    "category": "GPU",
    "brand": "Gigabyte",
    "specs": "RTX 5060, 8GB GDDR7, 128-bit, dual-fan, factory OC 2550MHz core clock",
-   "image": "https://elitehubs.com/cdn/shop/files/1000_c8715d7c-a3d3-4bf5-ab69-93f906b39e23.webp?v=1744887531&width=533",
+   "image": "https://elitehubs.com/cdn/shop/files/1000_c8715d7c-a3d3-4bf5-ab69-93f906b39e23.webp?v=1744887531",
    "cheapest_inr": 54598,
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/gigabyte-geforce-rtx-5060-eagle-oc/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 54598,
    "highest_recorded_inr": 58343,
-   "records": 7,
+   "records": 9,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 54598,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/gigabyte-geforce-rtx-5060-eagle-oc/",
      "stock": "in stock"
     }
@@ -1525,15 +1921,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/gigabyte-geforce-rtx-5060-eagle-oc-ice/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 57999,
    "highest_recorded_inr": 57999,
-   "records": 7,
+   "records": 9,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 57999,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/gigabyte-geforce-rtx-5060-eagle-oc-ice/",
      "stock": "in stock"
     }
@@ -1549,15 +1945,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/gigabyte-geforce-rtx-5060-gaming-oc/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 58598,
    "highest_recorded_inr": 58598,
-   "records": 7,
+   "records": 9,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 58598,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/gigabyte-geforce-rtx-5060-gaming-oc/",
      "stock": "in stock"
     }
@@ -1573,17 +1969,43 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/gigabyte-rtx-5060-ti-eagle-oc-ice-16gb-gddr7-graphics-card-bitkart",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 109990,
    "highest_recorded_inr": 109990,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 109990,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://bitkart.com/products/gigabyte-rtx-5060-ti-eagle-oc-ice-16gb-gddr7-graphics-card-bitkart",
      "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte RTX 5060 Ti Windforce Max OC 16GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "Gigabyte",
+   "specs": {
+    "details": "RTX 5060 Ti, 16GB GDDR7 128-bit 28Gbps, 4608 CUDA, core 2587 MHz, GV-N506TWF2MAX-OC-16GD (tracked 8GB distinct)"
+   },
+   "image": "https://p.jarcomputers.com/1000x1000/73/gigabyte-gv-n506twf2max-oc-vcrgigabytegvn506twf2maxoc16gd_3_1000x1000.webp",
+   "cheapest_inr": 109999,
+   "cheapest_store": "Clarion Computers",
+   "cheapest_url": "https://shop.clarioncomputers.in/product/gigabyte-rtx-5060ti-windforce-max-oc-16gb-gddr7-graphics-card",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 109999,
+   "highest_recorded_inr": 109999,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Clarion Computers",
+     "price_inr": 109999,
+     "day": "2026-12-30",
+     "url": "https://shop.clarioncomputers.in/product/gigabyte-rtx-5060ti-windforce-max-oc-16gb-gddr7-graphics-card",
+     "stock": "out of stock"
     }
    ]
   },
@@ -1597,15 +2019,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/components/products/gigabyte-rtx-5060-ti-windforce-max-oc-8gb-gddr7-graphics-card-bitkart",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 63990,
    "highest_recorded_inr": 63990,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 63990,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://bitkart.com/collections/components/products/gigabyte-rtx-5060-ti-windforce-max-oc-8gb-gddr7-graphics-card-bitkart",
      "stock": "in stock"
     }
@@ -1624,15 +2046,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-geforce-rtx-5060-ti-windforce-oc-8gb-gddr7-graphic-card-gv-n506twf2oc-8gd/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
-   "lowest_recorded_inr": 64480,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 62129,
    "highest_recorded_inr": 64480,
-   "records": 8,
+   "records": 11,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 64480,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-geforce-rtx-5060-ti-windforce-oc-8gb-gddr7-graphic-card-gv-n506twf2oc-8gd/",
      "stock": "in stock"
     }
@@ -1648,15 +2070,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/gigabyte-rtx-5060-windforce-max-oc-8gb-gddr7-graphics-card-gv-n5060wf2max-oc-8gd/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 56990,
    "highest_recorded_inr": 61450,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 61450,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/gigabyte-rtx-5060-windforce-max-oc-8gb-gddr7-graphics-card-gv-n5060wf2max-oc-8gd/",
      "stock": "in stock"
     }
@@ -1675,15 +2097,15 @@
    "cheapest_store": "Gamesncomps",
    "cheapest_url": "https://gamesncomps.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8gb-graphics-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 55999,
    "highest_recorded_inr": 58599,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Gamesncomps",
      "price_inr": 56499,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://gamesncomps.com/product/gigabyte-geforce-rtx-5060-windforce-oc-8gb-graphics-card/",
      "stock": "in stock"
     }
@@ -1694,21 +2116,21 @@
    "category": "GPU",
    "brand": "Gigabyte",
    "specs": "RTX 5070, 12GB GDDR7, white",
-   "image": "https://cdn.cclonline.com/cdn-cgi/image/width=516,format=auto/images/avante/GeForce-RTX-5070-AERO-OC-12G-03.png",
-   "cheapest_inr": 119990,
+   "image": "https://cdn.cclonline.com/cdn-cgi/image/width=1200,format=auto/images/avante/GeForce-RTX-5070-AERO-OC-12G-03.png",
+   "cheapest_inr": 118190,
    "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?per_page=24&filter_gpu=rtx-5070",
+   "cheapest_url": "https://modxcomputers.com/product/gigabyte-rtx-5070-aero-oc-12g-gddr7/",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
-   "lowest_recorded_inr": 119990,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 117590,
    "highest_recorded_inr": 119990,
-   "records": 4,
+   "records": 6,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 119990,
-     "day": "2026-12-24",
-     "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?per_page=24&filter_gpu=rtx-5070",
+     "price_inr": 118190,
+     "day": "2026-12-30",
+     "url": "https://modxcomputers.com/product/gigabyte-rtx-5070-aero-oc-12g-gddr7/",
      "stock": "in stock"
     }
    ]
@@ -1723,15 +2145,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/gigabyte-rtx-5070-eagle-oc-ice-sff-12gb-gddr7-graphics-card/",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 85450,
    "highest_recorded_inr": 119990,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 85450,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/gigabyte-rtx-5070-eagle-oc-ice-sff-12gb-gddr7-graphics-card/",
      "stock": "out of stock"
     }
@@ -1747,15 +2169,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/gigabyte-geforce-rtx-5070-eagle-oc-sff-12g-graphics-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 113639,
    "highest_recorded_inr": 118990,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 113639,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/gigabyte-geforce-rtx-5070-eagle-oc-sff-12g-graphics-card/",
      "stock": "in stock"
     }
@@ -1771,15 +2193,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/gigabyte-geforce-rtx-5070-gaming-oc-12g/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 114499,
    "highest_recorded_inr": 119990,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 114499,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/gigabyte-geforce-rtx-5070-gaming-oc-12g/",
      "stock": "in stock"
     }
@@ -1791,20 +2213,20 @@
    "brand": "Gigabyte",
    "specs": "RTX 5070 Ti, 16GB GDDR7, white",
    "image": "https://img.modxcomputers.com/modx/1753702012685-Gigabyte-RTX-5070-Ti-Aero-OC-16GB-GDDR7-WHITE-7.png",
-   "cheapest_inr": 176990,
+   "cheapest_inr": 174335,
    "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_brand=gigabyte&filter_memory-type=gddr7",
+   "cheapest_url": "https://modxcomputers.com/product/gigabyte-rtx-5070-ti-aero-oc-16gb-gddr7-white/",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
-   "lowest_recorded_inr": 176990,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 173450,
    "highest_recorded_inr": 176990,
-   "records": 4,
+   "records": 6,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 176990,
-     "day": "2026-12-24",
-     "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_brand=gigabyte&filter_memory-type=gddr7",
+     "price_inr": 174335,
+     "day": "2026-12-30",
+     "url": "https://modxcomputers.com/product/gigabyte-rtx-5070-ti-aero-oc-16gb-gddr7-white/",
      "stock": "in stock"
     }
    ]
@@ -1815,20 +2237,20 @@
    "brand": "Gigabyte",
    "specs": "RTX 5070 Ti, 16GB GDDR7, SFF, white",
    "image": "https://gamesncomps.com/wp-content/uploads/2025/01/A10-1-13.jpg",
-   "cheapest_inr": 173990,
+   "cheapest_inr": 171380,
    "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_brand=gigabyte&filter_memory-type=gddr7",
+   "cheapest_url": "https://modxcomputers.com/product/gigabyte-rtx-5070-ti-eagle-ice-sff-oc-white-16gb-gddr7/",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
-   "lowest_recorded_inr": 173990,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 170510,
    "highest_recorded_inr": 173990,
-   "records": 4,
+   "records": 6,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 173990,
-     "day": "2026-12-24",
-     "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_brand=gigabyte&filter_memory-type=gddr7",
+     "price_inr": 171380,
+     "day": "2026-12-30",
+     "url": "https://modxcomputers.com/product/gigabyte-rtx-5070-ti-eagle-ice-sff-oc-white-16gb-gddr7/",
      "stock": "in stock"
     }
    ]
@@ -1843,15 +2265,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/gigabyte-rtx-5070ti-gaming-oc-16gb-gddr7-graphics-card",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 165990,
    "highest_recorded_inr": 174990,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 165990,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/gigabyte-rtx-5070ti-gaming-oc-16gb-gddr7-graphics-card",
      "stock": "in stock"
     }
@@ -1867,15 +2289,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/gigabyte-rtx-5070ti-windforce-oc-sff-16gb-gddr7-graphics-card",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 161990,
    "highest_recorded_inr": 170990,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 161990,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/gigabyte-rtx-5070ti-windforce-oc-sff-16gb-gddr7-graphics-card",
      "stock": "in stock"
     }
@@ -1894,15 +2316,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7-graphics-card-high-performance-ai-gaming-gpu/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 112519,
    "highest_recorded_inr": 114859,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 112519,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7-graphics-card-high-performance-ai-gaming-gpu/",
      "stock": "in stock"
     }
@@ -1918,15 +2340,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-rtx-5080-gaming-oc-16gb-graphics-card-gv-n5080gaming-oc-16gd/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 278221,
    "highest_recorded_inr": 278221,
-   "records": 3,
+   "records": 5,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 278221,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-rtx-5080-gaming-oc-16gb-graphics-card-gv-n5080gaming-oc-16gd/",
      "stock": "in stock"
     }
@@ -1942,15 +2364,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/gigabyte-rx-9060xt-gaming-oc-16gb-gddr6-graphics-card",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
-   "lowest_recorded_inr": 73790,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 72480,
    "highest_recorded_inr": 75990,
-   "records": 10,
+   "records": 13,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 73790,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/gigabyte-rx-9060xt-gaming-oc-16gb-gddr6-graphics-card",
      "stock": "in stock"
     }
@@ -1966,15 +2388,15 @@
    "cheapest_store": "Gamesncomps",
    "cheapest_url": "https://gamesncomps.com/product/gigabyte-rx9060-xt-gaming-oc-ice-16gd-ddr6-graphics-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 78990,
    "highest_recorded_inr": 84999,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Gamesncomps",
      "price_inr": 81999,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://gamesncomps.com/product/gigabyte-rx9060-xt-gaming-oc-ice-16gd-ddr6-graphics-card/",
      "stock": "in stock"
     }
@@ -1996,17 +2418,91 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/gigabyte-radeon-rx-7600-gaming-oc-8gb-gddr6-graphics-card",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
-   "lowest_recorded_inr": 42990,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 41900,
    "highest_recorded_inr": 43390,
-   "records": 10,
+   "records": 13,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 42990,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/gigabyte-radeon-rx-7600-gaming-oc-8gb-gddr6-graphics-card",
      "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte Radeon RX 9060 XT GAMING 16GB GDDR6 Graphics Card",
+   "category": "GPU",
+   "brand": "Gigabyte",
+   "specs": {
+    "details": "RX 9060 XT RDNA4, 16GB GDDR6 128-bit 20Gbps, boost 3230 MHz, 2048 SP, non-OC GV-R9060XTGAMING-16GD (tracked Gaming OC distinct)"
+   },
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/gigabyte-rx-9060-xt-gaming-16g-1.jpg",
+   "cheapest_inr": 72390,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/gigabyte-radeon-rx-9060-xt-gaming-16gb-gddr6-graphics-card/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 72390,
+   "highest_recorded_inr": 72390,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 72390,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/gigabyte-radeon-rx-9060-xt-gaming-16gb-gddr6-graphics-card/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Gigabyte Radeon RX 9070 XT Gaming OC 16GB GDDR6 Graphics Card",
+   "category": "GPU",
+   "brand": "Gigabyte",
+   "specs": "RX 9070 XT, 16GB GDDR6, 256-bit, 4096 stream processors, boost up to 3060MHz, PCIe 5.0, 3x 8-pin, model GV-R9070XTGAMING-OC-16GD",
+   "image": "https://img.terabyteshop.com.br/produto/g/placa-de-video-gigabyte-amd-radeon-rx-9070-xt-gaming-oc-16gb-gddr6-fsr-ray-tracing-gv-r9070xtgaming-oc-16gd_231068.jpg",
+   "cheapest_inr": 114840,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/gigabyte-radeon-rx-9070-xt-gaming-oc-16gb-amd-graphic-card",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 114840,
+   "highest_recorded_inr": 114840,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 114840,
+     "day": "2026-12-30",
+     "url": "https://elitehubs.com/products/gigabyte-radeon-rx-9070-xt-gaming-oc-16gb-amd-graphic-card",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "INNO3D GeForce RTX 5060 Ti Twin X2 OC 16GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "Inno3D",
+   "specs": "RTX 5060 Ti, 16GB GDDR7, 128-bit, 4608 CUDA cores, boost 2602MHz, PCIe 5.0, dual-fan 2-slot, model N506T2-16D7X-191073N",
+   "image": "https://microless.com/cdn/products/df6039e5afe60b7d928ff96d9c8c51f0-hi.jpg",
+   "cheapest_inr": 67496,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/inno3d-rtx-5060-ti-twin-x2-oc-16gb-gddr7-graphics-card-n506t2-16d7x-191073n/",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 67496,
+   "highest_recorded_inr": 67496,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 67496,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/inno3d-rtx-5060-ti-twin-x2-oc-16gb-gddr7-graphics-card-n506t2-16d7x-191073n/",
+     "stock": "out of stock"
     }
    ]
   },
@@ -2020,15 +2516,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/inno3d-rtx5060-twin-x2-oc-graphics-card-n50602-08d7x-195070w",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 55866,
    "highest_recorded_inr": 55866,
-   "records": 8,
+   "records": 10,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 55866,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://mdcomputers.in/product/inno3d-rtx5060-twin-x2-oc-graphics-card-n50602-08d7x-195070w",
      "stock": "in stock"
     }
@@ -2044,17 +2540,41 @@
    "cheapest_store": "EliteHubs",
    "cheapest_url": "https://elitehubs.com/collections/all/products/inno3d-ge-force-rtx-4060-ti-twin-x2-16gb-nvidia-graphic-card",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 42995,
    "highest_recorded_inr": 42995,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "EliteHubs",
      "price_inr": 42995,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://elitehubs.com/collections/all/products/inno3d-ge-force-rtx-4060-ti-twin-x2-16gb-nvidia-graphic-card",
      "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Inno3D GeForce RTX 5060 Twin X2 V2 8GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "Inno3D",
+   "specs": "RTX 5060, 8GB GDDR7, 128-bit, 3840 CUDA cores, boost 2497MHz, PCIe 5.0, dual-fan 2-slot, model N50602-08D7-198072N (non-OC, tracked OC V2 is different)",
+   "image": "https://img.yenieera22.com/cdn/1000/n50602-08d7-198072n-1-b968f2.png",
+   "cheapest_inr": 55850,
+   "cheapest_store": "SCL Gaming",
+   "cheapest_url": "https://sclgaming.in/product/inno3d-rtx-5060-twin-x2-v2-8gb-gddr7-graphics-card/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 55850,
+   "highest_recorded_inr": 55850,
+   "records": 1,
+   "stores": [
+    {
+     "store": "SCL Gaming",
+     "price_inr": 55850,
+     "day": "2026-12-30",
+     "url": "https://sclgaming.in/product/inno3d-rtx-5060-twin-x2-v2-8gb-gddr7-graphics-card/",
+     "stock": "in stock"
     }
    ]
   },
@@ -2068,15 +2588,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/inno3d-geforce-rtx-5080-x3-16gb/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
-   "lowest_recorded_inr": 224999,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 218600,
    "highest_recorded_inr": 224999,
-   "records": 10,
+   "records": 13,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 224999,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/inno3d-geforce-rtx-5080-x3-16gb/",
      "stock": "in stock"
     }
@@ -2087,20 +2607,20 @@
    "category": "GPU",
    "brand": "Inno3D",
    "specs": "RTX 5060, 8GB GDDR7, 3840 CUDA cores, SFF",
-   "image": "https://cdn.inet.se/product/688x386/5415931_psl4ki.png",
+   "image": "https://inno3d.com/sites/default/files/2025-09/5060_TWIN_X2OC_v2_set.png",
    "cheapest_inr": 57069,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/inno3d-rtx5060-twin-x2-oc-v2-graphics-card-n50602-08d7x-195071n",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 57069,
    "highest_recorded_inr": 57069,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 57069,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/inno3d-rtx5060-twin-x2-oc-v2-graphics-card-n50602-08d7x-195071n",
      "stock": "out of stock"
     }
@@ -2119,15 +2639,15 @@
    "cheapest_store": "ITGadgetsOnline",
    "cheapest_url": "https://itgadgetsonline.com/product/inno3d-geforce-rtx-5070-twin-x2-12gb/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 106370,
    "highest_recorded_inr": 113530,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "ITGadgetsOnline",
      "price_inr": 106980,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://itgadgetsonline.com/product/inno3d-geforce-rtx-5070-twin-x2-12gb/",
      "stock": "in stock"
     }
@@ -2138,20 +2658,20 @@
    "category": "GPU",
    "brand": "Intel",
    "specs": "Arc A770, 16GB GDDR6 256-bit, 32 Xe-cores, 2100 MHz, 225W, PCIe 4.0 x16",
-   "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/intel/graphics-card/arc-a770-16gb/arc-770-16gb-2-350x350.jpg",
+   "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/intel/graphics-card/arc-a770-16gb/arc-770-16gb-2-800x800.jpg",
    "cheapest_inr": 30890,
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/intel-arc-a770-16gb-gddr6-graphics-card",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 30890,
    "highest_recorded_inr": 30890,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 30890,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.vedantcomputers.com/intel-arc-a770-16gb-gddr6-graphics-card",
      "stock": "out of stock"
     }
@@ -2167,17 +2687,43 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/asrock-challenger-arc-b580-oc-12gb-gddr6-graphics-card",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
-   "lowest_recorded_inr": 42587,
+   "last_checked": "2026-12-29",
+   "lowest_recorded_inr": 42990,
    "highest_recorded_inr": 42990,
-   "records": 7,
+   "records": 6,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 42990,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://shop.clarioncomputers.in/product/asrock-challenger-arc-b580-oc-12gb-gddr6-graphics-card",
      "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "MSI GeForce GT 1030 AERO ITX 4GD4 OC 4GB DDR4 Graphics Card",
+   "category": "GPU",
+   "brand": "MSI",
+   "specs": {
+    "vram": "4GB"
+   },
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/msi-geforce-gt-1030-aero-itx-4gd4-oc-1.jpg",
+   "cheapest_inr": 13490,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/msi-geforce-gt-1030-aero-itx-4gd4-oc-4gb-ddr4-graphics-card/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 13490,
+   "highest_recorded_inr": 13490,
+   "records": 2,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 13490,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/msi-geforce-gt-1030-aero-itx-4gd4-oc-4gb-ddr4-graphics-card/",
+     "stock": "in stock"
     }
    ]
   },
@@ -2191,15 +2737,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/msi-rtx-5060-shadow-2x-oc-8gb-gddr7-graphics-card",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 54499,
    "highest_recorded_inr": 56390,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 56390,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/msi-rtx-5060-shadow-2x-oc-8gb-gddr7-graphics-card",
      "stock": "in stock"
     }
@@ -2215,15 +2761,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/msi-geforce-rtx-5060-ti-16g-ventus-2x-oc-plus-graphics-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 98900,
    "highest_recorded_inr": 107899,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 98900,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/msi-geforce-rtx-5060-ti-16g-ventus-2x-oc-plus-graphics-card/",
      "stock": "in stock"
     }
@@ -2235,20 +2781,44 @@
    "brand": "MSI",
    "specs": "GeForce RTX 5070 Ti Shadow 3X OC, 16GB GDDR7, triple-fan",
    "image": "https://img.terabyteshop.com.br/produto/g/placa-de-video-msi-nvidia-geforce-rtx-5070-ti-shadow-3x-oc-16gb-gddr7-dlss-ray-tracing-912-v531-097_234467.jpg",
-   "cheapest_inr": 167497,
+   "cheapest_inr": 167495,
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/msi-geforce-rtx-5070-ti-shadow-3x-oc/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
-   "lowest_recorded_inr": 167497,
-   "highest_recorded_inr": 167499,
-   "records": 10,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 167495,
+   "highest_recorded_inr": 169999,
+   "records": 13,
    "stores": [
     {
      "store": "Computech Store",
-     "price_inr": 167497,
-     "day": "2026-12-28",
+     "price_inr": 167495,
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/msi-geforce-rtx-5070-ti-shadow-3x-oc/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "MSI GeForce RTX 5070 Ventus 2X OC 12GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "MSI",
+   "specs": "RTX 5070, 12GB GDDR7, 192-bit, 6144 CUDA cores, PCIe 5.0, 250W, dual-fan, model G5070-12V2C (black, not tracked White version)",
+   "image": "https://pcc.tech-america.com/dd2/img/item/A-1500x1500/8749490-3.jpg",
+   "cheapest_inr": 110026,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/msi-geforce-rtx-5070-ventus-2x-oc-12gb-nvidia-graphic-card",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 110026,
+   "highest_recorded_inr": 110026,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 110026,
+     "day": "2026-12-30",
+     "url": "https://elitehubs.com/products/msi-geforce-rtx-5070-ventus-2x-oc-12gb-nvidia-graphic-card",
      "stock": "in stock"
     }
    ]
@@ -2266,16 +2836,64 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/msi-rtx-5070-ventus-2x-oc-white-12gb-gddr7-graphics-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 102899,
    "highest_recorded_inr": 124999,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 102899,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/msi-rtx-5070-ventus-2x-oc-white-12gb-gddr7-graphics-card/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "MSI GeForce RTX 5080 Inspire 3X OC 16GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "MSI",
+   "specs": "RTX 5080, 16GB GDDR7, 256-bit, 10752 CUDA cores, boost 2640MHz, PCIe 5.0, 360W, model G5080-16I3C",
+   "image": "https://www.bhphotovideo.com/images/fb/msi_g5080_16i3c_geforce_rtx_5080_inspire_1875459.jpg",
+   "cheapest_inr": 251998,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/msi-geforce-rtx-5080-inspire-3x-oc-16gb-nvidia-graphic-card",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 251998,
+   "highest_recorded_inr": 251998,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 251998,
+     "day": "2026-12-30",
+     "url": "https://elitehubs.com/products/msi-geforce-rtx-5080-inspire-3x-oc-16gb-nvidia-graphic-card",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "MSI GeForce RTX 5080 Ventus 3X OC 16GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "MSI",
+   "specs": "RTX 5080, 16GB GDDR7, 256-bit, 10752 CUDA cores, boost 2640MHz, PCIe 5.0, 360W, model G5080-16V3C",
+   "image": "https://cdn.akakce.com/z/msi/msi-rtx-5080-16g-ventus-3x-oc-g5080-16v3c-256-bit-gddr7-16-gb.jpg",
+   "cheapest_inr": 277325,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/msi-geforce-rtx-5080-ventus-3x-oc-16gb-nvidia-graphic-card",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 277325,
+   "highest_recorded_inr": 277325,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 277325,
+     "day": "2026-12-30",
+     "url": "https://elitehubs.com/products/msi-geforce-rtx-5080-ventus-3x-oc-16gb-nvidia-graphic-card",
      "stock": "in stock"
     }
    ]
@@ -2290,15 +2908,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/msi-rtx-5060-gaming-oc-8gb/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 56949,
    "highest_recorded_inr": 59999,
-   "records": 7,
+   "records": 9,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 56949,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/msi-rtx-5060-gaming-oc-8gb/",
      "stock": "in stock"
     }
@@ -2314,15 +2932,15 @@
    "cheapest_store": "Ezpz Solutions",
    "cheapest_url": "https://www.ezpzsolutions.in/msi-rtx-5060-ti-shadow-2x-oc-plus-16gb/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 102990,
    "highest_recorded_inr": 107899,
-   "records": 7,
+   "records": 9,
    "stores": [
     {
      "store": "Ezpz Solutions",
      "price_inr": 107899,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://www.ezpzsolutions.in/msi-rtx-5060-ti-shadow-2x-oc-plus-16gb/",
      "stock": "in stock"
     }
@@ -2334,20 +2952,20 @@
    "brand": "MSI",
    "specs": "RTX 5060 Ti, 8GB GDDR7",
    "image": "https://img.terabyteshop.com.br/produto/g/placa-de-video-msi-nvidia-geforce-rtx-5060-ti-shadow-2x-oc-plus-8gb-gddr7-dlss-ray-tracing-912-v536-023_253371.jpg",
-   "cheapest_inr": 61990,
+   "cheapest_inr": 61060,
    "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?per_row=4&per_page=18&shop_view=list&filter_gpu=rtx-5060-ti&filter_memory-type=gddr7",
+   "cheapest_url": "https://modxcomputers.com/product/msi-rtx-5060-ti-8g-shadow-2x-oc-plus-8gb-gddr7/",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
-   "lowest_recorded_inr": 61990,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 60750,
    "highest_recorded_inr": 61990,
-   "records": 4,
+   "records": 6,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 61990,
-     "day": "2026-12-24",
-     "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?per_row=4&per_page=18&shop_view=list&filter_gpu=rtx-5060-ti&filter_memory-type=gddr7",
+     "price_inr": 61060,
+     "day": "2026-12-30",
+     "url": "https://modxcomputers.com/product/msi-rtx-5060-ti-8g-shadow-2x-oc-plus-8gb-gddr7/",
      "stock": "in stock"
     }
    ]
@@ -2357,20 +2975,20 @@
    "category": "GPU",
    "brand": "MSI",
    "specs": "RTX 5060 Ti, 8GB GDDR7",
-   "image": "",
+   "image": "https://storage-asset.msi.com/global/picture/product/product_17446980156608fa74cd9c631b8e3c716bdcca6093.webp",
    "cheapest_inr": 62949,
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/msi-geforce-rtx-5060-ti-8g-ventus-2x-plus-graphics-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 62949,
    "highest_recorded_inr": 64990,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 62949,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/msi-geforce-rtx-5060-ti-8g-ventus-2x-plus-graphics-card/",
      "stock": "in stock"
     }
@@ -2381,21 +2999,47 @@
    "category": "GPU",
    "brand": "MSI",
    "specs": "8GB GDDR7, 128-bit, boost 2527MHz, non-Ti",
-   "image": "",
+   "image": "https://media.ldlc.com/r1600/ld/products/00/06/24/19/LD0006241951.jpg",
    "cheapest_inr": 57950,
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/msi-rtx-5060-ventus-2x-oc-8gb-gddr7-graphics-card-g5060-8v2c/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 57950,
    "highest_recorded_inr": 57950,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 57950,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/msi-rtx-5060-ventus-2x-oc-8gb-gddr7-graphics-card-g5060-8v2c/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "MSI RTX 5070 Inspire 3X OC 12GB GDDR7 Graphic Card",
+   "category": "GPU",
+   "brand": "MSI",
+   "specs": {
+    "details": "RTX 5070, 12GB GDDR7, boost 2542 MHz, triple Stormforce fan, SFF-ready"
+   },
+   "image": "https://storage-asset.msi.com/global/picture/image/feature/vga/NVIDIA/RTX-5070-12G-INSPIRE-3X-OC/bigVision__pd-1.jpg",
+   "cheapest_inr": 112839,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/msi-rtx-5070-inspire-3x-oc/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 112839,
+   "highest_recorded_inr": 112839,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 112839,
+     "day": "2026-12-30",
+     "url": "https://computechstore.in/product/msi-rtx-5070-inspire-3x-oc/",
      "stock": "in stock"
     }
    ]
@@ -2406,20 +3050,20 @@
    "brand": "MSI",
    "specs": "RTX 5070, 12GB GDDR7",
    "image": "https://cdn.akakce.com/z/msi/msi-rtx-5070-shadow-2x-oc-g5070-12s2c-192-bit-gddr7-12-gb.jpg",
-   "cheapest_inr": 115990,
+   "cheapest_inr": 114250,
    "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?per_page=24&filter_gpu=rtx-5070",
+   "cheapest_url": "https://modxcomputers.com/product/msi-rtx-5070-12g-shadow-2x-oc-gddr7-12gb/",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
-   "lowest_recorded_inr": 115990,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 113670,
    "highest_recorded_inr": 115990,
-   "records": 4,
+   "records": 6,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 115990,
-     "day": "2026-12-24",
-     "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?per_page=24&filter_gpu=rtx-5070",
+     "price_inr": 114250,
+     "day": "2026-12-30",
+     "url": "https://modxcomputers.com/product/msi-rtx-5070-12g-shadow-2x-oc-gddr7-12gb/",
      "stock": "in stock"
     }
    ]
@@ -2434,15 +3078,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/graphics-card/nvidia/rtx-graphics-card/msi-rtx-5070-ti-gaming-trio-oc-graphics-card-g507t-16gtc",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 181040,
    "highest_recorded_inr": 199999,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 181040,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/graphics-card/nvidia/rtx-graphics-card/msi-rtx-5070-ti-gaming-trio-oc-graphics-card-g507t-16gtc",
      "stock": "out of stock"
     }
@@ -2458,15 +3102,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/msi-rtx-5070-ti-ventus-3x-oc-16gb-gddr7-graphics-card-g507t-16v3c/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 184760,
    "highest_recorded_inr": 184760,
-   "records": 7,
+   "records": 9,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 184760,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://www.primeabgb.com/online-price-reviews-india/msi-rtx-5070-ti-ventus-3x-oc-16gb-gddr7-graphics-card-g507t-16v3c/",
      "stock": "in stock"
     }
@@ -2477,20 +3121,20 @@
    "category": "GPU",
    "brand": "MSI",
    "specs": "RTX 5080, 16GB GDDR7 256-bit, boost 2700 MHz, 10752 CUDA cores, G5080-16GTC",
-   "image": "https://elitehubs.com/cdn/shop/files/1024_37.png?v=1737530311&width=533",
+   "image": "https://elitehubs.com/cdn/shop/files/1024_37.png?v=1737530311",
    "cheapest_inr": 289355,
    "cheapest_store": "EliteHubs",
    "cheapest_url": "https://elitehubs.com/products/msi-geforce-rtx-5080-gaming-trio-oc-16gb-nvidia-graphic-card",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 289355,
    "highest_recorded_inr": 289355,
-   "records": 7,
+   "records": 9,
    "stores": [
     {
      "store": "EliteHubs",
      "price_inr": 289355,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://elitehubs.com/products/msi-geforce-rtx-5080-gaming-trio-oc-16gb-nvidia-graphic-card",
      "stock": "in stock"
     }
@@ -2501,20 +3145,20 @@
    "category": "GPU",
    "brand": "Nextron",
    "specs": "Radeon RX 550, 4GB GDDR5",
-   "image": "",
+   "image": "https://wekartonline.com/cdn/shop/files/nextron-rx550-7.webp?v=1797691502&width=1445",
    "cheapest_inr": 9990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/nextron-amd-radeon-rx550-4gb-ddr5-graphics-card",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 9990,
    "highest_recorded_inr": 9990,
-   "records": 2,
+   "records": 4,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 9990,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/nextron-amd-radeon-rx550-4gb-ddr5-graphics-card",
      "stock": "in stock"
     }
@@ -2530,16 +3174,42 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/nvidia-quadro-rtx-pro-4000-24gb-gddr7-graphics-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 292499,
    "highest_recorded_inr": 294999,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 292499,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/nvidia-quadro-rtx-pro-4000-24gb-gddr7-graphics-card/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "NVIDIA RTX PRO 4000 Blackwell 24GB GDDR7 Workstation Graphics Card",
+   "category": "GPU",
+   "brand": "NVIDIA",
+   "specs": {
+    "vram": "24GB"
+   },
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/nvidia-rtx-pro-4000-blackwell-24gb-gddr7-workstation-graphics-card.webp",
+   "cheapest_inr": 292990,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/nvidia-rtx-pro-4000-blackwell-24gb-gddr7-workstation-graphics-card/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 292990,
+   "highest_recorded_inr": 292990,
+   "records": 2,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 292990,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/nvidia-rtx-pro-4000-blackwell-24gb-gddr7-workstation-graphics-card/",
      "stock": "in stock"
     }
    ]
@@ -2554,15 +3224,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/nvidia-workstation-gpu-rtx-pro-4500-blackwell-900-5g147-2550-000",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 548999,
    "highest_recorded_inr": 572210,
-   "records": 8,
+   "records": 10,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 548999,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://mdcomputers.in/product/nvidia-workstation-gpu-rtx-pro-4500-blackwell-900-5g147-2550-000",
      "stock": "in stock"
     }
@@ -2574,19 +3244,19 @@
    "brand": "Nextron",
    "specs": "RX 7600S, 8GB GDDR6",
    "image": "https://img.modxcomputers.com/modx-images/1793678192092-NEXTRON-RX-7600S.jpg",
-   "cheapest_inr": 31990,
+   "cheapest_inr": 29990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/nextron-nforce-rx-7600s-8gb-gddr6-graphics-card",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
-   "lowest_recorded_inr": 30490,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 29990,
    "highest_recorded_inr": 31990,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
-     "price_inr": 31990,
-     "day": "2026-12-28",
+     "price_inr": 29990,
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/nextron-nforce-rx-7600s-8gb-gddr6-graphics-card",
      "stock": "in stock"
     }
@@ -2602,16 +3272,120 @@
    "cheapest_store": "NCL Computer",
    "cheapest_url": "https://nclcomputer.com/product/nextron-rx580-gddr5-8gb-graphic-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 13349,
    "highest_recorded_inr": 14999,
-   "records": 11,
+   "records": 13,
    "stores": [
     {
      "store": "NCL Computer",
      "price_inr": 14799,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://nclcomputer.com/product/nextron-rx580-gddr5-8gb-graphic-card/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "PNY GeForce RTX 3060 12GB GDDR6 OC Dual Fan Graphics Card",
+   "category": "GPU",
+   "brand": "PNY",
+   "specs": {
+    "vram": "12GB"
+   },
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/pny-geforce-rtx-3060-12gb-oc-dual-fan-1.jpg",
+   "cheapest_inr": 47999,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/pny-geforce-rtx-3060-12gb-gddr6-oc-dual-fan-graphics-card/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 47999,
+   "highest_recorded_inr": 47999,
+   "records": 2,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 47999,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/pny-geforce-rtx-3060-12gb-gddr6-oc-dual-fan-graphics-card/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "PNY GeForce RTX 5060 8GB GDDR7 Dual Fan Graphics Card",
+   "category": "GPU",
+   "brand": "PNY",
+   "specs": {
+    "vram": "8GB"
+   },
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/pny-rtx-5060-8gb-dual-fan-1.jpg",
+   "cheapest_inr": 52810,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/pny-geforce-rtx-5060-8gb-gddr7-dual-fan-graphics-card/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 52810,
+   "highest_recorded_inr": 52810,
+   "records": 2,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 52810,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/pny-geforce-rtx-5060-8gb-gddr7-dual-fan-graphics-card/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "PNY NVIDIA GeForce RTX 5070 ARGB EPIC-X RGB OC Triple Fan Graphics Card",
+   "category": "GPU",
+   "brand": "PNY",
+   "specs": {
+    "details": "RTX 5070, 12GB GDDR7 192-bit, 6144 CUDA, triple fan, ARGB Epic-X RGB OC"
+   },
+   "image": "https://www.pny.com/productimages/D3266C6F-D466-41A0-B948-B25F00B01415/images/1-PNY-RTX-5070-ARGB-OC-EPIC-X-Triple-Fan-ra.png",
+   "cheapest_inr": 111949,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/pny-nvidia-geforce-rtx-5070-argb-epic-x-rgb-oc-triple-fan/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 111949,
+   "highest_recorded_inr": 111949,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 111949,
+     "day": "2026-12-30",
+     "url": "https://computechstore.in/product/pny-nvidia-geforce-rtx-5070-argb-epic-x-rgb-oc-triple-fan/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "PNY NVIDIA GeForce RTX 5070 OC Triple Fan Graphics Card",
+   "category": "GPU",
+   "brand": "PNY",
+   "specs": {
+    "details": "RTX 5070, 12GB GDDR7 192-bit, 6144 CUDA, triple fan OC, VCG507012TFXPB1-O"
+   },
+   "image": "https://www.pny.com/productimages/D3266C6F-D466-41A0-B948-B25F00B01415/images/11-PNY-RTX-5070-STD-OC-Triple-Fan-pk.png",
+   "cheapest_inr": 117999,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/pny-nvidia-geforce-rtx-5070-oc/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 117999,
+   "highest_recorded_inr": 117999,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 117999,
+     "day": "2026-12-30",
+     "url": "https://computechstore.in/product/pny-nvidia-geforce-rtx-5070-oc/",
      "stock": "in stock"
     }
    ]
@@ -2626,15 +3400,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/pny-rtx-5060-oc-8gb-gddr7-graphics-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 55499,
    "highest_recorded_inr": 55499,
-   "records": 7,
+   "records": 9,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 55499,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/pny-rtx-5060-oc-8gb-gddr7-graphics-card/",
      "stock": "in stock"
     }
@@ -2646,20 +3420,20 @@
    "brand": "PNY",
    "specs": "RTX 5060 Ti, 8GB GDDR7, triple fan",
    "image": "https://img.modxcomputers.com/modx/1787130573452-vcg5060t8tfxxpb1-o-1-800x800.jpg",
-   "cheapest_inr": 61990,
+   "cheapest_inr": 61060,
    "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?per_page=12&filter_memory-type=gddr7&filter_vram=8gb&shop_view=grid&per_row=4",
+   "cheapest_url": "https://modxcomputers.com/product/pny-geforce-rtx-5060-ti-oc-8gb-gddr7/",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
-   "lowest_recorded_inr": 61990,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 60750,
    "highest_recorded_inr": 61990,
-   "records": 3,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 61990,
-     "day": "2026-12-24",
-     "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?per_page=12&filter_memory-type=gddr7&filter_vram=8gb&shop_view=grid&per_row=4",
+     "price_inr": 61060,
+     "day": "2026-12-30",
+     "url": "https://modxcomputers.com/product/pny-geforce-rtx-5060-ti-oc-8gb-gddr7/",
      "stock": "in stock"
     }
    ]
@@ -2676,15 +3450,15 @@
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/powercolor-rx7600-8g-f-v2",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 44950,
    "highest_recorded_inr": 44950,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 44950,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.vedantcomputers.com/powercolor-rx7600-8g-f-v2",
      "stock": "in stock"
     }
@@ -2704,15 +3478,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/power-color-hellhound-graphics-card-rx7800xt-16g-l-oc?sort=p.sort_order&order=ASC&page=442",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 63984,
    "highest_recorded_inr": 63984,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 63984,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/power-color-hellhound-graphics-card-rx7800xt-16g-l-oc?sort=p.sort_order&order=ASC&page=442",
      "stock": "out of stock"
     }
@@ -2728,15 +3502,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/powercolor-hellhound-rx-9070-xt/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 111999,
    "highest_recorded_inr": 111999,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 111999,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/powercolor-hellhound-rx-9070-xt/",
      "stock": "in stock"
     }
@@ -2752,17 +3526,43 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/powercolor-hellhound-sakura-rx-7800xtoc/",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 56499,
    "highest_recorded_inr": 56499,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 56499,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://computechstore.in/product/powercolor-hellhound-sakura-rx-7800xtoc/",
      "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "PowerColor Hellhound Spectral White Radeon RX 9070 XT 16GB GDDR6 Graphics Card",
+   "category": "GPU",
+   "brand": "PowerColor",
+   "specs": {
+    "vram": "16GB"
+   },
+   "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/powercolor-hellhound-spectral-white-rx-9070-xt-main.jpg",
+   "cheapest_inr": 114999,
+   "cheapest_store": "Green Apple Compunet",
+   "cheapest_url": "https://greenapplecompunet.com/product/powercolor-hellhound-spectral-white-radeon-rx-9070-xt-16gb-gddr6-graphics-card/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 114999,
+   "highest_recorded_inr": 114999,
+   "records": 2,
+   "stores": [
+    {
+     "store": "Green Apple Compunet",
+     "price_inr": 114999,
+     "day": "2026-12-30",
+     "url": "https://greenapplecompunet.com/product/powercolor-hellhound-spectral-white-radeon-rx-9070-xt-16gb-gddr6-graphics-card/",
+     "stock": "in stock"
     }
    ]
   },
@@ -2778,15 +3578,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/powercolor-reaper-radeon-rx-9060xt-16gb-gddr6-graphics-card",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 76850,
    "highest_recorded_inr": 80790,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 80790,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/powercolor-reaper-radeon-rx-9060xt-16gb-gddr6-graphics-card",
      "stock": "in stock"
     }
@@ -2802,15 +3602,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/powercolor-reaper-rx-9070-xt-16gb-gddr6-graphics-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 112000,
    "highest_recorded_inr": 112000,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 112000,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/powercolor-reaper-rx-9070-xt-16gb-gddr6-graphics-card/",
      "stock": "in stock"
     }
@@ -2826,15 +3626,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/powercolor-red-devil-rx-9070-xt-16gb-oc-gddr6-graphics-card-rx9070xt-16g-e-oc/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 117499,
    "highest_recorded_inr": 123850,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 123850,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/powercolor-red-devil-rx-9070-xt-16gb-oc-gddr6-graphics-card-rx9070xt-16g-e-oc/",
      "stock": "in stock"
     }
@@ -2850,40 +3650,16 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/msi-geforce-rtx-5060-8g-shadow-2x-oc/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
-   "lowest_recorded_inr": 50999,
+   "last_checked": "2026-12-29",
+   "lowest_recorded_inr": 54499,
    "highest_recorded_inr": 56894,
-   "records": 9,
+   "records": 8,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 54499,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://computechstore.in/product/msi-geforce-rtx-5060-8g-shadow-2x-oc/",
-     "stock": "in stock"
-    }
-   ]
-  },
-  {
-   "part": "RX 7600 8GB (lowest tracked)",
-   "category": "GPU",
-   "brand": "AMD",
-   "specs": "Radeon RX 7600, 8GB GDDR6, 128-bit",
-   "image": "https://elitehubs.com/cdn/shop/files/1024_35__result_67be8050-8be5-454a-95c0-9da8249e5dba.png?v=1719819287",
-   "cheapest_inr": 39899,
-   "cheapest_store": "PickPCParts lowest tracked",
-   "cheapest_url": "https://pickpcparts.in/graphics_cards/",
-   "stock": "in stock",
-   "last_checked": "2026-12-22",
-   "lowest_recorded_inr": 39899,
-   "highest_recorded_inr": 40499,
-   "records": 4,
-   "stores": [
-    {
-     "store": "PickPCParts lowest tracked",
-     "price_inr": 39899,
-     "day": "2026-12-22",
-     "url": "https://pickpcparts.in/graphics_cards/",
      "stock": "in stock"
     }
    ]
@@ -2898,15 +3674,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/sapphire-nitro-rx-7700-xt-12gb/",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 44384,
    "highest_recorded_inr": 44837,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 44384,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product/sapphire-nitro-rx-7700-xt-12gb/",
      "stock": "out of stock"
     }
@@ -2917,20 +3693,20 @@
    "category": "GPU",
    "brand": "Sapphire",
    "specs": "RX 9060 XT, 16GB GDDR6 128-bit, boost up to 3320 MHz, 2048 stream processors, PCIe 5.0, 11350-01-20G",
-   "image": "",
+   "image": "https://doc.smarty.sk/pic/O01H000N01-600-600.webp",
    "cheapest_inr": 55680,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/sapphire-nitro-plus-graphics-card-rx-9060-xt-11350-01-20g",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 55680,
    "highest_recorded_inr": 55680,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 55680,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/sapphire-nitro-plus-graphics-card-rx-9060-xt-11350-01-20g",
      "stock": "out of stock"
     }
@@ -2946,17 +3722,43 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/sapphire-rx-7900-xtx-vapor-x-oc-24gb/",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 104499,
    "highest_recorded_inr": 104499,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 104499,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://computechstore.in/product/sapphire-rx-7900-xtx-vapor-x-oc-24gb/",
      "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "Sapphire Nitro+ Radeon RX 9070 XT 16GB GDDR6 Graphics Card",
+   "category": "GPU",
+   "brand": "Sapphire",
+   "specs": {
+    "vram": "16GB GDDR6"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/1_bd8abe16-a14e-4e84-96d7-e33959d17e3d.png?v=1765891441",
+   "cheapest_inr": 121990,
+   "cheapest_store": "Bitkart",
+   "cheapest_url": "https://bitkart.in/products/nitro-plus-rx-9070-xt-16gb-gddr6-triple-fan-graphics-card-bitkart",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 121990,
+   "highest_recorded_inr": 121990,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Bitkart",
+     "price_inr": 121990,
+     "day": "2026-12-30",
+     "url": "https://bitkart.in/products/nitro-plus-rx-9070-xt-16gb-gddr6-triple-fan-graphics-card-bitkart",
+     "stock": "in stock"
     }
    ]
   },
@@ -2970,15 +3772,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/sapphire-pulse-amd-radeon-rx-9060-xt-16gb-graphic-card-11350-03-20g/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 68899,
-   "highest_recorded_inr": 68899,
-   "records": 3,
+   "highest_recorded_inr": 72980,
+   "records": 6,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 68899,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://www.primeabgb.com/online-price-reviews-india/sapphire-pulse-amd-radeon-rx-9060-xt-16gb-graphic-card-11350-03-20g/",
      "stock": "in stock"
     }
@@ -2994,15 +3796,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/sapphire-pulse-amd-radeon-rx-9070-xt-oc-graphic-card-11348-03-20g/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 114130,
    "highest_recorded_inr": 114130,
-   "records": 3,
+   "records": 5,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 114130,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://www.primeabgb.com/online-price-reviews-india/sapphire-pulse-amd-radeon-rx-9070-xt-oc-graphic-card-11348-03-20g/",
      "stock": "in stock"
     }
@@ -3018,15 +3820,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/sapphire-pulse-rx-7600-8gb-graphics-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 46700,
    "highest_recorded_inr": 46700,
-   "records": 7,
+   "records": 9,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 46700,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/sapphire-pulse-rx-7600-8gb-graphics-card/",
      "stock": "in stock"
     }
@@ -3042,15 +3844,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/sapphire-pulse-rx-9060xt-16gb-gddr6-graphics-card",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 70950,
    "highest_recorded_inr": 70990,
-   "records": 8,
+   "records": 10,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 70990,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/sapphire-pulse-rx-9060xt-16gb-gddr6-graphics-card",
      "stock": "in stock"
     }
@@ -3066,19 +3868,26 @@
     "model": "11348-03-20G"
    },
    "image": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/11348_03_rx9070xt_pulse_16ggddr6/rx9070xt_pulse_photo_c01_800x500.ashx?v",
-   "cheapest_inr": 113450,
-   "cheapest_store": "SCL Gaming",
-   "cheapest_url": "https://sclgaming.in/product/sapphire-pulse-amd-radeon-rx-9070-xt-16gb-gddr6-graphics-card/",
+   "cheapest_inr": 111231,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/sapphire-pulse-graphics-card-rx-9070-xt-11348-03-20g",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 109950,
    "highest_recorded_inr": 113450,
-   "records": 7,
+   "records": 9,
    "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 111231,
+     "day": "2026-12-29",
+     "url": "https://mdcomputers.in/product/sapphire-pulse-graphics-card-rx-9070-xt-11348-03-20g",
+     "stock": "in stock"
+    },
     {
      "store": "SCL Gaming",
      "price_inr": 113450,
-     "day": "2026-12-27",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/sapphire-pulse-amd-radeon-rx-9070-xt-16gb-gddr6-graphics-card/",
      "stock": "in stock"
     }
@@ -3094,15 +3903,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/sapphire-pure-amd-radeon-rx-7700-xt-12gb-graphics-card-11335-03-20g/",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 40950,
    "highest_recorded_inr": 40950,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 40950,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/sapphire-pure-amd-radeon-rx-7700-xt-12gb-graphics-card-11335-03-20g/",
      "stock": "out of stock"
     }
@@ -3113,20 +3922,20 @@
    "category": "GPU",
    "brand": "Sapphire",
    "specs": "Radeon RX 9070 XT, 16GB GDDR6, RDNA 4",
-   "image": "",
+   "image": "https://www.pbtech.co.nz/imgprod/V/G/VGASAP390711.jpg?h=1498568523",
    "cheapest_inr": 110990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/sapphire-pure-radeon-rx-9070xt-16gb-ddr6-graphics-card-powered-by-amd-rdna-4",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 110990,
    "highest_recorded_inr": 110990,
-   "records": 2,
+   "records": 4,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 110990,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/sapphire-pure-radeon-rx-9070xt-16gb-ddr6-graphics-card-powered-by-amd-rdna-4",
      "stock": "in stock"
     }
@@ -3142,15 +3951,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/sparkle-intel-arc-a380-elf-6gb-gddr6-graphics-card-sa380e-6g/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 21669,
    "highest_recorded_inr": 21669,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 21669,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/sparkle-intel-arc-a380-elf-6gb-gddr6-graphics-card-sa380e-6g/",
      "stock": "in stock"
     }
@@ -3166,17 +3975,41 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/sparkle-intel-arc-a750-titan-oc-edition-8gb-gddr6-graphics-card-sa750t-16goc/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 37000,
    "highest_recorded_inr": 37000,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 37000,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/sparkle-intel-arc-a750-titan-oc-edition-8gb-gddr6-graphics-card-sa750t-16goc/",
      "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ZOTAC Gaming GeForce RTX 5050 Twin Edge OC 8GB GDDR6 Graphics Card",
+   "category": "GPU",
+   "brand": "ZOTAC",
+   "specs": "RTX 5050, 8GB GDDR6, 128-bit, 2560 CUDA cores, engine 2602MHz, PCIe 5.0 x8, 130W, model ZT-B50500H-10M",
+   "image": "https://img.terabyteshop.com.br/produto/g/placa-de-video-zotac-gaming-nvidia-geforce-rtx-5050-twin-edge-oc-8gb-gddr6-dlss-ray-tracing-zt-b50500h-10m_263429.jpg",
+   "cheapest_inr": 43997,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/zotac-gaming-geforce-rtx-5050-twin-edge-oc-8gb-nvidia-graphic-card",
+   "stock": "out of stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 43997,
+   "highest_recorded_inr": 43997,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 43997,
+     "day": "2026-12-30",
+     "url": "https://elitehubs.com/products/zotac-gaming-geforce-rtx-5050-twin-edge-oc-8gb-nvidia-graphic-card",
+     "stock": "out of stock"
     }
    ]
   },
@@ -3186,20 +4019,44 @@
    "brand": "Zotac",
    "specs": "RTX 5060 AMP factory OC, 8GB GDDR7, IceStorm 2.0 cooling, BladeLink fans, white LED, metal backplate, 2-slot 220.5mm, single 8-pin, 650W PSU recommended",
    "image": "https://c1.neweggimages.com/productimage/nb1280/14-500-620-02.jpg",
-   "cheapest_inr": 54998,
+   "cheapest_inr": 54996,
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/zotac-rtx-5060-amp-8gb/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
-   "lowest_recorded_inr": 54998,
-   "highest_recorded_inr": 56999,
-   "records": 10,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 54996,
+   "highest_recorded_inr": 58273,
+   "records": 13,
    "stores": [
     {
      "store": "Computech Store",
-     "price_inr": 54998,
-     "day": "2026-12-28",
+     "price_inr": 54996,
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/zotac-rtx-5060-amp-8gb/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ZOTAC Gaming GeForce RTX 5080 AMP Extreme Infinity 16GB GDDR7 Graphics Card",
+   "category": "GPU",
+   "brand": "ZOTAC",
+   "specs": "RTX 5080, 16GB GDDR7, 256-bit, 10752 CUDA cores, boost 2670MHz, PCIe 5.0 x16, IceStorm 3.0 triple-fan",
+   "image": "https://www.zotac.com/download/files/page/asdjaksdja/GEFORCE%20RTX5080AMP%20EXTREME%20INFINITY.png",
+   "cheapest_inr": 252199,
+   "cheapest_store": "Computech Store",
+   "cheapest_url": "https://computechstore.in/product/zotac-rtx-5080-amp-extreme-infinity-16gb/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 252199,
+   "highest_recorded_inr": 252199,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Computech Store",
+     "price_inr": 252199,
+     "day": "2026-12-30",
+     "url": "https://computechstore.in/product/zotac-rtx-5080-amp-extreme-infinity-16gb/",
      "stock": "in stock"
     }
    ]
@@ -3214,15 +4071,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/zotac-rtx-5090-solid-oc-32gb/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 769999,
    "highest_recorded_inr": 769999,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 769999,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/zotac-rtx-5090-solid-oc-32gb/",
      "stock": "in stock"
     }
@@ -3238,15 +4095,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/zotac-gaming-rtx-5070-solid-oc-12gb/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 106249,
    "highest_recorded_inr": 106249,
-   "records": 3,
+   "records": 5,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 106249,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/zotac-gaming-rtx-5070-solid-oc-12gb/",
      "stock": "in stock"
     }
@@ -3262,15 +4119,15 @@
    "cheapest_store": "KRG Kart",
    "cheapest_url": "https://krgkart.com/product/zotac-gaming-nvidia-geforce-rtx-5050-twin-edge-8gb-gddr6-128-bit-graphics-card-zt-b50500e-10m/",
    "stock": "in stock",
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 49750,
    "highest_recorded_inr": 49750,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "KRG Kart",
      "price_inr": 49750,
-     "day": "2026-12-27",
+     "day": "2026-12-29",
      "url": "https://krgkart.com/product/zotac-gaming-nvidia-geforce-rtx-5050-twin-edge-8gb-gddr6-128-bit-graphics-card-zt-b50500e-10m/",
      "stock": "in stock"
     }
@@ -3282,19 +4139,19 @@
    "brand": "Zotac",
    "specs": "RTX 5070 Ti, 8960 CUDA cores, 2482 MHz engine clock, 16GB GDDR7 256-bit 28 Gbps, PCIe 5.0, triple fan, 750W PSU recommended",
    "image": "https://www.ezpzsolutions.in/wp-content/uploads/2026/09/zt-b50710q2-10p-image-main0.jpg",
-   "cheapest_inr": 161960,
+   "cheapest_inr": 160980,
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-16gb-nvidia-graphic-card/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
-   "lowest_recorded_inr": 161960,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 160980,
    "highest_recorded_inr": 180949,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Green Apple Compunet",
-     "price_inr": 161960,
-     "day": "2026-12-28",
+     "price_inr": 160980,
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-16gb-nvidia-graphic-card/",
      "stock": "in stock"
     }
@@ -3310,15 +4167,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_brand=zotac&filter_memory-type=gddr7&shop_view=grid&per_row=3",
    "stock": "",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 103990,
    "highest_recorded_inr": 103990,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 103990,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_brand=zotac&filter_memory-type=gddr7&shop_view=grid&per_row=3",
      "stock": ""
     }
@@ -3330,19 +4187,19 @@
    "brand": "Zotac",
    "specs": "RTX 5060, 8GB GDDR7",
    "image": "https://img.modxcomputers.com/modx/1753701530566-Frame-9-10-3.png",
-   "cheapest_inr": 55998,
+   "cheapest_inr": 55996,
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/zotac-gaming-rtx-5060-twin-edge-oc-8gb/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
-   "lowest_recorded_inr": 55998,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 55996,
    "highest_recorded_inr": 57490,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Computech Store",
-     "price_inr": 55998,
-     "day": "2026-12-28",
+     "price_inr": 55996,
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/zotac-gaming-rtx-5060-twin-edge-oc-8gb/",
      "stock": "in stock"
     }
@@ -3358,15 +4215,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/zotac-rtx-5070-amp-white-edition-12gb-gddr7-graphics-card/",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 94900,
    "highest_recorded_inr": 119990,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 94900,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/zotac-rtx-5070-amp-white-edition-12gb-gddr7-graphics-card/",
      "stock": "out of stock"
     }
@@ -3382,15 +4239,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/zotac-gaming-geforce-rtx-5070-twin-edge-oc-12gb-gddr7-graphics-card-white/",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 77900,
    "highest_recorded_inr": 115990,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 77900,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://greenapplecompunet.com/product/zotac-gaming-geforce-rtx-5070-twin-edge-oc-12gb-gddr7-graphics-card-white/",
      "stock": "out of stock"
     }
@@ -3406,15 +4263,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_brand=zotac&filter_memory-type=gddr7&shop_view=grid&per_row=3",
    "stock": "",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 246990,
    "highest_recorded_inr": 257990,
-   "records": 5,
+   "records": 6,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 246990,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product-category/pc-components/graphics-card/?filter_brand=zotac&filter_memory-type=gddr7&shop_view=grid&per_row=3",
      "stock": ""
     }
@@ -3430,25 +4287,25 @@
    "cheapest_store": "Mehta Brothers",
    "cheapest_url": "https://mehtabrothers.in/products/zotac-gaming-geforce-rtx-5080-solid-oc-white-edition",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 250000,
    "highest_recorded_inr": 274990,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "Mehta Brothers",
      "price_inr": 250000,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mehtabrothers.in/products/zotac-gaming-geforce-rtx-5080-solid-oc-white-edition",
      "stock": "in stock"
     }
    ]
   }
  ],
- "records": 8595,
+ "records": 10946,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1222,
+  "checked_today": 1082,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "GPU"

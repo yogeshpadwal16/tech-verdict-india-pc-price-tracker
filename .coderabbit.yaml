@@ -1,0 +1,90 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+language: en-US
+tone_instructions: >
+  Be direct and evidence-based. Prioritize data integrity, correctness,
+  security, accessibility, and visual alignment over style. Give exact fixes.
+early_access: false
+reviews:
+  profile: assertive
+  request_changes_workflow: false
+  high_level_summary: true
+  poem: false
+  review_status: true
+  collapse_walkthrough: false
+  auto_review:
+    enabled: true
+    drafts: false
+  path_filters:
+    - "!**/*.bak*"
+    - "!docs/screenshots*/**"
+    - "!batches-*/**"
+    - "!browser-*/**"
+    - "!**/*.png"
+    - "!**/*.jpg"
+    - "!**/*.webp"
+  path_instructions:
+    - path: "data/**/*"
+      instructions: |
+        Data integrity is the top priority for this PC price tracker.
+        - Never accept invented, estimated, carried-forward, or stale prices
+          presented as current. Every price needs a real source store and
+          the date it was actually checked.
+        - Exact variant only: model, capacity/VRAM, wattage, chipset, and
+          other defining specs must match. A wrong-variant price or photo
+          is worse than no price or no photo.
+        - Flag duplicate part+store+date records, missing or mismatched
+          store URLs, source/link domain mismatches, absurd price outliers,
+          and stock values other than exactly "in stock"/"out of stock".
+        - Out-of-stock and cross-check-only (e.g. PickPCParts) records must
+          never win as cheapest. Removed/unverified stores must not return.
+        - A verified check updates the checked date even if price is
+          unchanged; an unchecked record must never get a fresh date.
+    - path: "index.html"
+      instructions: |
+        Single-file static app (HTML/CSS/JS). Review thoroughly:
+        - Verdict logic honesty: BUY only from real recorded history
+          (at recorded low, price actually moved, at/below median);
+          never let unchanged prices auto-become BUY. Best-time and
+          compare signals must withhold claims on thin history and must
+          not contradict the verdict.
+        - Security/XSS: all data-derived strings rendered into HTML must
+          be escaped; flag innerHTML with unescaped part/store names,
+          unsafe URLs (javascript:), and unvalidated hash/deep-link input.
+        - Accessibility: WCAG 2.2 AA, focus states, aria-current/labels,
+          keyboard nav, contrast in light AND dark themes, reduced motion.
+        - Premium UI/alignment: header aligned to the 1240px content
+          column, compact cards (never enlarge cards without need),
+          equal button heights/alignment, no overlap/clipping/overflow
+          at 320-1920px, EN/HI/MR label lengths, pill menubar/submenus.
+        - Performance: avoid layout thrash, huge inline data growth,
+          blocking work on load; images object-fit contain, never cropped,
+          white backgrounds blended, exact-model photos only.
+        - EN/HI/MR translation parity for new UI strings.
+    - path: "scripts/**/*"
+      instructions: |
+        Refresh/API generation scripts:
+        - Never fabricate or carry forward prices; bot-blocked/skipped
+          stores must be reported honestly, not stamped as checked.
+        - Sequential fetching with gaps and circuit breakers; flag
+          parallel hammering that triggers store rate limits.
+        - Validate JSON before writing; atomic writes; no partial data
+          file on failure; dedupe part+store+date.
+        - No secrets, tokens, or credentials in code or logs.
+    - path: "api/**/*"
+      instructions: |
+        Generated Open Price API output. Check it is regenerated from
+        data/prices.json (counts, dates, freshness fields consistent),
+        not hand-edited. Flag stale generated dates or count mismatches
+        versus the source data.
+    - path: "tests/**/*"
+      instructions: |
+        Tests must assert real behaviour (verdict rules, dedupe, data
+        validation), not tautologies. Flag tests that would pass with
+        fake/stale data or that weaken data-integrity checks.
+    - path: "**/*.md"
+      instructions: |
+        Docs must match live reality: part/store/record counts, dates,
+        and feature claims must not be stale or exaggerated. Never claim
+        "first/only" or premium/launch status without evidence.
+chat:
+  auto_reply: true

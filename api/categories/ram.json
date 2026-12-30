@@ -1,27 +1,27 @@
 {
  "name": "Tech Verdict India Open PC Price API",
  "license": "MIT",
- "generated": "2026-12-28",
+ "generated": "2026-12-30",
  "parts": [
   {
    "part": "AARVEX Standard 16GB (1x16GB) DDR4-2666 Desktop RAM",
    "category": "RAM",
    "brand": "AARVEX",
    "specs": "16GB 1x16GB, DDR4-2666, desktop UDIMM",
-   "image": "",
+   "image": "https://krgkart.com/wp-content/uploads/2026/12/16GB-2666MHZ-Standard-Desktop-RAM-Image-Main.webp",
    "cheapest_inr": 7905,
    "cheapest_store": "KRG Kart",
    "cheapest_url": "https://krgkart.com/product/aarvex-standard-16gb-16gbx1-ddr4-2666mhz-desktop-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 7905,
    "highest_recorded_inr": 7905,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "KRG Kart",
      "price_inr": 7905,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://krgkart.com/product/aarvex-standard-16gb-16gbx1-ddr4-2666mhz-desktop-ram/",
      "stock": "in stock"
     }
@@ -32,20 +32,20 @@
    "category": "RAM",
    "brand": "AARVEX",
    "specs": "16GB 1x16GB, DDR4-3200, 288-pin UDIMM, 3-year warranty",
-   "image": "",
+   "image": "https://krgkart.com/wp-content/uploads/2026/11/AARVEX-X-Savvy-16GB-DDR4-3200MHz-Desktop-RAM-Front.webp",
    "cheapest_inr": 8450,
    "cheapest_store": "KRG Kart",
    "cheapest_url": "https://krgkart.com/product/aarvex-x-savvy-16gb-ddr4-3200mhz-desktop-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 8450,
    "highest_recorded_inr": 8450,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "KRG Kart",
      "price_inr": 8450,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://krgkart.com/product/aarvex-x-savvy-16gb-ddr4-3200mhz-desktop-ram/",
      "stock": "in stock"
     }
@@ -56,20 +56,20 @@
    "category": "RAM",
    "brand": "AARVEX",
    "specs": "8GB, DDR4-3200, 288-pin UDIMM desktop",
-   "image": "",
+   "image": "https://krgkart.com/wp-content/uploads/2026/11/AARVEX-X-Savvy-8GB-DDR4-3200MHz-Desktop-RAM-Front.webp",
    "cheapest_inr": 4399,
    "cheapest_store": "KRG Kart",
    "cheapest_url": "https://krgkart.com/product/aarvex-x-savvy-8gb-ddr4-3200mhz-desktop-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 4399,
    "highest_recorded_inr": 4399,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "KRG Kart",
      "price_inr": 4399,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://krgkart.com/product/aarvex-x-savvy-8gb-ddr4-3200mhz-desktop-ram/",
      "stock": "in stock"
     }
@@ -87,21 +87,54 @@
     "voltage": "1.2V",
     "model": "AD4U320016G22-SGN"
    },
-   "image": "",
+   "image": "https://doc.smarty.sk/pic/02U7000N01-600-600.jpg",
    "cheapest_inr": 13499,
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/adata-premier-16gb-16gbx1-ddr4-3200mhz-desktop-memory-ad4u320016g22-sgn/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 13499,
    "highest_recorded_inr": 13499,
-   "records": 4,
+   "records": 6,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 13499,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://www.primeabgb.com/online-price-reviews-india/adata-premier-16gb-16gbx1-ddr4-3200mhz-desktop-memory-ad4u320016g22-sgn/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ADATA XPG Armax RGB 16GB DDR5-5600 CL46 Black",
+   "category": "RAM",
+   "brand": "ADATA",
+   "specs": {
+    "capacity": "16GB (1x16GB)",
+    "type": "DDR5",
+    "speed": "5600 MT/s",
+    "latency": "CL46",
+    "voltage": "1.1V",
+    "form_factor": "UDIMM",
+    "features": "RGB, XMP / EXPO, PMIC, on-die ECC",
+    "warranty": "Limited lifetime"
+   },
+   "image": "https://comzone.in/wp-content/uploads/2026/12/ax5u5600c4616g-samrbk-image-main.webp",
+   "cheapest_inr": 24100,
+   "cheapest_store": "Comzone",
+   "cheapest_url": "https://comzone.in/product/adata-xpg-armax-rgb-16gb-5600mhz-cl46-ddr5-ram/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 24100,
+   "highest_recorded_inr": 24100,
+   "records": 1,
+   "stores": [
+    {
+     "store": "Comzone",
+     "price_inr": 24100,
+     "day": "2026-12-30",
+     "url": "https://comzone.in/product/adata-xpg-armax-rgb-16gb-5600mhz-cl46-ddr5-ram/",
      "stock": "in stock"
     }
    ]
@@ -111,21 +144,52 @@
    "category": "RAM",
    "brand": "ADATA",
    "specs": "16GB (1x16GB) DDR5 5600MHz CL46",
-   "image": "https://storagehub.in/wp-content/uploads/2026/11/Group-1-Photoroom-2-400x400.png",
+   "image": "https://storagehub.in/wp-content/uploads/2026/11/Group-1-Photoroom-2.png",
    "cheapest_inr": 24500,
    "cheapest_store": "Comzone",
    "cheapest_url": "https://comzone.in/product/adata-xpg-lancer-blade-16gb-5600mhz-cl46-ddr5-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 24500,
    "highest_recorded_inr": 24500,
-   "records": 9,
+   "records": 11,
    "stores": [
     {
      "store": "Comzone",
      "price_inr": 24500,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://comzone.in/product/adata-xpg-lancer-blade-16gb-5600mhz-cl46-ddr5-ram/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ADATA XPG Lancer Blade 16GB (1x16GB) DDR5-6000 CL36 Black",
+   "category": "RAM",
+   "brand": "ADATA",
+   "specs": {
+    "capacity": "16GB (1x16GB)",
+    "type": "DDR5 UDIMM",
+    "speed": "6000 MT/s",
+    "latency": "CL36",
+    "colour": "Black",
+    "profile": "Intel XMP 3.0, AMD EXPO"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/01_p_xpg_lancer_blade_2000x2000_bk_01.png?v=1746172113",
+   "cheapest_inr": 28515,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/adata-xpg-lancer-blade-16gb-16gb-x-1-6000mhz-ddr5-ram-black-cl36",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 28515,
+   "highest_recorded_inr": 28515,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 28515,
+     "day": "2026-12-30",
+     "url": "https://elitehubs.com/products/adata-xpg-lancer-blade-16gb-16gb-x-1-6000mhz-ddr5-ram-black-cl36",
      "stock": "in stock"
     }
    ]
@@ -140,15 +204,15 @@
    "cheapest_store": "Uniq InfoTech",
    "cheapest_url": "https://uniqinfotech.in/adata-xpg-lancer-blade-16gb-ddr5-6000mhz-cl30-desktop-ram-white-ax5u6000c3016g-slabwh/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 33930,
    "highest_recorded_inr": 33930,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Uniq InfoTech",
      "price_inr": 33930,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://uniqinfotech.in/adata-xpg-lancer-blade-16gb-ddr5-6000mhz-cl30-desktop-ram-white-ax5u6000c3016g-slabwh/",
      "stock": "in stock"
     }
@@ -159,21 +223,53 @@
    "category": "RAM",
    "brand": "ADATA",
    "specs": "32GB (1x32GB) DDR5-5600, CL46-45-45, 1.1V, XMP 3.0/EXPO, low-profile white heatsink",
-   "image": "",
+   "image": "https://www.vexio.ro/images/products/img_202409201314/2847214/full/memorie-adata-adata-ddr5-32gb-5600-cl-46-1x-32-gb-single-ram-white-ax5u5600c4632g-slabwh-xpg-lancer-blade-intel-xmp-amd-expo-6122824.jpg",
    "cheapest_inr": 57390,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/xpg-lancer-blade-32gb-32gb-x-1-5600mhz-cl46-ddr5-desktop-memory-white",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 57390,
    "highest_recorded_inr": 57390,
-   "records": 1,
+   "records": 3,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 57390,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/xpg-lancer-blade-32gb-32gb-x-1-5600mhz-cl46-ddr5-desktop-memory-white",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "ADATA XPG Lancer Blade 32GB (2x16GB) DDR5-6000 CL30 Black",
+   "category": "RAM",
+   "brand": "ADATA",
+   "specs": {
+    "capacity": "32GB (2x16GB)",
+    "type": "DDR5 UDIMM",
+    "speed": "6000 MT/s",
+    "latency": "CL30 (30-40-40)",
+    "colour": "Black",
+    "profile": "Intel XMP 3.0, AMD EXPO",
+    "model": "AX5U6000C3016G-DTLABBK"
+   },
+   "image": "https://www.primeabgb.com/wp-content/uploads/2026/10/Adata-XPG-Lancer-Blade-32GB-16GBx2-6000MHz-CL30-DDR5-RAM-AX5U6000C3016G-DTLABBK.jpg",
+   "cheapest_inr": 68062,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/adata-xpg-lancer-blade-32gb-16gbx2-6000mhz-cl30-ddr5-ram-ax5u6000c3016g-dtlabbk/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 68062,
+   "highest_recorded_inr": 68062,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 68062,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/adata-xpg-lancer-blade-32gb-16gbx2-6000mhz-cl30-ddr5-ram-ax5u6000c3016g-dtlabbk/",
      "stock": "in stock"
     }
    ]
@@ -188,15 +284,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/xpg-lancer-blade-32gb-16gb-x-2-6000mhz-ddr5-desktop-memory-kit-white",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 64990,
    "highest_recorded_inr": 64990,
-   "records": 9,
+   "records": 11,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 64990,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/xpg-lancer-blade-32gb-16gb-x-2-6000mhz-ddr5-desktop-memory-kit-white",
      "stock": "in stock"
     }
@@ -217,17 +313,49 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/adata-xpg-lancer-8gb-8gb-x-1-ddr5-5600-mhz-ram/",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 13710,
    "highest_recorded_inr": 13850,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 13710,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product/adata-xpg-lancer-8gb-8gb-x-1-ddr5-5600-mhz-ram/",
      "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "ADATA XPG Lancer Blade RGB 16GB (1x16GB) DDR5-6000 CL36 White",
+   "category": "RAM",
+   "brand": "ADATA",
+   "specs": {
+    "capacity": "16GB (1x16GB)",
+    "type": "DDR5 UDIMM",
+    "speed": "6000 MT/s",
+    "latency": "CL36",
+    "colour": "White",
+    "lighting": "RGB",
+    "profile": "Intel XMP 3.0, AMD EXPO"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/05_p_lancer_blade_rgb_2000x2000_wh_03_7173b477-9d3a-4a8c-a632-6caddf798c12.png?v=1746180766",
+   "cheapest_inr": 28998,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/adata-xpg-lancer-blade-rgb-16gb-16gb-x-1-6000mhz-ddr5-ram-white-cl36",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 28998,
+   "highest_recorded_inr": 28998,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 28998,
+     "day": "2026-12-30",
+     "url": "https://elitehubs.com/products/adata-xpg-lancer-blade-rgb-16gb-16gb-x-1-6000mhz-ddr5-ram-white-cl36",
+     "stock": "in stock"
     }
    ]
   },
@@ -236,20 +364,20 @@
    "category": "RAM",
    "brand": "ADATA",
    "specs": "32GB (2x16GB) DDR5-6000, CL36-38-38, 1.35V, RGB, XMP 3.0/EXPO",
-   "image": "",
+   "image": "https://cdn.stls.store/gallery/32/65/4103392.jpeg",
    "cheapest_inr": 64390,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/xpg-lancer-blade-rgb-32gb-16gb-x-2-600mhz-cl36-ddr5-desktop-memory-black",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 64390,
    "highest_recorded_inr": 64390,
-   "records": 1,
+   "records": 2,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 64390,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://shop.clarioncomputers.in/product/xpg-lancer-blade-rgb-32gb-16gb-x-2-600mhz-cl36-ddr5-desktop-memory-black",
      "stock": "in stock"
     }
@@ -265,15 +393,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-32gb-ddr5-ax5u6400c3216g-dtlabrbk/ram/desktop-ram",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 70400,
    "highest_recorded_inr": 70400,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 70400,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/adata-ram-xpg-lancer-blade-32gb-ddr5-ax5u6400c3216g-dtlabrbk/ram/desktop-ram",
      "stock": "out of stock"
     }
@@ -289,15 +417,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/adata-xpg-lancer-16gb-rgb-series-16gbx1-ddr5-6000mhz-desktop-ram-black-ax5u6000c3016g-clarbk/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 30450,
    "highest_recorded_inr": 30450,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 30450,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/adata-xpg-lancer-16gb-rgb-series-16gbx1-ddr5-6000mhz-desktop-ram-black-ax5u6000c3016g-clarbk/",
      "stock": "in stock"
     }
@@ -313,15 +441,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/adata-ram-xpg-lancer-48gb-ddr5-ax5u7200c3424g-dclarrog/ram/desktop-ram",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 73280,
    "highest_recorded_inr": 73280,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 73280,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/adata-ram-xpg-lancer-48gb-ddr5-ax5u7200c3424g-dclarrog/ram/desktop-ram",
      "stock": "out of stock"
     }
@@ -332,20 +460,20 @@
    "category": "RAM",
    "brand": "ADATA",
    "specs": "16GB (1x16GB) DDR5-6000, CL48-48-48, Infinity Mirror RGB, XMP 3.0/EXPO, 10-layer PCB",
-   "image": "",
+   "image": "https://www.flax.ro/static/imagini-produse/ax5u6000c4816g-cnkrbk-2.jpg",
    "cheapest_inr": 30990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/xpg-novakey-16gb-16gb-x-1-6000mhz-cl48-ddr5-desktop-memory-black",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 30990,
    "highest_recorded_inr": 30990,
-   "records": 1,
+   "records": 3,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 30990,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/xpg-novakey-16gb-16gb-x-1-6000mhz-cl48-ddr5-desktop-memory-black",
      "stock": "in stock"
     }
@@ -356,20 +484,20 @@
    "category": "RAM",
    "brand": "ADATA",
    "specs": "32GB (1x32GB) DDR5 6000MHz CL30",
-   "image": "",
+   "image": "https://addons.com.ar/wp-content/uploads/2026/12/memoria-ddr5-32gb-6000mhz-1x32gb-rgb-adata-xpg-novakey-black-cl30.jpg",
    "cheapest_inr": 69490,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/xpg-novakey-rgb-32gb-32gb-x-1-6000mhz-cl30-ddr5-desktop-memory-black",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 69490,
    "highest_recorded_inr": 69490,
-   "records": 9,
+   "records": 11,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 69490,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/xpg-novakey-rgb-32gb-32gb-x-1-6000mhz-cl30-ddr5-desktop-memory-black",
      "stock": "in stock"
     }
@@ -380,20 +508,20 @@
    "category": "RAM",
    "brand": "ADATA",
    "specs": "32GB (1x32GB) DDR5-6400, CL32-39-39, Infinity Mirror RGB, XMP 3.0/EXPO, 10-layer PCB",
-   "image": "",
+   "image": "https://bytebazaar.in/wp-content/uploads/2026/11/novakey6400-angle.jpg",
    "cheapest_inr": 68690,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/xpg-novakey-32gb-32gb-x-1-6400mhz-cl32-ddr5-desktop-memory",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 68690,
    "highest_recorded_inr": 68690,
-   "records": 1,
+   "records": 3,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 68690,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/xpg-novakey-32gb-32gb-x-1-6400mhz-cl32-ddr5-desktop-memory",
      "stock": "in stock"
     }
@@ -404,20 +532,20 @@
    "category": "RAM",
    "brand": "ADATA",
    "specs": "64GB (2x32GB) DDR5-6400 CL32 32-39-39, Intel XMP 3.0 + AMD EXPO, Infinity Mirror RGB, AX5U6400C3232G-DCNKRBK",
-   "image": "https://cloudflare.shopincdn.ovh/tecnowow/cache/images/_product_catalogue_/4/3/0/4/6/480x480_q92_png9_cr0_fix1/xpg_novakey_rgb_ddr5_p_2000x2000_03-1-(1).png",
+   "image": "https://cloudflare.shopincdn.ovh/tecnowow/cache/images/_product_catalogue_/4/3/0/4/6/1200x1200_q92_png9_cr0_fix1/xpg_novakey_rgb_ddr5_p_2000x2000_03-1-(1).png",
    "cheapest_inr": 137790,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/xpg-novakey-64gb-32gb-x-2-6400mhz-ddr4-dual-chanel-desktop-memory",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 137790,
    "highest_recorded_inr": 137790,
-   "records": 8,
+   "records": 10,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 137790,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/xpg-novakey-64gb-32gb-x-2-6400mhz-ddr4-dual-chanel-desktop-memory",
      "stock": "in stock"
     }
@@ -433,15 +561,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/adata-xpg-spectrix-d60g-rgb-16gb-8gbx2-ddr4-3600mhz-desktop-ram-ax4u36008g18i-dt60/",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 16950,
    "highest_recorded_inr": 16950,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 16950,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/adata-xpg-spectrix-d60g-rgb-16gb-8gbx2-ddr4-3600mhz-desktop-ram-ax4u36008g18i-dt60/",
      "stock": "out of stock"
     }
@@ -457,15 +585,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/acer-predator-pallas-ii-32gb-16gbx2-6000mhz-cl32-ddr5-ram-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 52599,
    "highest_recorded_inr": 60689,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 60689,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/acer-predator-pallas-ii-32gb-16gbx2-6000mhz-cl32-ddr5-ram-black/",
      "stock": "in stock"
     }
@@ -476,20 +604,20 @@
    "category": "RAM",
    "brand": "Acer",
    "specs": "32GB (2x16GB) DDR5-6000 CL36 Silver",
-   "image": "",
+   "image": "https://balearinnova.com/wp-content/uploads/2025/12/IMEMD50156_ImgAdi3.jpg",
    "cheapest_inr": 61869,
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/acer-predator-pallas-ii-ddr5-32gb-16gbx2-6000mhz-cl36-ram-silver/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 61869,
    "highest_recorded_inr": 61869,
-   "records": 6,
+   "records": 8,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 61869,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/acer-predator-pallas-ii-ddr5-32gb-16gbx2-6000mhz-cl36-ram-silver/",
      "stock": "in stock"
     }
@@ -505,15 +633,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/acer-predator-ram-pallas-ii-64gb-bl-9bwwr-437/ram/desktop-ram",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 80720,
    "highest_recorded_inr": 80720,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 80720,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/acer-predator-ram-pallas-ii-64gb-bl-9bwwr-437/ram/desktop-ram",
      "stock": "out of stock"
     }
@@ -524,20 +652,20 @@
    "category": "RAM",
    "brand": "Acer",
    "specs": "32GB (2x16GB) DDR5 RGB, 7200MHz, CL34-45-45-115, 1.4V",
-   "image": "",
+   "image": "https://computechstore.in/media/uploads/wp/2024/05/Acer-Predator-Vesta-II-RGB-2.webp",
    "cheapest_inr": 65499,
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/acer-predator-vesta-ii-rgb-32gb-16gbx2-7200mhz-ddr5-cl34-rgb-ram-memory-bl-9bwwr-363/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 65499,
    "highest_recorded_inr": 65499,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 65499,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/acer-predator-vesta-ii-rgb-32gb-16gbx2-7200mhz-ddr5-cl34-rgb-ram-memory-bl-9bwwr-363/",
      "stock": "in stock"
     }
@@ -548,20 +676,20 @@
    "category": "RAM",
    "brand": "Acer",
    "specs": "64GB (2x32GB) DDR5-6000, CL30-38-38-76, 1.35V, XMP 3.0/EXPO, RGB",
-   "image": "",
+   "image": "https://img.pccomponentes.com/articles/1083/10837261/1435-acer-predator-vesta-ii-rgb-ddr5-6000mhz-64gb-2x32gb-cl30.jpg",
    "cheapest_inr": 134697,
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/acer-predator-vesta-ii-rgb-64gb-32gbx2-6000mhz-ddr5-cl30-ram-memory-bl-9bwwr-334/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 134697,
    "highest_recorded_inr": 134697,
-   "records": 1,
+   "records": 3,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 134697,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://www.primeabgb.com/online-price-reviews-india/acer-predator-vesta-ii-rgb-64gb-32gbx2-6000mhz-ddr5-cl30-ram-memory-bl-9bwwr-334/",
      "stock": "in stock"
     }
@@ -573,19 +701,19 @@
    "brand": "Acer",
    "specs": "64GB (2x32GB) DDR5 6000MHz CL30",
    "image": "https://img.pccomponentes.com/articles/1083/10837261/1435-acer-predator-vesta-ii-rgb-ddr5-6000mhz-64gb-2x32gb-cl30.jpg",
-   "cheapest_inr": 134497,
+   "cheapest_inr": 134495,
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/acer-predator-vesta-ii-64gb-ddr5-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
-   "lowest_recorded_inr": 134497,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 134495,
    "highest_recorded_inr": 134499,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Computech Store",
-     "price_inr": 134497,
-     "day": "2026-12-28",
+     "price_inr": 134495,
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/acer-predator-vesta-ii-64gb-ddr5-black/",
      "stock": "in stock"
     }
@@ -601,15 +729,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/acer-predator-vesta-ii-rgb-32g-16x2-60-s/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 58599,
    "highest_recorded_inr": 67499,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 58599,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/acer-predator-vesta-ii-rgb-32g-16x2-60-s/",
      "stock": "in stock"
     }
@@ -625,15 +753,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/acer-predator-ram-vesta-ii-32gb-bl-9bwwr-379/ram/desktop-ram?limit=20",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 65660,
    "highest_recorded_inr": 65660,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 65660,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/acer-predator-ram-vesta-ii-32gb-bl-9bwwr-379/ram/desktop-ram?limit=20",
      "stock": "out of stock"
     }
@@ -649,15 +777,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/acer-predator-vesta-ii-rgb-64gb-32gbx2-ddr5-6000mhz-desktop-ram-silver-bl-9bwwr-371/",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 124450,
    "highest_recorded_inr": 124450,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 124450,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/acer-predator-vesta-ii-rgb-64gb-32gbx2-ddr5-6000mhz-desktop-ram-silver-bl-9bwwr-371/",
      "stock": "out of stock"
     }
@@ -673,15 +801,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/acer-predator-ram-vesta-32gb-bl-9bwwr-297",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 27899,
    "highest_recorded_inr": 27899,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 27899,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/acer-predator-ram-vesta-32gb-bl-9bwwr-297",
      "stock": "out of stock"
     }
@@ -692,20 +820,20 @@
    "category": "RAM",
    "brand": "Apacer",
    "specs": "16GB (1x16GB) DDR5-4800 CL40 UDIMM",
-   "image": "",
+   "image": "https://www.apacerus.com/upload/media/personal/products/DRAM/Normal%20Dram/DDR5%20UDIMM%20DRAM/DDR5_UDIMM_02.png",
    "cheapest_inr": 22189,
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/apacer-16gb-4800mhz-ddr5-cl40-desktop-memory-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 22189,
    "highest_recorded_inr": 22189,
-   "records": 6,
+   "records": 8,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 22189,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/apacer-16gb-4800mhz-ddr5-cl40-desktop-memory-ram/",
      "stock": "in stock"
     }
@@ -716,20 +844,20 @@
    "category": "RAM",
    "brand": "Apacer",
    "specs": "16GB (1x16GB) DDR5-5600 CL46 SO-DIMM",
-   "image": "",
+   "image": "https://www.gaming.gen.tr/wp-content/uploads/2026/03/apacer-16gb-1x16gb-5600mhz-cl46-ddr5-notebook-ram-fs-16g2c-pkh-1.jpg",
    "cheapest_inr": 24929,
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/apacer-16gb-5600mhz-ddr5-cl46-laptop-memory-ram-sodimm/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 24929,
    "highest_recorded_inr": 24929,
-   "records": 6,
+   "records": 8,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 24929,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/apacer-16gb-5600mhz-ddr5-cl46-laptop-memory-ram-sodimm/",
      "stock": "in stock"
     }
@@ -745,15 +873,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/apacer-16gb-3200mhz-ddr4-cl22-desktop-memory-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 12199,
    "highest_recorded_inr": 12199,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 12199,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/apacer-16gb-3200mhz-ddr4-cl22-desktop-memory-ram/",
      "stock": "in stock"
     }
@@ -764,20 +892,20 @@
    "category": "RAM",
    "brand": "Apacer",
    "specs": "32GB (1x32GB) DDR5-4800 CL40 UDIMM",
-   "image": "",
+   "image": "https://resources.cdn-kaspi.kz/img/m/p/h57/hdd/66907364753438.jpg?format=gallery-large",
    "cheapest_inr": 47969,
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/apacer-32gb-4800mhz-ddr5-cl40-desktop-memory-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 47969,
    "highest_recorded_inr": 47969,
-   "records": 6,
+   "records": 8,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 47969,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/apacer-32gb-4800mhz-ddr5-cl40-desktop-memory-ram/",
      "stock": "in stock"
     }
@@ -788,20 +916,20 @@
    "category": "RAM",
    "brand": "Apacer",
    "specs": "32GB (1x32GB) DDR5-5600 CL46 UDIMM",
-   "image": "",
+   "image": "https://shopzip.ru/wa-data/public/shop/products/04/22/242204/images/275350/275350.970.jpeg",
    "cheapest_inr": 53779,
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/apacer-32gb-5600mhz-ddr5-cl46-desktop-memory-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 53779,
    "highest_recorded_inr": 53779,
-   "records": 6,
+   "records": 8,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 53779,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/apacer-32gb-5600mhz-ddr5-cl46-desktop-memory-ram/",
      "stock": "in stock"
     }
@@ -817,15 +945,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/apacer-32gb-3200mhz-ddr4-cl22-desktop-memory-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 24929,
    "highest_recorded_inr": 24929,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 24929,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/apacer-32gb-3200mhz-ddr4-cl22-desktop-memory-ram/",
      "stock": "in stock"
     }
@@ -836,20 +964,20 @@
    "category": "RAM",
    "brand": "Apacer",
    "specs": "8GB (1x8GB) DDR5-4800 CL40, JEDEC, 1.1V, 288-pin UDIMM, on-module PMIC, on-die ECC, 3-year warranty",
-   "image": "",
+   "image": "https://netet.ru/upload/iblock/904/a9a3mxl7krstyfmxsyh4v5taz6a32tnz/apacer_modul_pamyati_ddr5_8gb_4800_mt_s_cl40_fl_08g2a_rth.jpg",
    "cheapest_inr": 13049,
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/apacer-8gb-4800mhz-ddr5-cl40-desktop-memory-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 13049,
    "highest_recorded_inr": 13049,
-   "records": 1,
+   "records": 3,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 13049,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/apacer-8gb-4800mhz-ddr5-cl40-desktop-memory-ram/",
      "stock": "in stock"
     }
@@ -860,20 +988,20 @@
    "category": "RAM",
    "brand": "Apacer",
    "specs": "8GB (1x8GB) DDR5-5600 CL46, JEDEC, 1.1V, 288-pin UDIMM, on-die ECC, 3-year warranty",
-   "image": "",
+   "image": "https://b2b.zeongroup.ru/images/detailed/1041/3745999.webp",
    "cheapest_inr": 14289,
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/apacer-8gb-5600mhz-ddr5-cl46-desktop-memory-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 14289,
    "highest_recorded_inr": 14289,
-   "records": 1,
+   "records": 3,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 14289,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/apacer-8gb-5600mhz-ddr5-cl46-desktop-memory-ram/",
      "stock": "in stock"
     }
@@ -894,15 +1022,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/apacer-8gb-3200mhz-ddr4-cl22-desktop-memory-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 6149,
    "highest_recorded_inr": 6149,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 6149,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/apacer-8gb-3200mhz-ddr4-cl22-desktop-memory-ram/",
      "stock": "in stock"
     }
@@ -917,18 +1045,18 @@
    "cheapest_inr": 25990,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/ram/ddr5-memory/?filter_memory-speed=6000mhz&filter_memory-type=ddr5&filter_rgb=yes&per_page=9&per_row=4&shop_view=list",
-   "stock": "",
-   "last_checked": "2026-12-28",
+   "stock": "in stock",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 25990,
    "highest_recorded_inr": 26990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 25990,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product-category/pc-components/ram/ddr5-memory/?filter_memory-speed=6000mhz&filter_memory-type=ddr5&filter_rgb=yes&per_page=9&per_row=4&shop_view=list",
-     "stock": ""
+     "stock": "in stock"
     }
    ]
   },
@@ -942,15 +1070,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/biwin-dw100-ddr5-rgb-16gb-1x16gb-6000mhz-cl28-desktop-ram-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 24990,
    "highest_recorded_inr": 24990,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 24990,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/biwin-dw100-ddr5-rgb-16gb-1x16gb-6000mhz-cl28-desktop-ram-black/",
      "stock": "in stock"
     }
@@ -966,15 +1094,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/biwin-dw100-ddr5-rgb-16gb-1x16gb-6000mhz-cl28-desktop-ram-white/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 24990,
    "highest_recorded_inr": 24990,
-   "records": 9,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 24990,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/biwin-dw100-ddr5-rgb-16gb-1x16gb-6000mhz-cl28-desktop-ram-white/",
      "stock": "in stock"
     }
@@ -986,20 +1114,84 @@
    "brand": "Colorful",
    "specs": "16GB (1x16GB), DDR5-6000, CL40, UDIMM",
    "image": "https://img.modxcomputers.com/modx-images/1790863536984-BA16G6000D5ZP38B-01-500x500.webp",
-   "cheapest_inr": 25990,
+   "cheapest_inr": 25340,
    "cheapest_store": "ModxComputers",
-   "cheapest_url": "https://www.modxcomputers.com/product-category/pc-components/ram/ddr5-memory/",
+   "cheapest_url": "https://modxcomputers.com/product/colorful-battleax-16gb-ddr5-6000mhz-desktop-ram-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
-   "lowest_recorded_inr": 25990,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 25340,
    "highest_recorded_inr": 26890,
-   "records": 4,
+   "records": 6,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 25990,
-     "day": "2026-12-24",
-     "url": "https://www.modxcomputers.com/product-category/pc-components/ram/ddr5-memory/",
+     "price_inr": 25340,
+     "day": "2026-12-30",
+     "url": "https://modxcomputers.com/product/colorful-battleax-16gb-ddr5-6000mhz-desktop-ram-black/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Corsair Dominator Platinum RGB 32GB (2x16GB) DDR5-6200 CL36 White",
+   "category": "RAM",
+   "brand": "Corsair",
+   "specs": {
+    "capacity": "32GB (2x16GB)",
+    "type": "DDR5 UDIMM",
+    "speed": "6200 MT/s",
+    "latency": "CL36",
+    "colour": "White",
+    "lighting": "RGB, 12 CAPELLIX LEDs per module",
+    "model": "CMT32GX5M2X6200C36W"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/cmt32gx5m2x6200c36w-image-main-600x600_result.webp?v=1728646998",
+   "cheapest_inr": 80000,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/corsair-dominator-platinum-rgb-32gb-16gbx2-6200mhz-ddr5-ram-white",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 80000,
+   "highest_recorded_inr": 80000,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 80000,
+     "day": "2026-12-30",
+     "url": "https://elitehubs.com/products/corsair-dominator-platinum-rgb-32gb-16gbx2-6200mhz-ddr5-ram-white",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Corsair Dominator Titanium RGB 32GB (2x16GB) DDR5-6000 CL30 Grey",
+   "category": "RAM",
+   "brand": "Corsair",
+   "specs": {
+    "capacity": "32GB (2x16GB)",
+    "type": "DDR5 UDIMM",
+    "speed": "6000 MT/s",
+    "latency": "CL30",
+    "colour": "Grey",
+    "lighting": "RGB",
+    "model": "CMP32GX5M2B6000Z30"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/cmp32gx5m2b6000z30-image-main-600x600_result.webp?v=1728471561",
+   "cheapest_inr": 79000,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/corsair-dominator-titanium-rgb-32gb-16gbx2-6000mhz-ddr5-ram-grey",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 79000,
+   "highest_recorded_inr": 79000,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 79000,
+     "day": "2026-12-30",
+     "url": "https://elitehubs.com/products/corsair-dominator-titanium-rgb-32gb-16gbx2-6000mhz-ddr5-ram-grey",
      "stock": "in stock"
     }
    ]
@@ -1014,15 +1206,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/corsair-ram-dominator-titanium-rgb-cmp64gx5m2b6000z30/ram/desktop-ram",
    "stock": "out of stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 77250,
    "highest_recorded_inr": 77250,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 77250,
-     "day": "2026-12-24",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/corsair-ram-dominator-titanium-rgb-cmp64gx5m2b6000z30/ram/desktop-ram",
      "stock": "out of stock"
     }
@@ -1062,15 +1254,15 @@
    "cheapest_store": "Mehta Brothers",
    "cheapest_url": "https://mehtabrothers.in/collections/ram-1/products/corsair-vengeance-16gb-ram-1x16gb-ddr5-dram-5200mhz-memory-kit-black-cmk16gx5m1b5200c40",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 22237,
    "highest_recorded_inr": 26990,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Mehta Brothers",
      "price_inr": 22237,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://mehtabrothers.in/collections/ram-1/products/corsair-vengeance-16gb-ram-1x16gb-ddr5-dram-5200mhz-memory-kit-black-cmk16gx5m1b5200c40",
      "stock": "in stock"
     }
@@ -1089,15 +1281,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/corsair-ram-vengeance-16gb-cmk16gx5m1e6000z36",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
-   "lowest_recorded_inr": 25498,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 27999,
    "highest_recorded_inr": 27999,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 27999,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://mdcomputers.in/product/corsair-ram-vengeance-16gb-cmk16gx5m1e6000z36",
      "stock": "in stock"
     }
@@ -1113,15 +1305,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/32-gb16x2-vengeance-6000-mhz-ddr5",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 54990,
-   "highest_recorded_inr": 56981,
-   "records": 12,
+   "highest_recorded_inr": 56799,
+   "records": 13,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 54990,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://bitkart.com/products/32-gb16x2-vengeance-6000-mhz-ddr5",
      "stock": "in stock"
     }
@@ -1136,18 +1328,18 @@
    "cheapest_inr": 54870,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/corsair-vengeance-48gb-2x24gb-ddr5-dram-4800mhz-cl38-memory-kit-black/",
-   "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "stock": "out of stock",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 54870,
    "highest_recorded_inr": 61370,
-   "records": 8,
+   "records": 9,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 54870,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product/corsair-vengeance-48gb-2x24gb-ddr5-dram-4800mhz-cl38-memory-kit-black/",
-     "stock": "in stock"
+     "stock": "out of stock"
     }
    ]
   },
@@ -1161,15 +1353,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/corsair-ram-vengeance-64gb-ddr5-cmk64gx5m2b5200z40/ram/desktop-ram",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 80000,
    "highest_recorded_inr": 80000,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 80000,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/corsair-ram-vengeance-64gb-ddr5-cmk64gx5m2b5200z40/ram/desktop-ram",
      "stock": "out of stock"
     }
@@ -1181,19 +1373,19 @@
    "brand": "Corsair",
    "specs": "8GB (1x8GB) DDR5-5200 CL40 UDIMM desktop RAM",
    "image": "https://assets.corsair.com/image/upload/f_auto,q_auto/akamai/pdp/vengeance-ddr5/images/vengeance_ddr5_feat.png",
-   "cheapest_inr": 13318,
+   "cheapest_inr": 13250,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/corsair-vengeance-8gb-1x8gb-ddr5-5200mhz-cl40-memory-ram-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 12799,
    "highest_recorded_inr": 13454,
-   "records": 9,
+   "records": 11,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 13318,
-     "day": "2026-12-28",
+     "price_inr": 13250,
+     "day": "2026-12-30",
      "url": "https://modxcomputers.com/product/corsair-vengeance-8gb-1x8gb-ddr5-5200mhz-cl40-memory-ram-black/",
      "stock": "in stock"
     }
@@ -1209,15 +1401,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/corsair-vengeance-96gb-48gbx2-5600mhz-cl40-ddr5-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 135450,
    "highest_recorded_inr": 135450,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 135450,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/corsair-vengeance-96gb-48gbx2-5600mhz-cl40-ddr5-ram/",
      "stock": "in stock"
     }
@@ -1228,20 +1420,20 @@
    "category": "RAM",
    "brand": "Corsair",
    "specs": "16GB (1x16GB), DDR4-3200, CL16, low-profile UDIMM",
-   "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M2A2666C16/Gallery/VENG_LPX_BLK_02.webp",
+   "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M1E3200C16/Gallery/VENG_LPX_BLK_02.webp",
    "cheapest_inr": 11100,
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/corsair-vengeance-lpx-16gb-16gbx1-ddr4-dram-3200mhz-c16-memory-kit-black-cmk16gx4m1e3200c16",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 10850,
    "highest_recorded_inr": 12517,
-   "records": 6,
+   "records": 8,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 11100,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://www.vedantcomputers.com/corsair-vengeance-lpx-16gb-16gbx1-ddr4-dram-3200mhz-c16-memory-kit-black-cmk16gx4m1e3200c16",
      "stock": "in stock"
     }
@@ -1252,20 +1444,20 @@
    "category": "RAM",
    "brand": "Corsair",
    "specs": "CMK32GX4M2E3200C16, 2x16GB DDR4-3200 CL16 1.35V UDIMM, Intel XMP 2.0, aluminium heatspreader, limited lifetime warranty",
-   "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK16GX4M2A2666C16/Gallery/VENG_LPX_BLK_02.webp",
+   "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK32GX4M2E3200C16/Gallery/VENG_LPX_BLK_02.webp",
    "cheapest_inr": 26300,
    "cheapest_store": "Comzone",
    "cheapest_url": "https://comzone.in/product/corsair-vengeance-lpx-32gb-16gbx2-3200mhz-cl16-ddr4-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
-   "lowest_recorded_inr": 26300,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 24999,
    "highest_recorded_inr": 26300,
-   "records": 10,
+   "records": 13,
    "stores": [
     {
      "store": "Comzone",
      "price_inr": 26300,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://comzone.in/product/corsair-vengeance-lpx-32gb-16gbx2-3200mhz-cl16-ddr4-ram/",
      "stock": "in stock"
     }
@@ -1282,20 +1474,20 @@
     "cas_latency": "CL16",
     "model": "CMK8GX4M1E3200C16"
    },
-   "image": "",
+   "image": "https://i.pepita.hu/images/product/9026815/8gb-3200mhz-ddr4-ram-corsair-vengeance-lpx-black-cl16-cmk8gx4m1e3200c16_123971684_1200x630.jpg",
    "cheapest_inr": 6930,
    "cheapest_store": "Vedant Computers",
    "cheapest_url": "https://www.vedantcomputers.com/corsair-vengeance-lpx-8gb-8gbx1-ddr4-dram-3200mhz-c16-memory-kit-black-cmk8gx4m1e3200c16",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 6930,
    "highest_recorded_inr": 6930,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "Vedant Computers",
      "price_inr": 6930,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.vedantcomputers.com/corsair-vengeance-lpx-8gb-8gbx1-ddr4-dram-3200mhz-c16-memory-kit-black-cmk8gx4m1e3200c16",
      "stock": "in stock"
     }
@@ -1311,16 +1503,48 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/corsair-vengeance-rgb-128gb-2x64gb-ddr5-6400mt-s-cl42-desktop-memory-kit-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 239999,
    "highest_recorded_inr": 239999,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 239999,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/corsair-vengeance-rgb-128gb-2x64gb-ddr5-6400mt-s-cl42-desktop-memory-kit-black/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Corsair Vengeance RGB 32GB (2x16GB) DDR5-6000 CL36",
+   "category": "RAM",
+   "brand": "Corsair",
+   "specs": {
+    "capacity": "32GB (2x16GB)",
+    "type": "DDR5 UDIMM",
+    "speed": "6000 MT/s",
+    "latency": "CL36",
+    "lighting": "RGB, 10 LEDs per module",
+    "profile": "AMD EXPO, Intel XMP",
+    "model": "CMH32GX5M2E6000Z36"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/cmh32gx5m2e6000z36-image-main-600x600_result.webp?v=1728478610",
+   "cheapest_inr": 67995,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/corsair-vengeance-rgb-32gb-16gbx2-6000mhz-ddr5-ram",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 67995,
+   "highest_recorded_inr": 67995,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 67995,
+     "day": "2026-12-30",
+     "url": "https://elitehubs.com/products/corsair-vengeance-rgb-32gb-16gbx2-6000mhz-ddr5-ram",
      "stock": "in stock"
     }
    ]
@@ -1330,20 +1554,20 @@
    "category": "RAM",
    "brand": "Corsair",
    "specs": "64GB (2x32GB) DDR5-5600, CL40-40-40-77, 1.25V, Intel XMP 3.0, 10-zone RGB per module, white aluminium heatspreader",
-   "image": "",
+   "image": "https://tochkapc.ru/images/thumbnails/550/450/detailed/21452/e5ae2735c91911f0b0460050569b5cc5_f359f76dc91911f0b0460050569b5cc5.jpg.jpg",
    "cheapest_inr": 108990,
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/corsair-vengeance-rgb-64gb-32gbx2-5600mhz-cl40-ddr5-desktop-memory-white",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 108990,
    "highest_recorded_inr": 108990,
-   "records": 1,
+   "records": 3,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 108990,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/corsair-vengeance-rgb-64gb-32gbx2-5600mhz-cl40-ddr5-desktop-memory-white",
      "stock": "in stock"
     }
@@ -1361,19 +1585,19 @@
     "Speed": "5200MHz"
    },
    "image": "https://assets.corsair.com/image/upload/f_auto,q_auto/v1/akamai/pdp/dram/vengeance-rgb-ddr5/rgb-amd/vengeance_ddr5_amd_feat.png",
-   "cheapest_inr": 14200,
+   "cheapest_inr": 14128,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/corsair-vengeance-rgb-8gb-8gb-x-1-5200mhz-cl40-ddr5-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
-   "lowest_recorded_inr": 14200,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 12750,
    "highest_recorded_inr": 14345,
-   "records": 8,
+   "records": 11,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 14200,
-     "day": "2026-12-28",
+     "price_inr": 14128,
+     "day": "2026-12-30",
      "url": "https://modxcomputers.com/product/corsair-vengeance-rgb-8gb-8gb-x-1-5200mhz-cl40-ddr5-ram/",
      "stock": "in stock"
     }
@@ -1389,15 +1613,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/corsair-vengeance-rgb-grey-16gb-6000mhz-cl38-ddr5-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 28750,
    "highest_recorded_inr": 28750,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 28750,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/corsair-vengeance-rgb-grey-16gb-6000mhz-cl38-ddr5-ram/",
      "stock": "in stock"
     }
@@ -1418,15 +1642,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product&product_id=19876",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 23990,
    "highest_recorded_inr": 23990,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 23990,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product&product_id=19876",
      "stock": "out of stock"
     }
@@ -1444,20 +1668,20 @@
     "voltage": "1.2V",
     "model": "CB8GU3200"
    },
-   "image": "",
+   "image": "https://smeetcomputers.com/image/cache/catalog/amazon_import/amz_2e289a0e194a0c2abea2b164b088d02d6d82ed54-800x800.jpg",
    "cheapest_inr": 6572,
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/crucial-basics-8gb-ddr4-3200mhz-desktop-memory-cb8gu3200/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 6572,
    "highest_recorded_inr": 6572,
-   "records": 4,
+   "records": 6,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 6572,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://www.primeabgb.com/online-price-reviews-india/crucial-basics-8gb-ddr4-3200mhz-desktop-memory-cb8gu3200/",
      "stock": "in stock"
     }
@@ -1472,20 +1696,20 @@
     "type": "DDR4 UDIMM",
     "speed": "3200MHz"
    },
-   "image": "",
+   "image": "https://img.terabyteshop.com.br/produto/g/memoria-ddr4-crucial-pro-16gb-3200mhz-preto-cp16g4dfra32a_230304.jpg",
    "cheapest_inr": 12449,
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/crucial-pro-16gb-32-memory/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 12449,
    "highest_recorded_inr": 12449,
-   "records": 4,
+   "records": 6,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 12449,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/crucial-pro-16gb-32-memory/",
      "stock": "in stock"
     }
@@ -1500,18 +1724,18 @@
    "cheapest_inr": 25990,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product-category/pc-components/ram/?filter_brand=crucial&filter_memory-type=ddr5",
-   "stock": "",
-   "last_checked": "2026-12-28",
+   "stock": "in stock",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 25490,
    "highest_recorded_inr": 25990,
-   "records": 4,
+   "records": 5,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 25990,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product-category/pc-components/ram/?filter_brand=crucial&filter_memory-type=ddr5",
-     "stock": ""
+     "stock": "in stock"
     }
    ]
   },
@@ -1520,20 +1744,20 @@
    "category": "RAM",
    "brand": "Crucial",
    "specs": "32GB (2x16GB) DDR5 5600MHz CL46",
-   "image": "",
+   "image": "https://progenix.co.za/image/cache/catalog/ram/crucial/ddr5/crucial-cp2k16g56c46u5-600x600-0.jpg",
    "cheapest_inr": 41000,
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/crucial-pro-32gb-kit-2x16gb-ddr5-5600mhz-cl46-udimm-desktop-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 41000,
    "highest_recorded_inr": 41000,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 41000,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/crucial-pro-32gb-kit-2x16gb-ddr5-5600mhz-cl46-udimm-desktop-ram/",
      "stock": "in stock"
     }
@@ -1549,15 +1773,15 @@
    "cheapest_store": "DigiBuggy",
    "cheapest_url": "https://digibuggy.com/product/Crucial-Pro-OC-16GB-6400MHz-CL38-DDR5-RAM",
    "stock": "in stock",
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 28559,
    "highest_recorded_inr": 28559,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "DigiBuggy",
      "price_inr": 28559,
-     "day": "2026-12-24",
+     "day": "2026-12-29",
      "url": "https://digibuggy.com/product/Crucial-Pro-OC-16GB-6400MHz-CL38-DDR5-RAM",
      "stock": "in stock"
     }
@@ -1569,19 +1793,19 @@
    "brand": "Crucial",
    "specs": "32GB (2x16GB) DDR5-6000 CL36",
    "image": "https://img.modxcomputers.com/modx/1785835116809-677126_673525_01_front_zoom.jpg",
-   "cheapest_inr": 50950,
+   "cheapest_inr": 50690,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/crucial-pro-overclocking-32gb-2-x-16gb-ddr5-cl36-dual-channel-memory-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
-   "lowest_recorded_inr": 50950,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 50690,
    "highest_recorded_inr": 51470,
-   "records": 5,
+   "records": 7,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 50950,
-     "day": "2026-12-28",
+     "price_inr": 50690,
+     "day": "2026-12-30",
      "url": "https://modxcomputers.com/product/crucial-pro-overclocking-32gb-2-x-16gb-ddr5-cl36-dual-channel-memory-black/",
      "stock": "in stock"
     }
@@ -1593,19 +1817,19 @@
    "brand": "EVM",
    "specs": "16GB (1x16GB), DDR4-3200, CL19, UDIMM",
    "image": "https://storagehub.in/wp-content/uploads/2026/12/Group-4-Photoroom-8.png",
-   "cheapest_inr": 9280,
+   "cheapest_inr": 8630,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/evm-ram-16gb-ddr4-evmt16g3200u88p",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
-   "lowest_recorded_inr": 9280,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 8630,
    "highest_recorded_inr": 9295,
-   "records": 4,
+   "records": 6,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 9280,
-     "day": "2026-12-28",
+     "price_inr": 8630,
+     "day": "2026-12-30",
      "url": "https://mdcomputers.in/product/evm-ram-16gb-ddr4-evmt16g3200u88p",
      "stock": "in stock"
     }
@@ -1621,15 +1845,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/rams/products/64-gb-32x2-fury-beast-6000-mhz-cl30-ddr5-black",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 139990,
    "highest_recorded_inr": 139990,
-   "records": 9,
+   "records": 11,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 139990,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://bitkart.com/collections/rams/products/64-gb-32x2-fury-beast-6000-mhz-cl30-ddr5-black",
      "stock": "in stock"
     }
@@ -1648,15 +1872,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/g-skill-aegis-16gb-3200mhz-cl16-ddr4-memory-f4-3200c16s-16gis/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
-   "lowest_recorded_inr": 11393,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 12028,
    "highest_recorded_inr": 12028,
-   "records": 10,
+   "records": 11,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 12028,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://www.primeabgb.com/online-price-reviews-india/g-skill-aegis-16gb-3200mhz-cl16-ddr4-memory-f4-3200c16s-16gis/",
      "stock": "in stock"
     }
@@ -1672,15 +1896,15 @@
    "cheapest_store": "Comzone",
    "cheapest_url": "https://comzone.in/product/g-skill-aegis-8gb-3200mhz-cl16-ddr4-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 5750,
    "highest_recorded_inr": 5750,
-   "records": 8,
+   "records": 10,
    "stores": [
     {
      "store": "Comzone",
      "price_inr": 5750,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://comzone.in/product/g-skill-aegis-8gb-3200mhz-cl16-ddr4-ram/",
      "stock": "in stock"
     }
@@ -1697,19 +1921,19 @@
     "Speed": "6000MHz"
    },
    "image": "https://www.gskill.com/img/pr/2022.08.30-gskill-announces-trident-z5-neo-flare-x5-series/06-flare-x5-2.jpg",
-   "cheapest_inr": 26450,
+   "cheapest_inr": 26315,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/gskill-flare-x5-16gb-16gbx1-ddr5-6000mhz-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
-   "lowest_recorded_inr": 26450,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 26315,
    "highest_recorded_inr": 28851,
-   "records": 7,
+   "records": 9,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 26450,
-     "day": "2026-12-28",
+     "price_inr": 26315,
+     "day": "2026-12-30",
      "url": "https://modxcomputers.com/product/gskill-flare-x5-16gb-16gbx1-ddr5-6000mhz-ram/",
      "stock": "in stock"
     }
@@ -1725,15 +1949,15 @@
    "cheapest_store": "Ezpz Solutions",
    "cheapest_url": "https://www.ezpzsolutions.in/g-skill-flare-x5-32gb-32gbx1-6000mhz/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 53899,
    "highest_recorded_inr": 53899,
-   "records": 9,
+   "records": 11,
    "stores": [
     {
      "store": "Ezpz Solutions",
      "price_inr": 53899,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://www.ezpzsolutions.in/g-skill-flare-x5-32gb-32gbx1-6000mhz/",
      "stock": "in stock"
     }
@@ -1744,20 +1968,20 @@
    "category": "RAM",
    "brand": "G.Skill",
    "specs": "16GB (1x16GB) DDR5-6000 CL48",
-   "image": "",
-   "cheapest_inr": 24490,
+   "image": "https://img.modxcomputers.com/modx-images/1796819280227-1.webp",
+   "cheapest_inr": 23900,
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/gskill-ripjaws-cl48-16gb-ddr5-6000-mhz-desktop-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
-   "lowest_recorded_inr": 24490,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 23900,
    "highest_recorded_inr": 24490,
-   "records": 6,
+   "records": 8,
    "stores": [
     {
      "store": "Green Apple Compunet",
-     "price_inr": 24490,
-     "day": "2026-12-28",
+     "price_inr": 23900,
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/gskill-ripjaws-cl48-16gb-ddr5-6000-mhz-desktop-ram/",
      "stock": "in stock"
     }
@@ -1773,15 +1997,15 @@
    "cheapest_store": "Comzone",
    "cheapest_url": "https://comzone.in/product/g-skill-ripjaws-s5-16gb-5200mhz-cl40-ddr5-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 24300,
    "highest_recorded_inr": 26990,
-   "records": 11,
+   "records": 13,
    "stores": [
     {
      "store": "Comzone",
      "price_inr": 24300,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://comzone.in/product/g-skill-ripjaws-s5-16gb-5200mhz-cl40-ddr5-ram/",
      "stock": "in stock"
     }
@@ -1793,19 +2017,19 @@
    "brand": "G.Skill",
    "specs": "16GB (1x16GB), DDR5-6000, CL36, low-profile UDIMM",
    "image": "https://www.ezpzsolutions.in/wp-content/uploads/2026/10/f5-6000j3636f16gx1-rs5k-main.jpg",
-   "cheapest_inr": 26450,
+   "cheapest_inr": 26315,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/g-skill-ripjaws-s5-16gb-16gbx1-ddr5-6000mhz-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
-   "lowest_recorded_inr": 26450,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 25990,
    "highest_recorded_inr": 27790,
-   "records": 6,
+   "records": 9,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 26450,
-     "day": "2026-12-28",
+     "price_inr": 26315,
+     "day": "2026-12-30",
      "url": "https://modxcomputers.com/product/g-skill-ripjaws-s5-16gb-16gbx1-ddr5-6000mhz-black/",
      "stock": "in stock"
     }
@@ -1821,15 +2045,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/gskill-ripjaws-s5-32gb-32gbx1-ddr5-5200mhz-desktop-ram-black-f5-5200j4040a32gx1-rs5k/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 47400,
    "highest_recorded_inr": 47400,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 47400,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/gskill-ripjaws-s5-32gb-32gbx1-ddr5-5200mhz-desktop-ram-black-f5-5200j4040a32gx1-rs5k/",
      "stock": "in stock"
     }
@@ -1840,20 +2064,20 @@
    "category": "RAM",
    "brand": "G.Skill",
    "specs": "32GB (1x32GB) DDR5 5600MHz, model F5-5600J3636D32GX1-RS5K",
-   "image": "",
+   "image": "https://starcomp.in/wp-content/uploads/2025/02/F5-5600J3636D32GX1-RS5K.jpg",
    "cheapest_inr": 51999,
    "cheapest_store": "TheITDepot",
    "cheapest_url": "https://www.theitdepot.com/Hardware/Memory/g.skill_ripjaws_s5_32gb_1x32gb_ddr5_5600mhz_f5-5600j3636d32gx1-rs5k?limit=100",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 51999,
    "highest_recorded_inr": 51999,
-   "records": 1,
+   "records": 3,
    "stores": [
     {
      "store": "TheITDepot",
      "price_inr": 51999,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://www.theitdepot.com/Hardware/Memory/g.skill_ripjaws_s5_32gb_1x32gb_ddr5_5600mhz_f5-5600j3636d32gx1-rs5k?limit=100",
      "stock": "in stock"
     }
@@ -1869,15 +2093,15 @@
    "cheapest_store": "Gamesncomps",
    "cheapest_url": "https://gamesncomps.com/product/g-skill-ripjaws-s5-32gb-32gbx1-ddr5-6000mhz-desktop-ram-matte-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 55999,
    "highest_recorded_inr": 55999,
-   "records": 9,
+   "records": 11,
    "stores": [
     {
      "store": "Gamesncomps",
      "price_inr": 55999,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://gamesncomps.com/product/g-skill-ripjaws-s5-32gb-32gbx1-ddr5-6000mhz-desktop-ram-matte-black/",
      "stock": "in stock"
     }
@@ -1893,15 +2117,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/g-skill-ripjaws-s5-64gb-32gbx2-ddr5-5200mhz-desktop-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 81990,
    "highest_recorded_inr": 81990,
-   "records": 9,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 81990,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/g-skill-ripjaws-s5-64gb-32gbx2-ddr5-5200mhz-desktop-ram/",
      "stock": "in stock"
     }
@@ -1917,15 +2141,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/gskill-ripjaws-s5-64gb-32gbx2-ddr5-6000mhz-desktop-ram-f5-6000j3636f32gx2-rs5k/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 110950,
    "highest_recorded_inr": 110950,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 110950,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/gskill-ripjaws-s5-64gb-32gbx2-ddr5-6000mhz-desktop-ram-f5-6000j3636f32gx2-rs5k/",
      "stock": "in stock"
     }
@@ -1941,15 +2165,15 @@
    "cheapest_store": "Comzone",
    "cheapest_url": "https://comzone.in/product/g-skill-ripjaws-v-16gb-3200mhz-cl16-ddr4-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 12050,
    "highest_recorded_inr": 12199,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Comzone",
      "price_inr": 12050,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://comzone.in/product/g-skill-ripjaws-v-16gb-3200mhz-cl16-ddr4-ram/",
      "stock": "in stock"
     }
@@ -1960,20 +2184,20 @@
    "category": "RAM",
    "brand": "G.Skill",
    "specs": "32GB (2x16GB) DDR4-4400 CL19 Black",
-   "image": "",
+   "image": "https://cdn.apollos.cz/IMGCACHE/AC2024042514162015/AC2024042514162015_1.webp",
    "cheapest_inr": 29000,
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/g-skill-ripjaws-v-32gb-16gbx2-ddr4-4400mhz-memory-ram-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 29000,
    "highest_recorded_inr": 29000,
-   "records": 6,
+   "records": 8,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 29000,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/g-skill-ripjaws-v-32gb-16gbx2-ddr4-4400mhz-memory-ram-black/",
      "stock": "in stock"
     }
@@ -1990,19 +2214,19 @@
     "Speed": "3200MHz"
    },
    "image": "https://www.gskill.com/_upload/htmlEdit/02-ripjawsv-blazing-fast-transfer-speed.jpg",
-   "cheapest_inr": 6850,
+   "cheapest_inr": 6815,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/g-skill-ripjaws-v-8gb-8gbx1-ddr4-3200mhz/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
-   "lowest_recorded_inr": 6850,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 6699,
    "highest_recorded_inr": 6920,
-   "records": 6,
+   "records": 9,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 6850,
-     "day": "2026-12-28",
+     "price_inr": 6815,
+     "day": "2026-12-30",
      "url": "https://modxcomputers.com/product/g-skill-ripjaws-v-8gb-8gbx1-ddr4-3200mhz/",
      "stock": "in stock"
     }
@@ -2018,22 +2242,22 @@
     "speed": "3600MHz",
     "rgb": "Yes"
    },
-   "image": "",
-   "cheapest_inr": 17504,
+   "image": "http://www.shoppingexpress.com.au/assets/full/F4-3600C18D-16GTZR.jpg?20210318063554",
+   "cheapest_inr": 16599,
    "cheapest_store": "Flipkart",
    "cheapest_url": "https://www.flipkart.com/g-skill-trident-z-rgb-3600mhz-ddr4-16-gb-dual-channel-pc-gaming-ram-2x8gb/p/itm9b18bbbcf3b2d?pid=RAMHSYVXNQUGGRXV",
-   "stock": "in stock",
-   "last_checked": "2026-12-28",
-   "lowest_recorded_inr": 17504,
+   "stock": "out of stock",
+   "last_checked": "2026-12-29",
+   "lowest_recorded_inr": 16599,
    "highest_recorded_inr": 17504,
-   "records": 2,
+   "records": 3,
    "stores": [
     {
      "store": "Flipkart",
-     "price_inr": 17504,
-     "day": "2026-12-28",
+     "price_inr": 16599,
+     "day": "2026-12-29",
      "url": "https://www.flipkart.com/g-skill-trident-z-rgb-3600mhz-ddr4-16-gb-dual-channel-pc-gaming-ram-2x8gb/p/itm9b18bbbcf3b2d?pid=RAMHSYVXNQUGGRXV",
-     "stock": "in stock"
+     "stock": "out of stock"
     }
    ]
   },
@@ -2047,15 +2271,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/g-skill-trident-z5-neo-rgb-32gb-16gbx2-6000mhz-cl30-ddr5-ram-f5-6000j3038f16gh2-tz5nr/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 62499,
    "highest_recorded_inr": 66532,
-   "records": 9,
+   "records": 11,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 66532,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://www.primeabgb.com/online-price-reviews-india/g-skill-trident-z5-neo-rgb-32gb-16gbx2-6000mhz-cl30-ddr5-ram-f5-6000j3038f16gh2-tz5nr/",
      "stock": "in stock"
     }
@@ -2071,17 +2295,49 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/g-skill-ram-trident-z5-neo-32gb-ddr5-f5-6000j3636f16gx2-tz5nrw/ram/desktop-ram",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 70000,
    "highest_recorded_inr": 70000,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 70000,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/g-skill-ram-trident-z5-neo-32gb-ddr5-f5-6000j3636f16gx2-tz5nrw/ram/desktop-ram",
      "stock": "out of stock"
+    }
+   ]
+  },
+  {
+   "part": "G.Skill Trident Z5 RGB 16GB (1x16GB) DDR5-6000 CL36 Black",
+   "category": "RAM",
+   "brand": "G.Skill",
+   "specs": {
+    "capacity": "16GB (1x16GB)",
+    "type": "DDR5 UDIMM",
+    "speed": "6000 MT/s",
+    "latency": "CL36",
+    "colour": "Black",
+    "lighting": "RGB",
+    "model": "F5-6000J3636F16GX1-TZ5RK"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/f5-6000j3636f16gx1-tz5rk-image-001.jpg?v=1762508760",
+   "cheapest_inr": 27678,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/g-skill-trident-z5-rgb-16gb-16gb-x-1-ddr5-6000mhz-ram-black-cl36",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 27678,
+   "highest_recorded_inr": 27678,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 27678,
+     "day": "2026-12-30",
+     "url": "https://elitehubs.com/products/g-skill-trident-z5-rgb-16gb-16gb-x-1-ddr5-6000mhz-ram-black-cl36",
+     "stock": "in stock"
     }
    ]
   },
@@ -2095,15 +2351,15 @@
    "cheapest_store": "TLG Gaming",
    "cheapest_url": "https://tlggaming.com/gskill-trident-z5-rgb-32gb-f5-6000j3636f16gx2-tz5rk",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 55999,
    "highest_recorded_inr": 63999,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "TLG Gaming",
      "price_inr": 55999,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://tlggaming.com/gskill-trident-z5-rgb-32gb-f5-6000j3636f16gx2-tz5rk",
      "stock": "in stock"
     }
@@ -2119,15 +2375,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/g-skill-desktop-ram-trident-z5-rgb-series-64gb-32gbx2-ddr5-6000mhz-matte-black-f5-6000j3636f32gx2-tz5rk/",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 92500,
    "highest_recorded_inr": 92500,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 92500,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/g-skill-desktop-ram-trident-z5-rgb-series-64gb-32gbx2-ddr5-6000mhz-matte-black-f5-6000j3636f32gx2-tz5rk/",
      "stock": "out of stock"
     }
@@ -2143,15 +2399,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/geil-orion-v-rgb-16gb-ddr5-5600mhz-cl38-grey-desktop-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 26999,
    "highest_recorded_inr": 26999,
-   "records": 6,
+   "records": 8,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 26999,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/geil-orion-v-rgb-16gb-ddr5-5600mhz-cl38-grey-desktop-ram/",
      "stock": "in stock"
     }
@@ -2167,15 +2423,15 @@
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/hp-v10-16gb-8gbx2-rgb-ddr4-cl14-3200mhz-ram-/",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 13710,
    "highest_recorded_inr": 13850,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "ModxComputers",
      "price_inr": 13710,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://modxcomputers.com/product/hp-v10-16gb-8gbx2-rgb-ddr4-cl14-3200mhz-ram-/",
      "stock": "out of stock"
     }
@@ -2191,15 +2447,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/klevv-bolt-x-16gb-ddr4-3200mhz-cl16-desktop-gaming-memory-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 12100,
    "highest_recorded_inr": 12459,
-   "records": 9,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 12100,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/klevv-bolt-x-16gb-ddr4-3200mhz-cl16-desktop-gaming-memory-ram/",
      "stock": "in stock"
     }
@@ -2215,15 +2471,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/klevv-cras-v-rgb-32gb-16gbx2-6400mhz-cl30-ddr5-ram-kd5agua80-64b300g/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 59950,
    "highest_recorded_inr": 59950,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 59950,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/klevv-cras-v-rgb-32gb-16gbx2-6400mhz-cl30-ddr5-ram-kd5agua80-64b300g/",
      "stock": "in stock"
     }
@@ -2235,20 +2491,119 @@
    "brand": "KLEVV",
    "specs": "64GB (2x32GB) DDR5 RGB, 6000MHz, CL30, aluminium heat spreader, Intel XMP 3.0 / AMD EXPO, dual channel",
    "image": "https://mdcomputers.in/image/catalog/memory/klevv/kd5bgua80-60a300g/klevv-cras-v-rgb-blk-32gbx2-6000-ram-image-2.webp",
-   "cheapest_inr": 114170,
+   "cheapest_inr": 114370,
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/klevv-cras-v-rgb-64gb-2x32gb-ddr5-6000mhz-cl30-memory-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 114170,
    "highest_recorded_inr": 118320,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Green Apple Compunet",
-     "price_inr": 114170,
-     "day": "2026-12-28",
+     "price_inr": 114370,
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/klevv-cras-v-rgb-64gb-2x32gb-ddr5-6000mhz-cl30-memory-ram/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "KLEVV FIT V 16GB DDR5-5600 CL30 Black",
+   "category": "RAM",
+   "brand": "KLEVV",
+   "specs": {
+    "capacity": "16GB (1x16GB)",
+    "type": "DDR5",
+    "speed": "5600 MT/s",
+    "latency": "CL30-36-36-88",
+    "voltage": "1.25V",
+    "form_factor": "288-pin UDIMM",
+    "features": "Intel XMP / AMD EXPO, on-die ECC, PMIC",
+    "warranty": "Limited lifetime"
+   },
+   "image": "https://techcureindia.com/cdn/shop/files/klevv-fit-v-16gb-5600mhz-cl30-ddr5-ram-model-kd5agu880-56k300k-techcure-india.webp?v=1791174093&width=3840",
+   "cheapest_inr": 24825,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/klevv-fit-v-16gb-ddr5-kd5agu880-56k300k/ram/desktop-ram",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 24825,
+   "highest_recorded_inr": 24825,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 24825,
+     "day": "2026-12-30",
+     "url": "https://mdcomputers.in/product/klevv-fit-v-16gb-ddr5-kd5agu880-56k300k/ram/desktop-ram",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "KLEVV FIT V 32GB (2x16GB) DDR5-6000 CL28 Black",
+   "category": "RAM",
+   "brand": "KLEVV",
+   "specs": {
+    "capacity": "32GB (2x16GB)",
+    "type": "DDR5",
+    "speed": "6000 MT/s",
+    "latency": "CL28-36-36-76",
+    "voltage": "1.4V",
+    "form_factor": "UDIMM, 33.2mm low-profile",
+    "features": "Intel XMP / AMD EXPO",
+    "warranty": "Limited lifetime"
+   },
+   "image": "https://files.pccasegear.com/images/KD5AGU880-60B280L-add1.jpg",
+   "cheapest_inr": 57320,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/klevv-fit-v-32gb-ddr5-kd5agu880-60b280l/ram/desktop-ram",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 57320,
+   "highest_recorded_inr": 57320,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 57320,
+     "day": "2026-12-30",
+     "url": "https://mdcomputers.in/product/klevv-fit-v-32gb-ddr5-kd5agu880-60b280l/ram/desktop-ram",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "KLEVV Urbane V RGB 32GB (2x16GB) DDR5-6000 CL30 Black",
+   "category": "RAM",
+   "brand": "KLEVV",
+   "specs": {
+    "capacity": "32GB (2x16GB)",
+    "type": "DDR5",
+    "speed": "6000 MT/s",
+    "latency": "CL30-36-36-76",
+    "voltage": "1.35V",
+    "form_factor": "UDIMM, 42.5mm",
+    "features": "RGB, XMP 3.0 / EXPO",
+    "warranty": "Limited lifetime"
+   },
+   "image": "https://p1.akcdn.net/full/1633183414.essencore-klevv-urbane-v-rgb-32gb-2x16gb-ddr5-6000mhz-kd5agua80-60a300v.jpg",
+   "cheapest_inr": 56120,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/klevv-urbane-v-rgb-32gb-ddr5-kd5agua80-60a300v/ram/desktop-ram",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 56120,
+   "highest_recorded_inr": 56120,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 56120,
+     "day": "2026-12-30",
+     "url": "https://mdcomputers.in/product/klevv-urbane-v-rgb-32gb-ddr5-kd5agua80-60a300v/ram/desktop-ram",
      "stock": "in stock"
     }
    ]
@@ -2263,16 +2618,115 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/kingston-fury-beast-16gb-3200mhz/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 13999,
    "highest_recorded_inr": 13999,
-   "records": 3,
+   "records": 5,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 13999,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/kingston-fury-beast-16gb-3200mhz/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Kingston FURY Beast 32GB (1x32GB) DDR5-6000 CL36 Black",
+   "category": "RAM",
+   "brand": "Kingston",
+   "specs": {
+    "capacity": "32GB (1x32GB)",
+    "type": "DDR5 UDIMM",
+    "speed": "6000 MT/s",
+    "latency": "CL36 (36-44-44)",
+    "voltage": "1.35V",
+    "colour": "Black",
+    "model": "KF560C36BBE2-32"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/kf560c36bbe2-32-image.jpg?v=1758550964",
+   "cheapest_inr": 58875,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/kingston-fury-beast-32gb-32gb-x-1-6000mhz-ddr5-ram-black-cl36",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 58875,
+   "highest_recorded_inr": 58875,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 58875,
+     "day": "2026-12-30",
+     "url": "https://elitehubs.com/products/kingston-fury-beast-32gb-32gb-x-1-6000mhz-ddr5-ram-black-cl36",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Kingston FURY Beast EXPO 64GB (2x32GB) DDR5-6000 CL36 Black",
+   "category": "RAM",
+   "brand": "Kingston",
+   "specs": {
+    "capacity": "64GB (2x32GB)",
+    "type": "DDR5 UDIMM 288-pin",
+    "speed": "6000 MT/s",
+    "latency": "CL36",
+    "voltage": "1.35V",
+    "colour": "Black",
+    "profile": "AMD EXPO, Intel XMP 3.0",
+    "model": "KF560C36BBEK2-64"
+   },
+   "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/Kingston-Fury-Beast-EXPO-64GB-32GBx2-6000MHz-CL36-DDR5-RAM-KF560C36BBEK2-64.png",
+   "cheapest_inr": 138305,
+   "cheapest_store": "PrimeABGB",
+   "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/kingston-fury-beast-expo-64gb-32gbx2-6000mhz-cl36-ddr5-ram-kf560c36bbek2-64/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 138305,
+   "highest_recorded_inr": 138305,
+   "records": 1,
+   "stores": [
+    {
+     "store": "PrimeABGB",
+     "price_inr": 138305,
+     "day": "2026-12-30",
+     "url": "https://www.primeabgb.com/online-price-reviews-india/kingston-fury-beast-expo-64gb-32gbx2-6000mhz-cl36-ddr5-ram-kf560c36bbek2-64/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Kingston FURY Beast RGB 16GB (1x16GB) DDR5-6000 CL30 Black",
+   "category": "RAM",
+   "brand": "Kingston",
+   "specs": {
+    "capacity": "16GB (1x16GB)",
+    "type": "DDR5 UDIMM",
+    "speed": "6000 MT/s",
+    "latency": "CL30 (30-36-36)",
+    "voltage": "1.4V",
+    "colour": "Black",
+    "lighting": "RGB",
+    "profile": "AMD EXPO, Intel XMP 3.0",
+    "model": "KF560C30BBEA-16"
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/FURY_Beast_Black_RGB_EXPO_DDR5_1_angle-zm-lg.jpg?v=1746350267",
+   "cheapest_inr": 31997,
+   "cheapest_store": "EliteHubs",
+   "cheapest_url": "https://elitehubs.com/products/kingston-fury-beast-rgb-16gb-16gb-x-1-6000mhz-ddr5-ram-black-cl30",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 31997,
+   "highest_recorded_inr": 31997,
+   "records": 1,
+   "stores": [
+    {
+     "store": "EliteHubs",
+     "price_inr": 31997,
+     "day": "2026-12-30",
+     "url": "https://elitehubs.com/products/kingston-fury-beast-rgb-16gb-16gb-x-1-6000mhz-ddr5-ram-black-cl30",
      "stock": "in stock"
     }
    ]
@@ -2287,15 +2741,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/kingston-fury-renegade-rgb-32gb-2x16gb-7200mt-s-ddr5-cl38-desktop-ram-black-silver/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 71390,
    "highest_recorded_inr": 71390,
-   "records": 6,
+   "records": 8,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 71390,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/kingston-fury-renegade-rgb-32gb-2x16gb-7200mt-s-ddr5-cl38-desktop-ram-black-silver/",
      "stock": "in stock"
     }
@@ -2307,19 +2761,19 @@
    "brand": "Kingston",
    "specs": "16GB (1x16GB), DDR5-5200, CL40, UDIMM",
    "image": "https://media.kingston.com/kingston/key-features/ktc-keyfeatures-memory-beast-ddr5-7-lg.jpg",
-   "cheapest_inr": 24980,
+   "cheapest_inr": 24853,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/kingston-fury-beast-16gb-16gbx1-ddr5-5200mhz-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
-   "lowest_recorded_inr": 24980,
-   "highest_recorded_inr": 25990,
-   "records": 7,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 24853,
+   "highest_recorded_inr": 26899,
+   "records": 10,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 24980,
-     "day": "2026-12-28",
+     "price_inr": 24853,
+     "day": "2026-12-30",
      "url": "https://modxcomputers.com/product/kingston-fury-beast-16gb-16gbx1-ddr5-5200mhz-black/",
      "stock": "in stock"
     }
@@ -2335,15 +2789,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/rams/products/8gb-fury-beast-3200-mhz-cl16-ddr4-black",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
-   "lowest_recorded_inr": 6449,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 7990,
    "highest_recorded_inr": 7990,
-   "records": 11,
+   "records": 12,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 7990,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://bitkart.com/collections/rams/products/8gb-fury-beast-3200-mhz-cl16-ddr4-black",
      "stock": "in stock"
     }
@@ -2361,20 +2815,20 @@
     "rgb": "Yes",
     "model": "KF560C30BBEAK2-32"
    },
-   "image": "",
+   "image": "https://cdn.dooca.store/174137/products/9806158i1.jpg?v=1768483431&webp=0",
    "cheapest_inr": 65749,
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/kingston-fury-beast-rgb-32gb-kf560c30bbeak2-32/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 65749,
    "highest_recorded_inr": 65749,
-   "records": 4,
+   "records": 6,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 65749,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/kingston-fury-beast-rgb-32gb-kf560c30bbeak2-32/",
      "stock": "in stock"
     }
@@ -2390,15 +2844,15 @@
    "cheapest_store": "Clarion Computers",
    "cheapest_url": "https://shop.clarioncomputers.in/product/xpg-lancer-blade-32gb-16gb-x-2-6000mhz-cl48-ddr5-desktop-memory-kit-black",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 59990,
    "highest_recorded_inr": 59990,
-   "records": 9,
+   "records": 11,
    "stores": [
     {
      "store": "Clarion Computers",
      "price_inr": 59990,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://shop.clarioncomputers.in/product/xpg-lancer-blade-32gb-16gb-x-2-6000mhz-cl48-ddr5-desktop-memory-kit-black",
      "stock": "in stock"
     }
@@ -2409,20 +2863,20 @@
    "category": "RAM",
    "brand": "Lexar",
    "specs": "16GB, DDR5-5600, CL46, 288-pin UDIMM, 1.1V, LD5U16G56C46ST-BGS",
-   "image": "",
+   "image": "https://i.pepita.hu/images/product/30434114/product-image_175502183_1200x630.jpg",
    "cheapest_inr": 31499,
    "cheapest_store": "FGTech Store",
    "cheapest_url": "https://fgtechstore.com/product/lexar-16gb-ddr5-5600mhz-udimm/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 31499,
    "highest_recorded_inr": 31499,
-   "records": 5,
+   "records": 7,
    "stores": [
     {
      "store": "FGTech Store",
      "price_inr": 31499,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://fgtechstore.com/product/lexar-16gb-ddr5-5600mhz-udimm/",
      "stock": "in stock"
     }
@@ -2438,15 +2892,15 @@
    "cheapest_store": "FGTech Store",
    "cheapest_url": "https://fgtechstore.com/product/lexar-16gb-ddr4-3200mhz-desktop-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 11999,
    "highest_recorded_inr": 11999,
-   "records": 9,
+   "records": 11,
    "stores": [
     {
      "store": "FGTech Store",
      "price_inr": 11999,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://fgtechstore.com/product/lexar-16gb-ddr4-3200mhz-desktop-ram/",
      "stock": "in stock"
     }
@@ -2457,20 +2911,20 @@
    "category": "RAM",
    "brand": "Lexar",
    "specs": "8GB, DDR4-3200, CL22, 288-pin UDIMM, 1.2V, LD4AU008G-B3200GSST",
-   "image": "",
+   "image": "https://matrixwarehouseshop.shop/images/matrixwarehouseshop.shop/images/product/lexar-ddr4-8gb-3200-u-dimm-cl22-1-2v-2.png",
    "cheapest_inr": 5999,
    "cheapest_store": "FGTech Store",
    "cheapest_url": "https://fgtechstore.com/product/lexar-8gb-ddr4-3200mhz-desktop-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 5999,
    "highest_recorded_inr": 5999,
-   "records": 5,
+   "records": 7,
    "stores": [
     {
      "store": "FGTech Store",
      "price_inr": 5999,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://fgtechstore.com/product/lexar-8gb-ddr4-3200mhz-desktop-ram/",
      "stock": "in stock"
     }
@@ -2481,21 +2935,54 @@
    "category": "RAM",
    "brand": "Lexar",
    "specs": "8GB, DDR5-5600, CL46, 262-pin SO-DIMM laptop, LD5S08G56C46ST-BGS",
-   "image": "",
+   "image": "https://fgtechstore.com/wp-content/uploads/2026/01/71ekgSNZDnL._SL1500_.jpg",
    "cheapest_inr": 14499,
    "cheapest_store": "FGTech Store",
    "cheapest_url": "https://fgtechstore.com/product/lexar-8gb-ddr5-5600mhz-sodimm/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 14499,
    "highest_recorded_inr": 14499,
-   "records": 5,
+   "records": 7,
    "stores": [
     {
      "store": "FGTech Store",
      "price_inr": 14499,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://fgtechstore.com/product/lexar-8gb-ddr5-5600mhz-sodimm/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lexar THOR 2nd Gen 32GB (2x16GB) DDR5-6000 CL38 Black",
+   "category": "RAM",
+   "brand": "Lexar",
+   "specs": {
+    "capacity": "32GB (2x16GB)",
+    "type": "DDR5",
+    "speed": "6000 MT/s",
+    "latency": "CL38-48-48-96",
+    "voltage": "1.35V",
+    "form_factor": "UDIMM, aluminium heatsink, non-RGB",
+    "features": "XMP 3.0 / EXPO",
+    "warranty": "Limited lifetime"
+   },
+   "image": "https://microless.com/cdn/products/2c8494196a1884e8b205a0c1f1d62264-md.jpg",
+   "cheapest_inr": 52060,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/lexar-ram-thor-2nd-gen-32gb-ddr5-ld5u16g60c380v-rgd/ram/desktop-ram",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 52060,
+   "highest_recorded_inr": 52060,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 52060,
+     "day": "2026-12-30",
+     "url": "https://mdcomputers.in/product/lexar-ram-thor-2nd-gen-32gb-ddr5-ld5u16g60c380v-rgd/ram/desktop-ram",
      "stock": "in stock"
     }
    ]
@@ -2510,16 +2997,49 @@
    "cheapest_store": "Easyshoppi",
    "cheapest_url": "https://www.easyshoppi.com/product/lexar-thor-gen2-oc-ddr5-6000-cl38-16gb-2x8gb-desktop-ram-black",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 29199,
    "highest_recorded_inr": 29199,
-   "records": 9,
+   "records": 11,
    "stores": [
     {
      "store": "Easyshoppi",
      "price_inr": 29199,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://www.easyshoppi.com/product/lexar-thor-gen2-oc-ddr5-6000-cl38-16gb-2x8gb-desktop-ram-black",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Lexar THOR RGB 2nd Gen 32GB (2x16GB) DDR5-6000 CL38 Black",
+   "category": "RAM",
+   "brand": "Lexar",
+   "specs": {
+    "capacity": "32GB (2x16GB)",
+    "type": "DDR5",
+    "speed": "6000 MT/s",
+    "latency": "CL38-48-48-96",
+    "voltage": "1.35V",
+    "form_factor": "UDIMM, aluminium heatsink",
+    "features": "RGB, XMP 3.0 / EXPO",
+    "warranty": "Limited lifetime"
+   },
+   "image": "https://media.icdn.hu/product/2026-08/858090/2472139_1_4.webp",
+   "cheapest_inr": 54340,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/lexar-ram-thor-2nd-gen-32gb-ddr5-ld5u16g60c38bv-rgd/ram/desktop-ram",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 54340,
+   "highest_recorded_inr": 54340,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 54340,
+     "day": "2026-12-30",
+     "url": "https://mdcomputers.in/product/lexar-ram-thor-2nd-gen-32gb-ddr5-ld5u16g60c38bv-rgd/ram/desktop-ram",
      "stock": "in stock"
     }
    ]
@@ -2534,15 +3054,15 @@
    "cheapest_store": "Easyshoppi",
    "cheapest_url": "https://www.easyshoppi.com/product/lexar-thor-ddr4-3200-cl16-16gb-2x8gb-desktop-ram-black",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 18199,
    "highest_recorded_inr": 18199,
-   "records": 9,
+   "records": 11,
    "stores": [
     {
      "store": "Easyshoppi",
      "price_inr": 18199,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://www.easyshoppi.com/product/lexar-thor-ddr4-3200-cl16-16gb-2x8gb-desktop-ram-black",
      "stock": "in stock"
     }
@@ -2558,15 +3078,15 @@
    "cheapest_store": "Easyshoppi",
    "cheapest_url": "https://www.easyshoppi.com/product/lexar-thor-gen2-oc-ddr5-6000-cl38-8gb-1x8gb-desktop-ram-black",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 16199,
    "highest_recorded_inr": 16199,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Easyshoppi",
      "price_inr": 16199,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://www.easyshoppi.com/product/lexar-thor-gen2-oc-ddr5-6000-cl38-8gb-1x8gb-desktop-ram-black",
      "stock": "in stock"
     }
@@ -2582,16 +3102,115 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/products/32gb-16x2-ddr5-vesta-ii-rgb-7200-cl34-silver",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 64990,
    "highest_recorded_inr": 64990,
-   "records": 9,
+   "records": 11,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 64990,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://bitkart.com/products/32gb-16x2-ddr5-vesta-ii-rgb-7200-cl34-silver",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Patriot Viper Elite 5 RGB 32GB (2x16GB) DDR5-6000 CL30 White",
+   "category": "RAM",
+   "brand": "Patriot",
+   "specs": {
+    "capacity": "32GB (2x16GB)",
+    "type": "DDR5 UDIMM 288-pin",
+    "speed": "6000 MT/s",
+    "latency": "CL30",
+    "voltage": "1.35V",
+    "colour": "White",
+    "lighting": "RGB",
+    "model": "PVER532G60C30KW"
+   },
+   "image": "https://img.modxcomputers.com/modx/1757047353034-pver532g60c30kw-1-1100x1100.jpg",
+   "cheapest_inr": 58790,
+   "cheapest_store": "ModxComputers",
+   "cheapest_url": "https://modxcomputers.com/product/patriot-viper-elite-5-rgb-32gb-16gbx2-ddr5-cl30-6000mhz-white/",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 58790,
+   "highest_recorded_inr": 58790,
+   "records": 1,
+   "stores": [
+    {
+     "store": "ModxComputers",
+     "price_inr": 58790,
+     "day": "2026-12-30",
+     "url": "https://modxcomputers.com/product/patriot-viper-elite-5-rgb-32gb-16gbx2-ddr5-cl30-6000mhz-white/",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Patriot Viper Elite 5 Ultra 16GB DDR5-6000 CL36 Black",
+   "category": "RAM",
+   "brand": "Patriot",
+   "specs": {
+    "capacity": "16GB (1x16GB)",
+    "type": "DDR5",
+    "speed": "6000 MT/s",
+    "latency": "CL36",
+    "voltage": "1.35V",
+    "form_factor": "UDIMM, black aluminium heat spreader",
+    "features": "XMP 3.0 / EXPO; store notes NOT compatible with Intel Core Ultra Series",
+    "warranty": "Limited lifetime"
+   },
+   "image": "https://www.elektrotic.com/2176533-product_main/patriot-pomnilniski-modul-ram-dimm-viper-elite-5-ultra-ddr5-6000mhz-16gb-cl36-veu516g6036-viper-elite-5-ultra-ddr5-6000mhz-16gb-.jpg",
+   "cheapest_inr": 24999,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/patriot-ram-viper-elite-5-ultra-16gb-ddr5-veu516g6036/ram/desktop-ram",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 24999,
+   "highest_recorded_inr": 24999,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 24999,
+     "day": "2026-12-30",
+     "url": "https://mdcomputers.in/product/patriot-ram-viper-elite-5-ultra-16gb-ddr5-veu516g6036/ram/desktop-ram",
+     "stock": "in stock"
+    }
+   ]
+  },
+  {
+   "part": "Patriot Viper Elite 5 Ultra 32GB (2x16GB) DDR5-6000 CL36 Black",
+   "category": "RAM",
+   "brand": "Patriot",
+   "specs": {
+    "capacity": "32GB (2x16GB)",
+    "type": "DDR5",
+    "speed": "6000 MT/s",
+    "latency": "CL36",
+    "voltage": "1.35V",
+    "form_factor": "UDIMM, non-RGB black aluminium heat spreader",
+    "features": "XMP 3.0 / EXPO; store notes NOT compatible with Intel Core Ultra Series",
+    "warranty": "Limited lifetime"
+   },
+   "image": "https://www.alternate-b2b.ch/p/600x600/1/8/Patriot_DIMM_32_GB_DDR5_6000__2x_16_GB__Dual_Kit__Arbeitsspeicher@@100192781_1.jpg",
+   "cheapest_inr": 49780,
+   "cheapest_store": "MDComputers",
+   "cheapest_url": "https://mdcomputers.in/product/patriot-ram-viper-elite-5-ultra-32gb-ddr5-veu532g6036k/ram/desktop-ram",
+   "stock": "in stock",
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 49780,
+   "highest_recorded_inr": 49780,
+   "records": 1,
+   "stores": [
+    {
+     "store": "MDComputers",
+     "price_inr": 49780,
+     "day": "2026-12-30",
+     "url": "https://mdcomputers.in/product/patriot-ram-viper-elite-5-ultra-32gb-ddr5-veu532g6036k/ram/desktop-ram",
      "stock": "in stock"
     }
    ]
@@ -2606,15 +3225,15 @@
    "cheapest_store": "PCStudio",
    "cheapest_url": "https://www.pcstudio.in/product/patriot-viper-venom-32gb-2x16gb-ddr5-cl30-6000mhz-ram-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 52750,
    "highest_recorded_inr": 52750,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "PCStudio",
      "price_inr": 52750,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://www.pcstudio.in/product/patriot-viper-venom-32gb-2x16gb-ddr5-cl30-6000mhz-ram-black/",
      "stock": "in stock"
     }
@@ -2630,15 +3249,15 @@
    "cheapest_store": "Ezpz Solutions",
    "cheapest_url": "https://www.ezpzsolutions.in/patriot-viper-venom-rgb-16gb-16gbx1-6000mhz/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 27499,
    "highest_recorded_inr": 27499,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Ezpz Solutions",
      "price_inr": 27499,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://www.ezpzsolutions.in/patriot-viper-venom-rgb-16gb-16gbx1-6000mhz/",
      "stock": "in stock"
     }
@@ -2654,15 +3273,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/patriot-viper-venom-rgb-ddr5-64gb-32gbx-2-6000mhz-cl30-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 129750,
    "highest_recorded_inr": 129750,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 129750,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/patriot-viper-venom-rgb-ddr5-64gb-32gbx-2-6000mhz-cl30-ram/",
      "stock": "in stock"
     }
@@ -2674,19 +3293,19 @@
    "brand": "TeamGroup",
    "specs": "32GB (2x16GB), DDR5-6000, CL30, RGB UDIMM",
    "image": "https://images.teamgroupinc.com/products/memory/u-dimm/ddr5/delta-rgb/white/01.jpg",
-   "cheapest_inr": 65650,
+   "cheapest_inr": 65315,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/teamgroup-delta-rgb-ddr5-white-32gb-16gb-x-2-6000mhz-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
-   "lowest_recorded_inr": 65650,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 65315,
    "highest_recorded_inr": 66970,
-   "records": 7,
+   "records": 9,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 65650,
-     "day": "2026-12-28",
+     "price_inr": 65315,
+     "day": "2026-12-30",
      "url": "https://modxcomputers.com/product/teamgroup-delta-rgb-ddr5-white-32gb-16gb-x-2-6000mhz-ram/",
      "stock": "in stock"
     }
@@ -2702,15 +3321,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/teamgroup-t-create-classic-32gb-1x32gb-6000mhz-ddr5-cl48-black-memory/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 50950,
    "highest_recorded_inr": 50950,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 50950,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/teamgroup-t-create-classic-32gb-1x32gb-6000mhz-ddr5-cl48-black-memory/",
      "stock": "in stock"
     }
@@ -2726,15 +3345,15 @@
    "cheapest_store": "Ezpz Solutions",
    "cheapest_url": "https://www.ezpzsolutions.in/teamgroup-t-create-classic-32gb-16gbx2-6400mhz/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 58499,
    "highest_recorded_inr": 58499,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Ezpz Solutions",
      "price_inr": 58499,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://www.ezpzsolutions.in/teamgroup-t-create-classic-32gb-16gbx2-6400mhz/",
      "stock": "in stock"
     }
@@ -2750,15 +3369,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/teamgroup-laptop-ram-classic-32gb-ctccd532g5600hc46a-s01",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 44680,
    "highest_recorded_inr": 44680,
-   "records": 8,
+   "records": 10,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 44680,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://mdcomputers.in/product/teamgroup-laptop-ram-classic-32gb-ctccd532g5600hc46a-s01",
      "stock": "in stock"
     }
@@ -2774,15 +3393,15 @@
    "cheapest_store": "Ezpz Solutions",
    "cheapest_url": "https://www.ezpzsolutions.in/teamgroup-t-create-expert-32gb-16gbx2-6400mhz-cl32/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 63399,
    "highest_recorded_inr": 63399,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Ezpz Solutions",
      "price_inr": 63399,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://www.ezpzsolutions.in/teamgroup-t-create-expert-32gb-16gbx2-6400mhz-cl32/",
      "stock": "in stock"
     }
@@ -2798,15 +3417,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/teamgroup-t-create-expert-ddr5-64gb-32gb-x-2-6400mhz-cl34-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 134879,
    "highest_recorded_inr": 134879,
-   "records": 9,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 134879,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/teamgroup-t-create-expert-ddr5-64gb-32gb-x-2-6400mhz-cl34-ram/",
      "stock": "in stock"
     }
@@ -2818,19 +3437,19 @@
    "brand": "TeamGroup",
    "specs": "96GB (2x48GB) DDR5 6400MHz CL32",
    "image": "https://files.pccasegear.com/images/CTCED596G6400HC32ADC01-thumb.jpg",
-   "cheapest_inr": 176499,
+   "cheapest_inr": 173499,
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/teamgroup-t-create-expert-ram-96gb-ctced596g6400hc32adc01",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
-   "lowest_recorded_inr": 176499,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 173499,
    "highest_recorded_inr": 176499,
-   "records": 8,
+   "records": 10,
    "stores": [
     {
      "store": "MDComputers",
-     "price_inr": 176499,
-     "day": "2026-12-28",
+     "price_inr": 173499,
+     "day": "2026-12-30",
      "url": "https://mdcomputers.in/product/teamgroup-t-create-expert-ram-96gb-ctced596g6400hc32adc01",
      "stock": "in stock"
     }
@@ -2846,15 +3465,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/teamgroup-t-create-expert-32gb-2x16gb-6000mhz-ddr5-cl30-black-memory-ctced532g6000hc30dc01/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 63201,
    "highest_recorded_inr": 63201,
-   "records": 9,
+   "records": 11,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 63201,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://www.primeabgb.com/online-price-reviews-india/teamgroup-t-create-expert-32gb-2x16gb-6000mhz-ddr5-cl30-black-memory-ctced532g6000hc30dc01/",
      "stock": "in stock"
     }
@@ -2870,15 +3489,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/teamgroup-ram-expert-ddr5-32gb-ctced532g6000hc38gdc01?page=490",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 53260,
    "highest_recorded_inr": 53260,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 53260,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/teamgroup-ram-expert-ddr5-32gb-ctced532g6000hc38gdc01?page=490",
      "stock": "out of stock"
     }
@@ -2894,15 +3513,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/teamgroup-t-create-expert-ddr5-white-32gb-16gb-x-2-6000mhz-cl38-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 53650,
    "highest_recorded_inr": 53650,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 53650,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/teamgroup-t-create-expert-ddr5-white-32gb-16gb-x-2-6000mhz-cl38-ram/",
      "stock": "in stock"
     }
@@ -2923,15 +3542,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/teamgroup-ram-expert-ddr5-32gb-white-ctcwd532g6000hc30dc01?page=500",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 60799,
    "highest_recorded_inr": 61299,
-   "records": 8,
+   "records": 10,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 60799,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://mdcomputers.in/product/teamgroup-ram-expert-ddr5-32gb-white-ctcwd532g6000hc30dc01?page=500",
      "stock": "in stock"
     }
@@ -2947,15 +3566,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/teamgroup-t-force-delta-rgb-16gb/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 13099,
    "highest_recorded_inr": 13999,
-   "records": 9,
+   "records": 11,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 13099,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/teamgroup-t-force-delta-rgb-16gb/",
      "stock": "in stock"
     }
@@ -2971,15 +3590,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/teamgroup-t-force-delta-rgb-16gb-ddr4-3600mhz-desktop-ram-black/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 15169,
    "highest_recorded_inr": 15169,
-   "records": 8,
+   "records": 10,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 15169,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/teamgroup-t-force-delta-rgb-16gb-ddr4-3600mhz-desktop-ram-black/",
      "stock": "in stock"
     }
@@ -2995,15 +3614,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/teamgroup-delta-rgb-16gb-ddr5-6000-white/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 28497,
    "highest_recorded_inr": 28849,
-   "records": 9,
+   "records": 11,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 28497,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/teamgroup-delta-rgb-16gb-ddr5-6000-white/",
      "stock": "in stock"
     }
@@ -3015,19 +3634,19 @@
    "brand": "TeamGroup",
    "specs": "DDR5, 32GB single module (FF4D532G6000HC38ABK), 6000MHz, CL38, RGB, white heatsink",
    "image": "https://images.teamgroupinc.com/products/memory/u-dimm/ddr5/delta-rgb/white/01.jpg",
-   "cheapest_inr": 58790,
+   "cheapest_inr": 58490,
    "cheapest_store": "ModxComputers",
    "cheapest_url": "https://modxcomputers.com/product/teamgroup-t-force-delta-rgb-32gb-32gbx1-ddr5-6000mhz-white/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
-   "lowest_recorded_inr": 58790,
+   "last_checked": "2026-12-30",
+   "lowest_recorded_inr": 58490,
    "highest_recorded_inr": 59390,
-   "records": 8,
+   "records": 10,
    "stores": [
     {
      "store": "ModxComputers",
-     "price_inr": 58790,
-     "day": "2026-12-28",
+     "price_inr": 58490,
+     "day": "2026-12-30",
      "url": "https://modxcomputers.com/product/teamgroup-t-force-delta-rgb-32gb-32gbx1-ddr5-6000mhz-white/",
      "stock": "in stock"
     }
@@ -3043,15 +3662,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/teamgroup-ram-t-force-delta-rgb-tf3d432g3200hc16fdc01?sort=p.sort_order&order=ASC&page=495",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 28599,
    "highest_recorded_inr": 28599,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 28599,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/teamgroup-ram-t-force-delta-rgb-tf3d432g3200hc16fdc01?sort=p.sort_order&order=ASC&page=495",
      "stock": "out of stock"
     }
@@ -3067,15 +3686,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/ram/desktop-ram/teamgroup-ram-t-force-delta-rgb-ff3d564g5600hc36bdc01",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 80740,
    "highest_recorded_inr": 80740,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 80740,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/ram/desktop-ram/teamgroup-ram-t-force-delta-rgb-ff3d564g5600hc36bdc01",
      "stock": "out of stock"
     }
@@ -3091,15 +3710,15 @@
    "cheapest_store": "Ezpz Solutions",
    "cheapest_url": "https://www.ezpzsolutions.in/teamgroup-t-force-delta-rgb-ddr5-64gb-32gbx2-6000mhz-cl30/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 140599,
    "highest_recorded_inr": 140599,
-   "records": 9,
+   "records": 11,
    "stores": [
     {
      "store": "Ezpz Solutions",
      "price_inr": 140599,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://www.ezpzsolutions.in/teamgroup-t-force-delta-rgb-ddr5-64gb-32gbx2-6000mhz-cl30/",
      "stock": "in stock"
     }
@@ -3115,15 +3734,15 @@
    "cheapest_store": "Green Apple Compunet",
    "cheapest_url": "https://greenapplecompunet.com/product/teamgroup-t-force-delta-rgb-8gb-ddr4-3600mhz-desktop-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 7859,
    "highest_recorded_inr": 7859,
-   "records": 9,
+   "records": 11,
    "stores": [
     {
      "store": "Green Apple Compunet",
      "price_inr": 7859,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://greenapplecompunet.com/product/teamgroup-t-force-delta-rgb-8gb-ddr4-3600mhz-desktop-ram/",
      "stock": "in stock"
     }
@@ -3139,15 +3758,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/teamgroup-delta-rgb-32gb-16gbx2-ddr5-6000mhz-desktop-ram-black-ff3d532g6000hc30dc01/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 63450,
    "highest_recorded_inr": 63450,
-   "records": 6,
+   "records": 7,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 63450,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/teamgroup-delta-rgb-32gb-16gbx2-ddr5-6000mhz-desktop-ram-black-ff3d532g6000hc30dc01/",
      "stock": "in stock"
     }
@@ -3163,15 +3782,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/teamgroup-t-force-delta-rgb-32gb-16gbx2-ddr5-6000mhz-desktop-ram-black-ff3d532g6000hc38adc01/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 55950,
    "highest_recorded_inr": 55950,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 55950,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/teamgroup-t-force-delta-rgb-32gb-16gbx2-ddr5-6000mhz-desktop-ram-black-ff3d532g6000hc38adc01/",
      "stock": "in stock"
     }
@@ -3187,15 +3806,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/teamgroup-t-force-delta-rgb-16gb-8gbx2-ddr4-3200mhz-ram-white-tf4d416g3200hc16cdc01/",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 14950,
    "highest_recorded_inr": 14950,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 14950,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/teamgroup-t-force-delta-rgb-16gb-8gbx2-ddr4-3200mhz-ram-white-tf4d416g3200hc16cdc01/",
      "stock": "out of stock"
     }
@@ -3212,20 +3831,20 @@
     "cas_latency": "CL22",
     "model": "TED416G3200C22BK"
    },
-   "image": "",
+   "image": "https://cdn.panacompu.com/cdn-img/pv/teamgroup-elite-16gb-ram-ted416g3200c2201-front-view.jpg?width=1200&height=630&fixedwidthheight=true",
    "cheapest_inr": 10209,
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/teamgroup-t-force-elite-16gb-3200mhz-cl22-ddr4-ram-ted416g3200c22bk/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 10209,
    "highest_recorded_inr": 10209,
-   "records": 4,
+   "records": 6,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 10209,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://www.primeabgb.com/online-price-reviews-india/teamgroup-t-force-elite-16gb-3200mhz-cl22-ddr4-ram-ted416g3200c22bk/",
      "stock": "in stock"
     }
@@ -3245,15 +3864,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/teamgroup-ram-t-force-vulcan-flbd516g6000hc38a01?sort=p.sort_order&order=ASC&page=494",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 27880,
    "highest_recorded_inr": 28839,
-   "records": 8,
+   "records": 10,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 27880,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://mdcomputers.in/product/teamgroup-ram-t-force-vulcan-flbd516g6000hc38a01?sort=p.sort_order&order=ASC&page=494",
      "stock": "in stock"
     }
@@ -3269,15 +3888,15 @@
    "cheapest_store": "PrimeABGB",
    "cheapest_url": "https://www.primeabgb.com/online-price-reviews-india/teamgroup-t-force-vulcan-32gb-32gbx1-ddr5-5200mhz-desktop-ram-black-flbd532g5200hc40c01/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 48616,
    "highest_recorded_inr": 51542,
-   "records": 9,
+   "records": 11,
    "stores": [
     {
      "store": "PrimeABGB",
      "price_inr": 48616,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://www.primeabgb.com/online-price-reviews-india/teamgroup-t-force-vulcan-32gb-32gbx1-ddr5-5200mhz-desktop-ram-black-flbd532g5200hc40c01/",
      "stock": "in stock"
     }
@@ -3293,15 +3912,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/teamgroup-t-force-vulcan-32gb-6000mhz-cl38-ddr5-ram-flbd532g6000hc38j01/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 54450,
    "highest_recorded_inr": 54450,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 54450,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/teamgroup-t-force-vulcan-32gb-6000mhz-cl38-ddr5-ram-flbd532g6000hc38j01/",
      "stock": "in stock"
     }
@@ -3317,15 +3936,15 @@
    "cheapest_store": "Ezpz Solutions",
    "cheapest_url": "https://www.ezpzsolutions.in/teamgroup-t-force-vulcan-red-32gb-6000mhz-ddr5/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 50899,
    "highest_recorded_inr": 50899,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Ezpz Solutions",
      "price_inr": 50899,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://www.ezpzsolutions.in/teamgroup-t-force-vulcan-red-32gb-6000mhz-ddr5/",
      "stock": "in stock"
     }
@@ -3336,20 +3955,20 @@
    "category": "RAM",
    "brand": "TeamGroup",
    "specs": "1x16GB DDR4-3200 grey, TLZGD416G3200HC16F01",
-   "image": "",
+   "image": "http://ecommerce.datablitz.com.ph/cdn/shop/files/ab83b9eabf5f291fdee24f0ab8ff6056_5fb80a63-93b9-4480-b89b-c29cb089eb3d_1024x.jpg?v=1691404201",
    "cheapest_inr": 12399,
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/t-force-vulcan-z-16gb-3200mhz-grey/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 12399,
    "highest_recorded_inr": 12399,
-   "records": 3,
+   "records": 5,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 12399,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/t-force-vulcan-z-16gb-3200mhz-grey/",
      "stock": "in stock"
     }
@@ -3365,15 +3984,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/team-group-t-force-xtreem-argb-ddr4-3200-cl14-16gb-dual-kit-white/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 15450,
    "highest_recorded_inr": 15450,
-   "records": 7,
+   "records": 8,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 15450,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/team-group-t-force-xtreem-argb-ddr4-3200-cl14-16gb-dual-kit-white/",
      "stock": "in stock"
     }
@@ -3389,15 +4008,15 @@
    "cheapest_store": "SCL Gaming",
    "cheapest_url": "https://sclgaming.in/product/thermaltake-toughram-rgb-16gb-8gbx2-ddr4-3600mhz-desktop-ram-white-r022d408gx2-3600c18a/",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 11550,
    "highest_recorded_inr": 11550,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "SCL Gaming",
      "price_inr": 11550,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://sclgaming.in/product/thermaltake-toughram-rgb-16gb-8gbx2-ddr4-3600mhz-desktop-ram-white-r022d408gx2-3600c18a/",
      "stock": "out of stock"
     }
@@ -3413,15 +4032,15 @@
    "cheapest_store": "MDComputers",
    "cheapest_url": "https://mdcomputers.in/product/thermaltake-ram-toughram-rgb-32gb-ddr4-r022d416gx2-3600c18a",
    "stock": "out of stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-29",
    "lowest_recorded_inr": 24463,
    "highest_recorded_inr": 24463,
-   "records": 3,
+   "records": 4,
    "stores": [
     {
      "store": "MDComputers",
      "price_inr": 24463,
-     "day": "2026-12-28",
+     "day": "2026-12-29",
      "url": "https://mdcomputers.in/product/thermaltake-ram-toughram-rgb-32gb-ddr4-r022d416gx2-3600c18a",
      "stock": "out of stock"
     }
@@ -3437,15 +4056,15 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/rams/products/16-gb-vengeance-rgb-6000-mhz-ddr5-cl36",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 28990,
    "highest_recorded_inr": 28990,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 28990,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://bitkart.com/collections/rams/products/16-gb-vengeance-rgb-6000-mhz-ddr5-cl36",
      "stock": "in stock"
     }
@@ -3461,15 +4080,15 @@
    "cheapest_store": "Computech Store",
    "cheapest_url": "https://computechstore.in/product/acer-predator-vesta-ii-32gb-6000mhz-ram/",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 62998,
    "highest_recorded_inr": 62998,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Computech Store",
      "price_inr": 62998,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://computechstore.in/product/acer-predator-vesta-ii-32gb-6000mhz-ram/",
      "stock": "in stock"
     }
@@ -3485,25 +4104,25 @@
    "cheapest_store": "Bitkart",
    "cheapest_url": "https://bitkart.com/collections/rams/products/viper-venom-rgb-ddr5-32gb-16x2-6000mhz-cl30-ram-amd-expo",
    "stock": "in stock",
-   "last_checked": "2026-12-28",
+   "last_checked": "2026-12-30",
    "lowest_recorded_inr": 55990,
    "highest_recorded_inr": 55990,
-   "records": 10,
+   "records": 12,
    "stores": [
     {
      "store": "Bitkart",
      "price_inr": 55990,
-     "day": "2026-12-28",
+     "day": "2026-12-30",
      "url": "https://bitkart.com/collections/rams/products/viper-venom-rgb-ddr5-32gb-16x2-6000mhz-cl30-ram-amd-expo",
      "stock": "in stock"
     }
    ]
   }
  ],
- "records": 8595,
+ "records": 10946,
  "note": "Real recorded prices from Indian stores. Every price has a store and a date. No affiliate links.",
  "freshness": {
-  "checked_today": 1222,
+  "checked_today": 1082,
   "oldest_last_checked": "2026-12-19"
  },
  "category": "RAM"

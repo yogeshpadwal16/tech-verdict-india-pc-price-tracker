@@ -50,6 +50,13 @@ MAX_RETRIES = 1            # on 429/5xx/network, exponential backoff
 DOMAIN_FAIL_LIMIT = 4
 
 
+def atomic_write_json(path, obj):
+    """Write via temp file + rename so a killed run never truncates data."""
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    tmp.write_text(json.dumps(obj, indent=1))
+    tmp.replace(path)
+
+
 def today_ist():
     return datetime.datetime.now(IST).date().isoformat()
 
@@ -70,13 +77,15 @@ def is_product_url(url):
 
 
 def fetch(url):
+    if not url.lower().startswith("https://"):
+        raise ValueError("https-only fetch")
     """GET with retries/backoff. Returns (status, text) or raises."""
     last_err = None
     for attempt in range(MAX_RETRIES + 1):
         try:
             req = urllib.request.Request(url, headers=UA)
             with urllib.request.urlopen(req, timeout=TIMEOUT_S) as resp:
-                raw = resp.read()
+                raw = resp.read(3_000_000)
                 if resp.headers.get("Content-Encoding") == "gzip":
                     raw = gzip.decompress(raw)
                 return resp.status, raw.decode("utf-8", "ignore")
@@ -103,20 +112,39 @@ def shopify_json_url(url):
 
 
 def parse_shopify(text):
-    """Shopify .js: price in paise, available bool, title."""
+    """Shopify .js: price in paise, available bool, title.
+
+    Stock is never invented: "in" requires an explicit available=true on
+    a variant (or the product when it has no variants). Missing/unknown
+    availability returns stock=None so the caller skips the record.
+    """
     try:
         d = json.loads(text)
     except Exception:
         return None
     if not isinstance(d, dict) or "price" not in d:
         return None
+    title = d.get("title", "")
     variants = d.get("variants") or []
-    avail = [v for v in variants if v.get("available")]
-    if variants and not avail:
-        return {"price": None, "stock": "out", "title": d.get("title", "")}
-    price_paise = (avail[0]["price"] if avail else d["price"])
-    return {"price": round(price_paise / 100), "stock": "in",
-            "title": d.get("title", "")}
+    if variants:
+        avail = [v for v in variants if v.get("available") is True]
+        if not avail:
+            if all(v.get("available") is False for v in variants):
+                return {"price": None, "stock": "out", "title": title}
+            return {"price": None, "stock": None, "title": title}
+        prices = {v.get("price") for v in avail if v.get("price") is not None}
+        if len(prices) != 1:
+            # Several available variants at different prices: the exact
+            # tracked variant cannot be identified from this payload.
+            return {"price": None, "stock": None, "title": title}
+        return {"price": round(prices.pop() / 100), "stock": "in",
+                "title": title}
+    if d.get("available") is True:
+        return {"price": round(d["price"] / 100), "stock": "in",
+                "title": title}
+    if d.get("available") is False:
+        return {"price": None, "stock": "out", "title": title}
+    return {"price": None, "stock": None, "title": title}
 
 
 def _walk_jsonld(node, out):
@@ -144,6 +172,9 @@ def parse_jsonld(html):
         offers = prod.get("offers") or {}
         if isinstance(offers, list):
             offers = offers[0] if offers else {}
+        cur = str(offers.get("priceCurrency", "INR")).upper()
+        if cur not in ("INR", "RS", "₹"):
+            continue
         price = offers.get("price") or offers.get("lowPrice")
         if price is None:
             continue
@@ -229,6 +260,12 @@ def title_matches(part, title):
     if digit_toks:
         hit = sum(1 for t in digit_toks if t in tt)
         if hit / len(digit_toks) < 0.6:
+            return False
+    # Discriminating variant tokens must match exactly (Ti vs non-Ti etc.)
+    disc = {"ti", "super", "xt", "xtx", "x3d", "gre", "oc"}
+    if {t for t in toks if t in disc} != {t for t in tt if t in disc}:
+        # only fail when part has a discriminating token title lacks
+        if {t for t in toks if t in disc} - tt:
             return False
     return sum(1 for t in toks if t in tt) / len(toks) >= 0.5
 
@@ -368,8 +405,7 @@ def main():
             # never loses them (they stay valid dated records).
             if new_records and not args.dry_run:
                 records.extend(new_records)
-                (ROOT / "data" / "prices.json").write_text(
-                    json.dumps(records, indent=1))
+                atomic_write_json(ROOT / "data" / "prices.json", records)
                 total_appended += len(new_records)
                 print(f"  checkpoint: appended {len(new_records)}", flush=True)
                 new_records = []
@@ -399,7 +435,7 @@ def main():
 
     if new_records and not args.dry_run:
         records.extend(new_records)
-        (ROOT / "data" / "prices.json").write_text(json.dumps(records, indent=1))
+        atomic_write_json(ROOT / "data" / "prices.json", records)
         total_appended += len(new_records)
         print(f"appended {total_appended} verified records for {today}")
     elif args.dry_run:

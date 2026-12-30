@@ -1,18 +1,18 @@
 /* Tech Verdict India PC Price Tracker — service worker.
    App shell + price data: stale-while-revalidate, so the tracker opens
    instantly and works offline, then refreshes in the background. */
-const VERSION = 'tvi-pwa-v25';
+const VERSION = 'tvi-pwa-v41';
 const SHELL_CACHE = VERSION + '-shell';
 const RUNTIME_CACHE = VERSION + '-runtime';
 /* Precache only the small shell. Large install icons and price data are
    cached at runtime when actually fetched, so first install does not
    download ~450KB of icons nobody may ever install with. */
 const SHELL = [
-  './',
   './index.html',
   './offline.html',
   './manifest.webmanifest',
-  './logo-round.png'
+  './logo-round-v2.png',
+  './icon-192-v4.png'
 ];
 
 self.addEventListener('install', (event) => {
@@ -37,7 +37,7 @@ self.addEventListener('activate', (event) => {
 /* Serve from cache immediately, refresh the cache from the network. */
 function staleWhileRevalidate(request) {
   return caches.open(RUNTIME_CACHE).then((cache) =>
-    cache.match(request).then((cached) => {
+    cache.match(request).then((rt) => (rt ? rt : caches.match(request, { ignoreSearch: true }))).then((cached) => {
       const network = fetch(request).then((response) => {
         if (response && response.ok) cache.put(request, response.clone());
         return response;
@@ -57,12 +57,21 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(
       fetch(request)
         .then((response) => {
-          const copy = response.clone();
-          caches.open(SHELL_CACHE).then((cache) => cache.put('./index.html', copy));
+          const path = url.pathname;
+          const isHome = path.endsWith('/') || path.endsWith('/index.html');
+          if (response && response.ok && isHome) {
+            const copy = response.clone();
+            caches.open(SHELL_CACHE).then((cache) => cache.put('./index.html', copy));
+          }
           return response;
         })
-        .catch(() => caches.match('./index.html', { ignoreSearch: true })
-          .then((cached) => cached || caches.match('./offline.html')))
+        .catch(() => {
+          const path = url.pathname;
+          const isHome = path.endsWith('/') || path.endsWith('/index.html');
+          if (!isHome) return caches.match('./offline.html');
+          return caches.match('./index.html', { ignoreSearch: true })
+            .then((cached) => cached || caches.match('./offline.html'));
+        })
     );
     return;
   }
