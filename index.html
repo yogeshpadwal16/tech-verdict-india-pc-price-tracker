@@ -105,7 +105,7 @@ main{padding-top:6px;padding-bottom:20px}
 body.dark .iconbtn{background:var(--surface2);color:var(--ink);border:1px solid var(--line)}
 .wordmark{font-weight:800;letter-spacing:-.02em;white-space:nowrap;font-size:16px;line-height:1;display:flex;align-items:center;gap:6px}
 .sp{flex:none;width:4px}
-.iconbtn{border:0;background:var(--surface);color:var(--ink);border-radius:50%;box-shadow:0 2px 10px rgba(0,0,0,.07);cursor:pointer;font-size:16px;flex:none;display:grid;place-items:center;width:44px;height:44px}
+.iconbtn{border:0;background:var(--surface);color:var(--ink);border-radius:50%;box-shadow:0 2px 10px rgba(0,0,0,.07);cursor:pointer;font-size:16px;flex:none;display:grid;place-items:center;width:34px;height:44px}
 .top img.logo{border-radius:50%;flex:none;box-shadow:0 4px 14px rgba(120,90,20,.30);width:40px;height:40px;object-fit:cover}
 .logolink{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex:none;min-width:0}
 .langsel{border:0;background:var(--surface);color:var(--ink);border-radius:999px;box-shadow:0 2px 10px rgba(0,0,0,.07);font-size:13.5px;font-weight:800;flex:none;font-family:inherit;height:44px;width:auto;min-width:0;padding-top:0;padding-bottom:0;appearance:none;-webkit-appearance:none;-moz-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1.5 1.75 6 6.25 10.5 1.75' fill='none' stroke='%2396690a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;cursor:pointer;background-position:right 12px center;background-size:10px 7px;padding-left:14px;padding-right:32px!important;line-height:1.25}
@@ -2109,28 +2109,28 @@ footer.wrap .disclosure{color:#8F8266;font-size:12.5px;line-height:1.65;margin:0
 <!-- Happy New Year 2027 banner v2 — editorial card matching site identity (auto-expires 7 Jan 2027 IST) -->
 <div id="nyBanner" role="region" aria-label="New Year greeting" hidden>
   <style>
-    #nyBanner{max-width:1240px;margin:18px auto 2px;padding:0 var(--edge,24px);font-family:Inter,system-ui,sans-serif}
-    #nyBanner .ny-card{position:relative;display:flex;align-items:center;gap:clamp(18px,4vw,56px);overflow:hidden;border:1px solid color-mix(in srgb,var(--bronze,var(--gold,#a87b24)) 34%,transparent);border-radius:24px;padding:clamp(20px,3.4vw,34px) clamp(22px,4vw,44px);background:radial-gradient(620px 240px at 88% -40%,rgba(232,179,75,.20),transparent 62%),radial-gradient(420px 200px at -6% 120%,rgba(232,179,75,.12),transparent 60%),var(--surface,#fffdf8);box-shadow:0 18px 44px rgba(90,70,20,.10)}
-    #nyBanner .ny-card::before{content:"";position:absolute;inset:7px;border:1px solid color-mix(in srgb,var(--bronze,var(--gold,#a87b24)) 18%,transparent);border-radius:18px;pointer-events:none}
-    #nyBanner .ny-copy{position:relative;min-width:0}
-    #nyBanner .ny-kicker{display:flex;align-items:center;gap:10px;font-size:11px;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:var(--bronze,var(--gold-strong,#86600f))}
+    #nyBanner{max-width:1240px;margin:14px auto 0;padding:0 var(--edge,24px);font-family:Inter,system-ui,sans-serif}
+    #nyBanner .ny-card{position:relative;display:flex;align-items:center;gap:clamp(14px,3vw,36px);overflow:hidden;border:1px solid color-mix(in srgb,var(--bronze,var(--gold,#a87b24)) 34%,transparent);border-radius:16px;padding:11px clamp(18px,3vw,28px);background:radial-gradient(620px 240px at 88% -40%,rgba(232,179,75,.20),transparent 62%),radial-gradient(420px 200px at -6% 120%,rgba(232,179,75,.12),transparent 60%),var(--surface,#fffdf8);box-shadow:0 18px 44px rgba(90,70,20,.10)}
+    #nyBanner .ny-card::before{content:"";position:absolute;inset:5px;border:1px solid color-mix(in srgb,var(--bronze,var(--gold,#a87b24)) 18%,transparent);border-radius:14px;pointer-events:none}
+    #nyBanner .ny-copy{position:relative;min-width:0;display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 16px}
+    #nyBanner .ny-kicker{display:none;align-items:center;gap:10px;font-size:10px;font-weight:700;letter-spacing:.30em;text-transform:uppercase;color:var(--bronze,var(--gold-strong,#86600f))}
     #nyBanner .ny-kicker::after{content:"";height:1px;width:44px;background:linear-gradient(90deg,var(--bronze,var(--gold,#a87b24)),transparent)}
-    #nyBanner .ny-title{margin:8px 0 6px;font-family:Fraunces,Georgia,serif;font-size:clamp(30px,4.6vw,46px);font-weight:600;line-height:1.04;letter-spacing:-.01em;color:var(--ink,#221d15)}
+    #nyBanner .ny-title{margin:0;font-family:Fraunces,Georgia,serif;font-size:clamp(20px,2.4vw,24px);white-space:nowrap;font-weight:600;line-height:1.04;letter-spacing:-.01em;color:var(--ink,#221d15)}
     #nyBanner .ny-title em{font-style:italic;background:linear-gradient(92deg,#96690a,#e8b34b 55%,#b8860b);-webkit-background-clip:text;background-clip:text;color:transparent}
-    #nyBanner .ny-sub{margin:0;max-width:52ch;font-size:clamp(13px,1.7vw,15px);line-height:1.55;color:var(--muted,#655c4c)}
+    #nyBanner .ny-sub{margin:0;max-width:58ch;font-size:12.5px;line-height:1.4;color:var(--muted,#655c4c)}
     #nyBanner .ny-sub b{color:var(--ink,#221d15);font-weight:600}
-    #nyBanner .ny-year{position:relative;margin-left:auto;text-align:center;flex:none;padding-left:clamp(16px,3vw,40px);border-left:1px solid color-mix(in srgb,var(--bronze,var(--gold,#a87b24)) 26%,transparent)}
-    #nyBanner .ny-num{font-family:Fraunces,Georgia,serif;font-size:clamp(44px,6.5vw,72px);font-weight:600;line-height:1;background:linear-gradient(160deg,#c9962e,#f5d98b 48%,#96690a 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
-    #nyBanner .ny-verdict{margin-top:8px;font-size:10.5px;font-weight:700;letter-spacing:.30em;color:var(--muted,#655c4c);white-space:nowrap}
-    #nyBanner .ny-close{position:absolute;top:12px;right:12px;width:30px;height:30px;border-radius:50%;border:1px solid var(--line,rgba(60,45,10,.14));background:transparent;color:var(--muted,#655c4c);font-size:15px;line-height:1;cursor:pointer;transition:color .2s,border-color .2s,background .2s}
+    #nyBanner .ny-year{position:relative;margin-left:auto;text-align:center;flex:none;display:flex;align-items:baseline;gap:12px;padding-left:clamp(14px,2.4vw,28px);border-left:1px solid color-mix(in srgb,var(--bronze,var(--gold,#a87b24)) 26%,transparent)}
+    #nyBanner .ny-num{font-family:Fraunces,Georgia,serif;font-size:clamp(26px,3vw,32px);font-weight:600;line-height:1;background:linear-gradient(160deg,#c9962e,#f5d98b 48%,#96690a 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    #nyBanner .ny-verdict{margin-top:0;font-size:9.5px;font-weight:700;letter-spacing:.30em;color:var(--muted,#655c4c);white-space:nowrap}
+    #nyBanner .ny-close{position:absolute;top:9px;right:9px;width:26px;height:26px;border-radius:50%;border:1px solid var(--line,rgba(60,45,10,.14));background:transparent;color:var(--muted,#655c4c);font-size:15px;line-height:1;cursor:pointer;transition:color .2s,border-color .2s,background .2s}
     #nyBanner .ny-close:hover{color:var(--ink,#221d15);border-color:var(--bronze,var(--gold,#a87b24));background:rgba(232,179,75,.10)}
-    @media(max-width:640px){#nyBanner .ny-card{flex-direction:column;align-items:flex-start;gap:14px}#nyBanner .ny-year{margin-left:0;padding-left:0;border-left:0;display:flex;align-items:baseline;gap:14px}#nyBanner .ny-num{font-size:40px}#nyBanner .ny-verdict{margin-top:0}}
+    @media(max-width:640px){#nyBanner .ny-card{gap:10px;padding:10px 36px 10px 16px}#nyBanner .ny-copy{flex-direction:column;gap:1px}#nyBanner .ny-title{font-size:19px}#nyBanner .ny-year{display:none}#nyBanner .ny-sub{font-size:11.5px}}
   </style>
   <div class="ny-card">
     <div class="ny-copy">
       <div class="ny-kicker">Tech Verdict India</div>
       <div class="ny-title">Happy New Year, <em>2027.</em></div>
-      <p class="ny-sub">Wishing you a year of <b>smart buys and honest prices</b> — every price sourced, dated and decoded, so you never overpay. Thank you for trusting the verdict.</p>
+      <p class="ny-sub">A year of <b>smart buys and honest prices</b> — sourced, dated, decoded. Thank you for trusting the verdict.</p>
     </div>
     <div class="ny-year" aria-hidden="true">
       <div class="ny-num">2027</div>
