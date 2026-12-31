@@ -2136,12 +2136,12 @@ footer.wrap .disclosure{color:#8F8266;font-size:12.5px;line-height:1.65;margin:0
       <div class="ny-num">2027</div>
       <div class="ny-verdict">BUY · WAIT · SKIP</div>
     </div>
-    <button class="ny-close" type="button" aria-label="Dismiss New Year banner" onclick="try{localStorage.setItem('tvi-ny2027','off')}catch(e){}document.getElementById('nyBanner').remove()">×</button>
+    <button class="ny-close" type="button" aria-label="Dismiss New Year banner" onclick="try{localStorage.setItem('tvi-ny2027-slim','off')}catch(e){}document.getElementById('nyBanner').remove()">×</button>
   </div>
   <script>
     (function(){var b=document.getElementById('nyBanner');
       var expired=Date.now()>new Date('2027-01-07T23:59:59+05:30').getTime();
-      var off=false;try{off=localStorage.getItem('tvi-ny2027')==='off'}catch(e){}
+      var off=false;try{off=localStorage.getItem('tvi-ny2027-slim')==='off'}catch(e){}
       if(expired||off){b.remove()}else{b.hidden=false}})();
   </script>
 </div>
