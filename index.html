@@ -37,7 +37,19 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700;800&family=Noto+Sans+Devanagari:wght@400;600;700;800&display=swap" rel="stylesheet">
-<script>try{var d=localStorage.getItem("tvi-dark");if(d==="1")document.documentElement.classList.add("darkpre");var l=localStorage.getItem("tvi-lang");if(l)document.documentElement.lang=l+"-IN";}catch(e){}</script>
+<script>
+(function(){
+  var d=null;
+  try{d=localStorage.getItem("tvi-dark");}catch(e){}
+  // A saved choice wins; otherwise follow the system without storing a choice.
+  var dark=d==="1"||(d!=="0"&&typeof window.matchMedia==="function"&&window.matchMedia("(prefers-color-scheme: dark)").matches);
+  if(dark){
+    document.documentElement.classList.add("darkpre");
+    document.querySelector('meta[name="theme-color"]').setAttribute('content','#161310');
+  }
+  try{var l=localStorage.getItem("tvi-lang");if(l)document.documentElement.lang=l+"-IN";}catch(e){}
+})();
+</script>
 <style>
 /* ============================================================
    Tech Verdict India — PC Price Tracker · design system
@@ -4663,7 +4675,7 @@ function syncDarkBtn(){const d=document.body.classList.contains('dark');document
 function toggleDark(){document.body.classList.toggle('dark');const d=document.body.classList.contains('dark');try{localStorage.setItem('tvi-dark',d?'1':'0');}catch(e){}syncDarkBtn();}
 function shareSite(){const u=location.href;if(navigator.share)navigator.share({title:'Tech Verdict India PC Price Tracker',url:u}).catch(()=>{});else window.open('https://wa.me/?text='+encodeURIComponent('Tech Verdict India PC Price Tracker '+u),'_blank');}
 function sharePart(idx){const p=PARTS[idx];const t=p.part+' — '+fmt(p.latest.price_inr)+' | Tech Verdict India PC Price Tracker '+location.href;window.open('https://wa.me/?text='+encodeURIComponent(t),'_blank');}
-try{const _d=localStorage.getItem('tvi-dark');if(_d==='1')document.body.classList.add('dark');else document.documentElement.classList.remove('darkpre');}catch(e){} syncDarkBtn();
+document.body.classList.toggle('dark',document.documentElement.classList.contains('darkpre'));syncDarkBtn();
 function setCat(c,el){activeCat=c;document.querySelectorAll('#chips .chip').forEach(x=>{const on=x===el;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false');});render(true);}
 function setDDR(d,el){
   activeDDR=d;
