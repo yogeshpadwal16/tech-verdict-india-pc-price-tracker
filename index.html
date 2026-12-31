@@ -2110,20 +2110,20 @@ footer.wrap .disclosure{color:#8F8266;font-size:12.5px;line-height:1.65;margin:0
 <div id="nyBanner" role="region" aria-label="New Year greeting" hidden>
   <style>
     #nyBanner{max-width:1240px;margin:14px auto 0;padding:0 var(--edge,24px);font-family:Inter,system-ui,sans-serif}
-    #nyBanner .ny-card{position:relative;display:flex;align-items:center;gap:clamp(14px,3vw,36px);overflow:hidden;border:1px solid color-mix(in srgb,var(--bronze,var(--gold,#a87b24)) 34%,transparent);border-radius:16px;padding:11px clamp(18px,3vw,28px);background:radial-gradient(620px 240px at 88% -40%,rgba(232,179,75,.20),transparent 62%),radial-gradient(420px 200px at -6% 120%,rgba(232,179,75,.12),transparent 60%),var(--surface,#fffdf8);box-shadow:0 18px 44px rgba(90,70,20,.10)}
-    #nyBanner .ny-card::before{content:"";position:absolute;inset:5px;border:1px solid color-mix(in srgb,var(--bronze,var(--gold,#a87b24)) 18%,transparent);border-radius:14px;pointer-events:none}
+    #nyBanner .ny-card{position:relative;display:flex;align-items:center;gap:clamp(14px,3vw,36px);overflow:hidden;border:1px solid rgba(232,179,75,.55);border-radius:16px;padding:11px clamp(18px,3vw,28px);background:radial-gradient(560px 220px at 90% -60%,rgba(232,179,75,.34),transparent 62%),radial-gradient(380px 180px at -4% 130%,rgba(232,179,75,.16),transparent 60%),linear-gradient(100deg,#2a1e0e 0%,#1c1408 55%,#241a0d 100%);box-shadow:0 16px 38px rgba(40,28,6,.28)}
+    #nyBanner .ny-card::before{content:"";position:absolute;inset:5px;border:1px solid rgba(245,217,139,.22);border-radius:14px;pointer-events:none}
     #nyBanner .ny-copy{position:relative;min-width:0;display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 16px}
     #nyBanner .ny-kicker{display:none;align-items:center;gap:10px;font-size:10px;font-weight:700;letter-spacing:.30em;text-transform:uppercase;color:var(--bronze,var(--gold-strong,#86600f))}
     #nyBanner .ny-kicker::after{content:"";height:1px;width:44px;background:linear-gradient(90deg,var(--bronze,var(--gold,#a87b24)),transparent)}
-    #nyBanner .ny-title{margin:0;font-family:Fraunces,Georgia,serif;font-size:clamp(20px,2.4vw,24px);white-space:nowrap;font-weight:600;line-height:1.04;letter-spacing:-.01em;color:var(--ink,#221d15)}
+    #nyBanner .ny-title{margin:0;font-family:Fraunces,Georgia,serif;font-size:clamp(20px,2.4vw,24px);white-space:nowrap;font-weight:600;line-height:1.04;letter-spacing:-.01em;color:#fff7e8}
     #nyBanner .ny-title em{font-style:italic;background:linear-gradient(92deg,#96690a,#e8b34b 55%,#b8860b);-webkit-background-clip:text;background-clip:text;color:transparent}
-    #nyBanner .ny-sub{margin:0;max-width:58ch;font-size:12.5px;line-height:1.4;color:var(--muted,#655c4c)}
-    #nyBanner .ny-sub b{color:var(--ink,#221d15);font-weight:600}
-    #nyBanner .ny-year{position:relative;margin-left:auto;text-align:center;flex:none;display:flex;align-items:baseline;gap:12px;padding-left:clamp(14px,2.4vw,28px);border-left:1px solid color-mix(in srgb,var(--bronze,var(--gold,#a87b24)) 26%,transparent)}
+    #nyBanner .ny-sub{margin:0;max-width:58ch;font-size:12.5px;line-height:1.4;color:#d8c9a8}
+    #nyBanner .ny-sub b{color:#f5d98b;font-weight:600}
+    #nyBanner .ny-year{position:relative;margin-left:auto;text-align:center;flex:none;display:flex;align-items:baseline;gap:12px;padding-left:clamp(14px,2.4vw,28px);border-left:1px solid rgba(245,217,139,.30)}
     #nyBanner .ny-num{font-family:Fraunces,Georgia,serif;font-size:clamp(26px,3vw,32px);font-weight:600;line-height:1;background:linear-gradient(160deg,#c9962e,#f5d98b 48%,#96690a 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
-    #nyBanner .ny-verdict{margin-top:0;font-size:9.5px;font-weight:700;letter-spacing:.30em;color:var(--muted,#655c4c);white-space:nowrap}
-    #nyBanner .ny-close{position:absolute;top:9px;right:9px;width:26px;height:26px;border-radius:50%;border:1px solid var(--line,rgba(60,45,10,.14));background:transparent;color:var(--muted,#655c4c);font-size:15px;line-height:1;cursor:pointer;transition:color .2s,border-color .2s,background .2s}
-    #nyBanner .ny-close:hover{color:var(--ink,#221d15);border-color:var(--bronze,var(--gold,#a87b24));background:rgba(232,179,75,.10)}
+    #nyBanner .ny-verdict{margin-top:0;font-size:9.5px;font-weight:700;letter-spacing:.30em;color:#b7a98c;white-space:nowrap}
+    #nyBanner .ny-close{position:absolute;top:9px;right:9px;width:26px;height:26px;border-radius:50%;border:1px solid rgba(245,217,139,.45);background:rgba(255,247,232,.06);color:#f5d98b;font-size:15px;line-height:1;cursor:pointer;transition:color .2s,border-color .2s,background .2s}
+    #nyBanner .ny-close:hover{color:#fff7e8;border-color:#e8b34b;background:rgba(232,179,75,.22)}
     @media(max-width:640px){#nyBanner .ny-card{gap:10px;padding:10px 36px 10px 16px}#nyBanner .ny-copy{flex-direction:column;gap:1px}#nyBanner .ny-title{font-size:19px}#nyBanner .ny-year{display:none}#nyBanner .ny-sub{font-size:11.5px}}
   </style>
   <div class="ny-card">
@@ -2136,12 +2136,12 @@ footer.wrap .disclosure{color:#8F8266;font-size:12.5px;line-height:1.65;margin:0
       <div class="ny-num">2027</div>
       <div class="ny-verdict">BUY · WAIT · SKIP</div>
     </div>
-    <button class="ny-close" type="button" aria-label="Dismiss New Year banner" onclick="try{localStorage.setItem('tvi-ny2027-slim','off')}catch(e){}document.getElementById('nyBanner').remove()">×</button>
+    <button class="ny-close" type="button" aria-label="Dismiss New Year banner" onclick="try{localStorage.setItem('tvi-ny2027-dark','off')}catch(e){}document.getElementById('nyBanner').remove()">×</button>
   </div>
   <script>
     (function(){var b=document.getElementById('nyBanner');
       var expired=Date.now()>new Date('2027-01-07T23:59:59+05:30').getTime();
-      var off=false;try{off=localStorage.getItem('tvi-ny2027-slim')==='off'}catch(e){}
+      var off=false;try{off=localStorage.getItem('tvi-ny2027-dark')==='off'}catch(e){}
       if(expired||off){b.remove()}else{b.hidden=false}})();
   </script>
 </div>
