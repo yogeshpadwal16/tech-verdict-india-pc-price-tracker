@@ -162799,5 +162799,4084 @@
   "price_inr": 170427,
   "day": "2027-01-01",
   "stock": "in stock"
+ },
+ {
+  "category": "GPU",
+  "brand": "Colorful",
+  "part": "Colorful iGame RTX 5060 Ti Ultra W DUO OC 16GB GDDR7 Graphics Card (White)",
+  "source": "ModxComputers",
+  "url": "https://modxcomputers.com/product/igame-rtx-5060-ti-ultra-w-duo-oc-16gb-v-gddr7/",
+  "specs": "RTX 5060 Ti, 16GB GDDR7, white",
+  "image": "https://hanoicomputercdn.com/media/product/90477_card_man_hinh_colorful_igame_rtx_5060_ti_ultra_w_duo_oc_16gb_v__1_.jpg",
+  "price_inr": 93565,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "SSD",
+  "brand": "MSI",
+  "part": "MSI Spatium M450 1TB PCIe Gen4 NVMe SSD",
+  "source": "ADS Store",
+  "url": "https://adsstore.in/product/msi-spatium-m450-1tb-pcie-4-0-nvme-m-2-v1-ssd/",
+  "specs": {
+   "capacity": "1TB",
+   "interface": "M.2 2280 NVMe PCIe Gen4x4",
+   "read": "3400 MB/s",
+   "write": "2400 MB/s",
+   "tbw": "350TBW",
+   "model": "S78-440L0M0-P83"
+  },
+  "image": "https://images.morele.net/i1064/12599077_2_i1064.jpg",
+  "price_inr": 14999,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "SilverStone",
+  "part": "SilverStone DA750 Gold 750W",
+  "source": "ADS Store",
+  "url": "https://adsstore.in/product/silverstone-da750-gold-80-plus-gold-750w-fully-modular-atx-power-supply/",
+  "specs": "750W, 80 Plus Gold, fully modular ATX, model SST-DA750-G",
+  "image": "https://www.primeabgb.com/wp-content/uploads/2026/09/SilverStone-DA750-Gold-80-PLUS-Gold-750W-fully-modular-ATX-power-supply-SST-DA750-G.jpg",
+  "price_inr": 7899,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "Antec",
+  "part": "Antec Atom B650 650W 80 Plus Bronze",
+  "source": "Aadinath Peripherals",
+  "url": "https://aadinathperipheral.com/product/antec-atom-b650-650w-80-plus-bronze/",
+  "specs": "ATOM-B650, 650W ATX non-modular, 80 PLUS Bronze, Active PFC, 120mm fan with Thermal Manager, flat cables, 2x PCIe 6+2-pin, 5x SATA, OPP/OVP/UVP/SCP protection, 140x150x86mm, 3-year warranty",
+  "image": "https://vishalperipherals.com/cdn/shop/files/61O267FTBeL._SL1000.jpg?v=1763635709",
+  "price_inr": 4158,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "Antec",
+  "part": "Antec G650 650W Gold",
+  "source": "Aadinath Peripherals",
+  "url": "https://aadinathperipheral.com/product/antec-g650-650w-gold-semi-modular/",
+  "specs": {
+   "Efficiency": "80 Plus Gold",
+   "Wattage": "650W"
+  },
+  "image": "https://img.modxcomputers.com/modx/1753702237166-Antec-G650-650-Watt-80-Plus-Gold-Semi-Modular.webp",
+  "price_inr": 5292,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "Corsair",
+  "part": "Corsair CX750 750W Bronze",
+  "source": "Aadinath Peripherals",
+  "url": "https://aadinathperipheral.com/product/corsair-cx750-750w-80-plus-bronze/",
+  "specs": "750W, 80 Plus Bronze, non-modular, ATX",
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Power-Supply-Units/CP-9020015-NA/Gallery/CX750_02.webp",
+  "price_inr": 6049,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "Corsair",
+  "part": "Corsair RM1000e",
+  "source": "Aadinath Peripherals",
+  "url": "https://aadinathperipheral.com/product/corsair-rm1000e-1000w-gold-fully/",
+  "specs": "1000W, Cybenetics Gold, fully modular, ATX 3.1, PCIe 5.1, native 600W 12V-2x6, 120mm rifle-bearing fan",
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_85,h_1100,w_1100,f_auto/products/Power-Supply-Units/base-rme-series-2023-psu-config/Gallery/1000W/RM1000e_13.webp",
+  "price_inr": 15120,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "Corsair",
+  "part": "Corsair RM650e 650W Gold",
+  "source": "Aadinath Peripherals",
+  "url": "https://aadinathperipheral.com/product/corsair-rm650e-650w-gold-fully/",
+  "specs": "650W, Gold efficiency, fully modular, ATX 3.1, native 12V-2x6",
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_85,h_1920,w_1920,f_auto/products/rme-series-2025/Gallery/CP-9020302-NA_01.webp",
+  "price_inr": 8859,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "MSI",
+  "part": "MAG A850GN PCIE5 Gold ATX 3.1",
+  "source": "Aadinath Peripherals",
+  "url": "https://aadinathperipheral.com/product/msi-mag-a850gn-pcie5-850w-power/",
+  "specs": {
+   "wattage": 850,
+   "rating": "80 Plus Gold",
+   "modular": "Non-Modular"
+  },
+  "image": "https://storage-asset.msi.com/event/2022/cnd/first-power-supply-unit-for-atx-3-pcie-5/images/msi-mag_a850gn_a750gn_pcie5-3d1.png",
+  "price_inr": 8688,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI B760M Gaming Plus WiFi DDR5",
+  "source": "Aadinath Peripherals",
+  "url": "https://aadinathperipheral.com/product/msi-b760m-gaming-plus-wifi-ddr5/",
+  "specs": "LGA1700 / B760 / DDR5 / Micro-ATX",
+  "image": "https://www.lanbay.ru/_next/image?url=https%3A%2F%2Flanbay.ru%2Fstatic%2F3logic%2F1793147538578-253465-3.jpg&w=828&q=75",
+  "price_inr": 17199,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "MSI",
+  "part": "MSI MAG A500N-H 500W",
+  "source": "Aadinath Peripherals",
+  "url": "https://aadinathperipheral.com/product/msi-mag-a500n-h-500w-power-supply/",
+  "specs": "500W \u00b7 ATX \u00b7 Non-Modular \u00b7 Active PFC \u00b7 120mm Fan",
+  "image": "https://storage-asset.msi.com/global/picture/product/product_1728895456d393919bb04bd5e66fb71032447fd8eb.webp",
+  "price_inr": 3188,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "MSI",
+  "part": "MSI MAG A750GN PCIE5 750W Gold",
+  "source": "Aadinath Peripherals",
+  "url": "https://aadinathperipheral.com/product/msi-mag-a750gn-pcie5-750w-power/",
+  "specs": "750W \u00b7 80 Plus Gold \u00b7 ATX 3.1 \u00b7 PCIe 5.1 \u00b7 Non-Modular \u00b7 120mm Fan",
+  "image": "https://storage-asset.msi.com/global/picture/product/product_1726809510324cb806b750e9690385bf359f4f2458.webp",
+  "price_inr": 7438,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "MSI",
+  "part": "MSI MAG A850GL PCIE5",
+  "source": "Aadinath Peripherals",
+  "url": "https://aadinathperipheral.com/product/msi-mag-a850gl-pcie5-850w-power/",
+  "specs": "850W, 80 Plus Gold, fully modular, ATX 3.1, PCIe 5.1, flat black cables (black model, not White)",
+  "image": "https://tw-store.msi.com/cdn/shop/files/1024_159a70a8-43ce-4b07-b79b-4757985bb1e1.png?crop=center&height=1200&v=1718695136&width=1200",
+  "price_inr": 9875,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "DeepCool",
+  "part": "DeepCool CG590 MESH 2F, 2 ARGB Fans, ATX Cabinet (Black)",
+  "source": "Aashirwad Computers",
+  "url": "https://aashirwadcomputers.in/product/deepcool-cg590-mesh-2f-cabinet/",
+  "specs": {
+   "form_factor": "ATX",
+   "fans": "2 ARGB",
+   "color": "Black"
+  },
+  "image": "https://img.modxcomputers.com/modx-images/1790662318089-01.avif",
+  "price_inr": 7749,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI B860M Gaming Plus WiFi6E",
+  "source": "Aashirwad Computers",
+  "url": "https://aashirwadcomputers.in/product/msi-b860m-gaming-plus-wifi6e-lga1851-micro-atx-motherboard/",
+  "specs": "LGA1851, Intel B860, Micro-ATX, DDR5, Wi-Fi 6E, 5G LAN, PCIe 5.0, triple M.2",
+  "image": "https://storage-asset.msi.com/global/picture/image/feature/mb/B860/b860m-gaming-plus-wifi6e/cooling/msi-b860m-gaming-plus-wifi6e-cooling-mb.png",
+  "price_inr": 17999,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI MAG B550 Tomahawk WiFi",
+  "source": "Aashirwad Computers",
+  "url": "https://aashirwadcomputers.in/product/msi-mag-b550-tomahawk-wifi-am4-atx-motherboard/",
+  "specs": "AM4, AMD B550, ATX, DDR4, Wi-Fi, 2.5GbE LAN, dual M.2",
+  "image": "https://storage-asset.msi.com/global/picture/product/product_17859195710ae1e3bba74986e0c9b3b11dea9a7809.webp",
+  "price_inr": 19999,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "Antec",
+  "part": "CSK850 PRO Bronze ATX 3.1",
+  "source": "Antec India",
+  "url": "https://antecindia.in/products/antec-csk-pro-atx3-1-850w-power-supply-psu",
+  "specs": {
+   "wattage": 850,
+   "rating": "80 Plus Bronze",
+   "modular": "Semi-Modular"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/psant-csk850pro-hg.jpg?v=1752943032",
+  "price_inr": 7935,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Ant Esports",
+  "part": "690 Air ARGB White",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/collections/cabinets/products/ant-esports-690-air-e-atx-mid-tower-argb-gaming-cabinet-white",
+  "specs": "E-ATX mid-tower, mesh front, tempered glass, 3x120mm ARGB front fans, GPU up to 390mm",
+  "image": "https://www.antesportsglobal.com/wp-content/uploads/2023/04/690AirListingWH_4-1.jpg",
+  "price_inr": 7699,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "AOC",
+  "part": "AOC CU34G2XP 34-inch UWQHD 180Hz Curved Gaming Monitor",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/aoc-cu34g2xp-34-inch-uwqhd-180hz-curved-gaming-monitor-bitkart",
+  "specs": {
+   "details": "34-inch 3440x1440 UWQHD curved, 180Hz, Adaptive Sync"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/1_eebfeea5-edc5-4b50-b83a-de04db02dde7.png?v=1777589543",
+  "price_inr": 29900,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASRock",
+  "part": "ASRock B850M Pro RS WiFi",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/collections/motherboard/products/b850m-pro-rs-wifi",
+  "specs": "AM5 Micro-ATX B850, 4x DDR5 up to 8000+ MT/s OC, PCIe Gen5 M.2, Wi-Fi 6E",
+  "image": "https://www.caseking.de/dw/image/v2/BKRR_PRD/on/demandware.static/-/Sites-master-catalog-caseking/default/dwf3172320/images/data/product/MBAR/MBAR-515/MBAR-515_c6e20ffdb983b3d03d4e44b933871f72f5e31d7f.png?sw=672",
+  "price_inr": 15990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASRock",
+  "part": "ASRock B850M Pro-A WiFi Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/b850m-pro-a-wifi-6e-m-atx",
+  "specs": "AM5, AMD B850, Micro-ATX, 8+2+1 phase, 4x DDR5 up to 8000+ MT/s OC, 3x M.2 incl PCIe Gen5, PCIe 5.0 x16, 2.5G LAN, Wi-Fi 6E",
+  "image": "https://mdcomputers.in/image/catalog/motherboard/asrock/b850m-pro-a-wifi/b850m-pro-a-wifi-image-2.webp",
+  "price_inr": 14990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASRock",
+  "part": "ASRock X870 Pro-A WiFi Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/x870-pro-a-wifi",
+  "specs": "AM5, AMD X870, ATX, 16+2+1 phase, DDR5 up to 8000+ MT/s OC, PCIe Gen5 graphics/M.2, 2x USB4 Type-C, 2.5G LAN, Wi-Fi 7",
+  "image": "https://www.alternate.de/p/1200x630/5/6/ASRock_X870_PRO_A_WiFi__Mainboard@@100166865_3.jpg",
+  "price_inr": 22990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASRock",
+  "part": "ASRock X870 Riptide WiFi Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/x870-riptide-wifi",
+  "specs": "AM5, AMD X870, ATX, 14+2+1 phase, DDR5 up to 8000+ MT/s OC, 3x M.2 incl PCIe 5.0, PCIe 5.0 x16, Killer 2.5G LAN, Wi-Fi 7, 2x USB4",
+  "image": "https://thepcshop.co.za/wp-content/uploads/2025/07/X870-RIPTIDEWIFI_ASROCK-X870-RIPTIDE-WIFI-AM5-ATX-4X-DDR5_wr_03.jpg",
+  "price_inr": 28990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASRock",
+  "part": "ASRock X870 Steel Legend WiFi Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/x870-steel-legend-wifi",
+  "specs": {
+   "chipset": "AMD X870",
+   "socket": "AM5",
+   "form_factor": "ATX",
+   "memory": "DDR5 up to 8000+ MT/s (OC)",
+   "wifi": "Wi-Fi 7",
+   "lan": "2.5G LAN",
+   "storage": "3x M.2 incl. PCIe 5.0",
+   "expansion": "PCIe 5.0 x16, 2x USB4 40Gbps"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/asrock-x870-steel-legend-wifi-1.png?v=1796114352",
+  "price_inr": 27990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASRock",
+  "part": "ASRock X870 Taichi Creator WiFi7 Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/x870-taichi-creator-wifi-7",
+  "specs": "AM5, AMD X870, ATX, 18+2+1 phase, DDR5 up to 8000+ MT/s OC, 4x M.2 incl 2x PCIe 5.0, dual PCIe 5.0 x16, 10GbE+5GbE LAN, Wi-Fi 7, 2x USB4",
+  "image": "https://www.cfd.co.jp/webpim/product/image/x/x870-taichi-creator/x870-taichi-creator/x870-taichi-creator__0102.png",
+  "price_inr": 47990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASRock",
+  "part": "ASRock X870E Taichi Lite WiFi",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/x870e-taichi-lite-wifi",
+  "specs": "AM5 AMD X870E E-ATX, Ryzen 9000/8000/7000 support, 24+2+1 power design, DDR5 up to 8200+ MT/s OC, dual PCIe 5.0 x16, 4x M.2 including PCIe 5.0, 6x SATA, 5G LAN, Wi-Fi 7, dual USB4",
+  "image": "https://www.asrock.com/MB/photo/X870E%20Taichi%20Lite(L1).png",
+  "price_inr": 44990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASRock",
+  "part": "ASRock X870E Taichi WiFi Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.in/products/x870e-taichi-wifi",
+  "specs": {
+   "chipset": "X870E",
+   "socket": "AM5"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/asrock-x870e-taichi-1.png?v=1796114488",
+  "price_inr": 50990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASUS",
+  "part": "ASUS B850M-AYW GAMING WIFI",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/collections/motherboard/products/b850m-ayw-gaming-wifi6-m-atx-motherboard",
+  "specs": "AM5 Micro-ATX B850, DDR5 up to 8200+ MT/s OC, PCIe 5.0, Wi-Fi 6, 2.5G LAN",
+  "image": "https://www.pbtech.com/pacific/imgprod/M/B/MBDASU28511__1.jpg?h=4139334681",
+  "price_inr": 13990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASUS",
+  "part": "ASUS Prime X870-P WiFi Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/prime-x870-p-wifi",
+  "specs": "AM5, AMD X870, ATX, DDR5, Wi-Fi (non-CSM version; tracked list has no Prime X870-P WiFi)",
+  "image": "https://admin.dreamwaretech.co.za/files/06ED8539-97B9-8956-3348-AE3F2C0C278B.jpg",
+  "price_inr": 27990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASUS",
+  "part": "ASUS ROG Crosshair X870E Hero WiFi Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.in/products/rog-crosshair-x870e-hero-wifi",
+  "specs": {
+   "chipset": "X870E",
+   "socket": "AM5"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/h732_c069d30e-c9cb-4ee1-a78c-69ea0d308805.png?v=1796113561",
+  "price_inr": 74900,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASUS",
+  "part": "ASUS ROG Maximus Z890 Extreme Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.in/products/rog-maximus-z890-extreme",
+  "specs": {
+   "chipset": "Z890",
+   "socket": "LGA1851"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/h732_af5dc2b1-00e1-4d40-88a1-e96907989c91.png?v=1796112247",
+  "price_inr": 99900,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASUS",
+  "part": "ASUS ROG Maximus Z890 Hero Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.in/products/rog-maximus-z890-hero",
+  "specs": {
+   "chipset": "Z890",
+   "socket": "LGA1851"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/h732_5ed95d5d-f3e1-478c-baf5-ac1267861e7c.png?v=1796112247",
+  "price_inr": 74900,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "ASUS",
+  "part": "ASUS ROG Ryujin III 360 ARGB Extreme 360mm CPU Liquid Cooler",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/rog-ryujin-iii-360-extreme-with-argb-fans",
+  "specs": "360mm AIO liquid cooler, Asetek Emma Gen8 V2 pump, 3.5-inch 640x480 LCD, magnetic ARGB fans, Intel LGA1851/1700/1200/115x + AMD AM5/AM4",
+  "image": "https://cdn.salla.sa/YYqeo/b4022bd2-9c02-4607-8bc2-38b76310d09e-1000x864.66666666667-99DT7Z2mYgK5plR4JHe6k4tzQnpJ0blCGPqfV6tB.jpg",
+  "price_inr": 31990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASUS",
+  "part": "ASUS ROG Strix X870-A Gaming WiFi Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.in/products/rog-strix-x870-a-gaming-wifi",
+  "specs": {
+   "chipset": "X870",
+   "socket": "AM5"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/h732_ab236071-691f-4c3b-abb8-f233a13d5964.png?v=1796113629",
+  "price_inr": 47990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASUS",
+  "part": "ASUS ROG Strix Z890-A Gaming WiFi Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.in/products/rog-strix-z890-a-gaming-wifi",
+  "specs": {
+   "chipset": "Z890",
+   "socket": "LGA1851"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/h732_1bde6671-8fb0-4f3a-9678-f2ca8067c5e9.png?v=1796112315",
+  "price_inr": 43990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASUS",
+  "part": "ASUS ROG Strix Z890-E Gaming WiFi Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.in/products/rog-strix-z890-e-gaming-wifi",
+  "specs": {
+   "chipset": "Z890",
+   "socket": "LGA1851"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/h732_6c2fc7a5-9d36-479f-b92e-1ca1f4770181.png?v=1796112248",
+  "price_inr": 51990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASUS",
+  "part": "ASUS ROG Strix Z890-F Gaming WiFi Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.in/products/rog-strix-z890-f-gaming-wifi",
+  "specs": {
+   "chipset": "Z890",
+   "socket": "LGA1851"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/h732_40ab629a-71df-43f7-ac31-9116fb25b76e.png?v=1796112249",
+  "price_inr": 48990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "ASUS",
+  "part": "ASUS TUF Gaming LC II 360 ARGB CPU Liquid Cooler",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/tuf-gaming-lc-ii-360-argb-all-in-one-liquid-cooler",
+  "specs": {
+   "details": "360mm AIO liquid, 3x120mm ARGB PWM fans, Aura Sync, Intel LGA1851/1700/1200/115x, AMD AM5/AM4"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/w800.png?v=1796284585",
+  "price_inr": 17990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASUS",
+  "part": "ASUS TUF Gaming X870-Plus WiFi Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/tuf-gaming-x870-plus-wifi",
+  "specs": "AM5, AMD X870, ATX, 16+2+1 power stages, DDR5 up to 8000+ MT/s OC, 4x M.2 incl 2x PCIe 5.0, PCIe 5.0 x16, 2.5G LAN, Wi-Fi 7, 2x USB4",
+  "image": "https://img.terabyteshop.com.br/produto/g/placa-mae-asus-tuf-gaming-x870-plus-wifi-chipset-x870-amd-am5-wifi-7-atx-ddr5_210632.jpg",
+  "price_inr": 36990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Thermalright",
+  "part": "AXP-90 X47 Full Copper",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/axp-90-x47-full-copper-low-profile-cpu-air-cooler",
+  "specs": "Low-profile air cooler, 47mm tall, 92mm PWM fan, 4 heat pipes, full copper heatsink",
+  "image": "https://thermalright.com/wp-content/uploads/2021/07/AXP90-X47-FULL-6.png",
+  "price_inr": 7990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Arctic",
+  "part": "Arctic Freezer 36 eSports DUO ARGB CPU Air Cooler (White)",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/arctic-freezer-36-esports-duo-argb-white-cpu-air-cooler-bitkart",
+  "specs": {
+   "details": "Dual-fan push-pull CPU air cooler, ARGB, white"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/1_bf066012-8021-445c-80c6-fa370c90614d.png?v=1769801306",
+  "price_inr": 4990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Arctic",
+  "part": "Arctic Liquid Freezer III Pro 360 ARGB Black",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/arctic-liquid-freezer-iii-360-pro-argb-black-cpu-cooler-bitkart",
+  "specs": "360mm AIO, 38mm radiator, 3x P12 Pro A-RGB 120mm fans 600-3000 RPM, PWM pump 800-2800 RPM, VRM fan, LGA1851/1700, AM5/AM4, 6-year warranty",
+  "image": "https://files.pccasegear.com/images/ACFRE00184A-thumbx.jpg",
+  "price_inr": 11990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "B850 Gaming Pro WIFI6E",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/msi-b850-gaming-pro-wifi6e-amd-b850-am5-atx-motherboard-bitkart",
+  "specs": "AM5, AMD B850, DDR5, ATX, Wi-Fi 6E, 2.5G LAN",
+  "image": "https://storage-asset.msi.com/global/picture/product/product_1755830743e534e5d883e9be27671495d83d803f84.webp",
+  "price_inr": 18990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "Gigabyte",
+  "part": "B850 Gaming X WIFI6E",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/gigabyte-b850-gaming-x-wifi6e-am5-motherboard-bitkart",
+  "specs": "AM5, AMD B850, DDR5, ATX, Wi-Fi 6E, 2.5GbE",
+  "image": "https://img.modxcomputers.com/modx/1753701879776-B850-GAMING-X-WIFI6E-01-1.png",
+  "price_inr": 18990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASRock",
+  "part": "B850 Pro RS WiFi",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/collections/motherboard/products/b850-pro-rs-wifi",
+  "specs": "AM5, AMD B850, DDR5, ATX, Wi-Fi 6E, 2.5G LAN",
+  "image": "https://www.asrock.com/MB/photo/B850%20Pro%20RS%20WiFi(L1).png",
+  "price_inr": 18990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASRock",
+  "part": "B850 Pro-A WiFi",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/b850-pro-a-wifi-6e-atx",
+  "specs": "AM5, AMD B850, DDR5, ATX, Wi-Fi 6E, 2.5G LAN",
+  "image": "https://www.asrock.com/MB/photo/B850%20Pro-A%20WiFi(L1).png",
+  "price_inr": 17990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "BenQ",
+  "part": "BenQ PD2730S 27-inch 5K UHD IPS Black Designer Monitor",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/benq-pd2730s-27-5k-uhd-designer-monitor-with-thunderbolt-4-auto-kvm",
+  "specs": {
+   "details": "27-inch 5K UHD IPS Black, 2000:1 contrast, 100% sRGB, 98% P3, Thunderbolt 4, Auto KVM, Nano Matte panel"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/pd2730s-1.png?v=1757443569",
+  "price_inr": 102900,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "BenQ",
+  "part": "BenQ PD2732U 27-inch 4K UHD 60Hz IPS Professional Monitor",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/benq-pd2732u-27-inch-4k-professional-monitor-99-adobe-rgb-thunderbolt-4",
+  "specs": {
+   "details": "27-inch 3840x2160 IPS, 60Hz, 99% Adobe RGB, 99% DCI-P3, HDR10/HLG, Thunderbolt 4 90W PD"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/bitkart-benq-pd2732u-4k-monitor_ad5cca92-c865-444d-8ab1-127f3827611b.png?v=1788778251",
+  "price_inr": 73299,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Antec",
+  "part": "C3 ARGB White",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/c-3-white-with-4-argb-fans",
+  "specs": "ATX mid-tower, 270-degree panoramic tempered glass, 4x ARGB PWM fans, 360mm radiator support",
+  "image": "https://infinitetech.co.za/wp-content/uploads/2026/05/C3-ARGB-W_hr_09.jpg",
+  "price_inr": 8490,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "DeepCool",
+  "part": "CG330 3F Black",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/deepcool-cg330-3f-micro-atx-dual-chamber-gaming-cabinet-black-with-3-argb-fans",
+  "specs": "Micro-ATX dual-chamber panoramic, pillarless tempered glass, 3x ARGB fans (2 reverse-blade side + 1 rear)",
+  "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cases/CG330_3F/Gallery/756X996/01.png?auto=format,compress",
+  "price_inr": 4799,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Cooler Master",
+  "part": "Cooler Master Hyper 212 3DHP",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/hyper-212-3dhp-black",
+  "specs": {
+   "Type": "Tower air cooler"
+  },
+  "image": "https://www.coolermaster.com/on/demandware.static/-/Sites-cooler-master-main/default/dwff16c7c2/Assets/hyper-212-3dhp-black/large/01-gallary-01.png",
+  "price_inr": 3290,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Cooler Master",
+  "part": "Cooler Master MasterLiquid Atmos II LCD 240mm CPU Liquid Cooler",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/masterliquid-atmos-ii-lcd-240mm-liquid-cooler",
+  "specs": {
+   "details": "240mm AIO liquid, 2.1-inch 480x480 LCD pump display, SickleFlow Edge ARGB dual-fan unit, Intel LGA1851/1700, AMD AM5/AM4"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/gallary-01_242e6b9a-d63b-4b22-a9c1-1bf0db5653a9.png?v=1796197988",
+  "price_inr": 14990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Cooler Master",
+  "part": "Cooler Master V8 ACE 3DHP Dual-Fan Single-Tower CPU Air Cooler",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/cooler-master-v8-ace-3dhp-dual-fan-single-tower-cpu-air-cooler",
+  "specs": {
+   "details": "Single-tower air, 3DHP + 4x SCCHP heatpipes, 2x120x30mm push-pull fans, RAM clearance up to 45mm"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/mam-t6hp-225pk-rb-1-800x800.jpg?v=1791360169",
+  "price_inr": 9990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "Corsair",
+  "part": "Corsair HX1000i 1000W 80 Plus Platinum Fully Modular PSU",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/hx1000i-1000-watt-fully-modular-80-plus-platinum-atx3-1",
+  "specs": "1000W, 80 Plus Platinum, fully modular, ATX 3.1 / PCIe 5.1, native 12V-2x6 cable, 140mm fan with zero-RPM mode, Japanese capacitors, ultra-low noise",
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Power-Supply-Units/base-hxi-2023-config/1000W/CP-9020259/Gallery/CP-9020259_01.webp",
+  "price_inr": 24950,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Corsair",
+  "part": "Corsair Nautilus 360 RS ARGB Black",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/corsair-nautilus-360-rs-argb-black-cpu-liquid-cooler-bitkart",
+  "specs": "360mm AIO, 3x 120mm RS ARGB PWM fans, model CW-9060093-WW, LGA1851/1700, AM5/AM4",
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Liquid-Cooling/base-nautilus-rs-config/gallery/RS%20ARGB/NAUTILUS_360_RS_ARGB_Black_Artboard01_AA_w6ikgu.webp",
+  "price_inr": 8990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Corsair",
+  "part": "Corsair iCUE LINK Titan 360 RX LCD White AIO Cooler",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/icue-link-titan-360-rx-lcd-aio-cpu-cooler-white",
+  "specs": "360mm AIO, 2.1-inch IPS LCD 480x480 display, iCUE LINK connectivity, RX RGB fans, Intel LGA1851/1700, AMD AM5/AM4",
+  "image": "https://assets.corsair.com/image/upload/f_auto/q_auto/v1741903864/products/Liquid-Cooling/titan-rx-lcd/Gallery/CW-9061026-WW/CW-9061026-WW_01.png",
+  "price_inr": 19990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "DeepCool",
+  "part": "DeepCool AG400 Digital BK ARGB CPU Cooler",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/ag400-digital-bk-argb-120mm",
+  "specs": "Single-tower air cooler, black, 120mm ARGB fan, 4 heat pipes, digital status display",
+  "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cooling/CPUAirCoolers/AG400_DIGITAL_BK_ARGB/Overview/01.png?fm=webp&q=60",
+  "price_inr": 3990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "DeepCool",
+  "part": "DeepCool CG580 4F WH ARGB Cabinet (White)",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/cg580-4f-argb-atx-mid-tower-cabinet-white",
+  "specs": {
+   "fans": "4 ARGB",
+   "color": "White"
+  },
+  "image": "https://img.modxcomputers.com/modx/1753702075989-DeepCool-CG580-4F-ARGB-White.webp",
+  "price_inr": 8990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "Dell",
+  "part": "Dell S2725QS 27-inch 4K UHD 120Hz IPS Monitor",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/dell-s2725qs-27-inch-4k-120hz-ips-monitor-bitkart",
+  "specs": {
+   "details": "27-inch 4K UHD IPS, 120Hz, FreeSync Premium"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/7_4325fa31-a82b-4bde-b4d1-8a3daa4db1c5.png?v=1778027375",
+  "price_inr": 29790,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "Dell",
+  "part": "Dell S3225QS 32-inch 4K UHD 120Hz VA Monitor",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/dell-s3225qs-32-inch-4k-120hz-va-monitor-hdr10-bitkart",
+  "specs": {
+   "details": "32-inch 4K UHD VA, 120Hz, dual 5W speakers"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/5.1.png?v=1778104066",
+  "price_inr": 38900,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Fractal Design",
+  "part": "Fractal Design Define 7 XL Solid E-ATX Full Tower Cabinet (Black)",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/fractal-design-define-7xl-e-atx-solid-cabinet-black",
+  "specs": {
+   "details": "E-ATX full tower, solid panels with sound damping, black, 3x Dynamic X2 GP-14 fans, radiator up to 480mm, GPU up to 530mm, up to 18 HDDs"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/1797238045_6b1fad1d362e9.png?v=1797238051",
+  "price_inr": 28990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Fractal Design",
+  "part": "Fractal Design North Chalk White TG Clear",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/collections/cabinets/products/fractal-design-north-chalk-white-tg-clear",
+  "specs": {
+   "Form factor": "ATX Mid Tower"
+  },
+  "image": "https://assets.fractal-design.com/images/uxzbxy2o/production/773740fe83428d98790375f8d542810a68bae1e5-2560x2560.jpg?w=2560&q=75&auto=format",
+  "price_inr": 19990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Fractal",
+  "part": "Fractal Design Pop 2 Vision White RGB",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/fractal-design-pop-2-vision-with-4-argb-fans-white",
+  "specs": "FD-C-POV2A-03, dual-chamber panoramic glass, E-ATX up to 280mm/ATX/mATX/ITX, 4x Aspect 12X Reverse RGB 120mm fans, GPU up to 412mm, cooler up to 172mm, top radiator up to 360mm, PSU up to 190mm, 434x297x441mm",
+  "image": "https://assets.fractal-design.com/images/uxzbxy2o/production/c30bc6e4d472257d2c608bf6cd0b5814715d0f58-2560x2560.jpg?w=1080&q=75&auto=format",
+  "price_inr": 13990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Fractal Design",
+  "part": "Fractal Design Terra Mini-ITX Cabinet (Jade)",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/terra-mini-itx-cabinet-jade",
+  "specs": {
+   "details": "Mini-ITX cabinet, Jade finish"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/Terra_jADE.png?v=1760531951",
+  "price_inr": 27990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "Gigabyte",
+  "part": "Gigabyte B650 AORUS ELITE AX ICE WiFi White",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/b650-aorus-elite-ax-ice-wifi-white",
+  "specs": "AM5 ATX, DDR5 up to 8000 MT/s OC, PCIe 5.0 M.2, Wi-Fi 6E, 2.5GbE",
+  "image": "https://media.icn.com/media/storage/uploads/all/671a0c13878d6.webp",
+  "price_inr": 22990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "Gigabyte",
+  "part": "Gigabyte B650 GAMING X AX V2",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/gigabyte-b650-gaming-x-ax-v2-am5-motherboard-bitkart",
+  "specs": "AMD B650, AM5, ATX, DDR5, Wi-Fi 6E",
+  "image": "https://cdn11.bigcommerce.com/s-c3wyt792ty/images/stencil/608x608/products/486372/2437376/308694cc98000fc4da2fe41986444bfb__05766.1711332224.jpg?c=3",
+  "price_inr": 16990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "Gigabyte",
+  "part": "Gigabyte B850 Aorus Stealth ICE WiFi7 Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/gigabyte-b850-aorus-stealth-ice-am5-motherboard-bitkart",
+  "specs": "AM5, AMD B850, ATX, 4x DDR5 up to 8200 MT/s OC / 256GB, PCIe 5.0 x16, 4x M.2, 5GbE LAN, Wi-Fi 7, back-connector white",
+  "image": "https://www.bhphotovideo.com/images/fb/gigabyte_b850_aorus_stealth_ice_1904824.jpg",
+  "price_inr": 31990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "Gigabyte",
+  "part": "Gigabyte B850I Aorus Pro WiFi7 Mini-ITX Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/gigabyte-b850-aorus-pro-am5-motherboard-bitkart",
+  "specs": "AM5, AMD B850, Mini-ITX, DDR5, 2x M.2, Wi-Fi 7 (Bitkart product name B850I AORUS PRO WiFi7 Mini-ITX; page title shortens to B850 Aorus Pro)",
+  "image": "https://c1.neweggimages.com/ProductImage/13-145-552-05.jpg",
+  "price_inr": 26990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "Gigabyte",
+  "part": "Gigabyte B850M Eagle WiFi6E ICE Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/b850m-eagle-wifi6e-ice-white",
+  "specs": "AM5, AMD B850, Micro-ATX, DDR5 up to 8200 MT/s OC, PCIe 5.0 x16, M.2 PCIe 5.0, 2.5G LAN, Wi-Fi 6E, white",
+  "image": "https://www.gigabyte.com/FileUpload/Global/KeyFeature/4226/innergigabyte/images/product/hero.png",
+  "price_inr": 18990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "Gigabyte",
+  "part": "Gigabyte B860 AORUS ELITE WIFI7 ICE White",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/b860-aorus-elite-ice-wifi-7",
+  "specs": "LGA1851 ATX B860, DDR5, Wi-Fi 7, white",
+  "image": "https://static.gigabyte.com/StaticFile/Image/Global/b79e3b713f652b5aa938725da67e4dec/ProductRemoveBg/43112",
+  "price_inr": 23990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "Gigabyte",
+  "part": "Gigabyte GS25F2A 24.5in FHD 240Hz",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/gigabyte-gs25f2a-24-5-inch-fhd-240hz-superspeed-ips-gaming-monitor",
+  "specs": "24.5-inch SuperSpeed IPS, 1920x1080, 240Hz, 1ms GTG, HDR10, Adaptive-Sync",
+  "image": "https://greenapplecompunet.com/wp-content/uploads/2026/11/gigabyte-gs25f2a-24-5-inch-fhd-240hz-ips-gaming-monitor.png",
+  "price_inr": 10699,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "Gigabyte",
+  "part": "Gigabyte GS27Q X 27-inch QHD 240Hz IPS Gaming Monitor",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/gigabyte-gs27q-x-27-inch-qhd-240hz-ips-gaming-monitor-bitkart",
+  "specs": {
+   "details": "27-inch QHD IPS, 240Hz"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/1_2c2612ba-c206-4532-8769-d5215e3329fd.png?v=1775637600",
+  "price_inr": 19999,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "Gigabyte",
+  "part": "Gigabyte X870 Aorus Stealth ICE WiFi7 Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/x870-aorus-stealth-ice-wifi7",
+  "specs": "AM5, AMD X870, ATX, DDR5 up to 8200 MT/s OC, M.2 PCIe 5.0, PCIe 5.0 x16, 5G LAN, Wi-Fi 7, 2x USB4, back-connector white (needs compatible case)",
+  "image": "https://media.ldlc.com/r705/ld/products/00/06/25/63/LD0006256376.jpg",
+  "price_inr": 38990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "Gigabyte",
+  "part": "Gigabyte Z890 Aero D Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.in/products/z890-aero-d",
+  "specs": {
+   "chipset": "Z890",
+   "socket": "LGA1851"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/42614.png?v=1796041274",
+  "price_inr": 59900,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "Gigabyte",
+  "part": "Gigabyte Z890 Aero G WiFi7 Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.in/products/z890-aero-g-wifi-7",
+  "specs": {
+   "chipset": "Z890",
+   "socket": "LGA1851"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/42064.png?v=1796041210",
+  "price_inr": 33990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "Gigabyte",
+  "part": "Gigabyte Z890 Aorus Elite X Ice WiFi7 Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.in/products/z890-aorus-elite-x-ice-wifi-7",
+  "specs": {
+   "chipset": "Z890",
+   "socket": "LGA1851"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/42068.png?v=1796041274",
+  "price_inr": 35990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "Gigabyte",
+  "part": "Gigabyte Z890 Aorus Extreme AI Top Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.in/products/z890-aorus-extreme-ai-top",
+  "specs": {
+   "chipset": "Z890",
+   "socket": "LGA1851"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/42072.png?v=1796041335",
+  "price_inr": 104900,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "Gigabyte",
+  "part": "Gigabyte Z890 Aorus Master WiFi7 Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.in/products/z890-aorus-master-wifi-7",
+  "specs": {
+   "chipset": "Z890",
+   "socket": "LGA1851"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/42045.png?v=1796041274",
+  "price_inr": 56900,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "Gigabyte",
+  "part": "Gigabyte Z890 Aorus Pro Ice WiFi7 Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.in/products/z890-aorus-pro-ice-wifi-7",
+  "specs": {
+   "chipset": "Z890",
+   "socket": "LGA1851"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/42061.png?v=1796041274",
+  "price_inr": 40990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "Gigabyte",
+  "part": "Gigabyte Z890 EAGLE WIFI7 PLUS",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/z890-eagle-wifi-7",
+  "specs": "LGA1851 ATX Z890, DDR5, Wi-Fi 7",
+  "image": "https://cdn.x-kom.pl/i/setup/images/prod/big/product-new-big,,2026/4/pr_2026_4_23_10_46_42_619_01.jpg",
+  "price_inr": 27990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "Gigabyte",
+  "part": "Gigabyte Z890 Gaming X WIFI7",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/z890-gaming-x-wifi-7",
+  "specs": "LGA1851, Intel Z890, ATX, DDR5, Wi-Fi 7, 2.5GbE LAN, PCIe 5.0 x16, 4x M.2, USB4",
+  "image": "https://platincdn.com/466/pictures/NDPXWTZRMO1152024171937_gigabyte-z890-gaming-x-wifi7-02.jpg",
+  "price_inr": 26990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "Gigabyte",
+  "part": "Gigabyte Z890 UD WIFI6E",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/z890-ud-wifi-6e",
+  "specs": "LGA1851 ATX Z890, DDR5 OC up to 9200 MT/s, PCIe 5.0 M.2, Wi-Fi 6E, USB4",
+  "image": "https://www.alternate.de/p/1200x630/3/1/GIGABYTE_Z890_UD_WIFI6E__Mainboard@@100082513_31.jpg",
+  "price_inr": 25990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "HYTE",
+  "part": "HYTE Revolt 3 Mini-ITX Cabinet (Black)",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/hyte-revolt-3-mini-itx-cabinet-black",
+  "specs": {
+   "details": "Mini-ITX cabinet, black"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/1786015288_6a746e389cb31.png?v=1786015297",
+  "price_inr": 13990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "HYTE",
+  "part": "HYTE Y50 RGB ATX Premium Case (Snow White)",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/collections/cabinets/products/hyte-y50-e-atx-mid-tower-cabinet-white-with-4-argb-fans",
+  "specs": {
+   "form_factor": "ATX",
+   "color": "Snow White"
+  },
+  "image": "https://img.modxcomputers.com/modx-images/1790863954967-download.avif",
+  "price_inr": 14990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Ant Esports",
+  "part": "ICE-4000 RGB Black",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/ant-esports-ice-4000-rgb-mid-tower-atx-gaming-cabinet-black",
+  "specs": "ATX mid-tower, geometric mesh front, tempered glass, 3x120mm ARGB fans, GPU up to 330mm",
+  "image": "https://www.antesportsglobal.com/wp-content/uploads/2023/04/ICE-4000Black_2.jpg",
+  "price_inr": 5999,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Thermaltake",
+  "part": "LA240-S ARGB Sync LCD Black",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/la240-s-argb-sync-aio-liquid-cooler-with-lcd",
+  "specs": "240mm AIO liquid cooler, 2x120mm ARGB fans, 2.4-inch segment LCD",
+  "image": "https://www.jib.co.th/img_master/uploads/0_Ter/2025/05/1056000341/100-04.jpg",
+  "price_inr": 7990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "LG",
+  "part": "LG 27U411A-B 27in FHD 120Hz",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/collections/monitors/products/lg-27u411a-b-27-inch-full-hd-ips-120hz-monitor-with-hdr10",
+  "specs": "27-inch IPS, 1920x1080, 120Hz, HDR10, 99% sRGB",
+  "image": "https://www.lg.com/content/dam/channel/wcms/in/2026-monitors/fhd-qhd/27u411a-b/gallery/full-hd-qhd-27u411a-2025-gallery-basic-01.jpg",
+  "price_inr": 9599,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "LG",
+  "part": "LG UltraFine 32U720A-B 31.5-inch 4K UHD VA Monitor",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/lg-ultrafine-32u720a-b-31-5-inch-4k-uhd-va-monitor-with-usb-type-c",
+  "specs": {
+   "details": "31.5-inch 3840x2160 VA, HDR10, DCI-P3 90%, USB-C 90W PD, built-in speakers"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/bitkart-lg-ultrafine-4k-monitor_510cd7f0-1733-4870-8c39-87b7f217f361.webp?v=1785581707",
+  "price_inr": 33499,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "DeepCool",
+  "part": "LT360 VISION WH ARGB White",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/lt360-vision-argb-with-4-5-lcd-white",
+  "specs": "360mm AIO liquid cooler, 3x ARGB fans, 4.5-inch IPS LCD display",
+  "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cooling/CPULiquidCoolers/LT360_VISION_WH_ARGB/Overview/01.png?auto=format,compress",
+  "price_inr": 14990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Lian Li",
+  "part": "Lian Li A3-mATX Mini Tower Cabinet (Black)",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/lian-li-a3-matx-cabinet-black",
+  "specs": {
+   "details": "mATX mini-tower cabinet, black"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/1759215871_68db80ff2b99f.png?v=1759382579",
+  "price_inr": 9990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Lian Li",
+  "part": "Lian Li HydroShift II OLED Curved 360N CPU Liquid Cooler",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/hydroshift-ii-oled-curved-360n-liquid-cpu-cooler",
+  "specs": {
+   "details": "360mm AIO liquid, fanless (360N), 6.67-inch curved OLED 2288x1048 display, magnetic hot-swappable display module"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/bitkart-lian-li-hydroshift-oled-cpu-cooler.png?v=1788856994",
+  "price_inr": 27990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "MSI",
+  "part": "MAG Coreliquid A13 240 White",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/mag-coreliquid-a13-240-argb-cpu-liquid-cooler-white",
+  "specs": "240mm AIO liquid cooler, 2x120mm ARGB fans",
+  "image": "https://storage-asset.msi.com/global/picture/product/product_17292309029c3dfb44a0fdce9dc5afa096dbe101e0.webp",
+  "price_inr": 6490,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "MSI",
+  "part": "MAG Coreliquid A15 360 Black",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/mag-coreliquid-a15-360-argb-cpu-liquid-cooler-black",
+  "specs": "360mm AIO liquid cooler, 3x120mm ARGB fans",
+  "image": "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/LiquidCooler/2025/A150360/A153601-1024x1024.png",
+  "price_inr": 9990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI B650M BOMBER WIFI",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/msi-b650m-bomber-wifi-amd-b650-am5-micro-atx-motherboard-bitkart",
+  "specs": "AMD B650, AM5, Micro-ATX, DDR5, integrated Wi-Fi",
+  "image": "https://files.pccasegear.com/images/B650M-BOMBER-WIFI-add2.jpg",
+  "price_inr": 9990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI B650M Gaming Plus WiFi",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/collections/motherboard/products/b650m-gaming-plus-wifi-ddr5",
+  "specs": "AM5 \u00b7 B650 \u00b7 Micro-ATX \u00b7 4\u00d7 DDR5 up to 256GB \u00b7 2\u00d7 M.2 Gen4 \u00b7 Wi-Fi 6E + BT 5.3 \u00b7 2.5GbE",
+  "image": "https://storage-asset.msi.com/global/picture/image/feature/mb/B650M/B650m-gaming-plus-wifi/images/msi-b650m-gaming-plus-wifi-kv.png",
+  "price_inr": 15990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI B650M Gaming WiFi",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/msi-b650m-gaming-wifi-amd-b650-am5-micro-atx-motherboard-bitkart",
+  "specs": "AM5, AMD B650, DDR5, Micro-ATX, Wi-Fi 6E, 2.5GbE LAN, 2x DDR5 DIMM",
+  "image": "https://storage-asset.msi.com/global/picture/image/feature/mb/B650M/B650m-Gaming-wifi/b650m-gaming-wifi-hero01.png",
+  "price_inr": 11990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI B760M GAMING PLUS WIFI DDR4",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/collections/components/products/b760m-gaming-plus-wifi-ddr4",
+  "specs": "LGA1700 Micro-ATX B760, DDR4 up to 5333+ MT/s OC, 2x PCIe 4.0 M.2, Wi-Fi 6E",
+  "image": "https://storage-asset.msi.com/global/picture/image/feature/mb/B760M/b760m-gaming-plus-wifi-ddr4/hero/b760m-gaming-plus-wifi-ddr4-hero02-new.webp",
+  "price_inr": 17990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI B850 Gaming Plus WiFi7 Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/b850-gaming-plus-wifi7",
+  "specs": "AM5, AMD B850, ATX, DDR5 up to 8200+ MT/s OC / 256GB, 3x M.2 incl PCIe 5.0, PCIe 5.0 x16, 5G LAN, Wi-Fi 7 (distinct from tracked WiFi6E and MAG Max WiFi7 versions)",
+  "image": "https://img.modxcomputers.com/modx/1753702056286-MSI-B850-Gaming-Plus-WIFI-3.png",
+  "price_inr": 20990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI B850M Gaming Plus WiFi6E White Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/msi-b850m-gaming-plus-wifi6e-amd-b850-am5-micro-atx-motherboard-bitkart",
+  "specs": {
+   "chipset": "AMD B850",
+   "socket": "AM5",
+   "form_factor": "Micro-ATX",
+   "memory": "DDR5 up to 8200+ MT/s (OC), max 256GB",
+   "wifi": "Wi-Fi 6E",
+   "lan": "2.5G LAN",
+   "colour": "White"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/1_bee817ce-63ff-4ea0-9ad4-1848f8f15beb.png?v=1767405814",
+  "price_inr": 16990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "MSI",
+  "part": "MSI MAG 275QPF X30 27in QHD 300Hz",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/msi-mag-275qpf-x30-27-inch-qhd-300hz-gaming-monitor-bitkart",
+  "specs": "27-inch Rapid IPS, 2560x1440, 300Hz, Adaptive Sync",
+  "image": "https://storage-asset.msi.com/global/picture/image/feature/monitor/mag-275qpf-x30/images/kv-pd.png",
+  "price_inr": 25900,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "MSI",
+  "part": "MSI MAG A1250GL 1250W Gold ATX 3.1 Fully Modular PSU",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/msi-a1250gl-1250w-80-plus-gold-fully-modular-atx-3-1-psu-bitkart",
+  "specs": {
+   "details": "1250W, 80 Plus Gold, ATX 3.1/PCIe 5.1, fully modular"
+  },
+  "image": "https://www.bhphotovideo.com/images/fb/msi_mag_a1250gl_pcie5_1250w_1810156.jpg",
+  "price_inr": 19990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI MAG B850M Mortar WiFi Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/msi-b850m-mortar-wifi-amd-b850-am5-micro-atx-motherboard-bitkart",
+  "specs": {
+   "chipset": "AMD B850",
+   "socket": "AM5",
+   "form_factor": "Micro-ATX",
+   "memory": "DDR5",
+   "wifi": "Wi-Fi 7"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/1_9fbb9de7-3353-482a-88a4-1ad32de7440d.png?v=1767417293",
+  "price_inr": 24990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI MAG X870E Tomahawk Max WiFi Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.in/products/msi-x870e-tomahawk-wifi-amd-x870e-am5-atx-motherboard-bitkart",
+  "specs": {
+   "chipset": "X870E",
+   "socket": "AM5"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/1_dac8b4f6-6d9c-4864-a16c-be96f0d8f8c4.png?v=1767360358",
+  "price_inr": 38990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI MAG X870E Tomahawk WiFi",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/msi-x870-tomahawk-wifi-amd-x870-am5-atx-motherboard-bitkart",
+  "specs": "AM5 AMD X870E ATX, Ryzen 9000/8000/7000 support, 4x DDR5 up to 256GB DDR5-8400+ OC, PCIe 5.0 x16, 4x M.2 (2x Gen5, 2x Gen4), USB4, Wi-Fi 7, Bluetooth 5.4, 5G LAN, 14+2+1 power design",
+  "image": "https://asset-us-store.msi.com/image/catalog/Pd_page/Motherboard/2025/X870ETMAHAWKWIFI/X870ETMAHAWKWIFI1.png",
+  "price_inr": 36990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "MSI",
+  "part": "MSI MEG Ai1300P 1300W 80 Plus Platinum Fully Modular PSU",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/collections/smps/products/msi-meg-ai1300p-1300w-80-plus-platinum-fully-modular-pcie5-psu-bitkart",
+  "specs": "1300W, 80 Plus Platinum, fully modular, PCIe 5.0 with native 12VHPWR/12V-2x6 support, Japanese capacitors, sleeved cables",
+  "image": "https://storage-asset.msi.com/event/2022/cnd/first-power-supply-unit-for-atx-3-pcie-5/images/meg_ai1300p_ai1000p_pcie5-3d1.png",
+  "price_inr": 30900,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI MEG X870E Godlike Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.in/products/meg-x870e-godlike",
+  "specs": {
+   "chipset": "X870E",
+   "socket": "AM5"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/product_1731051450ac5edc06ffed1827829d47a08abe8258.webp?v=1796110473",
+  "price_inr": 149900,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI MEG Z890 ACE",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/collections/motherboard/products/meg-z890-ace",
+  "specs": "LGA1851 E-ATX Z890, DDR5",
+  "image": "https://product.hstatic.net/200000837185/product/msi-meg_z890_ace_3d3_gold_33842be05def43dea11a95d71ddba2a2_master.jpg",
+  "price_inr": 75990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI MEG Z890 Godlike Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.in/products/meg-z890-godlike",
+  "specs": {
+   "chipset": "Z890",
+   "socket": "LGA1851"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/product_173259028760dadbf9fcd79ccc0dd70e9e4d511825.webp?v=1796041335",
+  "price_inr": 135900,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI MPG X870E Carbon WiFi Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.in/products/msi-x870e-carbon-wifi-amd-x870e-am5-atx-motherboard-bitkart",
+  "specs": {
+   "chipset": "X870E",
+   "socket": "AM5"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/1_78bd2138-da15-4479-a265-75fa0302c221.png?v=1767360599",
+  "price_inr": 48990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI MPG Z890 Carbon WiFi Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.in/products/mpg-z890-carbon-wifi",
+  "specs": {
+   "chipset": "Z890",
+   "socket": "LGA1851"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/product_172845220960631f5fd558bf6201e0010405a8bf5b.webp?v=1796041884",
+  "price_inr": 52990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI MPG Z890 EDGE TI WIFI",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/mpg-z890-edge-ti-wifi",
+  "specs": "LGA1851 ATX Z890, DDR5, Wi-Fi, white",
+  "image": "https://img.modxcomputers.com/modx/1753702090710-MSI-MPG-Z890-EDGE-TI-WIFI-4.png",
+  "price_inr": 44900,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI MPG Z890I Edge Ti WiFi Motherboard",
+  "source": "Bitkart",
+  "url": "https://bitkart.in/products/mpg-z890i-edge-ti-wifi-itx",
+  "specs": {
+   "chipset": "Z890",
+   "socket": "LGA1851",
+   "form_factor": "Mini-ITX"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/product_1747196182d2aaf6c1d7ec81ec5c2b373348f1786f.webp?v=1796041886",
+  "price_inr": 39990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI PRO B760-P WiFi",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/pro-b760-p-wifi-ddr5",
+  "specs": "LGA1700 / B760 / DDR5 / ATX",
+  "image": "https://storage-asset.msi.com/global/picture/product/product_16733441632598438b89c536cce8d069114790b8e3.webp",
+  "price_inr": 18990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI PRO B760M-A WIFI DDR5",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/pro-b760m-a-wifi-ddr5",
+  "specs": "LGA1700 Micro-ATX B760, DDR5 up to 6800+ MHz OC, 2x PCIe 4.0 M.2, Wi-Fi 6E",
+  "image": "https://hungrypc.co.nz/wp-content/uploads/2026/12/msi-pro-b760m-a-wifi-motherboard.jpg",
+  "price_inr": 15990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI PRO Z890-A WIFI",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/pro-z890-a-wifi-7",
+  "specs": "LGA1851 ATX Z890, DDR5, Wi-Fi 7",
+  "image": "https://www.onestopsolution.com.bd/image/cache/catalog/products_2025/msi_pro_z890_a_wifi_atx_motherboard-2-550x550w.png.webp",
+  "price_inr": 28990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI PRO Z890-P WIFI",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/pro-z890-p-wifi-7",
+  "specs": "LGA1851 ATX Z890, DDR5, Wi-Fi 7",
+  "image": "https://zakelijk.alternate.nl/p/1200x630/5/4/MSI_PRO_Z890_P_WIFI_socket_1851_moederbord@@100075745_33.jpg",
+  "price_inr": 25990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI PRO Z890-S WIFI WHITE",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/pro-z890-s-white-wifi",
+  "specs": "LGA1851 ATX Z890, DDR5, white, Wi-Fi",
+  "image": "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/Motherboard/2025/PROZ890-SWIFIW/Z890-SWIFIW-1-400x400.png",
+  "price_inr": 24990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI Z890 Gaming Plus WiFi",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/z890-gaming-plus-wifi-7",
+  "specs": "Intel Z890, LGA1851, ATX, WiFi",
+  "image": "https://pl-store.msi.com/cdn/shop/files/Z890GAMINGPLUSWIFI4.png?v=1731672136&width=675",
+  "price_inr": 26990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "NZXT",
+  "part": "NZXT C1000 1000W Gold ATX 3.1 Fully Modular PSU",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/c1000-1000w-80-plus-gold-fully-modular-atx-3-1-power-supply-bitkart",
+  "specs": {
+   "details": "1000W, 80 Plus Gold, ATX 3.1, fully modular"
+  },
+  "image": "https://files.pccasegear.com/images/PA-0G2BB-AU-thumb.jpg",
+  "price_inr": 18990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "Samsung",
+  "part": "Samsung Odyssey OLED G6 LS27DG600SWXXL 27-inch QHD OLED Gaming Monitor",
+  "source": "Bitkart",
+  "url": "https://bitkart.in/products/67-8-cm-27-odyssey-oled-g6-gaming-monitor-with-360-hz-refresh-rate-and-0-03-ms-gtg-response-time",
+  "specs": {
+   "size": "27-inch",
+   "resolution": "QHD",
+   "panel": "QD-OLED"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/1_652b6cb1-ce8a-46b4-ba75-cd01dffe33b5.png?v=1757147735",
+  "price_inr": 79900,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "Samsung",
+  "part": "Samsung Smart Monitor M7 LS43FM700UWXXL 43-inch 4K UHD Monitor (Black)",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/samsung-m7-43-inch-4k-uhd-smart-monitor-black-ls43fm700uwxxl",
+  "specs": {
+   "details": "43-inch 4K UHD smart monitor, black, Smart TV apps, 20W speakers, 65W USB-C, LS43FM700UWXXL"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/in-smart-m7-32m70f-black-558792-ls43fm700uwxxl-547987787.png?v=1797506839",
+  "price_inr": 32990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "Samsung",
+  "part": "Samsung Smart Monitor M9 LS32FM900SWXXL 32-inch 4K QD-OLED 165Hz Monitor",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/samsung-m9-32-inch-4k-qd-oled-smart-monitor-165hz-ls32fm900swxxl",
+  "specs": {
+   "details": "32-inch 4K QD-OLED, 165Hz, 0.03ms, DisplayHDR True Black 400, 4K camera, 90W USB-C, Smart TV apps, LS32FM900SWXXL"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/in-smart-m9-32m90sf-ls32fm900swxxl-547967362.png?v=1797506922",
+  "price_inr": 109990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "Sapphire",
+  "part": "Sapphire NITRO+ B850A WIFI 7",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/collections/components/products/nitro-plus-b850a-wifi-7-motherboard",
+  "specs": "AM5 ATX B850, DDR5, PCIe 5.0, Wi-Fi 7",
+  "image": "https://media.cdn.sapphiretech.com.cn/-/media/sites/sapphire/pim/product-images/mb_52123_03_nitro_b850a/52123_03_40g_nitro_b850a_c01_800x500.ashx",
+  "price_inr": 19990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "Sapphire",
+  "part": "Sapphire NITRO+ B850M WIFI",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/collections/components/products/nitro-plus-b850m-wifi-motherboard",
+  "specs": "AM5 Micro-ATX B850, DDR5, PCIe 5.0, Wi-Fi",
+  "image": "https://cdn.multitronic.fi/images/prod/1/B/52123-01-40G-3.webp",
+  "price_inr": 16990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "Sapphire",
+  "part": "Sapphire PURE X870A WIFI 7 White",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/pure-x870a-wifi-7-white-motherboard",
+  "specs": "AM5 ATX X870, DDR5, PCIe 5.0, Wi-Fi 7, white",
+  "image": "https://www.dateks.lv/images/pic/1200/1200/738/2218.jpg",
+  "price_inr": 26990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "Thermaltake",
+  "part": "Smart BX3 650W Bronze ATX 3.1",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/smart-bx3-650w-80-plus-bronze-atx-3-1-power-supply",
+  "specs": {
+   "wattage": 650,
+   "rating": "80 Plus Bronze",
+   "modular": "Non-Modular"
+  },
+  "image": "https://thermaltake.azureedge.net/pub/media/wysiwyg/key3/img/SmartBX3Bronze750W/pic12m_650.png",
+  "price_inr": 5490,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Thermaltake",
+  "part": "Thermaltake Core P6 Tempered Glass Mid Tower Cabinet (White)",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/thermaltake-core-p6-tempered-glass-mid-tower-white",
+  "specs": {
+   "details": "Mid-tower cabinet, tempered glass, white"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/1759342500_68dd6fa4afcff.png?v=1759382357",
+  "price_inr": 15990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Thermaltake",
+  "part": "Thermaltake TR100 M-ITX Mini Tower Cabinet (Black)",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/tr100-black-m-itx-mini-tower-case",
+  "specs": {
+   "details": "Mini-ITX mini-tower case, black"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/1761563231_68ff525f21263_76da386f-084f-4621-90b4-aab0cb135069.png?v=1765974501",
+  "price_inr": 9900,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Thermaltake",
+  "part": "Thermaltake The Tower 300 M-ATX Mini Tower Cabinet (White)",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/thermaltake-the-tower-300-m-atx-mini-tower-white",
+  "specs": {
+   "details": "M-ATX mini-tower cabinet, white"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/1759215299_68db7ec3309b1.png?v=1759382349",
+  "price_inr": 12990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "Thermaltake",
+  "part": "Toughpower GF A3 850W White",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/thermaltake-toughpower-gfa3-850w-white-80-plus-gold-fully-modular-atx-3-1-psu-bitkart",
+  "specs": "850W, 80 Plus Gold, fully modular, ATX 3.1, white",
+  "image": "https://thermaltake.azureedge.net/pub/media/wysiwyg/key3/img/ToughpowerGFA3Snow/pic11m_850.png",
+  "price_inr": 10990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Zotac",
+  "part": "ZOTAC GAMING ALLOY mATX Mini Tower Cabinet (White)",
+  "source": "Bitkart",
+  "url": "https://bitkart.com/products/zotac-gaming-alloy-matx-cabinet-white",
+  "specs": {
+   "details": "mATX mini-tower cabinet, white"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0655/8698/7217/files/1782819012_6a43a8c41d800.png?v=1782819021",
+  "price_inr": 6990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASRock",
+  "part": "ASRock X870 Pro RS WIFI AMD AM5 ATX Motherboard",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/asrock-x870-pro-rs-wifi-amd-am5-atx-motherboard",
+  "specs": "X870, AM5, ATX, WiFi",
+  "image": "https://c1.neweggimages.com/productimage/nb1280/13-162-167-04.png",
+  "price_inr": 22990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "Acer",
+  "part": "Acer EK251Q P6 24.5-inch FHD 144Hz IPS Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/acer-ek251q-p6-25-inch-full-hd-144hz-1ms-ips-panel-monitor",
+  "specs": {
+   "size": "24.5 inch",
+   "resolution": "1920x1080",
+   "refresh_rate": "144Hz",
+   "panel": "IPS"
+  },
+  "image": "https://down-sg.img.susercontent.com/file/sg-11134207-7rdw2-m1ca5901j1xzb8",
+  "price_inr": 7899,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "Acer",
+  "part": "Acer Nitro ED340CUR X0 34-inch UWQHD 200Hz VA Curved Gaming Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/acer-ed340cur-x0-34-inch-uwqhd-200hz-1ms-va-panel-gaming-monitor-with-stereo-speakers",
+  "specs": {
+   "size": "34 inch",
+   "resolution": "3440x1440",
+   "refresh_rate": "200Hz",
+   "panel": "VA"
+  },
+  "image": "https://yourshoppy.com/wp-content/uploads/2026/07/Acer-Nitro-ED340CUR-X0-3.webp",
+  "price_inr": 23390,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "Acer",
+  "part": "Acer Nitro ED343CUR J0 34-inch UWQHD 120Hz VA Curved Gaming Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/acer-ed343cur-j0-34-inch-uwqhd-120hz-1ms-va-panel-monitor-with-stereo-speakers",
+  "specs": {
+   "size": "34 inch",
+   "resolution": "3440x1440",
+   "refresh_rate": "120Hz",
+   "panel": "VA"
+  },
+  "image": "https://img.pchome.com.tw/cs/items/DSABTEA900JE4G6/l000002_1779951274.jpg",
+  "price_inr": 21990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "Acer",
+  "part": "Acer Nitro VG270 X1 27-inch FHD 200Hz IPS Gaming Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/acer-nitro-vg270-x1-27-inch-fhd-200hz-05ms-gaming-monitor-with-speakers",
+  "specs": {
+   "size": "27 inch",
+   "resolution": "1920x1080",
+   "refresh_rate": "200Hz",
+   "panel": "IPS"
+  },
+  "image": "https://smartbd.com/wp-content/uploads/2025/12/Acer-VG270-X1-Nitro-Gaming-Monitor-1.jpg",
+  "price_inr": 11390,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "Acer",
+  "part": "Acer Nitro XV272U F3 27-inch WQHD 300Hz IPS Gaming Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/acer-nitro-xv272u-f3-27-inch-wqhd-300hz-05ms-ips-panel-gaming-monitor",
+  "specs": "27-inch IPS, 2560x1440, 300Hz, 1ms GTG (up to 0.5ms fast mode), DisplayHDR 400, 99% sRGB, AMD FreeSync Premium, 2x HDMI 2.1, 1x DP 1.4, 2x2W speakers, height/tilt/swivel/pivot stand",
+  "image": "https://shop.clarioncomputers.in/storage/media/9FH2AtKlEvTeIURTvVfqOcz2S6JDAhOZ3mQvOc8s.jpg.webp",
+  "price_inr": 20390,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Arctic",
+  "part": "Arctic Liquid Freezer III Pro 420 Multi Compatible All-in-One CPU Liquid Cooler (Black)",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/arctic-liquid-freezer-iii-pro-420-multi-compatible-all-in-one-cpu-liquid-cooler-black",
+  "specs": "420mm AIO liquid cooler, black",
+  "image": "https://img.terabyteshop.com.br/produto/g/water-cooler-arctic-liquid-freezer-iii-pro-420-420mm-intel-amd-preto-acfre00181a_251345.jpg",
+  "price_inr": 15390,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "BenQ",
+  "part": "BenQ GW2291 21.5-inch FHD 100Hz IPS Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/benq-gw2291-22-inch-100hz-5ms-fhd-ips-panel-monitor-black",
+  "specs": {
+   "size": "21.5 inch",
+   "resolution": "1920x1080",
+   "refresh_rate": "100Hz",
+   "panel": "IPS"
+  },
+  "image": "https://www.khancomputers.com.bd/media/2026/08/benq-gw2291-side-angle.webp",
+  "price_inr": 7020,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "BenQ",
+  "part": "BenQ GW2490",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/benq-gw2490-24-inch-fhd-100hz-5ms-ips-panel-home-monitor",
+  "specs": "23.8in FHD IPS, 100Hz, 5ms GtG, 250 nits, 99% sRGB, 2x HDMI 1.4 + DP 1.2, 2x2W speakers, VESA 100x100",
+  "image": "https://image.benq.com/is/image/benqco/gw2490-front",
+  "price_inr": 8990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "BenQ",
+  "part": "BenQ GW2490T 23.8-inch FHD 100Hz IPS Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/benq-gw2490t-24-inch-fhd-professional-monitor",
+  "specs": "23.8in 1920x1080 IPS, 100Hz, 5ms, 99% sRGB, height adjustable",
+  "image": "https://shop.clarioncomputers.in/storage/media/8YLcaMSyGzoLhp7EXTJ5OtrsxSVdfE311fyOf0P6.webp",
+  "price_inr": 11549,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "BenQ",
+  "part": "BenQ GW2490TC 23.8-inch FHD 144Hz IPS USB-C Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/benq-gw2490tc-24-inch-fhd-144hz-5ms-ips-panel-monitor",
+  "specs": {
+   "size": "23.8 inch",
+   "resolution": "1920x1080",
+   "refresh_rate": "144Hz",
+   "panel": "IPS"
+  },
+  "image": "https://shop.clarioncomputers.in/storage/media/E9ym8tq9eZkahtDIinNQZNz3wSYfr6W3sIhNh8gA.webp",
+  "price_inr": 12699,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "BenQ",
+  "part": "BenQ GW2491 23.8-inch FHD 100Hz IPS Eye-Care Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/benq-gw2491-24-inch-fhd-100hz-5ms-ips-panel-monitor",
+  "specs": "23.8in 1920x1080 IPS, 100Hz, 5ms, 99% sRGB, HDMI/DP",
+  "image": "https://shop.clarioncomputers.in/storage/media/iwi1Z5dY5TEsbojE6YCwq7RAjkn0ImPydUoTRTdg.webp",
+  "price_inr": 8190,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "BenQ",
+  "part": "BenQ GW2790 27-inch FHD 100Hz",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/benq-gw2790-27-inch-fhd-100hz-5ms-ips-panel-home-monitor",
+  "specs": "27-inch IPS 1920x1080, 100Hz, 5ms GtG, 99% sRGB, 250 nits, Brightness Intelligence Gen2, 2x HDMI 1.4 + DP 1.2, 2x2W speakers, VESA 100",
+  "image": "https://image.benq.com/is/image/benqco/gw2790-front",
+  "price_inr": 10990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "BenQ",
+  "part": "BenQ GW2790C 27-inch FHD 144Hz IPS Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/benq-gw2790c-27-inch-144hz-fhd-5ms-ips-panel-monitor-black-with-type-c",
+  "specs": {
+   "size": "27 inch",
+   "resolution": "1920x1080",
+   "refresh_rate": "144Hz",
+   "panel": "IPS"
+  },
+  "image": "https://media.s-bol.com/KqnOr7lyMw5x/j2NVQ6B/550x421.jpg",
+  "price_inr": 11599,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "BenQ",
+  "part": "BenQ GW2790TC 27-inch FHD 144Hz IPS USB-C Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/benq-gw2790tc-27inch-fhd-144hz-5ms-ips-panel-monitor-with-usb-c-white",
+  "specs": {
+   "size": "27 inch",
+   "resolution": "1920x1080",
+   "refresh_rate": "144Hz",
+   "panel": "IPS"
+  },
+  "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_179087919/fee_786_587_png",
+  "price_inr": 14090,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "BenQ",
+  "part": "BenQ GW2791 27-inch FHD 100Hz IPS Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/benq-gw2791-27inch-fhd-100hz-5ms-ips-panel-monitor",
+  "specs": {
+   "size": "27 inch",
+   "resolution": "1920x1080",
+   "refresh_rate": "100Hz",
+   "panel": "IPS"
+  },
+  "image": "https://ak-asset.jarir.com/akeneo-prod/asset/0/e/2/9/0e2972a3cb6e45a66619feb29601517fa01a4bac_663021.jpg",
+  "price_inr": 9999,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "BenQ",
+  "part": "BenQ MOBIUZ EX251 24.5-inch FHD 220Hz IPS Gaming Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/benq-mobiuz-ex251-25-inch-fhd1920x1080-220hz-1ms-ips-panel-gaming-monitor",
+  "specs": "24.5-inch IPS, 1920x1080, 220Hz, 1ms GtG, 99% sRGB, HDR10 / DisplayHDR 400, AMD FreeSync, 2x HDMI 2.0, 1x DP 1.2, USB hub, 2x2.5W speakers, tilt stand",
+  "image": "https://image.benq.com/is/image/benqco/ex251",
+  "price_inr": 12999,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "BenQ",
+  "part": "BenQ MOBIUZ EX271Q 27-inch QHD 180Hz IPS Gaming Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/benq-mobiuz-ex271q-27-inch-qhd2560x1440-180hz-1ms-ips-panel-gaming-monitor",
+  "specs": "27-inch IPS, 2560x1440, 180Hz via DP / 144Hz via HDMI, 1ms GtG, 95% P3, HDR10 / DisplayHDR 400, AMD FreeSync Premium, USB-C with 65W PD, KVM, ergonomic stand",
+  "image": "https://image.benq.com/is/image/benqco/ex271q",
+  "price_inr": 24090,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "BenQ",
+  "part": "BenQ MOBIUZ EX271U 27-inch 4K UHD 165Hz IPS Gaming Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/benq-mobiuz-ex271u-27-inch-uhd3840x2160-165hz-1ms-ips-panel-gaming-monitor",
+  "specs": {
+   "size": "27 inch",
+   "resolution": "3840x2160",
+   "refresh_rate": "165Hz",
+   "panel": "IPS"
+  },
+  "image": "https://media.gadgetbytenepal.com/2026/02/BenQ-MOBIUZ-EX271U-Monitor-Front-View.png",
+  "price_inr": 49990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "BenQ",
+  "part": "BenQ PD3225U 31.5-inch 4K UHD 60Hz IPS Black Designer Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/benq-pd3225u-32-inch-4k-60hz-ips-panel-pro-designer-monitor",
+  "specs": "31.5in 3840x2160 IPS Black, 60Hz, 5ms, 98% P3, Thunderbolt 85W",
+  "image": "https://shop.clarioncomputers.in/storage/media/EOYG6zw2l9Rd4pUtB1h55o81zGMulAUxexqVpMp2.jpg",
+  "price_inr": 89600,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "BenQ",
+  "part": "BenQ RD280U 28.2-inch 3840x2560 60Hz IPS Programming Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/benq-rd280u-28-inch-4k-uhd-60hz-5ms-ips-panel-monitor-with-type-c-backlight",
+  "specs": {
+   "size": "28.2 inch",
+   "resolution": "3840x2560",
+   "refresh_rate": "60Hz",
+   "panel": "IPS"
+  },
+  "image": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwc952a9b2/images/data/product/14/84e049/a96af85594b1fc46f28d7f076af144b5000a9ed9.jpg?sw=672",
+  "price_inr": 50690,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "BenQ",
+  "part": "BenQ RD280UA 28.2-inch 3840x2560 60Hz IPS Programming Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/benq-rd280ua-28-inch-4k-60hz-5ms-ips-panel-monitor-with-type-c-and-backlight",
+  "specs": {
+   "size": "28.2 inch",
+   "resolution": "3840x2560",
+   "refresh_rate": "60Hz",
+   "panel": "IPS"
+  },
+  "image": "https://media.reshift.nl/catalog/325C70832ABF1F0B3C185A9AAA166AFD1D6B2740",
+  "price_inr": 54590,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "BenQ",
+  "part": "BenQ RD320UA 31.5-inch 4K UHD 60Hz IPS Programming Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/benq-rd320ua-32-inch-4k3840x2160-60hz-5ms-ips-panel-monitor",
+  "specs": {
+   "size": "31.5 inch",
+   "resolution": "3840x2160",
+   "refresh_rate": "60Hz",
+   "panel": "IPS"
+  },
+  "image": "https://static.komputronik.pl/product-picture/11/MONRD320UA-1.jpg",
+  "price_inr": 67990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "BenQ",
+  "part": "BenQ SW272Q 27-inch QHD 60Hz IPS Photo Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/benq-sw272q-27-inch-qhd-60hz-ips-100-srgb-designer-monitor",
+  "specs": {
+   "size": "27 inch",
+   "resolution": "2560x1440",
+   "refresh_rate": "60Hz",
+   "panel": "IPS"
+  },
+  "image": "https://shop.clarioncomputers.in/storage/media/i7LhGSG2X8IN1CIe1Auz1potnOkorImP7Lkmqdbq.jpg",
+  "price_inr": 61999,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Cooler Master",
+  "part": "Cooler Master QUBE 340 M-ATX Mini-Tower Cabinet (Black) Q340-KGNN-S00",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/cooler-master-qube-340-m-atx-mini-tower-cabinet",
+  "specs": "Mini-tower M-ATX/Mini-ITX, SGCC+TG/mesh, 1x 140mm rear fan (max 6), 240mm front/top radiator, GPU 366mm, CPU cooler 178mm, USB-C 20Gbps, vertical/horizontal, 38.13L",
+  "image": "https://slgstore.it/media/catalog/product/cache/a95cd6208f6f304d3ecd6458151997d3/5/u/5u9rq340-kgnn-s00.jpg",
+  "price_inr": 4690,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "Corsair",
+  "part": "Corsair RM1200e 1200W Gold ATX 3.1 Fully Modular PSU",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/corsair-rm1200e-1200-watt-80-plus-gold-atx-31-fully-modular-power-supply",
+  "specs": {
+   "details": "1200W, 80 Plus Gold, ATX 3.1/PCIe 5.1, fully modular, native 12V-2x6 600W, single +12V 100A, Zero RPM, 140x150x86mm, CP-9020258-IN"
+  },
+  "image": "https://www.futura-it.hr/slike/velike/COR-CP-9020258-EU_1.jpg",
+  "price_inr": 18990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "DeepCool",
+  "part": "DeepCool Gamer Storm PN850D 850W Gold ATX 3.1 PSU",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/deepcool-gamer-storm-pn850d-850w-80-plus-gold-certified-non-modular-atx-31-power-supply",
+  "specs": {
+   "details": "850W, 80 Plus Gold, ATX 3.1/PCIe 5.1, non-modular, native 12V-2x6 600W, +12V 70.5A, 120mm hydro-bearing fan, 10-year warranty, R-PN850D-FC0B-JGIN-V2"
+  },
+  "image": "https://cdn.multitronic.fi/images/prod/1/C/R-PN850D-FC0B-EU-5.webp",
+  "price_inr": 8490,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "Dell",
+  "part": "Dell Pro E2026H 19.5-inch HD 100Hz TN Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/dell-pro-e2026h-20-inch-hd-100hz-5ms-tn-panel-monitor",
+  "specs": {
+   "size": "19.5 inch",
+   "resolution": "1600x900",
+   "refresh_rate": "100Hz",
+   "panel": "TN"
+  },
+  "image": "https://lh3.googleusercontent.com/VKbnM5fp8e730LprsyKx8Z11Y-HFAr76pDFNvy8YtqiQJxgqkJQME2WxbYeohY_nSUMgAbVPKi_HdI8msFYBbnW2ieauLg",
+  "price_inr": 6249,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "Dell",
+  "part": "Dell SE2426H",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/dell-se2426h-24-inch-fhd-144hz-4ms-ips-panel-gaming-monitor",
+  "specs": "23.8in FHD IPS, 144Hz, 1ms MPRT/4ms GtG Fast, 300 nits, AMD FreeSync, 2x HDMI 1.4, VESA 100x100",
+  "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/monitors/s-series/se2426h/monitor-se2426h-pdp-mod-fos.psd?qlt=95&fit=constrain,1&hei=1200&wid=1600&fmt=jpg",
+  "price_inr": 8849,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "Dell",
+  "part": "Dell SE2726HGS 27-inch FHD 240hz 0.5ms IPS Gaming Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/dell-se2726hgs-27-inch-fhd-240hz-05ms-ips-gaming-monitor",
+  "specs": "27 inch, 1920x1080, IPS, 240Hz, 0.5ms",
+  "image": "https://shop.clarioncomputers.in/storage/media/v3WA84lR6TDYwijxDlmxUV38ITLgCkyEr5y5eMIN.jpg.webp",
+  "price_inr": 14149,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "Cooler Master",
+  "part": "Elite Gold 1000W ATX 3.1",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/cooler-master-elite-gold-1000w-80-plus-gold-certified-1000-watt-atx-31-fully-modular-power-supply",
+  "specs": {
+   "wattage": 1000,
+   "rating": "80 Plus Gold",
+   "modular": "Fully Modular"
+  },
+  "image": "https://files.pccasegear.com/images/MPW-A001-AFAG-BAU-thumb.jpg",
+  "price_inr": 13900,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Fractal Design",
+  "part": "Fractal Design North XL Chalk White TG Clear Cabinet",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/fractal-design-north-xl-chalk-white-tg-clear-cabinet-white",
+  "specs": "E-ATX full tower, oak wood front, clear TG side, 3x 140mm Aspect PWM fans, GPU up to 413mm, cooler up to 185mm, 420mm front radiator, USB-C 20Gbps",
+  "image": "https://assets.fractal-design.com/images/uxzbxy2o/production/3d4a1a4413118d9482eb48e56791856bc0aece3a-2560x2560.jpg?w=2560&q=75&auto=format",
+  "price_inr": 24890,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "Gigabyte",
+  "part": "Gigabyte GS27QA 27-inch QHD 180Hz SS IPS Gaming Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/gigabyte-gs27qa-27-inch-180hz-1ms-ss-ips-panel-gaming-monitor",
+  "specs": "27-inch SuperSpeed IPS, 2560x1440, 180Hz, 1ms response, HDR Ready, NVIDIA G-Sync Compatible, flicker-free, low blue light, tilt -5 to +20 degrees",
+  "image": "https://shop.clarioncomputers.in/storage/media/WrFJJnlhRtVFobuAvHbK2Lw8NbeaGJ5ONbk8RBmx.jpg",
+  "price_inr": 14990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "HYTE",
+  "part": "HYTE Y50 RGB ATX Premium Case (Pitch Black)",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/hyte-y50-argb-mid-tower-gaming-cabinet-pitch-black",
+  "specs": {
+   "form_factor": "ATX",
+   "color": "Pitch Black"
+  },
+  "image": "https://img.modxcomputers.com/modx-images/1791006391645-de52bd2c45063ad85b1dee35edcb9367e895b88f-4000x4000.avif",
+  "price_inr": 13499,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "LG",
+  "part": "LG 27U631A-B 27-inch QHD 100Hz IPS Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/lg-27u631a-b-27-inch-100hz-ips-qhd-monitor-with-usb-c-black",
+  "specs": {
+   "size": "27 inch",
+   "resolution": "2560x1440",
+   "refresh_rate": "100Hz",
+   "panel": "IPS"
+  },
+  "image": "https://m.media-amazon.com/images/I/71ppstgDBiL.jpg_BO30,255,255,255_UF900,850_SR1910,1000,0,C_QL100_.jpg",
+  "price_inr": 15490,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "LG",
+  "part": "LG 32U631A-B 31.5-inch QHD 100Hz IPS Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/lg-32u631a-b-32-inch-qhd-100hz-ips-monitor-with-usb-c-black",
+  "specs": {
+   "size": "31.5 inch",
+   "resolution": "2560x1440",
+   "refresh_rate": "100Hz",
+   "panel": "IPS"
+  },
+  "image": "https://acf.geeknetic.es/cpi/imgp/products/24480/24480-lg-32u631a-b-31punto5-pulgadas-led-ips-qhd-100hz-1745946399.png?f=webp",
+  "price_inr": 19390,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "LG",
+  "part": "LG UltraGear 24G411A-B",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/lg-ultragear-24g411-b-24-inch-fhd-144hz-1ms-ips-panel-monitor-black",
+  "specs": "23.8in FHD IPS, 120Hz native/144Hz OC, 1ms MBR, 5ms GtG, HDR10, 99% sRGB, FreeSync + G-SYNC Compatible, HDMI 2.0 + DP 1.4",
+  "image": "https://media.cdn.kaufland.de/product-images/original/67c84b9ce830f9fe19f3f6c2a139ea0f.jpg",
+  "price_inr": 7990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "LG",
+  "part": "LG UltraGear 24GS60F-B 24-inch FHD 180Hz IPS Gaming Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/lg-ultragear-24gs60f-b-24-inch-fhd-180hz-1ms-ips-gaming-monitor",
+  "specs": "23.8-inch IPS, 1920x1080, 180Hz, 1ms GtG (Faster), HDR10, 99% sRGB, AMD FreeSync, NVIDIA G-SYNC Compatible, 1x HDMI, 1x DP 1.4, tilt stand, 100x100 VESA",
+  "image": "https://www.lg.com/content/dam/channel/wcms/dk/mnt/resized-images/24GS60-F.jpg/jcr:content/renditions/thum-1600x1062.jpeg?w=1600",
+  "price_inr": 10790,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "LG",
+  "part": "LG UltraGear 24GS65F-B 23.8-inch FHD 180Hz IPS Gaming Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/lg-ultragear-24gs65f-b-24-inch-fhd-180hz-1ms-ips-gaming-monitor",
+  "specs": {
+   "size": "23.8 inch",
+   "resolution": "1920x1080",
+   "refresh_rate": "180Hz",
+   "panel": "IPS"
+  },
+  "image": "https://d2j6dbq0eux0bg.cloudfront.net/images/40373910/products/750293638/4928395387.jpg",
+  "price_inr": 11690,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "LG",
+  "part": "LG UltraGear 27G411A-B 27-inch FHD 144Hz IPS Gaming Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/lg-ultragear-27g411a-b-27-inch-fhd-144hz-1ms-ips-panel-gaming-monitor",
+  "specs": {
+   "size": "27 inch",
+   "resolution": "1920x1080",
+   "refresh_rate": "144Hz",
+   "panel": "IPS"
+  },
+  "image": "https://doc.smarty.cz/pic/d_d1c4ced17032474288b935e81bf3d324-600-600.jpg",
+  "price_inr": 9990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Arctic",
+  "part": "Liquid Freezer III Pro 280 Black",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/arctic-liquid-freezer-iii-pro-280-aio-liquid-cpu-cooler-black",
+  "specs": "280mm AIO liquid cooler, 38mm-thick radiator, 2x140mm P14 Pro fans, VRM fan",
+  "image": "https://files.pccasegear.com/images/ACFRE00179A-add1.jpg",
+  "price_inr": 9199,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "MSI",
+  "part": "MAG A850GL White",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/msi-mag-a850gl-white-pcie5-850-watt-atx-31-80-plus-gold-certified-power-supply",
+  "specs": "850W, 80 Plus Gold, fully modular, white",
+  "image": "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/PSU/A850GLW/A850GLW-4-1024x1024.png",
+  "price_inr": 10990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "MSI",
+  "part": "MAG CoreFrozr AA13 White",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/msi-mag-corefrozr-aa13-white-120mm-cpu-air-cooler",
+  "specs": "Air tower cooler, 1x120mm ARGB fan, 4x6mm heat pipes, 152mm tall",
+  "image": "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/LiquidCooler/2025/AA13WHITE/AA13WHITE-3-1024x1024.png",
+  "price_inr": 2200,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "MSI",
+  "part": "MSI MAG A550BN 550W Bronze",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/msi-mag-a550bn-550watt-80-plus-bronze-desktop-power-supply",
+  "specs": "550W \u00b7 80 Plus Bronze \u00b7 ATX \u00b7 Non-Modular \u00b7 DC-to-DC \u00b7 120mm Fan",
+  "image": "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/PSU/MAG%20A550BN/MAG%20A550BN-1-1024x1024.png",
+  "price_inr": 4049,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI MAG B850 Tomahawk Max WiFi",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/msi-mag-b850-tomahawk-max-wifi-amd-am5-atx-motherboard",
+  "specs": {
+   "Chipset": "AMD B850",
+   "Form factor": "ATX",
+   "Memory type": "DDR5",
+   "Socket": "AM5",
+   "Wi-Fi": "WiFi 7"
+  },
+  "image": "https://storage-asset.msi.com/global/picture/image/feature/mb/B850/b850-tomahawk-max-wifi/ez-identify/new/msi-b850-tomahawk-max-wifi-identify-base.png",
+  "price_inr": 25500,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "MSI",
+  "part": "MSI PRO MP253 24.5-inch FHD 100Hz IPS Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/msi-pro-mp253-25-inch-fhd-100hz-4ms-ips-panel-monitor",
+  "specs": {
+   "size": "24.5 inch",
+   "resolution": "1920x1080",
+   "refresh_rate": "100Hz",
+   "panel": "IPS"
+  },
+  "image": "https://www.pchouse.com.bd/image/cache/catalog/MSI/PRO-MP253-500x500.jpg",
+  "price_inr": 7599,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "MSI",
+  "part": "MSI PRO MP273 E14A 27-inch FHD 144Hz IPS Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/msi-pro-mp273-e14a-27-inch-fhd-144hz-1ms-ips-panel-productivity-monitor",
+  "specs": {
+   "size": "27 inch",
+   "resolution": "1920x1080",
+   "refresh_rate": "144Hz",
+   "panel": "IPS"
+  },
+  "image": "https://editionsani.com/wp-content/uploads/2026/09/msi-pro-mp273-e14a-27-inch-full-hd-144hz-ips-monitor-galerie-02.webp",
+  "price_inr": 9790,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "MSI",
+  "part": "MSI PRO MP273QW E2 27-inch QHD 100Hz IPS Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/msi-pro-mp273qw-e2-27-inch-qhd-100hz-1ms-ips-panel-business-monitor",
+  "specs": {
+   "size": "27 inch",
+   "resolution": "2560x1440",
+   "refresh_rate": "100Hz",
+   "panel": "IPS"
+  },
+  "image": "https://media-cdn.bnn.in.th/422647/MSI-MONITOR-PRO-MP273QW-E2-IPS-2K-100Hz-SPK-White-1.jpg",
+  "price_inr": 13599,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "MSI",
+  "part": "MSI PRO MP273UP E6 27-inch 4K UHD 60Hz IPS Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/msi-pro-mp273up-e6-27-inch-4k-uhd-60hz-4ms-business-monitor",
+  "specs": {
+   "size": "27 inch",
+   "resolution": "3840x2160",
+   "refresh_rate": "60Hz",
+   "panel": "IPS"
+  },
+  "image": "https://www.jib.co.th/img_master/product/original/20261102165835_0000085564_477_1.jpg",
+  "price_inr": 18149,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "MSI",
+  "part": "MSI PRO MP273W E14A 27-inch FHD 144Hz IPS Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/msi-pro-mp273w-e14a-27-inch-fhd-144hz-1ms-ips-panel-productivity-monitor",
+  "specs": {
+   "size": "27 inch",
+   "resolution": "1920x1080",
+   "refresh_rate": "144Hz",
+   "panel": "IPS"
+  },
+  "image": "https://storage-asset.msi.com/global/picture/product/product_1756453557e935b9ee210276ce168319f0bdf0f354.webp",
+  "price_inr": 9990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "Cooler Master",
+  "part": "MWE Gold 1250 V2 ATX 3.1",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/cooler-master-mwe-gold-1250-v2-atx-31-1250-watt-80-plus-gold-certified-power-supply",
+  "specs": {
+   "wattage": 1250,
+   "rating": "80 Plus Gold",
+   "modular": "Fully Modular"
+  },
+  "image": "https://shop.clarioncomputers.in/storage/media/tYyna8gp2dZDMe47XQBv1AuNrShTRyNCrNo13HU5.png.webp",
+  "price_inr": 19890,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Montech",
+  "part": "Montech Air 903 Max E-ATX Mid Tower Gaming Cabinet",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/montech-air-903-max-e-atx-mid-tower-gaming-cabinet",
+  "specs": "E-ATX mid-tower, mesh front, up to 360mm radiator support",
+  "image": "https://shop.clarioncomputers.in/storage/media/SzORA4EcxTS4DTyBQjhiZxYsJkqLpvn6U7LPMPmd.webp",
+  "price_inr": 9390,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "Samsung",
+  "part": "Samsung Essential S3 LS24D300GAWXXL",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/samsung-ls24d300gawxxl-24-inch-fhd-100hz-5ms-ips-panel-monitor",
+  "specs": "24in FHD IPS, 100Hz, 5ms GtG, 250 cd/m2, HDMI 1.4 + VGA, Eye Saver/Flicker Free, no speakers",
+  "image": "https://images.samsung.com/is/image/samsung/p6pim/bd/ls24d300gawxxl/gallery/bd-essential-s3-s30gd-569360-ls24d300gawxxl-549690002?$Q90_2052_1641_JPG$",
+  "price_inr": 7349,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "Samsung",
+  "part": "Samsung Odyssey G4 G40H LS25HG400EWXXL 25-inch FHD 300Hz Fast IPS Gaming Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/samsung-odyssey-g4-25-inch-300hz-1ms-fast-ips-gaming-monitor",
+  "specs": "25-inch-class Fast IPS, 1920x1080, 300Hz via DP / 240Hz via HDMI, 1ms GTG, HDR10, AMD FreeSync Premium, NVIDIA G-Sync Compatible, 1x DP 1.2, 1x HDMI 2.0, height/tilt/swivel/pivot stand",
+  "image": "https://shop.clarioncomputers.in/storage/media/ABolZMiVWiLiO3JXMvoMxw0P77NQ2eAoHgJuoRfs.jpg",
+  "price_inr": 13990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "Samsung",
+  "part": "Samsung Odyssey G5 LS27FG530EWXXL 27-inch QHD 200Hz IPS Gaming Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/samsung-odyssey-g5-ls27fg530ewxxl-27-inch-qhd-200hz-ips-panel-gaming-monitor",
+  "specs": {
+   "size": "27 inch",
+   "resolution": "2560x1440",
+   "refresh_rate": "200Hz",
+   "panel": "IPS"
+  },
+  "image": "https://shop.clarioncomputers.in/storage/media/moUcYR87Spb4rsmVjbSGfVYAxYAoOb4hrusEnuTN.jpg",
+  "price_inr": 16790,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "Samsung",
+  "part": "Samsung Odyssey OLED G5 27-inch QHD 180Hz Gaming Monitor LS27FG502SWXXL",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/samsung-odyssey-oled-g5-27-inch-qhd-180hz-003ms-gaming-monitor",
+  "specs": "27in flat QD-OLED 2560x1440, 180Hz DP / 144Hz HDMI, 0.03ms GTG, 99% DCI-P3, HDR10, DP 1.2 + HDMI 2.0, FreeSync + G-Sync Compatible, VESA 100x100",
+  "image": "https://images.samsung.com/is/image/samsung/p6pim/in/ls27fg502swxxl/gallery/in-odyssey-oled-g5-27g50sf-ls27fg502swxxl-550047408?$Q90_1368_1094_F_JPG$",
+  "price_inr": 37199,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "Samsung",
+  "part": "Samsung Smart Monitor M5 LS27FM501EWXXL 27-inch FHD 60Hz IPS Monitor",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/samsung-m5-ls27fm501ewxxl-27-inch-fhd-60hz-5ms-ips-panel-monitor",
+  "specs": {
+   "size": "27 inch",
+   "resolution": "1920x1080",
+   "refresh_rate": "60Hz",
+   "panel": "IPS"
+  },
+  "image": "https://www.mystore.in/s/62ea2c599d1398fa16dbae0a/g/6944d34bb85b65145d98e17b/27fm501.jpg",
+  "price_inr": 15990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Thermaltake",
+  "part": "Thermaltake LA240 ARGB 240mm CPU Liquid Cooler",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/thermaltake-la240-argb-240mm-aio-liquid-cpu-cooler",
+  "specs": "AIO liquid, 240mm radiator, ARGB",
+  "image": "https://thermaltake.azureedge.net/pub/media/wysiwyg/key3/img/LA240_ARGB_Sync_AIO_Liquid_Cooler/240/pic_3.png",
+  "price_inr": 5190,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "Thermaltake",
+  "part": "Thermaltake Smart BX1 750W Bronze",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/thermaltake-smart-bx1-750-watt-80-plus-bronze-certified-power-supply",
+  "specs": "750W \u00b7 80 Plus Bronze \u00b7 ATX \u00b7 Non-Modular \u00b7 DC-to-DC \u00b7 120mm Fan",
+  "image": "https://files.cdn-files-a.com/uploads/4642456/2000_6280fcc446d1f.png",
+  "price_inr": 5690,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Thermaltake",
+  "part": "Thermaltake VIEW 51 TG ARGB Full-Tower Gaming Cabinet (Black)",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/thermaltake-view-51-tg-argb-full-tower-gaming-cabinet-black",
+  "specs": "Full-tower, tempered glass, ARGB, black",
+  "image": "https://www.ultratech.com.bd/image/cache/catalog/casing/thermaltake/view-51-tg/thermaltake-view-51-tg-argb-full-tower-chassis-black-casing-500x500.jpg.webp",
+  "price_inr": 16290,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "Thermaltake",
+  "part": "Toughpower GF A3 1050W Snow White Gold ATX 3.1",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/thermaltake-toughpower-gf-a3-1050-white-1050-watt-80-plus-gold-atx-31-power-supply",
+  "specs": {
+   "wattage": 1050,
+   "rating": "80 Plus Gold",
+   "modular": "Fully Modular"
+  },
+  "image": "https://m.media-amazon.com/images/I/61ir2pZrWcL.jpg",
+  "price_inr": 14290,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "Thermaltake",
+  "part": "Toughpower GF A3 750W",
+  "source": "Clarion Computers",
+  "url": "https://shop.clarioncomputers.in/product/thermaltake-toughpower-gf-a3-750-watt-80-plus-gold-certified-full-modular-power-supply",
+  "specs": "750W, 80 Plus Gold, fully modular, ATX 3.0",
+  "image": "https://thermaltake.azureedge.net/pub/media/wysiwyg/key3/img/ToughpowerGF3A3/pic11m_750.png",
+  "price_inr": 7990,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "ADATA",
+  "part": "ADATA XPG Levante II 240 ARGB AIO Liquid CPU Cooler (Black)",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/adata-xpg-levante-ii-240-liquid-cpu-cooler-blk/",
+  "specs": "240mm AIO liquid cooler, black, infinity mirror ARGB pump/fans, dual-chamber pump, up to 300W TDP, Intel LGA1851/1700 + AMD AM5/AM4",
+  "image": "https://webapi3.adata.com/storage/product/levante_ii_240_f_01_1920x800.jpg",
+  "price_inr": 19999,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "AOC",
+  "part": "AOC 27G11ZE2 27-inch FHD 240Hz Fast IPS Gaming Monitor",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/aoc-27g11ze2-27-inch-gaming-monitor/",
+  "specs": "27-inch Fast IPS, 1920x1080, 240Hz OC, 0.3ms MPRT / 1ms GtG, Adaptive-Sync, HDR10, flicker-free, low input lag, low blue light",
+  "image": "https://files.pccasegear.com/images/27G11ZE2-thumb.jpg",
+  "price_inr": 11299,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASUS",
+  "part": "ASUS B760M-AYW WiFi",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/asus-b760m-ayw-wifi-motherboard/",
+  "specs": "Intel B760, LGA1700, Micro-ATX, WiFi",
+  "image": "https://jazztechcomputer.com/wp-content/uploads/2025/05/ASUS-B760M-AYW-WIFI-DDR5-LGA1700-mATX-Motherboard.jpg",
+  "price_inr": 10627,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASUS",
+  "part": "ASUS Prime B650M-A DDR5",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/asus-prime-b650m-a-ddr5/",
+  "specs": "AMD B650, Micro-ATX, DDR5, PCIe 5.0 M.2, 2.5Gb Ethernet",
+  "image": "https://www.avxperten.com/images/product/72992/original/0.webp",
+  "price_inr": 15989,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASUS",
+  "part": "ASUS ROG Strix B850-A Gaming WiFi ATX Motherboard (White)",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/asus-rog-strix-b850-a-gaming-wifi-wht/",
+  "specs": "AM5, B850, ATX White, DDR5, WiFi 7, 14+2+2 power stages, 2.5G LAN, 4xM.2, PCIe 5.0, USB 20Gbps Type-C",
+  "image": "https://dlcdnwebimgs.asus.com/gain/8435EF24-6EF3-44AA-97B9-E6858ACD495C",
+  "price_inr": 29034,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "ASUS",
+  "part": "ASUS TUF Gaming VG279QR 27in FHD 165Hz",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/asus-tuf-gaming-vg279qr/",
+  "specs": {
+   "Panel": "IPS",
+   "Refresh rate": "165Hz",
+   "Resolution": "1920x1080 FHD",
+   "Response time": "1ms MPRT",
+   "Size": "27in"
+  },
+  "image": "https://www.asus.com/media/global/gallery/46arcuujizcpuv3q_setting_xxx_0_90_end_1000.png",
+  "price_inr": 19999,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "ASUS",
+  "part": "ASUS TUF Gaming VG28UQL1A 28-inch 4K UHD 144Hz Fast IPS Gaming Monitor",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/asus-tuf-gaming-vg28uql1a/",
+  "specs": "28in 3840x2160 Fast IPS, 144Hz, 1ms GTG, HDMI 2.1, G-Sync Compatible/FreeSync Premium",
+  "image": "https://static.bhphoto.com/images/rich_content/desktop/IMG_1905149.jpg",
+  "price_inr": 75299,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "Acer",
+  "part": "Acer EK220Q 21.5-inch Full HD VA Panel LCD Monitor",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/acer-ek220q-monitor/",
+  "specs": "21.5-inch FHD 1920x1080 VA panel, EK220Q",
+  "image": "https://computechstore.in/media/uploads/wp/2024/05/Acer-EK220Q-22-Inch-Monitor-1.jpg",
+  "price_inr": 5599,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "Acer",
+  "part": "Acer Nitro VG240Y X1 23.8in FHD 200Hz",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/acer-nitro-vg240y-x1/",
+  "specs": {
+   "Panel": "IPS",
+   "Refresh rate": "200Hz",
+   "Resolution": "1920x1080 FHD",
+   "Response time": "0.5ms",
+   "Size": "23.8in"
+  },
+  "image": "https://computechstore.in/media/uploads/wp/2025/11/71XPYlbHFpL._SL1500_.jpg",
+  "price_inr": 8974,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "Acer",
+  "part": "Acer Nitro VG270U X1 27in QHD 200Hz",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/acer-nitro-vg270u-x1-27-inch-gaming-monitor/",
+  "specs": {
+   "Panel": "IPS",
+   "Refresh rate": "200Hz",
+   "Resolution": "2560x1440 WQHD",
+   "Response time": "0.5ms",
+   "Size": "27in"
+  },
+  "image": "https://computechstore.in/media/uploads/products/21b6f5d3-9dcd-4819-b0f6-13f4f9a96b6a.jpg",
+  "price_inr": 15499,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "ASUS",
+  "part": "Asus A21 (M-ATX) Mid Tower Cabinet (White)",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/asus-a21-m-atx-mid-tower-cabinet-white/",
+  "specs": "M-ATX mid-tower white, A21-WHITE",
+  "image": "https://computechstore.in/media/uploads/wp/2025/04/Asus-A21-M-ATX-Mid-Tower-Cabinet-White-1.jpg",
+  "price_inr": 4988,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "BenQ",
+  "part": "BenQ MOBIUZ EX271QZ 27-inch QHD 500Hz QD-OLED Gaming Monitor",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/benq-ex271qz-27-inch-2k-3rd-gen-qd-oled-500hz-gaming-monitor/",
+  "specs": {
+   "size": "27 inch",
+   "resolution": "2560x1440",
+   "refresh_rate": "500Hz",
+   "panel": "QD-OLED"
+  },
+  "image": "https://www.alternate.de/p/1200x630/8/3/BenQ_MOBIUZ_EX271QZ_QD_OLED__Gaming_Monitor@@100206138_1.jpg",
+  "price_inr": 78459,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "BenQ",
+  "part": "BenQ Zowie XL2586X+ FHD 600Hz Fast TN Esports Gaming Monitor",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/zowie-xl2586x-monitor/",
+  "specs": "1920x1080 Fast TN, 600Hz, DyAc 2",
+  "image": "https://computechstore.in/media/uploads/wp/2026/02/ZOWIE-XL2586X-New-Fast-TN-600Hz-DyAc-2-Gaming-Monitor-for-Esports.jpg",
+  "price_inr": 95898,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Cooler Master",
+  "part": "Cooler Master Hyper 212 Halo ARGB CPU Air Cooler (Black)",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/cooler-master-hyper-212-halo-black/",
+  "specs": "120mm Halo2 ARGB fan, 4 black heat pipes, 154mm height, AM5/AM4, LGA1700/1200/1151/1150",
+  "image": "https://www.coolermaster.com/on/demandware.static/-/Sites-cooler-master-main/default/dwf61b9e8c/Assets/hyper-212-halo-black/large/hyper-212-halo-black-01-gallery-02.png",
+  "price_inr": 3199,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "Corsair",
+  "part": "Corsair CX550 550W Bronze",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/corsair-cx550-80-plus-bronze-smps/",
+  "specs": "550W, 80 Plus Bronze, non-modular, 120mm low-noise fan, compact 125mm length, 5-year warranty",
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Power-Supply-Units/base-cx-series-2023-config/CX550/CX550_01.webp",
+  "price_inr": 3999,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Corsair",
+  "part": "Corsair iCUE H100i Elite Capellix CPU Liquid Cooler (White)",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/corsair-icue-h100i-elite-capellix-white/",
+  "specs": "240mm radiator, 2x120mm ML RGB PWM fans, Commander CORE, AM4/AM5 and Intel sockets",
+  "image": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Liquid-Cooling/base-elite-capellix-cooler-wht-config/Gallery/H100i_ELITE_CAPELLIX_WHITE_02.webp?width=3840&quality=85&auto=webp&format=pjpg",
+  "price_inr": 11499,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "Dell",
+  "part": "Dell Alienware AW2725D 27-inch QHD QD-OLED 280Hz Gaming Monitor",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/dell-alienware-aw2725d-27-inch-qhd-qd-oled-280hz/",
+  "specs": "27-inch QHD 2560x1440 QD-OLED, 280Hz, 0.03ms GTG, NVIDIA G-SYNC Compatible, AMD FreeSync Premium Pro, VESA AdaptiveSync, graphite film heatsink, 3-year warranty",
+  "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/monitors/alienware/aw2725d/media-gallery/monitor-alienware-aw2725d-bk-gallery-1.psd?fmt=png-alpha&wid=1600&hei=1200",
+  "price_inr": 56199,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "Dell",
+  "part": "Dell P2725DE 27-inch WQHD 100Hz USB-C Hub Monitor",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/dell-p2725de-27inch-2k-wqhd-monitor-black/",
+  "specs": "27-inch IPS, 2560x1440, 100Hz, 99% sRGB, 1500:1 contrast, USB-C hub up to 90W PD, HDMI, DisplayPort, USB, RJ45 Ethernet, daisy chaining, height/tilt/swivel/pivot stand",
+  "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/monitors/p-series/p2725de/pdp/dell-pro-plus-monitor-p2725de-pdp-pivot.psd?fmt=png-alpha&wid=1600&hei=1600",
+  "price_inr": 28499,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Gigabyte",
+  "part": "GIGABYTE C200 Glass ATX Gaming Cabinet",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/gigabyte-c200/",
+  "specs": "ATX gaming cabinet, GB-C200G",
+  "image": "https://computechstore.in/media/uploads/wp/2022/10/gb-c200g-image-main-600x600-1.png",
+  "price_inr": 3394,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "Gigabyte",
+  "part": "Gigabyte Z790 AORUS ELITE AX DDR5",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/z790-aorus-elite-ax-ddr5/",
+  "specs": "Intel Z790, LGA1700, ATX, DDR5, PCIe 5.0",
+  "image": "https://m.media-amazon.com/images/I/61jrDcspowL.jpg",
+  "price_inr": 27999,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "NZXT",
+  "part": "H7 Flow RGB (2024) Black",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/nzxt-h7-flow-rgb-2024-black/",
+  "specs": "ATX mid-tower (E-ATX/Micro-ATX/Mini-ITX), F360 RGB Core front fan, up to 10 fans, tempered glass",
+  "image": "https://nzxt.com/images/width=2000,format=auto/6983d35fc44448101b06847a6332cd6ae0251b5d8e6f28661ea181f68379a86a",
+  "price_inr": 14740,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "HP",
+  "part": "HP Series 5 527sh 27-inch FHD 100Hz VA Monitor",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/hp-s5-527sh-fhd-monitor/",
+  "specs": "27in 1920x1080 VA, 100Hz, 300 nits, 99% sRGB, height adjustable",
+  "image": "https://computechstore.in/media/uploads/wp/2024/07/71088-vejs-yl.jpg",
+  "price_inr": 14199,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "LG",
+  "part": "LG 22MR410-B 22-inch 100Hz 5ms FHD Computer Monitor",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/lg-22mr410-b-monitor/",
+  "specs": "21.5-inch class FHD, 100Hz, 5ms",
+  "image": "https://computechstore.in/media/uploads/wp/2024/02/LG-22MR410-B-22-inch-100Hz-5ms-FHD-Computer-Monitor1.jpg",
+  "price_inr": 5791,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Lian Li",
+  "part": "Lian Li A3-mATX White Mini Tower Case (G99-A3W-IN)",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/lian-li-a3-matx-white-mini-tower-case-g99-a3w-in/",
+  "specs": "26.3L white mini-tower, mATX/ITX, GPU clearance up to 415mm",
+  "image": "https://computechstore.in/media/products/2026/07/10/download_3.jpeg",
+  "price_inr": 7049,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Lian Li",
+  "part": "Lian Li Hydroshift II LCD-S 360 TL RGB Black CPU Liquid Cooler",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/lian-li-hydroshift-ii-lcd-s-360-tl-rgb-black-cpu-liquid-cooler/",
+  "specs": "AIO liquid, 360mm radiator, RGB, LCD, black",
+  "image": "https://sklep.hard-pc.pl/galerie/c/chlodzenie-wodne-aio-lian-li_80798_p.webp",
+  "price_inr": 19999,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "MSI",
+  "part": "MSI MAG Coreliquid 240R V2 ARGB Liquid Cooler White",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/msi-mag-coreliquid-240r-v2-white/",
+  "specs": "240mm AIO, radiator-integrated pump 4200 RPM, 2x 120mm ARGB PWM fans 500-2000 RPM 78.73 CFM, 270-degree rotatable blockhead, Intel LGA1700/1200/115x, AMD AM5/AM4",
+  "image": "https://asset.msi.com/resize/image/global/product/product_1641637145fc7a64e276f6b74f01f25ca27613c528.png62405b38c58fe0f07fcef2367d8a9ba1/600.png",
+  "price_inr": 7780,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "MSI",
+  "part": "MSI Optix MAG271CR 27-inch FHD 144Hz VA Curved Gaming Monitor",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/msi-optix-mag271cr/",
+  "specs": "27in 1920x1080 VA 1800R curved, 144Hz, 1ms, FreeSync",
+  "image": "https://static.onlineshop.cz/data/eshop_online/product/637213/msi-gaming-monitor-optix-mag271cr-27-zakriveny-1920-x-1080-fhd-va-led-144hz-1ms-30001-300cd-m2-hdmi-dp-usb.jpg",
+  "price_inr": 29000,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "MSI",
+  "part": "MSI PRO MP251 E14L 24.5Inch IPS FHD 144Hz Professional Monitor",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/msi-pro-mp251-e14l-monitor/",
+  "specs": "24.5-inch IPS FHD 144Hz",
+  "image": "https://computechstore.in/media/uploads/wp/2026/03/MSI-PRO-MP251-E14L-24.5Inch-IPS-FHD-144Hz-Professional-Monitor-1.jpg",
+  "price_inr": 7089,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Montech",
+  "part": "Montech XR Mid-Tower ATX Cabinet (Black)",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/montech-xr-mid-tower-atx-cabinet-black/",
+  "specs": "ATX mid-tower black, tempered glass, 3x120mm ARGB fans, 360mm radiator support",
+  "image": "https://computechstore.in/media/uploads/wp/2024/09/Montech-XR-Mid-Tower-ATX-Cabinet-Black.jpg",
+  "price_inr": 6588,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "NZXT",
+  "part": "NZXT H7 Flow RGB (2024) ATX Mid Tower Airflow Cabinet (White)",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/nzxt-h7-flow-rgb-2024-white/",
+  "specs": "E-ATX/ATX/M-ATX/M-ITX mid-tower, white mesh airflow panels, F360 RGB Core fan pre-installed, up to 10 fans, 420mm front / 360mm top radiator support",
+  "image": "https://uploads.allstars.com.sg/eshop-media/pphotos-stock/nzxt-h7-flow-rgb-white-1.jpg",
+  "price_inr": 12999,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "NZXT",
+  "part": "NZXT Kraken Core 240 RGB 240mm Liquid Cooler",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/nzxt-kraken-core-240-240mm-rgb-cpu-liquid-cooler/",
+  "specs": "240mm AIO, 3100 RPM pump, single-frame F240 RGB Core fan 500-2400 RPM 75.05 CFM, 5V ARGB motherboard sync, no LCD, Intel LGA1851/1700/1200/115x, AMD AM5/AM4, 5-year warranty",
+  "image": "https://nzxt.com/images/width=2000,format=auto/f2833b5c1c6c69456903795f3cfd7ba8d100f76e6e9a69a54a5cc9210478f346",
+  "price_inr": 5499,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Noctua",
+  "part": "Noctua NH-U12A",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/noctua-nh-u12a-cpu-air-cooler/",
+  "specs": "Single-tower 120mm air cooler, 7 heatpipes, dual NF-A12x25 PWM fans, 158mm height, NT-H1 paste, SecuFirm2 mounting, 6-year warranty",
+  "image": "https://cdn.noctua.at/media/noctua_nh_u12a_1.jpg",
+  "price_inr": 10799,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "Samsung",
+  "part": "Samsung Odyssey G3 LS27AG320NWXXL 27 Inch Gaming Monitor",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/samsung-odyssey-g3-ls27ag320nwxxl/",
+  "specs": "27-inch Odyssey G3 gaming monitor, LS27AG320NWXXL",
+  "image": "https://computechstore.in/media/uploads/wp/2023/07/Samsung-Odyssey-G3-LS27AG320NWXXL-27-Inch-Gaming-Monitor1.jpg",
+  "price_inr": 13899,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Thermaltake",
+  "part": "Thermaltake ST360 Ultra ARGB 7-inch LCD 360mm CPU Liquid Cooler Black",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/thermaltake-st360-ultra-argb-7-lcd-screen-360mm-cpu-liquid-cooler-black/",
+  "specs": "AIO liquid, 360mm radiator, ARGB, 7-inch LCD, black",
+  "image": "https://asset.conrad.com/media10/isa/160267/c1/-/de/003779324PI00/thermaltake-st360-ultra-all-in-one-liquid-cooler-system-pc-wasserkuehlung.jpg",
+  "price_inr": 16999,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Thermaltake",
+  "part": "Thermaltake ST360 Ultra ARGB 7-inch LCD 360mm CPU Liquid Cooler White",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/thermaltake-st360-ultra-argb-7-lcd-screen-360mm-cpu-liquid-cooler-white/",
+  "specs": "AIO liquid, 360mm radiator, ARGB, 7-inch LCD, white",
+  "image": "https://s1.domo.ro/images/mari/2026/08/27/Carcasa-Thermaltake-ST360-Ultra-alba-display-LCD-IPS-de-7-1884223044.jpg",
+  "price_inr": 17499,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Thermaltake",
+  "part": "Thermaltake The Tower 500 (E-ATX) Mid Tower Cabinet (Black)",
+  "source": "Computech Store",
+  "url": "https://computechstore.in/product/thermaltake-the-tower-500-black/",
+  "specs": "E-ATX (up to 12x12 inch)/ATX vertical mid-tower, black, three 4mm tempered glass panels, 2x 120mm fans pre-installed, 360mm AIO radiator support",
+  "image": "https://c.scdn.gr/images/sku_images/062510/62510135/xlarge_20220721155520_2eb9ea62.jpeg",
+  "price_inr": 16398,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASUS",
+  "part": "ASUS Prime H810M-E DDR5",
+  "source": "Comzone",
+  "url": "https://comzone.in/product/asus-prime-h810m-e-ddr5-m-atx-motherboard/",
+  "specs": "LGA1851, Intel H810, Micro-ATX, DDR5, 2x DIMM up to 128GB, 1GbE LAN, 2x M.2 PCIe 4.0, no Wi-Fi",
+  "image": "https://dlcdnwebimgs.asus.com/gain/d67e2899-feeb-4c12-99aa-e9771f53c35b/w800",
+  "price_inr": 7700,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Ant Esports",
+  "part": "Ant Esports ICE-C621 ARGB 120mm Dual Tower CPU Air Cooler Black",
+  "source": "Comzone",
+  "url": "https://comzone.in/product/ant-esports-ice-c621-argb-120mm-dual-tower-cpu-air-cooler/",
+  "specs": "Air, 120mm dual tower, ARGB, black",
+  "image": "https://antesports.com/cdn/shop/files/ICE-C621_03_c47fd4aa-c23c-45ad-ab3f-a2fe76d4e54e.png?v=1785822809",
+  "price_inr": 2600,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Coconut",
+  "part": "Coco Sports Freeze 240 White ARGB 240mm CPU Liquid Cooler",
+  "source": "Comzone",
+  "url": "https://comzone.in/product/coco-sports-freeze-240-white-argb-240mm-cpu-liquid-cooler/",
+  "specs": "AIO liquid, 240mm radiator, ARGB, white",
+  "image": "https://www.coconutlife.in/cdn/shop/files/240_cocosports_30025.png?v=1772386817&width=1296",
+  "price_inr": 3249,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "DeepCool",
+  "part": "DeepCool LE240 V2 240mm Liquid Cooler",
+  "source": "Comzone",
+  "url": "https://comzone.in/product/deepcool-le240-v2-argb-240mm-cpu-liquid-cooler/",
+  "specs": {
+   "Radiator": "240mm"
+  },
+  "image": "https://cdn.deepcool.com/public/ProductFile/DEEPCOOL/Cooling/CPULiquidCoolers/LE240_V2/Overview/01.png?fm=webp&q=60",
+  "price_inr": 5450,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "Gigabyte",
+  "part": "Gigabyte A520M K V2",
+  "source": "Comzone",
+  "url": "https://comzone.in/product/gigabyte-a520m-k-v2-ddr4-m-atx-motherboard/",
+  "specs": "AM4 \u00b7 A520 \u00b7 Micro-ATX \u00b7 DDR4 \u00b7 1\u00d7 M.2",
+  "image": "https://img.modxcomputers.com/modx-images/1793796374436-1.webp",
+  "price_inr": 4800,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI B760M Bomber WiFi DDR4",
+  "source": "Comzone",
+  "url": "https://comzone.in/product/msi-b760m-bomber-wifi-motherboard-ddr4/",
+  "specs": "LGA1700 \u00b7 B760 \u00b7 Micro-ATX \u00b7 DDR4 \u00b7 Wi-Fi",
+  "image": "https://img.modxcomputers.com/modx/1753702231451-MSI-B760M-Bomber-WIFI-DDR4.jpg",
+  "price_inr": 11600,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "MSI",
+  "part": "MSI MAG A650BN 650W Bronze",
+  "source": "Comzone",
+  "url": "https://comzone.in/product/msi-mag-a650bn-650-watt-80-plus-bronze-smps/",
+  "specs": "650W \u00b7 80 Plus Bronze \u00b7 ATX \u00b7 Non-Modular \u00b7 DC-to-DC \u00b7 120mm Fan",
+  "image": "https://es-store.msi.com/cdn/shop/files/fuente-alimentacion-msi-mag-a650bn-80-plus-bronze-2.png?v=1777380980&width=1214",
+  "price_inr": 4800,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "MSI",
+  "part": "MSI PRO A520M-S",
+  "source": "Comzone",
+  "url": "https://comzone.in/product/msi-pro-a520m-s-m-atx-ddr4-motherboard/",
+  "specs": "AM4 \u00b7 A520 \u00b7 Micro-ATX \u00b7 2\u00d7 DDR4 up to 64GB \u00b7 1\u00d7 M.2 \u00b7 1GbE",
+  "image": "https://storage-asset.msi.com/global/picture/image/feature/mb/A520M/pro-a520m-s/images/identify-base.png",
+  "price_inr": 4900,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Ant Esports",
+  "part": "205 Mini Air ARGB White",
+  "source": "EliteHubs",
+  "url": "https://elitehubs.com/products/ant-esports-205-mini-air-argb-matx-mini-tower-cabinet-white",
+  "specs": "Micro-ATX mini-tower, 4x120mm ARGB fans pre-installed (6-fan capacity), tempered glass",
+  "image": "https://antesports.com/cdn/shop/files/02_W_4717f303-a1c8-4519-aef4-9fc290be37eb_1200x.png?v=1789717238",
+  "price_inr": 3667,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "ASUS",
+  "part": "ASUS Prime AP202 ARGB MATX Mid Tower Cabinet (Black)",
+  "source": "EliteHubs",
+  "url": "https://elitehubs.com/products/asus-prime-ap202-argb-matx-mid-tower-cabinet-black",
+  "specs": {
+   "Form factor": "M-ATX Mid Tower"
+  },
+  "image": "https://dlcdnwebimgs.asus.com/gain/8e428e2c-d8b6-4ba1-923b-56d2202193ae/",
+  "price_inr": 10895,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASUS",
+  "part": "ASUS ROG Strix B850-I Gaming WiFi Motherboard",
+  "source": "EliteHubs",
+  "url": "https://elitehubs.com/products/asus-rog-strix-b850-i-gaming-wifi-amd-motherboard",
+  "specs": {
+   "chipset": "AMD B850",
+   "socket": "AM5",
+   "form_factor": "Mini-ITX",
+   "memory": "DDR5, dual-channel",
+   "wifi": "Wi-Fi 7",
+   "expansion": "PCIe 5.0 graphics and storage slots"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/Asus-Rog-Strix-B850-I-Gaming-WiFi-AM5-Mini-ITX-Motherboard-1.webp?v=1749454113",
+  "price_inr": 37398,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASUS",
+  "part": "ASUS ROG Strix B860-F Gaming WiFi Motherboard",
+  "source": "EliteHubs",
+  "url": "https://elitehubs.com/products/asus-rog-strix-b860-f-gaming-wifi-ddr5-intel-motherboard",
+  "specs": {
+   "chipset": "Intel B860",
+   "socket": "LGA1851",
+   "form_factor": "ATX",
+   "memory": "DDR5",
+   "wifi": "Wi-Fi 7",
+   "expansion": "PCIe 5.0, Thunderbolt 4"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/h732_1_c3e1b7ad-3696-433d-be8a-512aa665ac81.png?v=1746600514",
+  "price_inr": 32445,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASUS",
+  "part": "ASUS TUF Gaming B860M-Plus WiFi Motherboard",
+  "source": "EliteHubs",
+  "url": "https://elitehubs.com/products/asus-tuf-gaming-b860m-plus-wifi-ddr5-intel-motherboard",
+  "specs": {
+   "chipset": "Intel B860",
+   "socket": "LGA1851",
+   "form_factor": "Micro-ATX",
+   "memory": "DDR5",
+   "wifi": "Wi-Fi 7",
+   "cpu_support": "Intel Core Ultra Processors (Series 2)"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/w800_1_93574baa-2741-480f-bee4-864899ea8006.png?v=1746682566",
+  "price_inr": 26198,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Ant Esports",
+  "part": "Ant Esports 511 Air 5F ARGB E-ATX Mid Tower Case",
+  "source": "EliteHubs",
+  "url": "https://elitehubs.com/products/ant-esports-511-air-5f-argb-eatx-mid-tower-cabinet-black",
+  "specs": {
+   "Form factor": "E-ATX Mid Tower",
+   "Motherboard support": "E-ATX, ATX, M-ATX, M-ITX",
+   "Pre-installed fans": "5",
+   "Radiator support": "360mm"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0710/6943/3933/files/1_00e52c64-aa0a-4327-bb6d-81796212cfc1.webp?v=1787759637",
+  "price_inr": 4588,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Ant Esports",
+  "part": "Ant Esports Cypher K9 ARGB ATX Mid Tower Cabinet (Black)",
+  "source": "EliteHubs",
+  "url": "https://elitehubs.com/products/ant-esports-cypher-k9-argb-atx-mid-tower-cabinet-black",
+  "specs": "ATX/M-ATX/M-ITX open-frame mid-tower, black, 4x 120mm ARGB ring fans pre-installed, GPU up to 450mm, up to 480mm radiator support, wall-mount capable",
+  "image": "https://antesports.com/wp-content/uploads/2025/02/Cypher-K9-3.jpg",
+  "price_inr": 11835,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Corsair",
+  "part": "Corsair 7000D Airflow ATX Full Tower Cabinet (White)",
+  "source": "EliteHubs",
+  "url": "https://elitehubs.com/products/corsair-7000d-airflow-cabinet-white",
+  "specs": {
+   "form_factor": "E-ATX Full Tower",
+   "colour": "White"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/products/AnyConv.com__cc-9011219-ww-image-main-600x600-1-2.jpg?v=1695322853",
+  "price_inr": 26795,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Fractal Design",
+  "part": "Fractal Design Mood M-ITX Mini Tower Cabinet (Light Gray)",
+  "source": "EliteHubs",
+  "url": "https://elitehubs.com/products/fractal-design-mood-m-itx-mini-tower-cabinet-light-gray",
+  "specs": {
+   "details": "Mini-ITX pillar mini-tower, light gray, fabric-covered enclosure, GPU up to 325mm, 2x2.5-inch + 1x3.5-inch drive mounts"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/fd-c-mod1n-01-image-02-600x600_result.webp?v=1728632880",
+  "price_inr": 22298,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Gamdias",
+  "part": "Gamdias Chione M3 240 Lite ARGB Liquid Cooler White",
+  "source": "EliteHubs",
+  "url": "https://elitehubs.com/products/gamdias-chione-m3-240-lite-cpu-argb-liquid-cooler",
+  "specs": "240mm white AIO, infinity mirror ARGB pump, 2x 120mm PWM ARGB fans 800-2000 RPM, 10-31 dBA, copper cold plate, aluminium radiator, Teflon tubing, AEOLUS/motherboard RGB sync",
+  "image": "https://images-na.ssl-images-amazon.com/images/I/41ydlLDRhfL.jpg",
+  "price_inr": 5195,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Gamdias",
+  "part": "Gamdias Talos E3 Mesh ARGB ATX Mid Tower Cabinet (White)",
+  "source": "EliteHubs",
+  "url": "https://elitehubs.com/products/gamdias-talos-e3-mesh-argb-atx-tg-mid-tower-cabinet-white",
+  "specs": {
+   "Form factor": "ATX Mid Tower",
+   "Motherboard support": "ATX, Micro-ATX, Mini-ITX",
+   "Pre-installed fans": "3x 120mm ARGB",
+   "Radiator support": "Front up to 360mm, Top 240mm"
+  },
+  "image": "https://www.gamdias.com/img/case/TALOS_E3_MESH_WH/TALOS_E3_MESH_WH_Exh1.webp",
+  "price_inr": 3300,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "Gigabyte",
+  "part": "Gigabyte B850M Gaming X WiFi6E Motherboard",
+  "source": "EliteHubs",
+  "url": "https://elitehubs.com/products/gigabyte-b850m-gaming-x-wifi6e-amd-motherboard",
+  "specs": {
+   "chipset": "AMD B850",
+   "socket": "AM5",
+   "form_factor": "Micro-ATX",
+   "memory": "DDR5",
+   "wifi": "Wi-Fi 6E"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/1000_69.webp?v=1739337928",
+  "price_inr": 16695,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Lian Li",
+  "part": "Lian Li Galahad II LCD ARGB 280mm CPU Liquid Cooler White",
+  "source": "EliteHubs",
+  "url": "https://elitehubs.com/products/copy-of-lian-li-galahad-ii-lcd-argb-280mm-cpu-liquid-cooler-black",
+  "specs": "AIO liquid, 280mm radiator, ARGB, LCD, white",
+  "image": "https://img.terabyteshop.com.br/produto/g/water-cooler-lian-li-galahad-ii-lcd-280-aio-argb-280mm-intel-amd-white_190562.png",
+  "price_inr": 19735,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "MSI",
+  "part": "MSI MAG Coreliquid A13 ARGB 240mm CPU Liquid Cooler Black",
+  "source": "EliteHubs",
+  "url": "https://elitehubs.com/products/msi-mag-coreliquid-a13-argb-240mm-cpu-liquid-cooler-black",
+  "specs": "AIO liquid, 240mm radiator, ARGB, black",
+  "image": "https://cdn.cclonline.com/cdn-cgi/image/width=1200,format=auto/images/avante/MAG_CORELIQUID_A13_240_1.png",
+  "price_inr": 5595,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Montech",
+  "part": "Montech Metal DT24 Premium Dual Tower 120mm ARGB CPU Air Cooler",
+  "source": "EliteHubs",
+  "url": "https://elitehubs.com/collections/all/products/montech-metal-dt24-premium-120mm-argb-dual-tower-cpu-air-cooler-black",
+  "specs": "Air, 120mm dual tower, ARGB, 270W TDP",
+  "image": "https://cdn.multitronic.fi/images/prod/0/3/METAL%20DT24%20PREMIUM-1.webp",
+  "price_inr": 6000,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Noctua",
+  "part": "Noctua NH-U9S 92mm CPU Air Cooler Black",
+  "source": "EliteHubs",
+  "url": "https://elitehubs.com/products/noctua-nh-u9s-92mm-sso2-u-premium-cpu-cooler",
+  "specs": "Air, 92mm single tower, black",
+  "image": "https://www.toppc.ee/images/pic/2400/2400/528/883.jpg",
+  "price_inr": 7348,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Thermaltake",
+  "part": "Thermaltake The Tower 250 MITX Mini Tower Cabinet (Black)",
+  "source": "EliteHubs",
+  "url": "https://elitehubs.com/products/thermaltake-the-tower-250-mitx-mini-tower-cabinet-black",
+  "specs": "Mini-ITX mini-tower, black, 2x CT120 fans pre-installed, GPU up to 360mm, CPU cooler up to 210mm, 360mm AIO radiator support",
+  "image": "https://jib.co.th/img_master/product/original/2025020414321474153_1.jpg",
+  "price_inr": 10678,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Thermaltake",
+  "part": "Thermaltake The Tower 600 ATX Mid Tower Cabinet (Black)",
+  "source": "EliteHubs",
+  "url": "https://elitehubs.com/products/thermaltake-the-tower-600-atx-mid-tower-cabinet-black",
+  "specs": {
+   "Form factor": "ATX Mid Tower",
+   "Motherboard support": "Mini-ITX, Micro-ATX, ATX",
+   "Pre-installed fans": "2x 140mm CT140",
+   "Radiator support": "Right up to 420mm, Left up to 360mm"
+  },
+  "image": "https://thermaltakeusa.com/cdn/shop/files/The_Tower_600_Hero_Black.png?v=1743541416&width=1500",
+  "price_inr": 11500,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "be quiet!",
+  "part": "be quiet! Pure Rock Pro 3 Dual Tower CPU Air Cooler (Silver)",
+  "source": "EliteHubs",
+  "url": "https://elitehubs.com/products/be-quiet-pure-rock-pro-3-non-rgb-120mm-dual-tower-air-cooler-silver",
+  "specs": {
+   "details": "Dual-tower air, silver, non-RGB, 250W cooling capacity, 6x6mm nickel-plated heat pipes, 2x Pure Wings 3 120mm PWM fans, BK041"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/01_Pure_Rock_Pro_3_Silver.jpg?v=1790760709",
+  "price_inr": 5675,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "be quiet!",
+  "part": "be quiet! Silent Loop 3 420mm CPU Liquid Cooler (Black)",
+  "source": "EliteHubs",
+  "url": "https://elitehubs.com/products/be-quiet-silent-loop-3-non-rgb-420mm-cpu-liquid-cooler-black",
+  "specs": {
+   "details": "420mm AIO liquid, black, 3x Silent Wings 4 140mm PWM fans, 3-chamber pump, discreet ARGB lighting"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0591/4220/9629/files/71JplbvLt7L._SL1500_f89939a7-a762-4a0b-a100-6ab78b9eba63.jpg?v=1790772514",
+  "price_inr": 27922,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASRock",
+  "part": "ASRock B760M Steel Legend WiFi",
+  "source": "Ezpz Solutions",
+  "url": "https://www.ezpzsolutions.in/asrock-b760m-steel-legend-wifi-motherboard/",
+  "specs": "Intel B760, LGA1700, Micro-ATX, 4x DDR5 up to 192GB, DDR5 7200+ OC, PCIe 5.0 x16, 3x PCIe Gen4 x4 M.2, Wi-Fi 6E, Bluetooth 5.3, Dragon 2.5G LAN",
+  "image": "https://www.asrock.com/MB/photo/B760M%20Steel%20Legend%20WiFi(L1).png",
+  "price_inr": 15999,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASUS",
+  "part": "ASUS Prime B760M-F WIFI",
+  "source": "Ezpz Solutions",
+  "url": "https://www.ezpzsolutions.in/asus-prime-b760m-f-wifi-motherboard/",
+  "specs": "Intel B760, LGA1700, Micro-ATX, DDR5, WiFi 6, PCIe 5.0, 2x M.2",
+  "image": "https://www.alternate.ch/p/o/6/7/ASUS_PRIME_B760M_F_WIFI__Mainboard@@100181976_4.jpg",
+  "price_inr": 11479,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASUS",
+  "part": "ASUS Prime B760M-K DDR5",
+  "source": "Ezpz Solutions",
+  "url": "https://www.ezpzsolutions.in/asus-prime-b760m-k-motherboard/",
+  "specs": {
+   "Chipset": "Intel B760",
+   "Form factor": "mATX",
+   "Memory type": "DDR5",
+   "Socket": "LGA1700"
+  },
+  "image": "https://dlcdnwebimgs.asus.com/gain/e280c246-2efc-4719-bf7c-cc356e9e96fa/w800",
+  "price_inr": 9819,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "Gigabyte",
+  "part": "Gigabyte UD750GM 750W Gold",
+  "source": "Ezpz Solutions",
+  "url": "https://www.ezpzsolutions.in/gigabyte-ud750gm-750w-power-supply/",
+  "specs": "750W, 80 Plus Gold, fully modular, ATX",
+  "image": "https://static.gigabyte.com/StaticFile/Image/Global/4e24c0661a263ad318b7cead9569daec/Product/30324/png/1024",
+  "price_inr": 7849,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "Acer",
+  "part": "Acer EK240Y P6",
+  "source": "GBS Systems",
+  "url": "https://www.gbssystems.com/products/acer-ek240y-p6-umqe1ss601",
+  "specs": "23.8in FHD IPS, 144Hz, 250 nits, 178-degree viewing angle",
+  "image": "https://images.acer.com/is/image/acer/EK240Y",
+  "price_inr": 7500,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "Gigabyte",
+  "part": "Gigabyte UD1000GM PG5",
+  "source": "Gamesncomps",
+  "url": "https://gamesncomps.com/product/gigabyte-1000-watts-ud1000gm-pg5-80-plus-gold-power-supply/",
+  "specs": "1000W, 80 Plus Gold, fully modular, PG5 (PCIe 5.0), 120mm hydraulic bearing fan",
+  "image": "https://static.gigabyte.com/StaticFile/Image/Global/4361a538254d6d40d3ef63676f47c93f/ProductRemoveBg/31030",
+  "price_inr": 12999,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "AOC",
+  "part": "AOC AGON AG275QXR 27 Inch QHD 170Hz IPS Gaming Monitor (Pink & White)",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/aoc-agon-ag275qxr-27-inch-qhd-170hz-ips-gaming-monitor-with-1ms-displayhdr-400-and-g-sync-compatible-pink-white/",
+  "specs": {
+   "size": "27 inch",
+   "resolution": "2560x1440",
+   "refresh_rate": "170Hz",
+   "panel": "IPS"
+  },
+  "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/aoc-agon-ag275qxr-27-inch-qhd-170hz-ips-gaming-monitor-pink-white-1.jpg",
+  "price_inr": 18999,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "AOC",
+  "part": "AOC Q27G4F 27-inch QHD 180Hz",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/aoc-q27g4f-27%e2%80%b3-180hz-gaming-monitor/",
+  "specs": "27-inch Fast IPS 2560x1440, 180Hz, 0.5ms MPRT / 1ms GtG, G-Sync Compatible, 300 cd/m2, 120% sRGB, ~93% DCI-P3, HDR10, HDMI 2.0 + DP 1.4, height/tilt/swivel/pivot stand, VESA 100",
+  "image": "https://compuscience.com.eg/22921-pdt_771/monitor-aoc-gaming-27-ips-q27g4f-qhd-180hz.jpg",
+  "price_inr": 14800,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Arctic",
+  "part": "ARCTIC Liquid Freezer III Pro 280 A-RGB AIO CPU Liquid Cooler (White)",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/arctic-liquid-freezer-iii-pro-280-a-rgb-aio-cpu-liquid-cooler-white/",
+  "specs": {
+   "type": "liquid",
+   "radiator": "280mm"
+  },
+  "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/arctic-liquid-freezer-iii-pro-280-argb-white-1.jpg",
+  "price_inr": 9504,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASUS",
+  "part": "ASUS Prime B760M-A DDR5",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/asus-prime-b760m-a-intel-b760-lga-1700-micro-atx-motherboard-with-ddr5/",
+  "specs": "Intel B760, LGA1700, Micro-ATX, 4x DDR5 slots up to 256GB, 2x M.2 NVMe, PCIe 4.0 x16, 2.5Gb Ethernet, 3-year warranty",
+  "image": "https://dlcdnwebimgs.asus.com/gain/43eaace9-b4ac-454c-b66d-696886f12dac/w800",
+  "price_inr": 13770,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASUS",
+  "part": "ASUS Prime H610M-CS-CSM",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/asus-prime-h610m-cs-csm-intel-h610-lga-1700-micro-atx-motherboard-with-ddr5/",
+  "specs": {
+   "Chipset": "Intel H610",
+   "Form factor": "Micro-ATX",
+   "Memory type": "DDR5",
+   "Socket": "LGA1700"
+  },
+  "image": "https://dlcdnwebimgs.asus.com/gain/0e31e394-b240-481b-92e5-e5d8310a8f73/w800",
+  "price_inr": 7879,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASUS",
+  "part": "ASUS Prime H610M-E D4-CSM",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/asus-prime-h610m-e-d4-csm-intel-h610-lga-1700-micro-atx-motherboard-with-ddr4/",
+  "specs": "LGA1700 / H610 / DDR4 / Micro-ATX",
+  "image": "https://dlcdnwebimgs.asus.com/gain/b5ee3a2c-3d7a-43ae-b77d-843c720ed91d/w800",
+  "price_inr": 7579,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASUS",
+  "part": "ASUS Prime Z790-P CSM DDR5",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/asus-prime-z790-p-csm-intel-z790-lga-1700-atx-motherboard-with-ddr5-pcie-5-0/",
+  "specs": {
+   "Chipset": "Intel Z790",
+   "Memory type": "DDR5",
+   "Socket": "LGA1700"
+  },
+  "image": "https://dlcdnwebimgs.asus.com/gain/0189f89e-6952-4856-8a2b-13fc818ca8c7/w800",
+  "price_inr": 22290,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "ASUS",
+  "part": "ASUS ROG Strix 1000G",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/asus-rog-strix-1000g-80-gold-fully-modular-smps/",
+  "specs": "1000W, 80 Plus Gold, fully modular",
+  "image": "https://dlcdnwebimgs.asus.com/gain/95565341-5A02-4780-9BF0-04F9C52155F6/w1000/h732",
+  "price_inr": 15900,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "ASUS",
+  "part": "ASUS ROG Strix LC 360 RGB White Edition Liquid Cooler",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/asus-rog-strix-lc-360-rgb-white-edition-liquid-cooler/",
+  "specs": "360mm white AIO, triple ROG 120mm addressable RGB fans 81 CFM / 5.0 mmH2O, Aura Sync illuminated ROG logo, 4-pin PWM pump control, 38cm tubing, Intel/AMD platforms",
+  "image": "https://dlcdnwebimgs.asus.com/gain/19356A55-3B06-417F-8D99-3C7657703C59",
+  "price_inr": 19550,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Motherboard",
+  "brand": "ASUS",
+  "part": "ASUS ROG Strix X870E-E Gaming WiFi",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/asus-rog-strix-x870e-e-gaming-wifi-motherboard/",
+  "specs": "AM5, AMD X870E, ATX, DDR5, Wi-Fi 7, PCIe 5.0, 5x M.2, USB4",
+  "image": "https://www.alternate.de/p/1200x630/6/0/ASUS_ROG_STRIX_X870E_E_GAMING_WIFI__Mainboard@@100076506_35.jpg",
+  "price_inr": 59490,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "ASUS",
+  "part": "ASUS ROG Strix XG259QNSR Ace 24.5-inch FHD 420Hz Fast IPS Esports Gaming Monitor",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/asus-rog-strix-xg259qnsr-ace-24-5-inch-full-hd-420hz-fast-ips-esports-gaming-monitor/",
+  "specs": "24.5in Fast IPS 1920x1080, 420Hz OC, 1ms GTG (0.3ms min), 115% sRGB / 90% DCI-P3, DisplayHDR 400, DP 1.4 + 2x HDMI 2.1 + USB hub, height 160mm stand",
+  "image": "https://dlcdnwebimgs.asus.com/files/media/202607/ea798edb-b16b-4792-a7e3-71ec041b86e1/v2/images/kv-monitor-p-2000.png",
+  "price_inr": 31200,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "ASUS",
+  "part": "ASUS ROG Strix XG27UCS Gen2 (XG27UCSR) 27-inch 4K 160Hz Dual Mode Fast IPS Gaming Monitor",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/asus-rog-strix-xg27ucs-gen2-xg27ucsr-27-inch-4k-160hz-dual-mode-fast-ips-gaming-monitor/",
+  "specs": "27in Fast IPS 3840x2160, 160Hz at 4K / 324Hz FHD dual mode, 1ms GTG (0.3ms min), 95% DCI-P3, DisplayHDR 400, DP 1.4 + HDMI 2.1 + USB-C 15W, height/pivot stand",
+  "image": "https://dlcdnwebimgs.asus.com/files/media/202601/c5b3527d-9801-4644-b2ec-4e506da4ef13/v2/images/kv-p-3840.jpg",
+  "price_inr": 41120,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "ASUS",
+  "part": "ASUS TUF Gaming 1000G",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/asus-tuf-gaming-1000g-1000w-80-plus-gold-atx-3-0-smps/",
+  "specs": "1000W, 80 Plus Gold, ATX 3.0, fully modular",
+  "image": "https://dlcdnwebimgs.asus.com/gain/57023b61-80fc-4981-8d74-dbaa225bc65a/",
+  "price_inr": 16439,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "ASUS",
+  "part": "ASUS TUF Gaming GT502 Black Cabinet",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/asus-tuf-gaming-gt502-atx-mid-tower-cabinet-black/",
+  "specs": "ATX dual-chamber mid tower, TG front+side, vertical GPU mount included, GPU up to 400mm, cooler up to 163mm, 360mm top radiator, USB-C",
+  "image": "https://dlcdnwebimgs.asus.com/files/media/e270be6d-cac0-4030-879e-31d017433803/v1/img/color/GT502-black.png",
+  "price_inr": 12369,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "ASUS",
+  "part": "ASUS TUF Gaming VG259Q3A 24.5-inch FHD 180Hz Fast IPS Gaming Monitor",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/asus-tuf-gaming-vg259q3a-24-5-inch-full-hd-180hz-fast-ips-gaming-monitor/",
+  "specs": "24.5in Fast IPS 1920x1080, 180Hz, 1ms GTG, 99% sRGB, ELMB + FreeSync, DP 1.2 + 2x HDMI 2.0, built-in speakers, VESA 100x100",
+  "image": "https://www.idcmayoristas.com/wp-content/uploads/2025/01/asus-tuf-gaming-vg259q3a-led-monitor-vg259q3a-lal-1.png",
+  "price_inr": 15160,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "Acer",
+  "part": "Acer Nitro ED340CUR J0 34 Inch UWQHD Curved VA Gaming Monitor 120Hz",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/acer-nitro-ed340cur-j0-34-inch-uwqhd-curved-va-gaming-monitor-120hz-1ms-vrb-1500r-usb-c-90w-pd-freesync-premium-hdr10/",
+  "specs": {
+   "size": "34 inch",
+   "resolution": "3440x1440",
+   "refresh_rate": "120Hz",
+   "panel": "VA"
+  },
+  "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/acer-nitro-ed340cur-j0-34-inch-uwqhd-curved-gaming-monitor-1.jpg",
+  "price_inr": 21650,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Monitor",
+  "brand": "Acer",
+  "part": "Acer Nitro XV272U X1 27-inch WQHD 200Hz IPS Gaming Monitor",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/acer-nitro-xv272u-x1-27-inch-wqhd-ips-gaming-monitor-200hz-0-5ms-hdr400-freesync-premium-ergostand/",
+  "specs": "27in 2560x1440 IPS, 200Hz, 0.5ms GTG, HDR400, FreeSync Premium",
+  "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/acer-nitro-xv272u-x1-27-inch-monitor-1.jpg",
+  "price_inr": 15399,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Ant Esports",
+  "part": "Ant Esports 611 Air ARGB ATX Mid Tower Cabinet (White)",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/ant-esports-611-air-argb-atx-mid-tower-cabinet-white/",
+  "specs": "Mid tower, ATX/mATX/ITX, 4x120mm ARGB fans pre-installed, 360mm radiator front/top, GPU up to 390mm, CPU cooler up to 190mm, 2x USB 3.0",
+  "image": "https://www.pcstudio.in/wp-content/uploads/2025/01/Ant-Esports-611-Air-Argb-Mid-Tower-Gaming-Cabinet-White-1-1.webp",
+  "price_inr": 4649,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Ant Esports",
+  "part": "Ant Esports Cypher G5 ARGB ATX Mid Tower Case (White)",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/ant-esports-cypher-g5-mid-tower-gaming-cabinet-white/",
+  "specs": "ATX/M-ATX/M-ITX open-frame mid-tower, white, dual tempered glass, 5x ARGB fans pre-installed, GPU up to 330mm, 240mm top radiator support",
+  "image": "https://www.vedantcomputers.com/image/cache/catalog/assets/product/ant-esports/cabinet/cypher-g5/cypher-g5-21-800x800.JPG",
+  "price_inr": 9600,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Ant Esports",
+  "part": "Ant Esports Elite 1000 PS M-ATX Mini Tower Cabinet",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/ant-esports-elite-1000-ps-m-atx-mini-tower-cabinet/",
+  "specs": "Mini tower, up to mATX, up to 5x120mm fans, top magnetic dust filter, 240mm radiator front/top, GPU up to 345mm, CPU cooler up to 160mm",
+  "image": "https://www.antesportsglobal.com/wp-content/uploads/2023/04/ELITE1000_9.png",
+  "price_inr": 2850,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "Ant Esports",
+  "part": "Ant Esports FG650 650W Gold",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/ant-esports-fg650-force-gold-gaming-power-supply/",
+  "specs": "650W \u00b7 80 Plus Gold \u00b7 ATX \u00b7 Flat Cables \u00b7 Active PFC \u00b7 120mm Fan",
+  "image": "https://m.media-amazon.com/images/I/71BgQ88QitL._AC_SL640_.jpg",
+  "price_inr": 4299,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Ant Esports",
+  "part": "Ant Esports ICE-100 Air Mini Mesh White Cabinet",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/ant-esports-ice-100-air-mini-mesh-m-atx-mini-tower-cabinet-white/",
+  "specs": "M-ATX/Mini-ITX mini tower, mesh front, tempered glass, 2x 120mm front fans, GPU up to 340mm, cooler up to 160mm, 240mm radiator",
+  "image": "https://www.ezpzsolutions.in/wp-content/uploads/2024/09/Ant-Esports-100-Air-Mini-1-min.jpg",
+  "price_inr": 2590,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Ant Esports",
+  "part": "Ant Esports ICE-170TG ATX Mid Tower Cabinet (Black)",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/ant-esports-ice-170tg-atx-mid-tower-cabinet-black/",
+  "specs": "Mid tower ATX, front glass panel, 4 fans pre-installed, 360mm front radiator, CPU cooler up to 175mm, 2x SSD/HDD",
+  "image": "https://gamesncomps.com/wp-content/uploads/2023/11/3-20-1.jpg",
+  "price_inr": 3900,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Ant Esports",
+  "part": "Ant Esports ICE-200TG Mid Tower Gaming Cabinet",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/ant-esports-ice-200tg-mid-tower-gaming-cabinet/",
+  "specs": "Mid-tower ATX/mATX/ITX, tempered glass, RGB fans",
+  "image": "https://greenapplecompunet.com/wp-content/uploads/2025/11/ice-200tg-image-main-600x600-1.png",
+  "price_inr": 3019,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Ant Esports",
+  "part": "Ant Esports ICE-311GT RGB (ATX) Mid Tower Cabinet (Black)",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/ant-esports-ice-311gt-rgb-atx-mid-tower-cabinet-black/",
+  "specs": {
+   "form_factor": "ATX Mid Tower",
+   "color": "Black"
+  },
+  "image": "https://itgadgetsonline.com/wp-content/uploads/2024/07/Ant-Esports-Chassis-ICE-311GT-5.webp",
+  "price_inr": 4050,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Ant Esports",
+  "part": "Ant Esports ICE-C612 V2 ARGB 120mm CPU Air Cooler",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/ant-esports-ice-c612-v2-argb-120mm-cpu-air-cooler/",
+  "specs": "120mm PWM rainbow LED fan 400-1800 RPM, 73.6 CFM, 6x 6mm copper heatpipes, 153mm tall aluminium heatsink, Intel LGA1700/1200/115x, AMD AM5/AM4, 1-year warranty",
+  "image": "https://antesports.com/cdn/shop/files/ICE-C612V2_01_24107bab-3857-4870-9135-1fff68486951.png?v=1785822813&width=1200",
+  "price_inr": 1699,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Antec",
+  "part": "Antec AX61 Elite Mid-Tower ATX Gaming Cabinet with 4 ARGB Fans (Black)",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/antec-ax61-elite-mid-tower-atx-gaming-cabinet-with-4-argb-fans-black/",
+  "specs": {
+   "form_factor": "ATX"
+  },
+  "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/antec-ax61-elite-1.jpg",
+  "price_inr": 3073,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Antec",
+  "part": "Antec C2M ARGB Compact Micro-ATX Gaming Cabinet with 270 Degree Tempered Glass (Black)",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/antec-c2m-argb-compact-micro-atx-gaming-cabinet-with-270-tempered-glass-black/",
+  "specs": {
+   "form_factor": "mATX"
+  },
+  "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/antec-c2m-argb-1.jpg",
+  "price_inr": 4666,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Antec",
+  "part": "Antec Omni 360 ARGB CPU Liquid Cooler",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/antec-omni-360-argb-cpu-liquid-cooler/",
+  "specs": {
+   "type": "liquid",
+   "radiator": "360mm"
+  },
+  "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/antec-omni-360-argb-1.jpg",
+  "price_inr": 3890,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Antec",
+  "part": "Antec P6 Neo ARGB Mid-Tower ATX Gaming Cabinet with 4 ARGB Fans (Black)",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/antec-p6-neo-argb-mid-tower-atx-gaming-cabinet-with-4-argb-fans-black/",
+  "specs": {
+   "form_factor": "ATX"
+  },
+  "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/antec-p6-neo-argb-1.jpg",
+  "price_inr": 3899,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Antec",
+  "part": "Antec ST5M ARGB with 4 Fans M-ATX Cabinet (Black)",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/antec-st5m-argb-micro-atx-mini-tower-gaming-cabinet-black/",
+  "specs": {
+   "form_factor": "M-ATX",
+   "fans": "4 ARGB",
+   "color": "Black"
+  },
+  "image": "https://img.modxcomputers.com/modx/1767175614024-Antec_ST5M_BF_render-1R-scaled.jpg",
+  "price_inr": 2819,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Cooler Master",
+  "part": "Cooler Master Hyper 212 Black",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/cooler-master-hyper-212-black-120mm-cpu-air-cooler-with-4-direct-contact-heat-pipes/",
+  "specs": "Single-tower air, 120mm fan, 4 direct-contact heat pipes, jet-black finish (RR-S4KK-25SN-R1)",
+  "image": "https://www.coolermaster.com/on/demandware.static/-/Sites-cooler-master-main/default/dwced43242/Assets/hyper-212-black/large/hyper-212-black-01-gallery-05.png",
+  "price_inr": 3500,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cooler",
+  "brand": "Cooler Master",
+  "part": "Cooler Master Hyper 212 Flow ARGB (Black)",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/cooler-master-hyper-212-flow-argb-120mm-cpu-air-cooler-with-4-direct-contact-heat-pipes-black/",
+  "specs": "Single-tower air, 120mm ARGB fan, black",
+  "image": "https://sfcc.coolermaster.com/on/demandware.static/-/Sites-cooler-master-main/default/dwed2ed660/Assets/hyper-212-flow-argb-series/HYPER_212_FLOW_BLK_ARGB_004.png",
+  "price_inr": 1790,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "Cooler Master",
+  "part": "Cooler Master MWE Gold 750 V2 750W",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/cooler-master-mwe-750-v2-750-watt-80-plus-gold-smps/",
+  "specs": "750W, 80 Plus Gold, fully modular, 120mm HDB fan, 2 EPS connectors, 50C resilience, 5-year warranty",
+  "image": "https://www.coolermaster.com/on/demandware.static/-/Sites-cooler-master-main/default/dw74a9ed62/Assets/mwe-gold-750-v2/large/mwe-gold-750-v2-gallery-1-3.png",
+  "price_inr": 8999,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Corsair",
+  "part": "Corsair 3000D Airflow SI Edition White Cabinet",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/corsair-3000d-airflow-si-edition-atx-mid-tower-cabinet-white/",
+  "specs": "ATX mid tower, perforated steel front, TG side, no fans included, up to 8x 120mm fans, GPU up to 360mm, 360mm radiator",
+  "image": "https://m.media-amazon.com/images/I/81adwAaq0-L._SL1500_.jpg",
+  "price_inr": 4999,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Corsair",
+  "part": "Corsair 3200D RS ARGB Mid-Tower ATX Cabinet with 3x RS120 ARGB Fans (Black)",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/corsair-3200d-rs-argb-mid-tower-atx-cabinet-with-3x-rs120-argb-fans-black/",
+  "specs": {
+   "form_factor": "ATX"
+  },
+  "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/corsair-3200d-rs-argb-black-1.jpg",
+  "price_inr": 7380,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Corsair",
+  "part": "Corsair FRAME 4000D LCD RS ARGB Mid-Tower Cabinet with 14.5-inch Touchscreen (Black) CC-9011326-WW",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/corsair-frame-4000d-lcd-rs-argb-mid-tower-cabinet-with-14-5-touchscreen-black/",
+  "specs": "Mid-tower E-ATX/ATX/M-ATX/M-ITX, XENEON EDGE 14.5in LCD touchscreen 2560x720, 4x RS120 ARGB fans, 360mm front/top/side radiator, GPU 430mm, CPU cooler 170mm, 3x USB-C front I/O",
+  "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/corsair-frame-4000d-lcd-rs-argb-black-1.jpg",
+  "price_inr": 21540,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "Cabinet",
+  "brand": "Corsair",
+  "part": "Corsair Frame 4000D RS ARGB (Black) Cabinet",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/corsair-frame-4000d-rs-argb-modular-mid-tower-atx-cabinet-with-3x-rs120-argb-fans-black/",
+  "specs": {
+   "fans": "ARGB",
+   "color": "Black"
+  },
+  "image": "https://img.modxcomputers.com/modx/1753701532493-CC-9011296-WW_01-Photoroom.png",
+  "price_inr": 7699,
+  "day": "2027-01-01",
+  "stock": "in stock"
+ },
+ {
+  "category": "PSU",
+  "brand": "Corsair",
+  "part": "Corsair RM750x 750W Gold ATX 3.1 Fully Modular PSU",
+  "source": "Green Apple Compunet",
+  "url": "https://greenapplecompunet.com/product/corsair-rm750x-750w-80-plus-gold-fully-modular-atx-3-1-power-supply-black/",
+  "specs": {
+   "details": "750W, Cybenetics/80 Plus Gold, ATX 3.1/PCIe 5.1, fully modular, native 12V-2x6, single +12V 62.5A, 140mm FDB Zero RPM, 10-year warranty, CP-9020285-IN"
+  },
+  "image": "https://greenapplecompunet.com/wp-content/uploads/2026/12/corsair-rm750x-750w-cp-9020285-in-1.jpg",
+  "price_inr": 10890,
+  "day": "2027-01-01",
+  "stock": "in stock"
  }
 ]
