@@ -75,7 +75,8 @@ def test_sw_offline_non_home():
 def test_api_generator_excludes_crosscheck_and_oos_cheapest():
     src = (ROOT / "scripts/generate_api.py").read_text()
     assert "'pickpcparts' not in" in src
-    assert "in_stock or latest" in src
+    assert "in_stock or not_out or latest" in src  # OOS never cheapest while a buyable offer exists
+    assert "cheapest_day" in src
 
 
 def test_seo_pages_fresh_and_sitemap_matches():
