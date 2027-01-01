@@ -12,20 +12,24 @@ parts = []
 for name, rows in sorted(by_part.items()):
     rows.sort(key=lambda r: r['day'])
     latest_day = rows[-1]['day']
-    latest = [r for r in rows if r['day'] == latest_day]
+    by_store = {}
+    for r in rows: by_store[r['source'].lower()] = r  # latest record per store
+    latest = sorted(by_store.values(), key=lambda r: r['price_inr'])
     in_stock = [r for r in latest if r.get('stock') == 'in stock']
-    cheapest = min(in_stock or latest, key=lambda r: r['price_inr'])
+    not_out = [r for r in latest if r.get('stock') != 'out of stock']
+    cheapest = min(in_stock or not_out or latest, key=lambda r: r['price_inr'])
     prices = [r['price_inr'] for r in rows]
     parts.append({
         'part': name, 'category': cheapest['category'], 'brand': cheapest['brand'],
         'specs': cheapest.get('specs',''), 'image': cheapest.get('image',''),
         'cheapest_inr': cheapest['price_inr'], 'cheapest_store': cheapest['source'],
         'cheapest_url': cheapest.get('url',''), 'stock': cheapest.get('stock',''),
+        'cheapest_day': cheapest['day'],  # date of the cheapest price itself (last_checked = newest check of the part)
         'last_checked': latest_day,
         'lowest_recorded_inr': min(prices), 'highest_recorded_inr': max(prices),
         'records': len(rows),
         'stores': [{'store': r['source'], 'price_inr': r['price_inr'], 'day': r['day'],
-                    'url': r.get('url',''), 'stock': r.get('stock','')} for r in sorted(latest, key=lambda r: r['price_inr'])],
+                    'url': r.get('url',''), 'stock': r.get('stock','')} for r in latest],
     })
 meta = {'name': 'Tech Verdict India Open PC Price API', 'license': 'MIT',
         'generated': datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5,minutes=30))).date().isoformat(),
@@ -36,13 +40,15 @@ api = ROOT/'api'; api.mkdir(exist_ok=True)
 (api/'index.json').write_text(json.dumps({**meta, 'endpoints': ['parts.json','cheapest.json','categories/{category}.json','drops.json']}, indent=1))
 (api/'parts.json').write_text(json.dumps({**meta, 'parts': parts}, indent=1))
 (api/'cheapest.json').write_text(json.dumps({**meta, 'parts': [
-    {k: p[k] for k in ('part','category','brand','cheapest_inr','cheapest_store','cheapest_url','last_checked','stock')} for p in parts]}, indent=1))
+    {k: p[k] for k in ('part','category','brand','cheapest_inr','cheapest_store','cheapest_url','cheapest_day','last_checked','stock')} for p in parts]}, indent=1))
 cats = collections.defaultdict(list)
 for p in parts: cats[p['category']].append(p)
 (api/'categories').mkdir(exist_ok=True)
 for cat, rows in cats.items():
     (api/'categories'/f"{re.sub(r'[^a-z0-9]+','-',cat.lower()).strip('-')}.json").write_text(json.dumps({**meta, 'category': cat, 'parts': rows}, indent=1))
-drops = [p for p in parts if p['stock'] == 'in stock' and p['cheapest_inr'] < p['highest_recorded_inr'] and p['records'] > 1]
+_today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5,minutes=30))).date()
+drops = [p for p in parts if p['stock'] == 'in stock' and p['cheapest_inr'] < p['highest_recorded_inr'] and p['records'] > 1
+         and 0 <= (_today - datetime.date.fromisoformat(p['cheapest_day'])).days <= 3]
 drops.sort(key=lambda p: (p['cheapest_inr']-p['highest_recorded_inr'])/p['highest_recorded_inr'])
 (api/'drops.json').write_text(json.dumps({**meta, 'parts': drops[:100]}, indent=1))
 with open(ROOT/'data/dataset.csv','w',newline='') as f:
