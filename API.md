@@ -12,7 +12,7 @@ Base URL: `https://yogeshpadwal16.github.io/tech-verdict-india-pc-price-tracker/
 | `parts.json` | Every part: cheapest price, all latest store prices, lowest/highest recorded, specs, image |
 | `cheapest.json` | Light version: part, cheapest price, store, link, date |
 | `categories/gpu.json` | One category (`cpu`, `gpu`, `ram`, `ssd`, `motherboard`, `psu`, `cabinet`, `cooler`, `monitor`) |
-| `drops.json` | Parts currently below their recorded high, biggest drop first |
+| `drops.json` | In-stock parts checked within 3 days and below their recorded high, biggest drop first |
 
 Dataset download: [`data/dataset.csv`](data/dataset.csv) · full history: [`data/prices.json`](data/prices.json)
 

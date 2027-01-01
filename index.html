@@ -2619,8 +2619,10 @@ function verdictOf(p){
   if(bs&&bs.n>1&&stockOf(p)==='in'&&age>=0&&age<=3&&p.latest.price_inr>bs.med*1.10) return ['skip','SKIP FOR NOW'];
   return ['wait','WAIT'];
 }
-function dailySeries(p){const byDay={};p.list.forEach(r=>{const cur=byDay[r.day];
-  if(!cur||(isCrossCheck(cur.source)&&!isCrossCheck(r.source))||(isCrossCheck(cur.source)===isCrossCheck(r.source)&&r.price_inr<cur.price_inr))byDay[r.day]=r;});
+function dailySeries(p){const byDay={};p.list.filter(r=>!isCrossCheck(r.source)).forEach(r=>{const cur=byDay[r.day];
+  if(!cur){byDay[r.day]=r;return;}
+  const ri=stockOfRecord(r)==='in',ci=stockOfRecord(cur)==='in';
+  if((ri&&!ci)||(ri===ci&&r.price_inr<cur.price_inr))byDay[r.day]=r;});
   return Object.keys(byDay).sort().map(d=>byDay[d]);}
 function dropPct(p){return p.high&&p.high>p.latest.price_inr?(p.high-p.latest.price_inr)/p.high*100:0;}
 function isLowestRecorded(p){return p.daily&&p.daily.length>1&&p.latest.price_inr<=p.low;}
@@ -2639,6 +2641,7 @@ function stockOfRecord(r){
   if(/in stock|available|instock|in_stock/.test(explicit))return 'in';
   return null;
 }
+function buyablePart(p){return stockOf(p)!=='out';} // OOS never ranks as best/cheapest/build pick
 function toggleInStock(el){
   inStockOnly=!inStockOnly;
   el.classList.toggle('on',inStockOnly);
@@ -2930,7 +2933,7 @@ function builderTotal(){
 function renderBudgets(){
   const el=document.getElementById('budgets');
   const byPrice=(a,b)=>a.latest.price_inr-b.latest.price_inr;
-  const pick=c=>PARTS.filter(p=>p.category===c).sort(byPrice)[0];
+  const pick=c=>PARTS.filter(p=>buyablePart(p)&&p.category===c).sort(byPrice)[0];
   const platforms=[
     {name:'Intel LGA1700 + DDR5',cpu:p=>/Intel Core i[3579]-1[234]\d{3}/i.test(p.part),board:p=>/(B760|H610|Z790|B660|H670)/i.test(p.part)&&/DDR5/i.test(p.part),ram:p=>/DDR5/i.test(p.part)},
     {name:'AMD AM5 + DDR5',cpu:p=>/Ryzen [579] (7|8|9)\d{3}/i.test(p.part),board:p=>/(B650|B850|X670|X870|A620)/i.test(p.part),ram:p=>/DDR5/i.test(p.part)},
@@ -2939,9 +2942,9 @@ function renderBudgets(){
   ];
   const hasIgpu=p=>!/(\dF\b|Ryzen [357] [12345]\d{3})/i.test(p.part)||/Ryzen [357] \d{4}G/i.test(p.part);
   const combosFor=requireIgpu=>platforms.filter(pl=>activeDDR==='All'||pl.name.includes(activeDDR)).map(pl=>{
-    const cpu=PARTS.filter(p=>p.category==='CPU'&&pl.cpu(p)&&(!requireIgpu||hasIgpu(p))).sort(byPrice)[0];
-    const board=PARTS.filter(p=>p.category==='Motherboard'&&pl.board(p)).sort(byPrice)[0];
-    const ram=PARTS.filter(p=>p.category==='RAM'&&pl.ram(p)&&/\b(16|32)GB\b/i.test(p.part)).sort(byPrice)[0];
+    const cpu=PARTS.filter(p=>buyablePart(p)&&p.category==='CPU'&&pl.cpu(p)&&(!requireIgpu||hasIgpu(p))).sort(byPrice)[0];
+    const board=PARTS.filter(p=>buyablePart(p)&&p.category==='Motherboard'&&pl.board(p)).sort(byPrice)[0];
+    const ram=PARTS.filter(p=>buyablePart(p)&&p.category==='RAM'&&pl.ram(p)&&/\b(16|32)GB\b/i.test(p.part)).sort(byPrice)[0];
     if(!cpu||!board||!ram)return null;
     return {name:pl.name,parts:[cpu,ram,board],total:cpu.latest.price_inr+ram.latest.price_inr+board.latest.price_inr};
   }).filter(Boolean).sort((a,b)=>a.total-b.total);
@@ -3359,7 +3362,7 @@ function recommendedPsu(cpu,gpu){
   return {cpu:c,gpu:g,load,rec:Math.max(450,rec)};
 }
 function cheapestPsus(minW,n){
-  return PARTS.filter(p=>p.category==='PSU'&&psuWatts(p)>=minW)
+  return PARTS.filter(p=>buyablePart(p)&&p.category==='PSU'&&psuWatts(p)>=minW)
     .sort((a,b)=>a.latest.price_inr-b.latest.price_inr).slice(0,n||3);
 }
 function initPsu(){
@@ -3456,24 +3459,24 @@ function monitorFor(res,fps){
     if(res==='4k')return /3840|4K|UHD/i.test(t);
     if(res==='1440')return /2560|QHD|1440/i.test(t);
     return /1920|1080|FHD/i.test(t);};
-  const cands=PARTS.filter(p=>p.category==='Monitor'&&resOk(p)&&hzOf(p)>=Math.min(fps,240))
+  const cands=PARTS.filter(p=>buyablePart(p)&&p.category==='Monitor'&&resOk(p)&&hzOf(p)>=Math.min(fps,240))
     .sort((a,b)=>a.latest.price_inr-b.latest.price_inr);
   return cands[0]||null;
 }
 function findGameBuild(game,res,target,includeMonitor){
   const byPrice=(a,b)=>a.latest.price_inr-b.latest.price_inr;
-  const psus=PARTS.filter(p=>p.category==='PSU'&&psuWatts(p)>0).sort(byPrice);
+  const psus=PARTS.filter(p=>buyablePart(p)&&p.category==='PSU'&&psuWatts(p)>0).sort(byPrice);
   const psuFor=rec=>psus.find(p=>psuWatts(p)>=rec)||null;
   const minSsd=(game.ram>=32||game.f<1)?480:240;
-  const ssds=PARTS.filter(p=>p.category==='SSD'&&ssdGB(p)>=minSsd).sort(byPrice).slice(0,2);
-  const cabinets=PARTS.filter(p=>p.category==='Cabinet').sort(byPrice).slice(0,2);
-  const coolers=PARTS.filter(p=>p.category==='Cooler').sort(byPrice).slice(0,1);
-  const gpus=PARTS.filter(p=>p.category==='GPU'&&gpuScore(p)>0).sort(byPrice);
+  const ssds=PARTS.filter(p=>buyablePart(p)&&p.category==='SSD'&&ssdGB(p)>=minSsd).sort(byPrice).slice(0,2);
+  const cabinets=PARTS.filter(p=>buyablePart(p)&&p.category==='Cabinet').sort(byPrice).slice(0,2);
+  const coolers=PARTS.filter(p=>buyablePart(p)&&p.category==='Cooler').sort(byPrice).slice(0,1);
+  const gpus=PARTS.filter(p=>buyablePart(p)&&p.category==='GPU'&&gpuScore(p)>0).sort(byPrice);
   const monitor=includeMonitor?monitorFor(res,target):null;
   let best=null;
   for(const sock of ['AM4','AM5','LGA1700','LGA1851']){
-    const boards=PARTS.filter(p=>p.category==='Motherboard'&&socketOf(p)===sock).sort(byPrice).slice(0,3);
-    const allCpus=PARTS.filter(p=>p.category==='CPU'&&socketOf(p)===sock).sort(byPrice);
+    const boards=PARTS.filter(p=>buyablePart(p)&&p.category==='Motherboard'&&socketOf(p)===sock).sort(byPrice).slice(0,3);
+    const allCpus=PARTS.filter(p=>buyablePart(p)&&p.category==='CPU'&&socketOf(p)===sock).sort(byPrice);
     const cpuSet=new Map();
     allCpus.slice(0,5).forEach(p=>cpuSet.set(p.idx,p));
     for(let i=0;i<allCpus.length;i+=Math.max(1,Math.floor(allCpus.length/6)))cpuSet.set(allCpus[i].idx,allCpus[i]);
@@ -3482,7 +3485,7 @@ function findGameBuild(game,res,target,includeMonitor){
     const cpus=[...cpuSet.values()].filter(c=>cpuTier(c)>=minCpuTier);
     for(const board of boards){
       const ddrs=platformDDR(board); if(!ddrs.length)continue;
-      const rams=PARTS.filter(p=>p.category==='RAM'&&ramGB(p)>=game.ram&&platformDDR(p).some(d=>ddrs.includes(d))).sort(byPrice).slice(0,2);
+      const rams=PARTS.filter(p=>buyablePart(p)&&p.category==='RAM'&&ramGB(p)>=game.ram&&platformDDR(p).some(d=>ddrs.includes(d))).sort(byPrice).slice(0,2);
       for(const cpu of cpus)for(const ram of rams)for(const ssd of ssds)for(const cabinet of cabinets){
         const needCooler=tdpOf(cpu).w>=105||/X3D/i.test(cpu.part);
         const cooler=needCooler?coolers[0]:null;
@@ -3554,15 +3557,15 @@ const _buildCache={};
 function findBudgetBuild(budget,use){use=use||activeUse;const _ck=budget+'|'+use;if(_ck in _buildCache)return _buildCache[_ck];const _r=findBudgetBuildInner(budget,use);_buildCache[_ck]=_r;return _r;}
 function findBudgetBuildInner(budget,use){
   const byPrice=(a,b)=>a.latest.price_inr-b.latest.price_inr;
-  const psus=PARTS.filter(p=>p.category==='PSU'&&psuWatts(p)>0).sort(byPrice);
+  const psus=PARTS.filter(p=>buyablePart(p)&&p.category==='PSU'&&psuWatts(p)>0).sort(byPrice);
   const psuFor=rec=>psus.find(p=>psuWatts(p)>=rec)||null;
-  const ssds=PARTS.filter(p=>p.category==='SSD'&&ssdGB(p)>=240).sort(byPrice).slice(0,3);
-  const cabinets=PARTS.filter(p=>p.category==='Cabinet').sort(byPrice).slice(0,2);
-  const gpus=[null,...PARTS.filter(p=>p.category==='GPU').sort(byPrice)];
+  const ssds=PARTS.filter(p=>buyablePart(p)&&p.category==='SSD'&&ssdGB(p)>=240).sort(byPrice).slice(0,3);
+  const cabinets=PARTS.filter(p=>buyablePart(p)&&p.category==='Cabinet').sort(byPrice).slice(0,2);
+  const gpus=[null,...PARTS.filter(p=>buyablePart(p)&&p.category==='GPU').sort(byPrice)];
   let best=null;
   for(const sock of ['AM4','AM5','LGA1700','LGA1851']){
-    const boards=PARTS.filter(p=>p.category==='Motherboard'&&socketOf(p)===sock).sort(byPrice).slice(0,3);
-    const allCpus=PARTS.filter(p=>p.category==='CPU'&&socketOf(p)===sock).sort(byPrice);
+    const boards=PARTS.filter(p=>buyablePart(p)&&p.category==='Motherboard'&&socketOf(p)===sock).sort(byPrice).slice(0,3);
+    const allCpus=PARTS.filter(p=>buyablePart(p)&&p.category==='CPU'&&socketOf(p)===sock).sort(byPrice);
     const cpuSet=new Map();
     allCpus.slice(0,4).forEach(p=>cpuSet.set(p.idx,p));
     allCpus.filter(p=>hasIgpuPart(p)).slice(0,2).forEach(p=>cpuSet.set(p.idx,p));
@@ -3571,7 +3574,7 @@ function findBudgetBuildInner(budget,use){
     const cpus=[...cpuSet.values()];
     for(const board of boards){
       const ddrs=platformDDR(board); if(!ddrs.length)continue;
-      const ramAll=PARTS.filter(p=>p.category==='RAM'&&ramGB(p)>=16&&platformDDR(p).some(d=>ddrs.includes(d))).sort(byPrice);
+      const ramAll=PARTS.filter(p=>buyablePart(p)&&p.category==='RAM'&&ramGB(p)>=16&&platformDDR(p).some(d=>ddrs.includes(d))).sort(byPrice);
       const ramSet=new Map(); ramAll.slice(0,3).forEach(p=>ramSet.set(p.idx,p)); const ram32=ramAll.find(p=>ramGB(p)>=32); if(ram32)ramSet.set(ram32.idx,ram32); const rams=[...ramSet.values()];
       for(const cpu of cpus)for(const ram of rams)for(const ssd of ssds)for(const cabinet of cabinets){
         const base=cpu.latest.price_inr+board.latest.price_inr+ram.latest.price_inr+ssd.latest.price_inr+cabinet.latest.price_inr;
@@ -4000,6 +4003,7 @@ function priceDrops(){
     const prev=daily[daily.length-2], cur=p.latest;
     if(cur.price_inr>=prev.price_inr)return null;
     if(stockOfRecord(cur)==='out')return null; // a drop you cannot buy is not a deal
+    const _age=ageDays(cur.day); if(_age<0||_age>3)return null; // stale drop is not today's drop
     return {p,prev,cur,pct:(prev.price_inr-cur.price_inr)/prev.price_inr*100,saved:prev.price_inr-cur.price_inr};
   }).filter(Boolean).sort((a,b)=>b.pct-a.pct);
 }
@@ -4068,12 +4072,13 @@ function storeCompareHTML(p){
   const _bs={};[...p.list].sort((a,b)=>a.day<b.day?-1:1).forEach(r=>_bs[r.source.toLowerCase()]=r);
   const rows=Object.values(_bs).sort((a,b)=>a.price_inr-b.price_inr);
   const direct=rows.filter(r=>!isCrossCheck(r.source));
-  const cheap=direct[0]||rows[0];
+  const buyable=direct.filter(r=>stockOfRecord(r)!=='out');
+  const cheap=buyable[0]||null; // no CHEAPEST badge when every direct offer is out of stock
   return '<h4>'+t('storeCompare')+'</h4>'+
     (rows.length===1?'<p class="meta">'+t('singleStore')+'</p>':'')+
     '<table><tr><th>'+t('storeH')+'</th><th class="num">'+t('priceH')+'</th><th>'+t('dateH')+'</th><th>'+t('stockH')+'</th></tr>'+
     rows.map(r=>{const st=stockOfRecord(r);
-      return '<tr'+(r===cheap&&rows.length>1?' class="cheapest"':'')+'><td>'+(safeUrl(r.url)?'<a target="_blank" rel="noopener" href="'+esc(safeUrl(r.url))+'">'+esc(r.source)+' ↗</a>':esc(r.source))+(isCrossCheck(r.source)?' ('+t('crossCheck')+')':' '+trustBadge(r.source))+(r===cheap&&rows.length>1?' <span class="cheapbadge">'+t('cheapest').toUpperCase()+'</span>':'')+'</td><td class="num"><b>'+fmt(r.price_inr)+'</b>'+(r!==cheap&&r.price_inr>cheap.price_inr?'<br><span class="meta">+'+fmt(r.price_inr-cheap.price_inr)+'</span>':'')+'</td><td>'+esc(r.day)+'</td><td>'+(st==='in'?'<span class="badge instock">'+t('inStock')+'</span>':st==='out'?'<span class="badge stock">'+t('outStock')+'</span>':'<span class="meta">—</span>')+'</td></tr>';}).join('')+
+      return '<tr'+(cheap&&r===cheap&&rows.length>1?' class="cheapest"':'')+'><td>'+(safeUrl(r.url)?'<a target="_blank" rel="noopener" href="'+esc(safeUrl(r.url))+'">'+esc(r.source)+' ↗</a>':esc(r.source))+(isCrossCheck(r.source)?' ('+t('crossCheck')+')':' '+trustBadge(r.source))+(cheap&&r===cheap&&rows.length>1?' <span class="cheapbadge">'+t('cheapest').toUpperCase()+'</span>':'')+'</td><td class="num"><b>'+fmt(r.price_inr)+'</b>'+(cheap&&r!==cheap&&r.price_inr>cheap.price_inr?'<br><span class="meta">+'+fmt(r.price_inr-cheap.price_inr)+'</span>':'')+'</td><td>'+esc(r.day)+'</td><td>'+(st==='in'?'<span class="badge instock">'+t('inStock')+'</span>':st==='out'?'<span class="badge stock">'+t('outStock')+'</span>':'<span class="meta">—</span>')+'</td></tr>';}).join('')+
     '</table><p class="meta" style="margin-top:8px">'+t('storeCmpNote')+'</p>';
 }
 let ratings={}; try{ratings=JSON.parse(localStorage.getItem('tvi-ratings')||'{}');if(!ratings||typeof ratings!=='object')ratings={};}catch(e){ratings={};}
@@ -4232,7 +4237,7 @@ function renderAi(){
   const need=model.vram[quant];
   const fits=PARTS.filter(p=>p.category==='GPU'&&!isCrossCheck(p.latest.source))
     .map(p=>({p,v:vramOf(p)})).filter(x=>x.v>=need)
-    .sort((a,b)=>a.p.latest.price_inr-b.p.latest.price_inr);
+    .sort((a,b)=>(buyablePart(b.p)-buyablePart(a.p))||a.p.latest.price_inr-b.p.latest.price_inr);
   const qlabel={fp16:'FP16',q8:'Q8',q4:'Q4'}[quant];
   let html='<div class="bigresult"><div class="brk">'+esc(model.name)+' · '+qlabel+' · estimated VRAM needed</div><div class="brv">≈ '+need+' GB VRAM</div>'+
     '<p class="meta">'+(fits.length?fits.length+' tracked GPU(s) have enough VRAM. Cheapest first:':'No tracked GPU has enough VRAM for this.')+'</p></div>';
@@ -4548,7 +4553,7 @@ async function shareBuildPoster(){shareCanvas(await makeBuildPoster(),'tech-verd
 function cheapestStoreRow(p){
   const byStore={};[...p.list].sort((a,b)=>a.day<b.day?-1:1).forEach(r=>byStore[r.source.toLowerCase()]=r);
   const rows=Object.values(byStore).filter(r=>!isCrossCheck(r.source)).sort((a,b)=>a.price_inr-b.price_inr);
-  return rows[0]||p.latest;
+  return rows.find(r=>stockOfRecord(r)!=='out')||rows[0]||p.latest;
 }
 function initNetUpgrade(){
   const list=document.getElementById('netPartList'); if(!list)return;
@@ -4659,8 +4664,8 @@ fetch('data/prices.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r
     const _seen={};
     byPart[part].forEach(r=>{const k=r.day+'|'+String(r.source).toLowerCase();const c=_seen[k];if(!c||r.price_inr<c.price_inr)_seen[k]=r;});
     const list=Object.values(_seen).sort((a,b)=>a.day<b.day?-1:a.day>b.day?1:a.price_inr-b.price_inr);
-    const _bd={};list.forEach(r=>{const c=_bd[r.day];if(!c){_bd[r.day]=r;return;}const ri=stockOfRecord(r)==='in',ci=stockOfRecord(c)==='in';if(ri&&!ci){_bd[r.day]=r;return;}if(ri===ci&&((isCrossCheck(c.source)&&!isCrossCheck(r.source))||(isCrossCheck(c.source)===isCrossCheck(r.source)&&r.price_inr<c.price_inr)))_bd[r.day]=r;});
-    const daily=Object.keys(_bd).sort().map(d=>_bd[d]).filter(r=>!isCrossCheck(r.source));
+    const _bd={};list.filter(r=>!isCrossCheck(r.source)).forEach(r=>{const c=_bd[r.day];if(!c){_bd[r.day]=r;return;}const ri=stockOfRecord(r)==='in',ci=stockOfRecord(c)==='in';if(ri&&!ci){_bd[r.day]=r;return;}if(ri===ci&&((isCrossCheck(c.source)&&!isCrossCheck(r.source))||(isCrossCheck(c.source)===isCrossCheck(r.source)&&r.price_inr<c.price_inr)))_bd[r.day]=r;});
+    const daily=Object.keys(_bd).sort().map(d=>_bd[d]);
     const prices=daily.map(r=>r.price_inr);
     const latest=daily[daily.length-1]||list[list.length-1];
     const withImg=[...list].reverse().find(r=>r.image);
