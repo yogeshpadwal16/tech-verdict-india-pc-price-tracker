@@ -48,3 +48,5 @@ jobs:
           python-version: "3.12"
       - run: python3 scripts/validate_data.py
       - run: pip install pytest && python3 -m pytest tests -q
+      - name: Cross-surface consistency audit (data/API/SEO/README)
+        run: python3 scripts/audit_consistency.py
