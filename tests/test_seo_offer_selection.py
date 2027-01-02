@@ -97,6 +97,28 @@ def test_cli_verdict_uses_same_selected_offer_both_orders():
         assert "Verdict: BUY" in out
 
 
+def test_committed_pages_match_selected_record():
+    """Publishing-gap guard: a data update that skips regenerating the
+    SEO pages must fail here, not silently leave a stale offer live."""
+    data = json.loads((ROOT / "data/prices.json").read_text())
+    by_part = {}
+    for r in data:
+        by_part.setdefault(r["part"], []).append(r)
+    for slug, part in seo.PAGES.items():
+        if part not in by_part:
+            continue
+        text = (ROOT / "parts" / f"{slug}.html").read_text()
+        selected = seo.select_latest_offer(by_part[part])
+        offer = json_ld(text)["offers"]
+        assert offer["price"] == selected["price_inr"], slug
+        assert offer["seller"]["name"] == selected["source"], slug
+        expected = {"in": "https://schema.org/InStock",
+                    "out": "https://schema.org/OutOfStock"}.get(
+                        seo.stock_state(selected))
+        assert offer.get("availability") == expected, slug
+        assert f"checked {selected['day']}" in text, slug
+
+
 def test_eligible_pages_counted_from_data_not_mappings():
     data = json.loads((ROOT / "data/prices.json").read_text())
     parts_in_data = {r["part"] for r in data}
