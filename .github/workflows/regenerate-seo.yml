@@ -1,0 +1,46 @@
+name: Regenerate SEO pages
+
+# Manual path for price updates made outside the refresh workflow
+# (manual checks + the 14:15 IST publish): regenerate the SEO part
+# pages from the committed data so the published offer never lags
+# the selected record. Issue #8.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: regenerate-seo
+  cancel-in-progress: false
+
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate SEO pages from committed data
+        run: python3 generate_seo.py
+
+      - name: Verify pages match the selected records
+        run: |
+          pip install pytest
+          python3 -m pytest tests -q
+
+      - name: Commit regenerated pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add parts/ sitemap.xml robots.txt
+          if git diff --cached --quiet; then
+            echo "SEO pages already match the data."
+            exit 0
+          fi
+          git commit -m "Regenerate SEO pages from latest data (issue #8)"
+          git push
