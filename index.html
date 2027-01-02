@@ -1480,7 +1480,7 @@ body.dark .bottomnav a.on,body.dark .bottomnav a[aria-current="true"]{
 .installmain:focus-visible,.wishthumb:focus-visible,.cardopen:focus-visible,
 footer .flinks a:focus-visible,footer .flinks a.socicon:focus-visible{
  outline:none;box-shadow:var(--ring)}
-.search:focus,.search:focus-visible,.herosearch input:focus-visible,
+.search:focus,.search:focus-visible,#heroQ:focus-visible,
 .panel input:focus-visible,.reportform input:focus-visible{
  outline:none;border-color:rgba(181,134,46,.65);
  box-shadow:0 0 0 3px rgba(224,192,112,.45),0 12px 32px rgba(62,46,18,.12)}
@@ -2169,7 +2169,7 @@ footer.wrap .disclosure{color:#8F8266;font-size:12.5px;line-height:1.65;margin:0
   <div class="eyebrow" data-i18n="eyebrow">PC Price Tracker · India</div>
   <h1><span data-i18n="hero1">PC prices,</span><br><em data-i18n="hero2">decoded.</em></h1>
   <p class="sub" id="herosub">Real prices from Indian stores. Source and date on every part — one clear&nbsp;<b>BUY / WAIT / SKIP</b> verdict.</p>
-  <form class="herosearch" role="search" onsubmit="return heroSearch(event)"><input id="heroQ" type="search" placeholder="Search a part or brand…  RTX 5060…" data-i18n-ph="searchPh" aria-label="Search parts" autocomplete="off"><button type="submit">Search</button></form>
+  <form class="herosearch" role="search" onsubmit="return heroSearch(event)"><input id="heroQ" aria-keyshortcuts="/" type="search" placeholder="Search a part or brand…  RTX 5060…" data-i18n-ph="searchPh" aria-label="Search parts" autocomplete="off"><button type="submit">Search</button></form>
   <ul class="herotrust"><li>Source + date on every price</li><li>Stores genuineness-audited</li><li>No affiliate placement</li></ul>
   </div>
   <div class="board" aria-hidden="true">
@@ -4107,6 +4107,31 @@ function wishWhatsAppURL(p){
 
 (function(){const h=document.getElementById('heroQ');if(!h)return;let _t;h.addEventListener('input',()=>{clearTimeout(_t);_t=setTimeout(()=>{const q=document.getElementById('q');if(q&&q.value!==h.value){q.value=h.value;render(true);}},350);});})();
 function heroSearch(e){e.preventDefault();const v=document.getElementById('heroQ').value;const q=document.getElementById('q');q.value=v;render(true);goToSection('prices',{exact:true});return false;}
+
+(function initHeroSearchShortcut(){
+  const search = document.getElementById('heroQ');
+
+  search.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || event.isComposing) return;
+    event.preventDefault();
+    search.blur();
+  });
+
+  document.addEventListener('keydown', event => {
+    if (event.key !== '/' || event.defaultPrevented || event.isComposing ||
+        event.altKey || event.ctrlKey || event.metaKey) return;
+
+    const target = event.target;
+    if (target instanceof Element &&
+        (target.closest('input, textarea, select') || target.isContentEditable)) return;
+    if (document.getElementById('overlay').classList.contains('open')) return;
+
+    event.preventDefault();
+    userNav = true;
+    if (currentView !== 'prices') goToSection('prices');
+    search.focus();
+  });
+})();
 /* ===== Phase 3: store trust, AI VRAM, markup meter, timing signal, UPS,
    deals poster, net upgrade cost, bijli calculator =====
    Store verdicts from the 22 Dec 2026 re-audit (STORE-REAUDIT-2026-12-22.md).
