@@ -43,7 +43,22 @@ def verdict(records, part, today=None):
                    and "pickpcparts" not in r.source.lower()], key=lambda r: r.day)
     if not rows:
         return f"No prices recorded for {part!r} yet."
-    latest = rows[-1]
+    # Judge the same latest-day offer the site/SEO page displays: cheapest
+    # confirmed in-stock first, then stock-unknown, then out-of-stock.
+    # Input order must never decide the verdict.
+    last_day = rows[-1].day
+    same_day = [r for r in rows if r.day == last_day]
+    def state(r):
+        stock = str(r.stock or "").strip().lower()
+        if stock == "in stock": return "in"
+        if stock == "out of stock": return "out"
+        return None  # unrecognised label = unknown, never guessed
+    latest = None
+    for wanted in ("in", None, "out"):
+        candidates = [r for r in same_day if state(r) == wanted]
+        if candidates:
+            latest = min(candidates, key=lambda r: r.price_inr)
+            break
     prices = [r.price_inr for r in rows]
     low, med = min(prices), statistics.median(prices)
     today = today or date.today()

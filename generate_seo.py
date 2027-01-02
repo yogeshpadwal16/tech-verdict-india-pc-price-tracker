@@ -143,17 +143,49 @@ def inr(n):
     if head: parts.insert(0, head)
     return "₹" + ",".join(parts + [tail])
 
-def verdict(rows, today=None):
-    """Same rule as the site/CLI: BUY only fresh in-stock at in-stock low."""
+def stock_state(row):
+    """Exact stock mapping: only the two recorded values are known.
+
+    Anything else (missing, "not in stock", a future label) is unknown,
+    never guessed from a substring.
+    """
+    stock = str(row.get("stock") or "").strip().lower()
+    if stock == "in stock": return "in"
+    if stock == "out of stock": return "out"
+    return None
+
+def select_latest_offer(rows):
+    """The one latest-day record shown, structured and judged.
+
+    Prefer the cheapest confirmed in-stock offer on the newest day, then
+    the cheapest stock-unknown offer, then out-of-stock. Input order must
+    never decide which observation the page describes.
+    """
+    rows = [r for r in rows if "pickpcparts" not in r["source"].lower()]
+    if not rows: return None
+    last_day = max(r["day"] for r in rows)
+    same_day = [r for r in rows if r["day"] == last_day]
+    for state in ("in", None, "out"):
+        candidates = [r for r in same_day if stock_state(r) == state]
+        if candidates:
+            return min(candidates, key=lambda r: r["price_inr"])
+    return None  # unreachable: every row has one of the three states
+
+def verdict(rows, today=None, selected=None):
+    """Same rule as the site/CLI: BUY only fresh in-stock at in-stock low.
+
+    ``selected`` is the exact record the page displays; the verdict must
+    judge that observation, not whichever row happens to be last.
+    """
     rows = [r for r in rows if "pickpcparts" not in r["source"].lower()]
     if not rows: return "WAIT"
-    latest = rows[-1]
-    ins = [r["price_inr"] for r in rows if r.get("stock") == "in stock"]
+    latest = selected or select_latest_offer(rows)
+    ins = [r["price_inr"] for r in rows if stock_state(r) == "in"]
     today = today or datetime.datetime.now(
         datetime.timezone(datetime.timedelta(hours=5, minutes=30))).date()
     try: age = (today - datetime.date.fromisoformat(latest["day"])).days
     except ValueError: age = 999
-    fresh_in = latest.get("stock") == "in stock" and 0 <= age <= 3
+    fresh_in = stock_state(latest) == "in" and 0 <= age <= 3
     if len(ins) > 1 and fresh_in and latest["price_inr"] <= min(ins) \
             and max(ins) > min(ins) and latest["price_inr"] <= statistics.median(ins):
         return "BUY"
@@ -161,25 +193,25 @@ def verdict(rows, today=None):
         return "SKIP FOR NOW"
     return "WAIT"
 
-def page(slug, part, rows, total_parts, related=()):
+def page(slug, part, rows, total_parts, related=(), today=None):
     rows = sorted([r for r in rows if "pickpcparts" not in r["source"].lower()],
                   key=lambda r: r["day"])
-    last_day = rows[-1]["day"]
-    same_day = [r for r in rows if r["day"] == last_day]
-    in_stock = [r for r in same_day if r.get("stock") == "in stock"]
-    latest = min(in_stock or same_day, key=lambda r: r["price_inr"])
+    latest = select_latest_offer(rows)
     prices = [r["price_inr"] for r in rows]
     low, med = min(prices), round(statistics.median(prices))
-    v = verdict(rows)
+    v = verdict(rows, today=today, selected=latest)
     e = html.escape
     title = f"{part} Price in India — {inr(latest['price_inr'])} ({latest['day']}) | Tech Verdict India"
     desc = (f"{part} recorded at {inr(latest['price_inr'])} at {latest['source']} on {latest['day']}. "
             f"Verdict: {v}. Recorded low {inr(low)}, usual {inr(med)}. Real prices from Indian stores, source and date on every part.")
     offer = {"@type": "Offer", "priceCurrency": "INR", "price": latest["price_inr"],
              "url": safe_url(latest.get("url")) or f"{BASE}/", "seller": {"@type": "Organization", "name": latest["source"]}}
-    stock = str(latest.get("stock", "")).lower()
-    if "out" in stock: offer["availability"] = "https://schema.org/OutOfStock"
-    elif "in stock" in stock: offer["availability"] = "https://schema.org/InStock"
+    state = stock_state(latest)
+    if state == "out": offer["availability"] = "https://schema.org/OutOfStock"
+    elif state == "in": offer["availability"] = "https://schema.org/InStock"
+    # Unknown stock: omit availability rather than inventing it.
+    stock_label = {"in": "in stock", "out": "out of stock"}.get(
+        state, "stock not recorded")
     ld = {"@context": "https://schema.org", "@type": "Product", "name": part,
           "brand": {"@type": "Brand", "name": latest.get("brand", "")},
           "image": latest.get("image", ""), "offers": offer}
@@ -232,7 +264,7 @@ footer{{text-align:center;color:#5f5a4e;font-size:14px;line-height:1.7;margin-to
 <p class="meta">Real recorded price from an Indian store — source and date shown, never invented. One clear verdict: <b>BUY / WAIT / SKIP</b>.</p>
 <div class="card">{img}
 <div class="price">{inr(latest['price_inr'])}</div>
-<p class="meta">{e(latest['source'])} · checked {e(latest['day'])} · recorded low {inr(low)} · usual {inr(med)} · {len(rows)} recorded price(s)</p>
+<p class="meta">{e(latest['source'])} · checked {e(latest['day'])} · {stock_label} · recorded low {inr(low)} · usual {inr(med)} · {len(rows)} recorded price(s)</p>
 <span class="verdict">VERDICT: {v}</span><br>
 {store_btn}<a class="btn" href="../">All {total_parts} tracked parts →</a>
 <h2>Price history</h2>
